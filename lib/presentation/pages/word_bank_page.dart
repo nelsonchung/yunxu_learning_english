@@ -10,6 +10,7 @@ import '../../domain/services/pronunciation_service.dart';
 import '../state/settings_notifier.dart';
 import '../state/words_notifier.dart';
 import '../widgets/section_card.dart';
+import 'word_detail_page.dart';
 
 extension _WordBankAudienceFilterLabel on BuiltinWordBankAudienceFilter {
   String get label {
@@ -229,7 +230,6 @@ class _WordBankPageState extends State<WordBankPage> {
     final cleaned = entry.sentences
         .map((item) => item.trim())
         .where((item) => item.isNotEmpty)
-        .take(2)
         .toList(growable: true);
     if (cleaned.length < 2) {
       cleaned.add('I added "${entry.word}" to my review list today.');
@@ -294,6 +294,16 @@ class _WordBankPageState extends State<WordBankPage> {
         });
       }
     }
+  }
+
+  void _openEntry(BuiltinWordEntry entry) {
+    _searchFocusNode.unfocus();
+    Navigator.of(context).push<void>(
+      MaterialPageRoute<void>(
+        builder: (_) =>
+            WordDetailPage.builtin(entry: entry, onAdd: () => _addEntry(entry)),
+      ),
+    );
   }
 
   @override
@@ -430,12 +440,14 @@ class _WordBankPageState extends State<WordBankPage> {
             }
 
             final entry = filtered[index - 2];
+            final key = entry.word.toLowerCase();
             return Padding(
               padding: const EdgeInsets.only(bottom: 12),
               child: _WordBankCard(
                 entry: entry,
-                isAdded: existingWords.contains(entry.word.toLowerCase()),
-                isAdding: _addingWords.contains(entry.word.toLowerCase()),
+                isAdded: existingWords.contains(key),
+                isAdding: _addingWords.contains(key),
+                onOpen: () => _openEntry(entry),
                 onAdd: () => _addEntry(entry),
               ),
             );
@@ -452,12 +464,14 @@ class _WordBankCard extends StatelessWidget {
     required this.isAdded,
     required this.isAdding,
     required this.onAdd,
+    required this.onOpen,
   });
 
   final BuiltinWordEntry entry;
   final bool isAdded;
   final bool isAdding;
   final VoidCallback onAdd;
+  final VoidCallback onOpen;
 
   @override
   Widget build(BuildContext context) {
@@ -471,6 +485,10 @@ class _WordBankCard extends StatelessWidget {
         .where((item) => item.isNotEmpty)
         .take(2)
         .toList(growable: false);
+    final word = Text(
+      entry.word,
+      style: Theme.of(context).textTheme.titleMedium,
+    );
 
     return Container(
       decoration: BoxDecoration(
@@ -497,9 +515,20 @@ class _WordBankCard extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.center,
                     children: [
                       Expanded(
-                        child: Text(
-                          entry.word,
-                          style: Theme.of(context).textTheme.titleMedium,
+                        child: Material(
+                          color: Colors.transparent,
+                          child: InkWell(
+                            onTap: onOpen,
+                            child: Padding(
+                              padding: const EdgeInsets.symmetric(vertical: 8),
+                              child: Row(
+                                children: [
+                                  Flexible(child: word),
+                                  const Icon(Icons.chevron_right, size: 18),
+                                ],
+                              ),
+                            ),
+                          ),
                         ),
                       ),
                       IconButton(
@@ -631,10 +660,7 @@ class _WordBankCard extends StatelessWidget {
 }
 
 class _WordBankSentenceRow extends StatelessWidget {
-  const _WordBankSentenceRow({
-    required this.sentence,
-    required this.canSpeak,
-  });
+  const _WordBankSentenceRow({required this.sentence, required this.canSpeak});
 
   final String sentence;
   final bool canSpeak;

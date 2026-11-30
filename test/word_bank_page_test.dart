@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -11,14 +13,18 @@ import 'package:yunxu_learning_english/domain/models/app_settings.dart';
 import 'package:yunxu_learning_english/domain/models/builtin_word_entry.dart';
 import 'package:yunxu_learning_english/domain/models/word_card.dart';
 import 'package:yunxu_learning_english/domain/services/notification_service.dart';
+import 'package:yunxu_learning_english/domain/services/online_picture_service.dart';
 import 'package:yunxu_learning_english/domain/services/pronunciation_service.dart';
 import 'package:yunxu_learning_english/domain/services/review_schedule_service.dart';
 import 'package:yunxu_learning_english/domain/services/sort_service.dart';
 import 'package:yunxu_learning_english/domain/services/word_bank_search_service.dart';
 import 'package:yunxu_learning_english/domain/services/word_contribution_import_service.dart';
+import 'package:yunxu_learning_english/domain/services/word_extension_service.dart';
 import 'package:yunxu_learning_english/presentation/pages/word_bank_page.dart';
+import 'package:yunxu_learning_english/presentation/pages/word_detail_page.dart';
 import 'package:yunxu_learning_english/presentation/state/settings_notifier.dart';
 import 'package:yunxu_learning_english/presentation/state/words_notifier.dart';
+import 'package:yunxu_learning_english/presentation/widgets/image_preview.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -101,6 +107,107 @@ void main() {
     expect(find.text('bread'), findsNothing);
     expect(find.text('compensate'), findsOneWidget);
     expect(find.text('正在更新搜尋結果...'), findsNothing);
+  });
+
+  testWidgets('搜尋結果可先查看完整字庫內容，再選擇加入複習庫', (tester) async {
+    final wordsNotifier = _buildWordsNotifier();
+    final pictures = _PreviewPictures();
+    addTearDown(pictures.dispose);
+    var extensionLoads = 0;
+    tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = const Size(375, 667);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    addTearDown(tester.view.resetPhysicalSize);
+
+    await tester.pumpWidget(
+      MultiProvider(
+        providers: [
+          Provider<BuiltinWordBankRepository>.value(
+            value: _FakeBuiltinWordBankRepository(),
+          ),
+          Provider<PronunciationService>.value(value: PronunciationService()),
+          Provider<OnlinePictureService>.value(value: pictures),
+          Provider<WordExtensionService>(
+            create: (_) => WordExtensionService(
+              loadEntries: () async {
+                extensionLoads++;
+                return [];
+              },
+            ),
+          ),
+          ChangeNotifierProvider<WordsNotifier>.value(value: wordsNotifier),
+          ChangeNotifierProvider<SettingsNotifier>(
+            create: (_) => _buildSettingsNotifier(),
+          ),
+        ],
+        child: const MaterialApp(home: Scaffold(body: WordBankPage())),
+      ),
+    );
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byType(TextField), 'bre');
+    await tester.pumpAndSettle(const Duration(milliseconds: 260));
+
+    final thirdSentence = find.text('• Here is a third example of bread.');
+    expect(thirdSentence, findsNothing);
+
+    await tester.tap(find.text('bread'));
+    await tester.pumpAndSettle();
+
+    final detailTitle = find.widgetWithText(AppBar, '單字詳情');
+    expect(detailTitle, findsOne);
+    expect(find.byType(WordDetailPage), findsOne);
+    expect(find.byType(WordBankPage), findsNothing);
+    expect(find.byType(ImagePreview), findsOne);
+    expect(find.byTooltip('編輯單字'), findsNothing);
+    await tester.scrollUntilVisible(thirdSentence, 150);
+    expect(thirdSentence, findsOne);
+    expect(find.text('A loaf of bread.'), findsOne);
+    expect(find.text('標籤'), findsOne);
+    expect(find.textContaining('高中參考詞彙'), findsOne);
+    final extension = find.text('探索用法與相關字');
+    await tester.scrollUntilVisible(
+      extension.hitTestable(),
+      150,
+      duration: const Duration(milliseconds: 200),
+    );
+    await tester.tap(extension);
+    await tester.pumpAndSettle();
+    expect(extensionLoads, 1);
+    await tester.scrollUntilVisible(
+      find.text('用法例句').hitTestable(),
+      150,
+      duration: const Duration(milliseconds: 200),
+    );
+    expect(wordsNotifier.words, isEmpty);
+
+    await tester.tap(find.byType(BackButton));
+    await tester.pumpAndSettle();
+
+    expect(detailTitle, findsNothing);
+    expect(
+      tester.widget<TextField>(find.byType(TextField)).controller?.text,
+      'bre',
+    );
+    expect(wordsNotifier.words, isEmpty);
+
+    await tester.tap(find.text('bread'));
+    await tester.pumpAndSettle();
+    final addButton = find.text('加入複習庫');
+    await tester.scrollUntilVisible(
+      addButton.hitTestable(),
+      150,
+      duration: const Duration(milliseconds: 200),
+    );
+    await tester.tap(addButton);
+    await tester.pumpAndSettle();
+
+    expect(detailTitle, findsOne);
+    expect(find.byTooltip('編輯單字'), findsOne);
+    expect(wordsNotifier.words.single.word, 'bread');
+    expect(wordsNotifier.words.single.sentences, hasLength(3));
+    await tester.tap(find.byType(BackButton));
+    await tester.pumpAndSettle();
+    expect(find.byTooltip('已在複習庫'), findsOne);
   });
 
   testWidgets('加入字庫單字提示會在兩秒後自動消失', (tester) async {
@@ -256,10 +363,12 @@ class _BuiltinWordBankFixture {
     return BuiltinWordEntry(
       word: word,
       meaning: meaning,
+      memoryHint: 'A loaf of $word.',
       partOfSpeech: partOfSpeech,
       sentences: [
-        'This is a sample sentence for $word.',
+        'This is a sample sentence for $word.（這是 $word 的例句。）',
         'We use $word again in a second sentence.',
+        'Here is a third example of $word.',
       ],
       sourcePage: 1,
       schoolLevels: const [BuiltinSchoolLevel.seniorHigh],
@@ -267,6 +376,23 @@ class _BuiltinWordBankFixture {
       audienceTags: const [],
       sourceTags: const [BuiltinSourceTag.twCeec],
       difficultyLevel: difficultyLevel,
+    );
+  }
+}
+
+class _PreviewPictures extends OnlinePictureService {
+  @override
+  Future<OnlinePicture?> download(
+    String word, {
+    void Function()? onDownloadStarted,
+  }) async {
+    // The saved-card path is verified separately in word_detail_page_test.dart.
+    if (word != 'bread') return null;
+    return OnlinePicture(
+      base64Decode(
+        'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+a2ioAAAAASUVORK5CYII=',
+      ),
+      Uri.https('example.test', '/bread.png'),
     );
   }
 }

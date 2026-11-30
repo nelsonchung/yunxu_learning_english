@@ -7,6 +7,7 @@ import '../../domain/services/online_picture_service.dart';
 import '../../domain/services/word_bank_refresh_service.dart';
 import 'word_bank_refresh_page.dart';
 import '../../domain/services/pronunciation_service.dart';
+import '../../domain/models/builtin_word_entry.dart';
 import '../../domain/models/word_card.dart';
 import '../../domain/models/learning_image.dart';
 import '../state/words_notifier.dart';
@@ -23,12 +24,52 @@ import '../widgets/section_card.dart';
 import '../widgets/word_extension_section.dart';
 
 class WordDetailPage extends StatelessWidget {
-  const WordDetailPage({super.key});
+  const WordDetailPage({super.key}) : entry = null, onAdd = null;
+
+  const WordDetailPage.builtin({
+    super.key,
+    required BuiltinWordEntry this.entry,
+    required VoidCallback this.onAdd,
+  });
+
+  final BuiltinWordEntry? entry;
+  final VoidCallback? onAdd;
+
+  WordCard _previewCard(BuiltinWordEntry entry) {
+    final date = DateTime.fromMillisecondsSinceEpoch(0);
+    return WordCard(
+      id: 'builtin-preview:${entry.word}',
+      word: entry.word,
+      meaning: entry.meaning,
+      memoryHint: entry.memoryHint,
+      partsOfSpeech: entry.partsOfSpeech,
+      sentences: entry.sentences,
+      origin: WordOrigin.builtinWordBank,
+      createdAt: date,
+      updatedAt: date,
+      reviewSchedule: const [],
+      nextReviewIndex: 0,
+      nextReviewDate: date,
+      history: const [],
+      isDeleted: false,
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
     final args = ModalRoute.of(context)?.settings.arguments;
-    final id = args is WordCard ? args.id : args as String?;
+    final builtin = entry;
+    final wordKey = builtin?.word.toLowerCase();
+    final savedCard = builtin == null
+        ? null
+        : context.watch<WordsNotifier>().words
+              .where((card) => card.word.toLowerCase() == wordKey)
+              .firstOrNull;
+    final id = builtin != null
+        ? savedCard?.id
+        : args is WordCard
+        ? args.id
+        : args as String?;
 
     return Scaffold(
       appBar: AppBar(
@@ -85,7 +126,12 @@ class WordDetailPage extends StatelessWidget {
         child: SafeArea(
           child: Consumer<WordsNotifier>(
             builder: (context, notifier, _) {
-              final card = id == null ? null : notifier.findById(id);
+              final isPreview = id == null && builtin != null;
+              final card = isPreview
+                  ? _previewCard(builtin)
+                  : id == null
+                  ? null
+                  : notifier.findById(id);
               if (card == null) {
                 return const Center(child: Text('找不到單字資料'));
               }
@@ -96,6 +142,12 @@ class WordDetailPage extends StatelessWidget {
               final meaning = card.meaning.trim();
               final meaningText = meaning.isEmpty ? '未填中文意義' : meaning;
               final memoryHint = card.memoryHint.trim();
+              final tags = {
+                ...card.customTags,
+                if (builtin != null) ...builtin.audienceLabels,
+                if (builtin != null)
+                  ...builtin.sourceTags.map((tag) => tag.label),
+              };
               final canSpeak =
                   settings.pronunciationSupported &&
                   settings.pronunciationEnabled;
@@ -142,7 +194,17 @@ class WordDetailPage extends StatelessWidget {
                                 card.imagePath != null)
                               const SizedBox(height: 16),
                           ],
-                          if (onlinePictures != null || learningImages != null)
+                          if (isPreview && showImages && onlinePictures != null)
+                            OnlinePictureButton(
+                              key: ValueKey(card.id),
+                              card: card,
+                              service: onlinePictures,
+                              compact: true,
+                              downloadIfMissing: true,
+                              previewHeight: imagePreviewHeight,
+                            ),
+                          if (!isPreview &&
+                              (onlinePictures != null || learningImages != null))
                             Row(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
@@ -189,7 +251,7 @@ class WordDetailPage extends StatelessWidget {
                                   ),
                               ],
                             ),
-                          if (learningImages != null) ...[
+                          if (!isPreview && learningImages != null) ...[
                             FutureBuilder<LearningImageMetadata?>(
                               future: learningImages.metadataFor(card.id),
                               builder: (context, snapshot) {
@@ -259,18 +321,20 @@ class WordDetailPage extends StatelessWidget {
                             spacing: 8,
                             runSpacing: 8,
                             children: [
-                              _InfoChip(
-                                icon: Icons.calendar_today,
-                                label: '建立日 ${formatDate(card.createdAt)}',
-                              ),
-                              _InfoChip(
-                                icon: Icons.schedule,
-                                label: card.isMastered
-                                    ? '狀態 ${card.reviewState.label}'
-                                    : card.hasCompletedReviewSchedule
-                                    ? '狀態 已完成複習週期'
-                                    : '下次複習 ${formatDate(card.nextReviewDate)}',
-                              ),
+                              if (!isPreview) ...[
+                                _InfoChip(
+                                  icon: Icons.calendar_today,
+                                  label: '建立日 ${formatDate(card.createdAt)}',
+                                ),
+                                _InfoChip(
+                                  icon: Icons.schedule,
+                                  label: card.isMastered
+                                      ? '狀態 ${card.reviewState.label}'
+                                      : card.hasCompletedReviewSchedule
+                                      ? '狀態 已完成複習週期'
+                                      : '下次複習 ${formatDate(card.nextReviewDate)}',
+                                ),
+                              ],
                               _InfoChip(
                                 icon: Icons.translate,
                                 label:
@@ -283,13 +347,23 @@ class WordDetailPage extends StatelessWidget {
                                       ? '已掌握'
                                       : '已掌握 ${formatDate(card.masteredAt!)}',
                                 ),
-                              if (!card.isMastered &&
+                              if (!isPreview && !card.isMastered &&
                                   card.hasCompletedReviewSchedule)
                                 const _InfoChip(
                                   icon: Icons.check_circle_outline,
                                   label: '已完成完整複習週期',
                                 ),
-                              if (card.needsCompletion)
+                              if (builtin != null && builtin.sourcePage > 0)
+                                _InfoChip(
+                                  icon: Icons.book_outlined,
+                                  label: '來源頁碼 ${builtin.sourcePage}',
+                                ),
+                              if (builtin?.difficultyLevel case final int level)
+                                _InfoChip(
+                                  icon: Icons.bar_chart,
+                                  label: '難度級數 $level',
+                                ),
+                              if (!isPreview && card.needsCompletion)
                                 _InfoChip(
                                   icon: Icons.edit_note,
                                   label:
@@ -303,7 +377,13 @@ class WordDetailPage extends StatelessWidget {
                             ],
                           ),
                           const SizedBox(height: 16),
-                          Align(
+                          if (isPreview)
+                            FilledButton.icon(
+                              onPressed: onAdd,
+                              icon: const Icon(Icons.add),
+                              label: const Text('加入複習庫'),
+                            )
+                          else Align(
                             alignment: Alignment.centerLeft,
                             child: OutlinedButton.icon(
                               onPressed: () async {
@@ -417,13 +497,13 @@ class WordDetailPage extends StatelessWidget {
                   ],
                   SectionCard(
                     title: '標籤',
-                    subtitle: '共 ${card.customTags.length} 個',
-                    child: card.customTags.isEmpty
+                    subtitle: '共 ${tags.length} 個',
+                    child: tags.isEmpty
                         ? const Text('尚未設定標籤')
                         : Wrap(
                             spacing: 8,
                             runSpacing: 8,
-                            children: card.customTags
+                            children: tags
                                 .map(
                                   (tag) => _InfoChip(
                                     icon: Icons.label_outline,
@@ -436,7 +516,7 @@ class WordDetailPage extends StatelessWidget {
                   const SizedBox(height: 16),
                   SectionCard(
                     title: '例句',
-                    trailing: AiSentenceButton(card: card),
+                    trailing: isPreview ? null : AiSentenceButton(card: card),
                     subtitle: '共 ${card.sentences.length} 句',
                     child: card.sentences.isEmpty
                         ? const Text('尚未填寫例句')
@@ -456,7 +536,8 @@ class WordDetailPage extends StatelessWidget {
                           ),
                   ),
                   const SizedBox(height: 16),
-                  if (!kIsWeb &&
+                  if (!isPreview &&
+                      !kIsWeb &&
                       defaultTargetPlatform == TargetPlatform.iOS) ...[
                     OutlinedButton.icon(
                       icon: const Icon(Icons.record_voice_over_outlined),
@@ -470,28 +551,30 @@ class WordDetailPage extends StatelessWidget {
                     const SizedBox(height: 16),
                   ],
                   WordExtensionSection(key: ValueKey(card.id), card: card),
-                  const SizedBox(height: 16),
-                  SectionCard(
-                    title: '複習紀錄',
-                    subtitle: '完成 ${card.history.length} 次',
-                    child: card.history.isEmpty
-                        ? const Text('尚未完成任何複習')
-                        : Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: List.generate(card.history.length, (
-                              index,
-                            ) {
-                              final date = card.history[index];
-                              final rating = card.alignedReviewRatings[index];
-                              return Padding(
-                                padding: const EdgeInsets.only(bottom: 4),
-                                child: Text(
-                                  '• ${formatDate(date)} · ${rating.label}',
-                                ),
-                              );
-                            }, growable: false),
-                          ),
-                  ),
+                  if (!isPreview) ...[
+                    const SizedBox(height: 16),
+                    SectionCard(
+                      title: '複習紀錄',
+                      subtitle: '完成 ${card.history.length} 次',
+                      child: card.history.isEmpty
+                          ? const Text('尚未完成任何複習')
+                          : Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: List.generate(card.history.length, (
+                                index,
+                              ) {
+                                final date = card.history[index];
+                                final rating = card.alignedReviewRatings[index];
+                                return Padding(
+                                  padding: const EdgeInsets.only(bottom: 4),
+                                  child: Text(
+                                    '• ${formatDate(date)} · ${rating.label}',
+                                  ),
+                                );
+                              }, growable: false),
+                            ),
+                    ),
+                  ],
                 ],
               );
             },

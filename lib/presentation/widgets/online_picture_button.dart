@@ -18,9 +18,11 @@ class OnlinePictureButton extends StatefulWidget {
     required this.service,
     this.compact = false,
     this.downloadIfMissing = false,
+    this.previewHeight,
   });
   final bool compact;
   final bool downloadIfMissing;
+  final double? previewHeight;
   final WordCard card;
   final OnlinePictureService service;
 
@@ -32,6 +34,7 @@ class _OnlinePictureButtonState extends State<OnlinePictureButton> {
   bool _busy = false;
   String? _progress;
   String? _message;
+  OnlinePicture? _preview;
 
   @override
   void initState() {
@@ -72,6 +75,10 @@ class _OnlinePictureButtonState extends State<OnlinePictureButton> {
         }
         return;
       }
+      if (widget.previewHeight != null) {
+        setState(() => _preview = picture);
+        return;
+      }
       if (!automatic && !await _confirmPicture(snapshot, picture)) return;
       if (!mounted) return;
       final words = context.read<WordsNotifier>();
@@ -102,6 +109,8 @@ class _OnlinePictureButtonState extends State<OnlinePictureButton> {
         setState(
           () => _message = error is OnlinePictureException
               ? error.message
+              : widget.previewHeight != null
+              ? '無法載入線上圖片，請重試'
               : '圖片未套用，單字可能已變更或暫時無法儲存，請重試',
         );
       }
@@ -159,6 +168,18 @@ class _OnlinePictureButtonState extends State<OnlinePictureButton> {
         ? CrossAxisAlignment.stretch
         : CrossAxisAlignment.start,
     children: [
+      if ((widget.previewHeight, _preview) case (
+        final double height,
+        final OnlinePicture picture,
+      )) ...[
+        ImagePreview(
+          imageFile: null,
+          imageBytes: picture.bytes,
+          height: height,
+          enableZoom: true,
+        ),
+        const SizedBox(height: 8),
+      ],
       OutlinedButton.icon(
         style: widget.compact
             ? OutlinedButton.styleFrom(
