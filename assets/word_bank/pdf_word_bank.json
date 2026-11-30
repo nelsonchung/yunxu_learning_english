@@ -12214,11 +12214,12 @@
   },
   {
     "word": "firm",
-    "meaning": "公司",
+    "meaning": "（名詞）公司、事務所；（形容詞）結實的、牢固的、堅定的；（動詞）使變結實、變結實（常用 firm up，也可指敲定計畫或細節）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": ["noun", "adjective", "verb"],
     "sentences": [
-      "He works as a successful lawyer in a large international law firm. 他在一家大型國際律師事務所擔任成功的律師。",
-      "You need to have a firm belief in yourself to achieve your goals. 你需要對自己有堅定的信念才能實現目標。"
+      "She works for a small law firm in Taipei. 她在臺北一家小型律師事務所工作。",
+      "The teacher was firm about the deadline, so we handed in our work on Friday. 老師堅持不延後繳交期限，所以我們在星期五交了作業。"
     ]
   },
   {
