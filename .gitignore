@@ -60,3 +60,4 @@ app.*.map.json
 # Local signing notes and tool backup archive
 /note.txt
 /tools.tar.gz
+AuthKey_*.p8

@@ -158,6 +158,8 @@ show_menu() {
     echo "15) 產生 Android upload keystore"
     echo "16) 準備下一個 Google Play 版本"
     echo "17) iOS 清理並 Release 執行 (clean + pub get + iOS pod install + run)"
+    echo "18) iOS / iPadOS 打包並上傳到 App Store Connect"
+    echo "19) macOS 打包並上傳到 App Store Connect"
     echo "---------------------------------------"
     echo "q) 退出 (Quit)"
     echo -ne "${BLUE}請輸入選項: ${NC}"
@@ -196,6 +198,8 @@ while true; do
         15) ./tools/generate_android_keystore.sh ;;
         16) ./tools/prepare_google_play_release.sh ;;
         17) clean_and_run_ios_release ;;
+        18) ./release_app_store.sh ios --upload ;;
+        19) ./release_app_store.sh macos --upload ;;
         q) echo "離開程式..."; exit 0 ;;
         *) echo -e "${RED}無效選項${NC}" ;;
     esac
