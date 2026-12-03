@@ -33,6 +33,77 @@ import 'package:yunxu_learning_english/presentation/state/words_notifier.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
+  testWidgets('單字詳情的慢速開關只改變當頁單字的發音', (tester) async {
+    tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = const Size(375, 850);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    addTearDown(tester.view.resetPhysicalSize);
+
+    const tts = MethodChannel('flutter_tts');
+    final messenger = tester.binding.defaultBinaryMessenger;
+    final utterances = <(String, double)>[];
+    var rate = 0.0;
+    messenger.setMockMethodCallHandler(tts, (call) async {
+      switch (call.method) {
+        case 'setSpeechRate':
+          rate = call.arguments as double;
+        case 'speak':
+          utterances.add((call.arguments as String, rate));
+          return 1;
+        case 'isLanguageAvailable':
+          return true;
+      }
+      return null;
+    });
+    addTearDown(() => messenger.setMockMethodCallHandler(tts, null));
+
+    final card = _wordCard(id: 'word-brisk', word: 'brisk');
+    final longWord = _wordCard(id: 'word-long', word: 'electroencephalography');
+    final words = _buildWordsNotifier(initialCards: [card, longWord]);
+    addTearDown(words.dispose);
+    await words.load();
+    await _pumpDetailPage(tester, wordsNotifier: words, wordId: card.id);
+
+    final slow = find.byType(Switch);
+    final play = find.byTooltip('播放發音');
+    expect(tester.widget<Switch>(slow).value, isFalse);
+    expect(
+      tester.getRect(slow).right,
+      lessThanOrEqualTo(tester.getRect(play).left),
+    );
+    expect(tester.getCenter(slow).dy, tester.getCenter(play).dy);
+
+    await tester.tap(play);
+    await tester.pumpAndSettle();
+    await tester.tap(slow);
+    await tester.pumpAndSettle();
+    expect(tester.widget<Switch>(slow).value, isTrue);
+    expect(utterances, [(card.word, 0.45)]);
+    await tester.tap(play);
+    await tester.pumpAndSettle();
+    await tester.tap(find.byTooltip('播放例句發音'));
+    await tester.pumpAndSettle();
+    expect(utterances, [
+      (card.word, 0.45),
+      (card.word, 0.225),
+      (card.sentences.single, 0.45),
+    ]);
+
+    final navigator = tester.state<NavigatorState>(find.byType(Navigator));
+    navigator.pop();
+    await tester.pumpAndSettle();
+    tester.view.physicalSize = const Size(320, 850);
+    navigator.pushNamed('/detail', arguments: longWord.id);
+    await tester.pumpAndSettle();
+    expect(tester.widget<Switch>(slow).value, isFalse);
+    expect(
+      tester.getRect(slow).top,
+      greaterThan(tester.getRect(find.text(longWord.word)).bottom),
+    );
+    expect(tester.getCenter(slow).dy, tester.getCenter(play).dy);
+    expect(tester.takeException(), isNull);
+  }, skip: Platform.isLinux);
+
   testWidgets('開啟單字詳情時自動查詢缺少的圖片', (tester) async {
     final card = _wordCard(id: 'picture-word', word: 'apple');
     final words = _buildWordsNotifier(initialCards: [card]);

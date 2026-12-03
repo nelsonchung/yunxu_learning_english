@@ -283,38 +283,10 @@ class WordDetailPage extends StatelessWidget {
                             ),
                             const SizedBox(height: 12),
                           ],
-                          Row(
-                            crossAxisAlignment: CrossAxisAlignment.center,
-                            children: [
-                              Expanded(
-                                child: Text(
-                                  card.word,
-                                  style: Theme.of(
-                                    context,
-                                  ).textTheme.headlineSmall,
-                                ),
-                              ),
-                              IconButton(
-                                onPressed: canSpeak
-                                    ? () async {
-                                        final ok = await context
-                                            .read<PronunciationService>()
-                                            .speak(card.word);
-                                        if (!ok && context.mounted) {
-                                          ScaffoldMessenger.of(
-                                            context,
-                                          ).showSnackBar(
-                                            const SnackBar(
-                                              content: Text('發音失敗，請確認裝置語音可用'),
-                                            ),
-                                          );
-                                        }
-                                      }
-                                    : null,
-                                icon: const Icon(Icons.volume_up_outlined),
-                                tooltip: canSpeak ? '播放發音' : '請先到設定啟用發音',
-                              ),
-                            ],
+                          _WordPronunciationHeader(
+                            key: ValueKey((card.id, card.word)),
+                            word: card.word,
+                            canSpeak: canSpeak,
                           ),
                           const SizedBox(height: 12),
                           Wrap(
@@ -631,6 +603,74 @@ class WordDetailPage extends StatelessWidget {
 }
 
 enum _WordDetailAction { delete }
+
+class _WordPronunciationHeader extends StatefulWidget {
+  const _WordPronunciationHeader({
+    super.key,
+    required this.word,
+    required this.canSpeak,
+  });
+
+  final String word;
+  final bool canSpeak;
+
+  @override
+  State<_WordPronunciationHeader> createState() =>
+      _WordPronunciationHeaderState();
+}
+
+class _WordPronunciationHeaderState extends State<_WordPronunciationHeader> {
+  bool _slow = false;
+
+  Future<void> _play() async {
+    final pronunciation = context.read<PronunciationService>();
+    final ok = _slow
+        ? await pronunciation.speakSlowly(widget.word)
+        : await pronunciation.speak(widget.word);
+    if (!ok && mounted) {
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('發音失敗，請確認裝置語音可用')));
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return OverflowBar(
+      alignment: MainAxisAlignment.spaceBetween,
+      spacing: 12,
+      overflowSpacing: 4,
+      children: [
+        Text(widget.word, style: Theme.of(context).textTheme.headlineSmall),
+        Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            MergeSemantics(
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  const Text('慢速'),
+                  const SizedBox(width: 4),
+                  Switch(
+                    value: _slow,
+                    onChanged: widget.canSpeak
+                        ? (value) => setState(() => _slow = value)
+                        : null,
+                  ),
+                ],
+              ),
+            ),
+            IconButton(
+              onPressed: widget.canSpeak ? _play : null,
+              icon: const Icon(Icons.volume_up_outlined),
+              tooltip: widget.canSpeak ? '播放發音' : '請先到設定啟用發音',
+            ),
+          ],
+        ),
+      ],
+    );
+  }
+}
 
 class _InfoChip extends StatelessWidget {
   const _InfoChip({required this.icon, required this.label});

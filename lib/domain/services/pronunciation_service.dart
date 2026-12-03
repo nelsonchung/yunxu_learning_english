@@ -78,7 +78,11 @@ class PronunciationService {
     }
   }
 
-  Future<bool> speak(String text) async {
+  Future<bool> speak(String text) => _speak(text, slow: false);
+
+  Future<bool> speakSlowly(String text) => _speak(text, slow: true);
+
+  Future<bool> _speak(String text, {required bool slow}) async {
     final trimmed = text.trim();
     if (trimmed.isEmpty || !_enabled || !_supported) {
       return false;
@@ -97,7 +101,7 @@ class PronunciationService {
 
     try {
       await _flutterTts.stop();
-      await _flutterTts.setSpeechRate(_rate);
+      await _flutterTts.setSpeechRate(slow ? _rate * 0.5 : _rate);
       await _setLanguageWithFallback(_locale);
       final result = await _flutterTts.speak(trimmed);
       return result == 1;
