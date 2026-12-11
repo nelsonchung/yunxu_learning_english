@@ -1,3 +1,4 @@
+import 'package:yunxu_learning_english/data/repositories/kk_pronunciation_repository.dart';
 import 'package:yunxu_learning_english/domain/models/builtin_word_entry.dart';
 import 'package:yunxu_learning_english/domain/services/word_extension_service.dart';
 import 'dart:async';
@@ -33,6 +34,54 @@ import 'package:yunxu_learning_english/presentation/state/words_notifier.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
+  test('KK 字庫可查詢合併詞條、分開拼寫及既有 App 拼寫', () async {
+    final repository = KkPronunciationRepository();
+    final combined = await repository.lookup(' achieve(ment) ');
+    expect(combined.map((reading) => reading.form).toSet(), {
+      'achieve',
+      'achievement',
+    });
+    final achievement = await repository.lookup('Achievement');
+    expect(achievement, isNotEmpty);
+    expect(
+      achievement.map((reading) => reading.kk),
+      containsAll(
+        combined
+            .where((reading) => reading.form == 'achievement')
+            .map((reading) => reading.kk),
+      ),
+    );
+    expect(await repository.lookup('am/a.m'), isNotEmpty);
+    expect(await repository.lookup('antonym'), isNotEmpty);
+    expect(await repository.lookup('customword'), isEmpty);
+  });
+
+  testWidgets('單字詳情呈現離線 KK 異讀並在缺字時省略音標', (tester) async {
+    final card = _wordCard(id: 'kk-record', word: 'Record');
+    final missing = _wordCard(id: 'kk-missing', word: 'customword');
+    final words = _buildWordsNotifier(initialCards: [card, missing]);
+    addTearDown(words.dispose);
+    await words.load();
+    final repository = KkPronunciationRepository();
+    final readings = await tester.runAsync(() => repository.lookup(card.word));
+    expect(readings, hasLength(2));
+
+    await _pumpDetailPage(
+      tester,
+      wordsNotifier: words,
+      wordId: card.id,
+      kkRepository: repository,
+    );
+    expect(find.text('KK（美式） 名詞 [ˈrɛkɚd]'), findsOneWidget);
+    expect(find.text('KK（美式） 動詞 [rɪˈkɔrd]'), findsOneWidget);
+
+    final navigator = tester.state<NavigatorState>(find.byType(Navigator));
+    navigator.pop();
+    navigator.pushNamed('/detail', arguments: missing.id);
+    await tester.pumpAndSettle();
+    expect(find.textContaining('KK（美式）'), findsNothing);
+  });
+
   testWidgets('單字詳情的慢速開關只改變當頁單字的發音', (tester) async {
     tester.view.devicePixelRatio = 1;
     tester.view.physicalSize = const Size(375, 850);
@@ -64,28 +113,24 @@ void main() {
     await words.load();
     await _pumpDetailPage(tester, wordsNotifier: words, wordId: card.id);
 
-    final slow = find.byType(Switch);
     final play = find.byTooltip('播放發音');
-    expect(tester.widget<Switch>(slow).value, isFalse);
+    final slow = find.byTooltip('慢速播放發音');
     expect(
-      tester.getRect(slow).right,
-      lessThanOrEqualTo(tester.getRect(play).left),
+      tester.getRect(play).right,
+      lessThanOrEqualTo(tester.getRect(slow).left),
     );
     expect(tester.getCenter(slow).dy, tester.getCenter(play).dy);
 
     await tester.tap(play);
     await tester.pumpAndSettle();
-    await tester.tap(slow);
-    await tester.pumpAndSettle();
-    expect(tester.widget<Switch>(slow).value, isTrue);
     expect(utterances, [(card.word, 0.45)]);
-    await tester.tap(play);
+    await tester.tap(slow);
     await tester.pumpAndSettle();
     await tester.tap(find.byTooltip('播放例句發音'));
     await tester.pumpAndSettle();
     expect(utterances, [
       (card.word, 0.45),
-      (card.word, 0.225),
+      (card.word, 0.45 * 0.4),
       (card.sentences.single, 0.45),
     ]);
 
@@ -95,7 +140,6 @@ void main() {
     tester.view.physicalSize = const Size(320, 850);
     navigator.pushNamed('/detail', arguments: longWord.id);
     await tester.pumpAndSettle();
-    expect(tester.widget<Switch>(slow).value, isFalse);
     expect(
       tester.getRect(slow).top,
       greaterThan(tester.getRect(find.text(longWord.word)).bottom),
@@ -1083,6 +1127,7 @@ Future<void> _pumpDetailPage(
   OnlinePictureService? pictures,
   WordExtensionService? extensionService,
   VoicePracticeService? voicePractice,
+  KkPronunciationRepository? kkRepository,
 }) async {
   final pronunciationService = PronunciationService();
   final navigatorKey = GlobalKey<NavigatorState>();
@@ -1112,6 +1157,8 @@ Future<void> _pumpDetailPage(
                 ],
               ),
         ),
+        if (kkRepository != null)
+          Provider<KkPronunciationRepository>.value(value: kkRepository),
         Provider<PronunciationService>.value(value: pronunciationService),
         ChangeNotifierProvider<WordsNotifier>.value(value: wordsNotifier),
         ChangeNotifierProvider<SettingsNotifier>.value(

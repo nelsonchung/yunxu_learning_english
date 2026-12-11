@@ -1,0 +1,701 @@
+{
+  "a/an": {
+    "a": "a",
+    "an": "an"
+  },
+  "accomplish(ment)": {
+    "accomplish": "accomplish",
+    "accomplishment": "accomplishment"
+  },
+  "achieve(ment)": {
+    "achieve": "achieve",
+    "achievement": "achievement"
+  },
+  "acknowledge(ment)": {
+    "acknowledge": "acknowledge",
+    "acknowledgement": "acknowledgement"
+  },
+  "actor/actress": {
+    "actor": "actor",
+    "actress": "actress"
+  },
+  "adjust(ment)": {
+    "adjust": "adjust",
+    "adjustment": "adjustment"
+  },
+  "administer/administrate": {
+    "administer": "administer",
+    "administrate": "administrate"
+  },
+  "advertise(ment)/ad": {
+    "advertise": "advertise",
+    "advertisement": "advertisement",
+    "ad": "ad"
+  },
+  "adviser/advisor": {
+    "adviser": "adviser",
+    "advisor": "advisor"
+  },
+  "afterward/afterwards": {
+    "afterward": "afterward",
+    "afterwards": "afterwards"
+  },
+  "agree(ment)": {
+    "agree": "agree",
+    "agreement": "agreement"
+  },
+  "airplane/plane": {
+    "airplane": "airplane",
+    "plane": "plane"
+  },
+  "am/a.m.": {
+    "am": "a.m.",
+    "a.m.": "a.m."
+  },
+  "amaze(ment)": {
+    "amaze": "amaze",
+    "amazement": "amazement"
+  },
+  "amid/amidst": {
+    "amid": "amid",
+    "amidst": "amidst"
+  },
+  "amuse(ment)": {
+    "amuse": "amuse",
+    "amusement": "amusement"
+  },
+  "announce(ment)": {
+    "announce": "announce",
+    "announcement": "announcement"
+  },
+  "anybody/anyone": {
+    "anybody": "anybody",
+    "anyone": "anyone"
+  },
+  "anywhere/anyplace": {
+    "anywhere": "anywhere",
+    "anyplace": "anyplace"
+  },
+  "appoint(ment)": {
+    "appoint": "appoint",
+    "appointment": "appointment"
+  },
+  "argue(argument)": {
+    "argue": "argue",
+    "argument": "argument"
+  },
+  "arrange(ment)": {
+    "arrange": "arrange",
+    "arrangement": "arrangement"
+  },
+  "assess(ment)": {
+    "assess": "assess",
+    "assessment": "assessment"
+  },
+  "assign(ment)": {
+    "assign": "assign",
+    "assignment": "assignment"
+  },
+  "astonish(ment)": {
+    "astonish": "astonish",
+    "astonishment": "astonishment"
+  },
+  "attach(ment)": {
+    "attach": "attach",
+    "attachment": "attachment"
+  },
+  "attain(ment)": {
+    "attain": "attain",
+    "attainment": "attainment"
+  },
+  "automobile/auto": {
+    "automobile": "automobile",
+    "auto": "auto"
+  },
+  "backward/backwards": {
+    "backward": "backward",
+    "backwards": "backwards"
+  },
+  "bicycle/bike": {
+    "bicycle": "bicycle",
+    "bike": "bike"
+  },
+  "blond/blonde": {
+    "blond": "blond",
+    "blonde": "blonde"
+  },
+  "brassiere/bra": {
+    "brassiere": "brassiere",
+    "bra": "bra"
+  },
+  "bridegroom/groom": {
+    "bridegroom": "bridegroom",
+    "groom": "groom"
+  },
+  "café/cafe": {
+    "café": "cafe",
+    "cafe": "cafe"
+  },
+  "capital(ism)": {
+    "capital": "capital",
+    "capitalism": "capitalism"
+  },
+  "chairperson/chair/ chairman/ chairwoman": {
+    "chairperson": "chairperson",
+    "chair": "chair",
+    "chairman": "chairman",
+    "chairwoman": "chairwoman"
+  },
+  "chopstick(s)": {
+    "chopstick": "chopstick",
+    "chopsticks": "chopsticks"
+  },
+  "cockroach/roach": {
+    "cockroach": "cockroach",
+    "roach": "roach"
+  },
+  "cola/coke": {
+    "cola": "cola",
+    "coke": "coke"
+  },
+  "comic(s)": {
+    "comic": "comic",
+    "comics": "comics"
+  },
+  "congratulation(s)": {
+    "congratulation": "congratulation",
+    "congratulations": "congratulations"
+  },
+  "congressman/ congresswoman": {
+    "congressman": "congressman",
+    "congresswoman": "congresswoman"
+  },
+  "content(ment)": {
+    "content": "content",
+    "contentment": "contentment"
+  },
+  "criterion/criteria": {
+    "criterion": "criterion",
+    "criteria": "criteria"
+  },
+  "develop(ment)": {
+    "develop": "develop",
+    "development": "development"
+  },
+  "disagree(ment)": {
+    "disagree": "disagree",
+    "disagreement": "disagreement"
+  },
+  "disappoint(ment)": {
+    "disappoint": "disappoint",
+    "disappointment": "disappointment"
+  },
+  "discourage(ment)": {
+    "discourage": "discourage",
+    "discouragement": "discouragement"
+  },
+  "disk/disc": {
+    "disk": "disk",
+    "disc": "disc"
+  },
+  "doctor/doc": {
+    "doctor": "doctor",
+    "doc": "doc"
+  },
+  "dormitory/dorm": {
+    "dormitory": "dormitory",
+    "dorm": "dorm"
+  },
+  "downward/downwards": {
+    "downward": "downward",
+    "downwards": "downwards"
+  },
+  "earring(s)": {
+    "earring": "earring",
+    "earrings": "earrings"
+  },
+  "embarrass(ment)": {
+    "embarrass": "embarrass",
+    "embarrassment": "embarrassment"
+  },
+  "employ(ment)": {
+    "employ": "employ",
+    "employment": "employment"
+  },
+  "encourage(ment)": {
+    "encourage": "encourage",
+    "encouragement": "encouragement"
+  },
+  "endorse(ment)": {
+    "endorse": "endorse",
+    "endorsement": "endorsement"
+  },
+  "enforce(ment)": {
+    "enforce": "enforce",
+    "enforcement": "enforcement"
+  },
+  "engage(ment)": {
+    "engage": "engage",
+    "engagement": "engagement"
+  },
+  "enhance(ment)": {
+    "enhance": "enhance",
+    "enhancement": "enhancement"
+  },
+  "enjoy(ment)": {
+    "enjoy": "enjoy",
+    "enjoyment": "enjoyment"
+  },
+  "enlarge(ment)": {
+    "enlarge": "enlarge",
+    "enlargement": "enlargement"
+  },
+  "enlighten(ment)": {
+    "enlighten": "enlighten",
+    "enlightenment": "enlightenment"
+  },
+  "enrich(ment)": {
+    "enrich": "enrich",
+    "enrichment": "enrichment"
+  },
+  "enroll(ment)": {
+    "enroll": "enroll",
+    "enrollment": "enrollment"
+  },
+  "entertain(ment)": {
+    "entertain": "entertain",
+    "entertainment": "entertainment"
+  },
+  "equip(ment)": {
+    "equip": "equip",
+    "equipment": "equipment"
+  },
+  "establish(ment)": {
+    "establish": "establish",
+    "establishment": "establishment"
+  },
+  "ethic(s)": {
+    "ethic": "ethic",
+    "ethics": "ethics"
+  },
+  "everyone/everybody": {
+    "everyone": "everyone",
+    "everybody": "everybody"
+  },
+  "examination/exam": {
+    "examination": "examination",
+    "exam": "exam"
+  },
+  "excite(ment)": {
+    "excite": "excite",
+    "excitement": "excitement"
+  },
+  "eyebrow/brow": {
+    "eyebrow": "eyebrow",
+    "brow": "brow"
+  },
+  "eyelash/lash": {
+    "eyelash": "eyelash",
+    "lash": "lash"
+  },
+  "fiancé/fiance": {
+    "fiancé": "fiance",
+    "fiance": "fiance"
+  },
+  "fireman/firewoman": {
+    "fireman": "fireman",
+    "firewoman": "firewoman"
+  },
+  "forward/forwards": {
+    "forward": "forward",
+    "forwards": "forwards"
+  },
+  "fulfill(ment)": {
+    "fulfill": "fulfill",
+    "fulfillment": "fulfillment"
+  },
+  "gasoline/gas": {
+    "gasoline": "gasoline",
+    "gas": "gas"
+  },
+  "glove(s)": {
+    "glove": "glove",
+    "gloves": "gloves"
+  },
+  "god/goddess": {
+    "god": "god",
+    "goddess": "goddess"
+  },
+  "greeting(s)": {
+    "greeting": "greeting",
+    "greetings": "greetings"
+  },
+  "gymnasium/gym": {
+    "gymnasium": "gymnasium",
+    "gym": "gym"
+  },
+  "hamburger/burger": {
+    "hamburger": "hamburger",
+    "burger": "burger"
+  },
+  "harass(ment)": {
+    "harass": "harass",
+    "harassment": "harassment"
+  },
+  "he (him, his, himself)": {
+    "he": "he",
+    "him": "him",
+    "his": "his",
+    "himself": "himself"
+  },
+  "headphone(s)": {
+    "headphone": "headphone",
+    "headphones": "headphones"
+  },
+  "hero/heroine": {
+    "hero": "hero",
+    "heroine": "heroine"
+  },
+  "hippopotamus/hippo": {
+    "hippopotamus": "hippopotamus",
+    "hippo": "hippo"
+  },
+  "host/hostess": {
+    "host": "host",
+    "hostess": "hostess"
+  },
+  "i (me, my, mine, myself)": {
+    "i": "i",
+    "me": "me",
+    "my": "my",
+    "mine": "mine",
+    "myself": "myself"
+  },
+  "imprison(ment)": {
+    "imprison": "imprison",
+    "imprisonment": "imprisonment"
+  },
+  "improve(ment)": {
+    "improve": "improve",
+    "improvement": "improvement"
+  },
+  "internet/internet": {
+    "internet": "internet"
+  },
+  "invest(ment)": {
+    "invest": "invest",
+    "investment": "investment"
+  },
+  "involve(ment)": {
+    "involve": "involve",
+    "involvement": "involvement"
+  },
+  "it (its, itself)": {
+    "it": "it",
+    "its": "its",
+    "itself": "itself"
+  },
+  "judgment/judgement": {
+    "judgment": "judgment",
+    "judgement": "judgement"
+  },
+  "laboratory/lab": {
+    "laboratory": "laboratory",
+    "lab": "lab"
+  },
+  "madam/ma’am": {
+    "madam": "madam",
+    "ma’am": "ma'am"
+  },
+  "manage(ment)": {
+    "manage": "manage",
+    "management": "management"
+  },
+  "mankind/humankind": {
+    "mankind": "mankind",
+    "humankind": "humankind"
+  },
+  "mathematics/math": {
+    "mathematics": "mathematics",
+    "math": "math"
+  },
+  "measure(ment)": {
+    "measure": "measure",
+    "measurement": "measurement"
+  },
+  "measure(s)": {
+    "measure": "measure",
+    "measures": "measures"
+  },
+  "medium/media": {
+    "medium": "medium",
+    "media": "media"
+  },
+  "microphone/mike": {
+    "microphone": "microphone",
+    "mike": "mike"
+  },
+  "move(ment)": {
+    "move": "move",
+    "movement": "movement"
+  },
+  "movie/film": {
+    "movie": "movie",
+    "film": "film"
+  },
+  "mr./mister": {
+    "mr.": "mister",
+    "mister": "mister"
+  },
+  "no/nope": {
+    "no": "no",
+    "nope": "nope"
+  },
+  "nourish(ment)": {
+    "nourish": "nourish",
+    "nourishment": "nourishment"
+  },
+  "o’clock": {
+    "o’clock": "o'clock"
+  },
+  "o.k./ok/okay": {
+    "o.k.": "okay",
+    "ok": "ok",
+    "okay": "okay"
+  },
+  "outward/outwards": {
+    "outward": "outward",
+    "outwards": "outwards"
+  },
+  "parent(s)": {
+    "parent": "parent",
+    "parents": "parents"
+  },
+  "pave(ment)": {
+    "pave": "pave",
+    "pavement": "pavement"
+  },
+  "pay(ment)": {
+    "pay": "pay",
+    "payment": "payment"
+  },
+  "photograph/photo": {
+    "photograph": "photograph",
+    "photo": "photo"
+  },
+  "pm/p.m.": {
+    "pm": "p.m.",
+    "p.m.": "p.m."
+  },
+  "policeman/cop": {
+    "policeman": "policeman",
+    "cop": "cop"
+  },
+  "postpone(ment)": {
+    "postpone": "postpone",
+    "postponement": "postponement"
+  },
+  "prince/princess": {
+    "prince": "prince",
+    "princess": "princess"
+  },
+  "punish(ment)": {
+    "punish": "punish",
+    "punishment": "punishment"
+  },
+  "railroad/railway": {
+    "railroad": "railroad",
+    "railway": "railway"
+  },
+  "refine(ment)": {
+    "refine": "refine",
+    "refinement": "refinement"
+  },
+  "refresh(ment)": {
+    "refresh": "refresh",
+    "refreshment": "refreshment"
+  },
+  "refreshment(s)": {
+    "refreshment": "refreshment",
+    "refreshments": "refreshments"
+  },
+  "refrigerator/fridge": {
+    "refrigerator": "refrigerator",
+    "fridge": "fridge"
+  },
+  "replace(ment)": {
+    "replace": "replace",
+    "replacement": "replacement"
+  },
+  "require(ment)": {
+    "require": "require",
+    "requirement": "requirement"
+  },
+  "resent(ment)": {
+    "resent": "resent",
+    "resentment": "resentment"
+  },
+  "retire(ment)": {
+    "retire": "retire",
+    "retirement": "retirement"
+  },
+  "salesperson/salesman/ saleswoman": {
+    "salesperson": "salesperson",
+    "salesman": "salesman",
+    "saleswoman": "saleswoman"
+  },
+  "saving(s)": {
+    "saving": "saving",
+    "savings": "savings"
+  },
+  "scale(s)": {
+    "scale": "scale",
+    "scales": "scales"
+  },
+  "seagull/gull": {
+    "seagull": "seagull",
+    "gull": "gull"
+  },
+  "settle(ment)": {
+    "settle": "settle",
+    "settlement": "settlement"
+  },
+  "she (her, hers, herself)": {
+    "she": "she",
+    "her": "her",
+    "hers": "hers",
+    "herself": "herself"
+  },
+  "shoe(s)": {
+    "shoe": "shoe",
+    "shoes": "shoes"
+  },
+  "slipper(s)": {
+    "slipper": "slipper",
+    "slippers": "slippers"
+  },
+  "sneaker(s)": {
+    "sneaker": "sneaker",
+    "sneakers": "sneakers"
+  },
+  "sock(s)": {
+    "sock": "sock",
+    "socks": "socks"
+  },
+  "someone/somebody": {
+    "someone": "someone",
+    "somebody": "somebody"
+  },
+  "spacecraft/spaceship": {
+    "spacecraft": "spacecraft",
+    "spaceship": "spaceship"
+  },
+  "spokesperson/ spokesman/ spokeswoman": {
+    "spokesperson": "spokesperson",
+    "spokesman": "spokesman",
+    "spokeswoman": "spokeswoman"
+  },
+  "sportsman/sportswoman": {
+    "sportsman": "sportsman",
+    "sportswoman": "sportswoman"
+  },
+  "state(ment)": {
+    "state": "state",
+    "statement": "statement"
+  },
+  "statistic(s)": {
+    "statistic": "statistic",
+    "statistics": "statistics"
+  },
+  "stocking(s)": {
+    "stocking": "stocking",
+    "stockings": "stockings"
+  },
+  "subway/underground/ metro": {
+    "subway": "subway",
+    "underground": "underground",
+    "metro": "metro"
+  },
+  "tactic(s)": {
+    "tactic": "tactic",
+    "tactics": "tactics"
+  },
+  "taxicab/taxi/cab": {
+    "taxicab": "taxicab",
+    "taxi": "taxi",
+    "cab": "cab"
+  },
+  "telephone/phone": {
+    "telephone": "telephone",
+    "phone": "phone"
+  },
+  "television/tv": {
+    "television": "television",
+    "tv": "tv"
+  },
+  "they (them, their, theirs, themselves)": {
+    "they": "they",
+    "them": "them",
+    "their": "their",
+    "theirs": "theirs",
+    "themselves": "themselves"
+  },
+  "toward/towards": {
+    "toward": "toward",
+    "towards": "towards"
+  },
+  "treat(ment)": {
+    "treat": "treat",
+    "treatment": "treatment"
+  },
+  "upward/upwards": {
+    "upward": "upward",
+    "upwards": "upwards"
+  },
+  "veterinarian/vet": {
+    "veterinarian": "veterinarian",
+    "vet": "vet"
+  },
+  "wage(s)": {
+    "wage": "wage",
+    "wages": "wages"
+  },
+  "waiter/waitress": {
+    "waiter": "waiter",
+    "waitress": "waitress"
+  },
+  "we (us, our, ours, ourselves)": {
+    "we": "we",
+    "us": "us",
+    "our": "our",
+    "ours": "ours",
+    "ourselves": "ourselves"
+  },
+  "whiskey/whisky": {
+    "whiskey": "whiskey",
+    "whisky": "whisky"
+  },
+  "widow/widower": {
+    "widow": "widow",
+    "widower": "widower"
+  },
+  "witch/wizard": {
+    "witch": "witch",
+    "wizard": "wizard"
+  },
+  "wood(s)": {
+    "wood": "wood",
+    "woods": "woods"
+  },
+  "yes/yeah": {
+    "yes": "yes",
+    "yeah": "yeah"
+  },
+  "you (your, yours, yourself, yourselves)": {
+    "you": "you",
+    "your": "your",
+    "yours": "yours",
+    "yourself": "yourself",
+    "yourselves": "yourselves"
+  }
+}

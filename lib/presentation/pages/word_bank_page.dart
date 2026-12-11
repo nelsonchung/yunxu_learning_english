@@ -10,6 +10,7 @@ import '../../domain/services/pronunciation_service.dart';
 import '../state/settings_notifier.dart';
 import '../state/words_notifier.dart';
 import '../widgets/section_card.dart';
+import '../widgets/word_pronunciation_button.dart';
 import 'word_detail_page.dart';
 
 extension _WordBankAudienceFilterLabel on BuiltinWordBankAudienceFilter {
@@ -531,30 +532,24 @@ class _WordBankCard extends StatelessWidget {
                           ),
                         ),
                       ),
-                      IconButton(
-                        visualDensity: VisualDensity.compact,
-                        padding: EdgeInsets.zero,
-                        constraints: const BoxConstraints(
-                          minWidth: 36,
-                          minHeight: 36,
+                      if (canSpeak)
+                        WordPronunciationButton(
+                          key: ValueKey(entry.word),
+                          word: entry.word,
+                          showSlowToggle: true,
+                        )
+                      else
+                        const IconButton(
+                          visualDensity: VisualDensity.compact,
+                          padding: EdgeInsets.zero,
+                          constraints: BoxConstraints(
+                            minWidth: 36,
+                            minHeight: 36,
+                          ),
+                          onPressed: null,
+                          icon: Icon(Icons.volume_up_outlined),
+                          tooltip: '請先到設定啟用發音',
                         ),
-                        onPressed: canSpeak
-                            ? () async {
-                                final ok = await context
-                                    .read<PronunciationService>()
-                                    .speak(entry.word);
-                                if (!ok && context.mounted) {
-                                  ScaffoldMessenger.of(context).showSnackBar(
-                                    const SnackBar(
-                                      content: Text('發音失敗，請確認裝置語音可用'),
-                                    ),
-                                  );
-                                }
-                              }
-                            : null,
-                        icon: const Icon(Icons.volume_up_outlined),
-                        tooltip: canSpeak ? '播放發音' : '請先到設定啟用發音',
-                      ),
                     ],
                   ),
                   const SizedBox(height: 4),

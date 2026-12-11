@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:path/path.dart' as path;
 
+import '../../data/repositories/kk_pronunciation_repository.dart';
 import '../../domain/services/online_picture_service.dart';
 import '../../domain/services/word_bank_refresh_service.dart';
 import 'word_bank_refresh_page.dart';
@@ -22,6 +23,7 @@ import '../widgets/online_picture_button.dart';
 import '../widgets/ai_sentence_button.dart';
 import '../widgets/section_card.dart';
 import '../widgets/word_extension_section.dart';
+import '../widgets/word_pronunciation_button.dart';
 
 class WordDetailPage extends StatelessWidget {
   const WordDetailPage({super.key}) : entry = null, onAdd = null;
@@ -287,6 +289,10 @@ class WordDetailPage extends StatelessWidget {
                             key: ValueKey((card.id, card.word)),
                             word: card.word,
                             canSpeak: canSpeak,
+                          ),
+                          _KkPronunciation(
+                            key: ValueKey(card.word),
+                            word: card.word,
                           ),
                           const SizedBox(height: 12),
                           Wrap(
@@ -604,7 +610,7 @@ class WordDetailPage extends StatelessWidget {
 
 enum _WordDetailAction { delete }
 
-class _WordPronunciationHeader extends StatefulWidget {
+class _WordPronunciationHeader extends StatelessWidget {
   const _WordPronunciationHeader({
     super.key,
     required this.word,
@@ -614,20 +620,12 @@ class _WordPronunciationHeader extends StatefulWidget {
   final String word;
   final bool canSpeak;
 
-  @override
-  State<_WordPronunciationHeader> createState() =>
-      _WordPronunciationHeaderState();
-}
-
-class _WordPronunciationHeaderState extends State<_WordPronunciationHeader> {
-  bool _slow = false;
-
-  Future<void> _play() async {
+  Future<void> _play(BuildContext context, {required bool slow}) async {
     final pronunciation = context.read<PronunciationService>();
-    final ok = _slow
-        ? await pronunciation.speakSlowly(widget.word)
-        : await pronunciation.speak(widget.word);
-    if (!ok && mounted) {
+    final ok = slow
+        ? await pronunciation.speakSlowly(word)
+        : await pronunciation.speak(word);
+    if (!ok && context.mounted) {
       ScaffoldMessenger.of(
         context,
       ).showSnackBar(const SnackBar(content: Text('發音失敗，請確認裝置語音可用')));
@@ -641,33 +639,70 @@ class _WordPronunciationHeaderState extends State<_WordPronunciationHeader> {
       spacing: 12,
       overflowSpacing: 4,
       children: [
-        Text(widget.word, style: Theme.of(context).textTheme.headlineSmall),
-        Row(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            MergeSemantics(
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  const Text('慢速'),
-                  const SizedBox(width: 4),
-                  Switch(
-                    value: _slow,
-                    onChanged: widget.canSpeak
-                        ? (value) => setState(() => _slow = value)
-                        : null,
-                  ),
-                ],
-              ),
-            ),
-            IconButton(
-              onPressed: widget.canSpeak ? _play : null,
-              icon: const Icon(Icons.volume_up_outlined),
-              tooltip: widget.canSpeak ? '播放發音' : '請先到設定啟用發音',
-            ),
-          ],
+        Text(word, style: Theme.of(context).textTheme.headlineSmall),
+        WordPronunciationControls(
+          enabled: canSpeak,
+          onPlay: () => _play(context, slow: false),
+          onPlaySlow: () => _play(context, slow: true),
+          playTooltip: canSpeak ? '播放發音' : '請先到設定啟用發音',
+          slowTooltip: canSpeak ? '慢速播放發音' : '請先到設定啟用發音',
         ),
       ],
+    );
+  }
+}
+
+class _KkPronunciation extends StatefulWidget {
+  const _KkPronunciation({super.key, required this.word});
+
+  final String word;
+
+  @override
+  State<_KkPronunciation> createState() => _KkPronunciationState();
+}
+
+class _KkPronunciationState extends State<_KkPronunciation> {
+  Future<List<KkReading>>? _readings;
+
+  @override
+  void initState() {
+    super.initState();
+    _readings = context.read<KkPronunciationRepository?>()?.lookup(widget.word);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder<List<KkReading>>(
+      future: _readings,
+      builder: (context, snapshot) {
+        final readings = snapshot.data;
+        if (readings == null || readings.isEmpty) {
+          return const SizedBox.shrink();
+        }
+
+        return Padding(
+          padding: const EdgeInsets.only(top: 4),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              for (final reading in readings)
+                Text(
+                  [
+                    'KK（美式）',
+                    PartOfSpeech.values
+                        .where((part) => part.name == reading.partOfSpeech)
+                        .firstOrNull
+                        ?.label,
+                    reading.form,
+                    reading.usage,
+                    '[${reading.kk}]',
+                  ].nonNulls.join(' '),
+                  style: Theme.of(context).textTheme.bodyMedium,
+                ),
+            ],
+          ),
+        );
+      },
     );
   }
 }

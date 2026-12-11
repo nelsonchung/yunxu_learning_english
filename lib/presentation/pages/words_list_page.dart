@@ -4,6 +4,7 @@ import 'dart:typed_data';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
+import '../../data/repositories/kk_pronunciation_repository.dart';
 import '../../domain/models/word_card.dart';
 import '../../domain/services/word_bank_refresh_service.dart';
 import 'word_bank_refresh_page.dart';
@@ -12,6 +13,7 @@ import '../state/settings_notifier.dart';
 import '../widgets/date_utils.dart';
 import '../widgets/section_card.dart';
 import '../widgets/sort_selector.dart';
+import '../widgets/word_pronunciation_button.dart';
 
 enum _WordListFilter { all, pending, difficult }
 
@@ -31,6 +33,30 @@ class _WordsListPageState extends State<WordsListPage> {
   _WordListFilter _listFilter = _WordListFilter.all;
   String? _selectedTagFilter;
   String _searchQuery = '';
+  KkPronunciationRepository? _kkRepository;
+  bool _kkLoaded = false;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final kkRepository = context.read<KkPronunciationRepository?>();
+    if (kkRepository != _kkRepository) {
+      _kkRepository = kkRepository;
+      _kkLoaded = kkRepository?.isLoaded ?? false;
+      if (kkRepository != null && !_kkLoaded) {
+        kkRepository
+            .ensureLoaded()
+            .then((_) {
+              if (mounted && _kkRepository == kkRepository) {
+                setState(() {
+                  _kkLoaded = true;
+                });
+              }
+            })
+            .catchError((_) {});
+      }
+    }
+  }
 
   @override
   void dispose() {
@@ -399,8 +425,12 @@ class _WordsListPageState extends State<WordsListPage> {
                 },
               )
             else
-              ...visibleWords.map(
-                (card) => Padding(
+              ...visibleWords.map((card) {
+                final kkReadings = _kkLoaded
+                    ? (_kkRepository?.lookupSync(card.word) ?? const [])
+                    : const <KkReading>[];
+                return Padding(
+                  key: ValueKey(card.id),
                   padding: const EdgeInsets.only(bottom: 12),
                   child: Container(
                     decoration: BoxDecoration(
@@ -435,13 +465,31 @@ class _WordsListPageState extends State<WordsListPage> {
                                 child: Column(
                                   crossAxisAlignment: CrossAxisAlignment.start,
                                   children: [
-                                    Text(
-                                      card.word,
-                                      style: Theme.of(
-                                        context,
-                                      ).textTheme.titleMedium,
+                                    OverflowBar(
+                                      alignment: MainAxisAlignment.spaceBetween,
+                                      spacing: 8,
+                                      overflowSpacing: 4,
+                                      children: [
+                                        Text(
+                                          card.word,
+                                          style: Theme.of(
+                                            context,
+                                          ).textTheme.titleMedium,
+                                        ),
+                                        WordPronunciationButton(
+                                          word: card.word,
+                                          showSlowToggle: true,
+                                        ),
+                                      ],
                                     ),
-                                    const SizedBox(height: 6),
+                                    if (kkReadings.isNotEmpty)
+                                      _WordListKkText(
+                                        readings: kkReadings,
+                                        partsOfSpeech: card.partsOfSpeech,
+                                      ),
+                                    SizedBox(
+                                      height: kkReadings.isNotEmpty ? 8 : 6,
+                                    ),
                                     Text(
                                       card.sentences.isNotEmpty
                                           ? card.sentences.first
@@ -530,8 +578,8 @@ class _WordsListPageState extends State<WordsListPage> {
                       ),
                     ),
                   ),
-                ),
-              ),
+                );
+              }),
           ],
         );
       },
@@ -707,6 +755,63 @@ class _DifficultWordBadge extends StatelessWidget {
           color: const Color(0xFF8C4A06),
           fontWeight: FontWeight.w600,
         ),
+      ),
+    );
+  }
+}
+
+class _WordListKkText extends StatelessWidget {
+  const _WordListKkText({required this.readings, required this.partsOfSpeech});
+
+  final List<KkReading> readings;
+  final List<PartOfSpeech> partsOfSpeech;
+
+  KkReading _selectPrimaryReading() {
+    if (partsOfSpeech.length == 1) {
+      final posName = partsOfSpeech.first.name;
+      for (final reading in readings) {
+        if (reading.partOfSpeech == posName) {
+          return reading;
+        }
+      }
+    }
+    return readings.first;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (readings.isEmpty) {
+      return const SizedBox.shrink();
+    }
+
+    final primary = _selectPrimaryReading();
+    final extraCount = readings.length - 1;
+    final baseStyle = Theme.of(context).textTheme.bodySmall?.copyWith(
+      fontSize: 13,
+      color: const Color(0xFF475569),
+      fontWeight: FontWeight.w500,
+    );
+
+    return Padding(
+      padding: const EdgeInsets.only(top: 2),
+      child: Text.rich(
+        TextSpan(
+          style: baseStyle,
+          children: [
+            TextSpan(text: '[${primary.kk}]'),
+            if (extraCount > 0)
+              TextSpan(
+                text: ' +$extraCount',
+                style: baseStyle?.copyWith(
+                  fontSize: 12,
+                  color: const Color(0xFF0B6E99).withValues(alpha: 0.78),
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
+          ],
+        ),
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
       ),
     );
   }

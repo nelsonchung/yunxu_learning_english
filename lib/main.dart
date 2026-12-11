@@ -1,11 +1,14 @@
 import 'dart:io';
 
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 import 'package:provider/provider.dart';
 
 import 'data/repositories/builtin_word_bank_repository.dart';
 import 'data/repositories/local_word_repository.dart';
+import 'data/repositories/kk_pronunciation_repository.dart';
 import 'data/sources/word_local_db.dart';
 import 'data/storage/image_storage.dart';
 import 'data/storage/learning_image_store.dart';
@@ -42,6 +45,12 @@ const bool _enableIOSCloudSync = bool.fromEnvironment('ENABLE_IOS_CLOUD_SYNC');
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  LicenseRegistry.addLicense(() async* {
+    final notice = await rootBundle.loadString(
+      'assets/pronunciation/CMUdict-LICENSE.txt',
+    );
+    yield LicenseEntryWithLineBreaks(['CMU Pronouncing Dictionary'], notice);
+  });
   PaintingBinding.instance.imageCache.maximumSize = 80;
   PaintingBinding.instance.imageCache.maximumSizeBytes = 40 << 20;
   await Hive.initFlutter();
@@ -113,6 +122,9 @@ Future<void> main() async {
           )..initialize(),
         ),
         Provider<PronunciationService>.value(value: pronunciationService),
+        Provider<KkPronunciationRepository>(
+          create: (_) => KkPronunciationRepository(),
+        ),
         if (Platform.isIOS)
           Provider<VoicePracticeService>(
             create: (_) => VoicePracticeService(

@@ -15,6 +15,7 @@ import '../state/words_notifier.dart';
 import '../state/settings_notifier.dart';
 import '../widgets/date_utils.dart';
 import '../widgets/section_card.dart';
+import '../widgets/word_pronunciation_button.dart';
 
 class TodayPage extends StatefulWidget {
   const TodayPage({super.key});
@@ -199,6 +200,7 @@ class _TodayPageState extends State<TodayPage> {
               ],
               ...visibleReviews.map(
                 (card) => Padding(
+                  key: ValueKey(card.id),
                   padding: const EdgeInsets.only(bottom: 14),
                   child: _ReviewCard(
                     card: card,
@@ -1534,9 +1536,20 @@ class _ReviewCard extends StatelessWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(
-                            card.word,
-                            style: Theme.of(context).textTheme.titleMedium,
+                          OverflowBar(
+                            alignment: MainAxisAlignment.spaceBetween,
+                            spacing: 8,
+                            overflowSpacing: 4,
+                            children: [
+                              Text(
+                                card.word,
+                                style: Theme.of(context).textTheme.titleMedium,
+                              ),
+                              WordPronunciationButton(
+                                word: card.word,
+                                showSlowToggle: true,
+                              ),
+                            ],
                           ),
                           const SizedBox(height: 6),
                           Text(
@@ -1563,7 +1576,11 @@ class _ReviewCard extends StatelessWidget {
                             children: [
                               const Icon(Icons.schedule, size: 16),
                               const SizedBox(width: 4),
-                              Text('下次：${formatDate(card.nextReviewDate)}'),
+                              Flexible(
+                                child: Text(
+                                  '下次：${formatDate(card.nextReviewDate)}',
+                                ),
+                              ),
                             ],
                           ),
                         ],

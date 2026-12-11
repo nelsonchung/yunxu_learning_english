@@ -1,0 +1,1182 @@
+{
+  "version": 1,
+  "entries": {
+    "a/an": [
+      {
+        "kk": "ə",
+        "form": "a",
+        "usage": "弱讀"
+      },
+      {
+        "kk": "ən",
+        "form": "an",
+        "usage": "弱讀"
+      }
+    ],
+    "able": [
+      {
+        "kk": "ˈebəl"
+      }
+    ],
+    "about": [
+      {
+        "kk": "əˈbaʊt"
+      }
+    ],
+    "abstract": [
+      {
+        "kk": "æbˈstrækt",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈæbˌstrækt",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "ˈæbˌstrækt",
+        "partOfSpeech": "adjective"
+      }
+    ],
+    "abuse": [
+      {
+        "kk": "əˈbjus",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "əˈbjuz",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "accept": [
+      {
+        "kk": "əkˈsɛpt"
+      }
+    ],
+    "account": [
+      {
+        "kk": "əˈkaʊnt"
+      }
+    ],
+    "action": [
+      {
+        "kk": "ˈækʃən"
+      }
+    ],
+    "active": [
+      {
+        "kk": "ˈæktɪv"
+      }
+    ],
+    "add": [
+      {
+        "kk": "æd"
+      }
+    ],
+    "addict": [
+      {
+        "kk": "əˈdɪkt",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈæˌdɪkt",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "address": [
+      {
+        "kk": "ˈædrɛs",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "əˈdrɛs",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "advocate": [
+      {
+        "kk": "ˈædvəkət",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "ˈædvəˌket",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "afraid": [
+      {
+        "kk": "əˈfred"
+      }
+    ],
+    "after": [
+      {
+        "kk": "ˈæftɚ"
+      }
+    ],
+    "again": [
+      {
+        "kk": "əˈɡɛn"
+      }
+    ],
+    "air": [
+      {
+        "kk": "ɛr"
+      }
+    ],
+    "all": [
+      {
+        "kk": "ɔl"
+      }
+    ],
+    "allow": [
+      {
+        "kk": "əˈlaʊ"
+      }
+    ],
+    "almost": [
+      {
+        "kk": "ˈɔlˌmost"
+      }
+    ],
+    "alone": [
+      {
+        "kk": "əˈlon"
+      }
+    ],
+    "along": [
+      {
+        "kk": "əˈlɔŋ"
+      }
+    ],
+    "already": [
+      {
+        "kk": "ɔlˈrɛdi"
+      }
+    ],
+    "also": [
+      {
+        "kk": "ˈɔlso"
+      }
+    ],
+    "alternate": [
+      {
+        "kk": "ˈɔltɚnət",
+        "partOfSpeech": "adjective"
+      },
+      {
+        "kk": "ˈɔltɚˌnet",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "always": [
+      {
+        "kk": "ˈɔlwez"
+      }
+    ],
+    "am": [
+      {
+        "kk": "æm",
+        "usage": "是"
+      },
+      {
+        "kk": "ˌeˈɛm",
+        "usage": "上午"
+      }
+    ],
+    "am/a.m.": [
+      {
+        "kk": "ˌeˈɛm",
+        "form": "am"
+      },
+      {
+        "kk": "ˌeˈɛm",
+        "form": "a.m."
+      }
+    ],
+    "animal": [
+      {
+        "kk": "ˈænəməl"
+      }
+    ],
+    "animate": [
+      {
+        "kk": "ˈænəmət",
+        "partOfSpeech": "adjective"
+      },
+      {
+        "kk": "ˈænəˌmet",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "answer": [
+      {
+        "kk": "ˈænsɚ"
+      }
+    ],
+    "antonym": [
+      {
+        "kk": "ˈæntəˌnɪm"
+      }
+    ],
+    "apple": [
+      {
+        "kk": "ˈæpəl"
+      }
+    ],
+    "appropriate": [
+      {
+        "kk": "əˈpropriət",
+        "partOfSpeech": "adjective"
+      },
+      {
+        "kk": "əˈpropriˌet",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "approximate": [
+      {
+        "kk": "əˈprɑksəmət",
+        "partOfSpeech": "adjective"
+      },
+      {
+        "kk": "əˈprɑksəˌmet",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "area": [
+      {
+        "kk": "ˈɛriə"
+      }
+    ],
+    "arm": [
+      {
+        "kk": "ɑrm"
+      }
+    ],
+    "around": [
+      {
+        "kk": "əˈraʊnd"
+      }
+    ],
+    "arrive": [
+      {
+        "kk": "əˈraɪv"
+      }
+    ],
+    "ask": [
+      {
+        "kk": "æsk"
+      }
+    ],
+    "associate": [
+      {
+        "kk": "əˈsosiət",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "əˈsosiˌet",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "əˈsoʃiət",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "əˈsoʃiˌet",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "attribute": [
+      {
+        "kk": "ˈætrəˌbjut",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "əˈtrɪˌbjut",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "away": [
+      {
+        "kk": "əˈwe"
+      }
+    ],
+    "back": [
+      {
+        "kk": "bæk"
+      }
+    ],
+    "bad": [
+      {
+        "kk": "bæd"
+      }
+    ],
+    "bank": [
+      {
+        "kk": "bæŋk"
+      }
+    ],
+    "bass": [
+      {
+        "kk": "bæs",
+        "partOfSpeech": "noun",
+        "usage": "鱸魚"
+      },
+      {
+        "kk": "bes",
+        "partOfSpeech": "noun",
+        "usage": "低音"
+      }
+    ],
+    "beautiful": [
+      {
+        "kk": "ˈbjutəfəl"
+      }
+    ],
+    "begin": [
+      {
+        "kk": "bɪˈɡɪn"
+      }
+    ],
+    "believe": [
+      {
+        "kk": "bɪˈliv"
+      }
+    ],
+    "book": [
+      {
+        "kk": "bʊk"
+      }
+    ],
+    "bow": [
+      {
+        "kk": "baʊ",
+        "usage": "鞠躬／船首"
+      },
+      {
+        "kk": "bo",
+        "partOfSpeech": "noun",
+        "usage": "弓／蝴蝶結"
+      }
+    ],
+    "brassiere": [
+      {
+        "kk": "brəˈzɪr"
+      }
+    ],
+    "break": [
+      {
+        "kk": "brek"
+      }
+    ],
+    "bring": [
+      {
+        "kk": "brɪŋ"
+      }
+    ],
+    "buffet": [
+      {
+        "kk": "ˈbʌfət",
+        "partOfSpeech": "verb",
+        "usage": "反覆打擊"
+      },
+      {
+        "kk": "bəˈfe",
+        "partOfSpeech": "noun",
+        "usage": "自助餐"
+      }
+    ],
+    "build": [
+      {
+        "kk": "bɪld"
+      }
+    ],
+    "buy": [
+      {
+        "kk": "baɪ"
+      }
+    ],
+    "cat": [
+      {
+        "kk": "kæt"
+      }
+    ],
+    "close": [
+      {
+        "kk": "klos",
+        "partOfSpeech": "adjective"
+      },
+      {
+        "kk": "kloz",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "compact": [
+      {
+        "kk": "ˈkɑmpækt",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "kəmˈpækt",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "compound": [
+      {
+        "kk": "ˈkɑmpaʊnd",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "kəmˈpaʊnd",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "conduct": [
+      {
+        "kk": "ˈkɑndəkt",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "kɑnˈdʌkt",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "conflict": [
+      {
+        "kk": "ˈkɑnflɪkt",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "kənˈflɪkt",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "console": [
+      {
+        "kk": "ˈkɑnsol",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "kənˈsol",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "construct": [
+      {
+        "kk": "kənˈstrʌkt",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈkɑnstrəkt",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "content": [
+      {
+        "kk": "ˈkɑntɛnt",
+        "partOfSpeech": "noun",
+        "usage": "內容"
+      },
+      {
+        "kk": "kənˈtɛnt",
+        "partOfSpeech": "adjective",
+        "usage": "滿足的"
+      }
+    ],
+    "contest": [
+      {
+        "kk": "ˈkɑntɛst",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "kənˈtɛst",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "contrast": [
+      {
+        "kk": "ˈkɑntræst",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "kənˈtræst",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "converse": [
+      {
+        "kk": "ˈkɑnvɚs",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "kənˈvɝs",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "convert": [
+      {
+        "kk": "ˈkɑnvɚt",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "kənˈvɝt",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "convict": [
+      {
+        "kk": "ˈkɑnvɪkt",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "kənˈvɪkt",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "decrease": [
+      {
+        "kk": "dɪˈkris",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈdiˌkris",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "desert": [
+      {
+        "kk": "ˈdɛzɚt",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "dɪˈzɝt",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "digest": [
+      {
+        "kk": "daɪˈdʒɛst",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈdaɪdʒɛst",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "discount": [
+      {
+        "kk": "dɪsˈkaʊnt",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈdɪskaʊnt",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "dove": [
+      {
+        "kk": "dʌv",
+        "partOfSpeech": "noun",
+        "usage": "鴿子"
+      },
+      {
+        "kk": "dov",
+        "partOfSpeech": "verb",
+        "usage": "dive 的過去式"
+      }
+    ],
+    "dragonfly": [
+      {
+        "kk": "ˈdræɡənˌflaɪ"
+      }
+    ],
+    "elaborate": [
+      {
+        "kk": "ɪˈlæbrət",
+        "partOfSpeech": "adjective"
+      },
+      {
+        "kk": "ɪˈlæbɚˌet",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "entrance": [
+      {
+        "kk": "ˈɛntrəns",
+        "partOfSpeech": "noun",
+        "usage": "入口"
+      },
+      {
+        "kk": "ɪnˈtræns",
+        "partOfSpeech": "verb",
+        "usage": "使著迷"
+      }
+    ],
+    "estimate": [
+      {
+        "kk": "ˈɛstəmət",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "ˈɛstəˌmet",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "examinee": [
+      {
+        "kk": "ɪɡˌzæməˈni"
+      }
+    ],
+    "excerpt": [
+      {
+        "kk": "ˈɛksɚpt",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "ɛkˈsɝpt",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "excuse": [
+      {
+        "kk": "ɪkˈskjus",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "ɪkˈskjuz",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "export": [
+      {
+        "kk": "ˈɛkspɔrt",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "ɪkˈspɔrt",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "extract": [
+      {
+        "kk": "ˈɛkˌstrækt",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "ɪkˈstrækt",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "firewoman": [
+      {
+        "kk": "ˈfaɪrˌwʊmən"
+      }
+    ],
+    "graduate": [
+      {
+        "kk": "ˈɡrædʒəwət",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "ˈɡrædʒəˌwet",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈɡrædʒuwət",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "ˈɡrædʒuˌet",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "import": [
+      {
+        "kk": "ˌɪmˈpɔrt",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈɪmˌpɔrt",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "increase": [
+      {
+        "kk": "ˌɪnˈkris",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈɪnˌkris",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "insert": [
+      {
+        "kk": "ˌɪnˈsɝt",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈɪnˌsɝt",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "insult": [
+      {
+        "kk": "ˌɪnˈsʌlt",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈɪnˌsʌlt",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "intimate": [
+      {
+        "kk": "ˈɪntəmət",
+        "partOfSpeech": "adjective"
+      },
+      {
+        "kk": "ˈɪntəˌmet",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈɪnəmət",
+        "partOfSpeech": "adjective"
+      }
+    ],
+    "lead": [
+      {
+        "kk": "lid",
+        "usage": "帶領／領先"
+      },
+      {
+        "kk": "lɛd",
+        "partOfSpeech": "noun",
+        "usage": "鉛"
+      }
+    ],
+    "learned": [
+      {
+        "kk": "lɝnd",
+        "partOfSpeech": "verb",
+        "usage": "learn 的過去式或過去分詞"
+      },
+      {
+        "kk": "ˈlɝnɪd",
+        "partOfSpeech": "adjective",
+        "usage": "博學的"
+      }
+    ],
+    "live": [
+      {
+        "kk": "lɪv",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "laɪv",
+        "usage": "現場的／現場直播"
+      }
+    ],
+    "minute": [
+      {
+        "kk": "ˈmɪnət",
+        "partOfSpeech": "noun",
+        "usage": "分鐘"
+      },
+      {
+        "kk": "maɪˈnut",
+        "partOfSpeech": "adjective",
+        "usage": "極小的"
+      }
+    ],
+    "moderate": [
+      {
+        "kk": "ˈmɑdɚət",
+        "partOfSpeech": "adjective"
+      },
+      {
+        "kk": "ˈmɑdɚˌet",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "object": [
+      {
+        "kk": "ˈɑbdʒɛkt",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "əbˈdʒɛkt",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "overflow": [
+      {
+        "kk": "ˈovɚˌflo",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "ˌovɚˈflo",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "perfect": [
+      {
+        "kk": "pɚˈfɛkt",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈpɝˌfɪkt",
+        "partOfSpeech": "adjective"
+      }
+    ],
+    "permit": [
+      {
+        "kk": "pɚˈmɪt",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈpɝˌmɪt",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "pm/p.m.": [
+      {
+        "kk": "ˌpiˈɛm",
+        "form": "pm"
+      },
+      {
+        "kk": "ˌpiˈɛm",
+        "form": "p.m."
+      }
+    ],
+    "polish": [
+      {
+        "kk": "ˈpɑlɪʃ",
+        "partOfSpeech": "verb",
+        "usage": "擦亮"
+      },
+      {
+        "kk": "ˈpɑlɪʃ",
+        "partOfSpeech": "noun",
+        "usage": "亮光劑"
+      },
+      {
+        "kk": "ˈpolɪʃ",
+        "partOfSpeech": "adjective",
+        "usage": "波蘭的"
+      }
+    ],
+    "present": [
+      {
+        "kk": "ˈprɛzənt",
+        "partOfSpeech": "adjective"
+      },
+      {
+        "kk": "ˈprɛzənt",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "prɪˈzɛnt",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "produce": [
+      {
+        "kk": "prəˈdus",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈprodus",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "progress": [
+      {
+        "kk": "ˈprɑˌɡrɛs",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "prəˈɡrɛs",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "proˈɡrɛs",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "project": [
+      {
+        "kk": "ˈprɑdʒɛkt",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "prəˈdʒɛkt",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "protest": [
+      {
+        "kk": "ˈproˌtɛst",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "prəˈtɛst",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "read": [
+      {
+        "kk": "rid",
+        "usage": "原形／現在式"
+      },
+      {
+        "kk": "rɛd",
+        "usage": "過去式／過去分詞"
+      }
+    ],
+    "rebel": [
+      {
+        "kk": "ˈrɛbəl",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "rɪˈbɛl",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "record": [
+      {
+        "kk": "ˈrɛkɚd",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "rɪˈkɔrd",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "refund": [
+      {
+        "kk": "rɪˈfʌnd",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈriˌfʌnd",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "refuse": [
+      {
+        "kk": "rɪˈfjuz",
+        "partOfSpeech": "verb",
+        "usage": "拒絕"
+      },
+      {
+        "kk": "ˈrɛfjus",
+        "partOfSpeech": "noun",
+        "usage": "垃圾"
+      }
+    ],
+    "reject": [
+      {
+        "kk": "rɪˈdʒɛkt",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈridʒɛkt",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "resume": [
+      {
+        "kk": "rɪˈzum",
+        "partOfSpeech": "verb",
+        "usage": "恢復／繼續"
+      },
+      {
+        "kk": "ˈrɛzəˌme",
+        "partOfSpeech": "noun",
+        "usage": "履歷"
+      }
+    ],
+    "separate": [
+      {
+        "kk": "ˈsɛpɚˌet",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈsɛpɚɪt",
+        "partOfSpeech": "adjective"
+      },
+      {
+        "kk": "ˈsɛprət",
+        "partOfSpeech": "adjective"
+      }
+    ],
+    "sow": [
+      {
+        "kk": "saʊ",
+        "partOfSpeech": "noun",
+        "usage": "母豬"
+      },
+      {
+        "kk": "so",
+        "partOfSpeech": "verb",
+        "usage": "播種"
+      }
+    ],
+    "sportswoman": [
+      {
+        "kk": "ˈspɔrtsˌwʊmən"
+      }
+    ],
+    "stomachache": [
+      {
+        "kk": "ˈstʌməkˌek"
+      }
+    ],
+    "subject": [
+      {
+        "kk": "ˈsʌbdʒɛkt",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "səbˈdʒɛkt",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "survey": [
+      {
+        "kk": "sɚˈve",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈsɝˌve",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "suspect": [
+      {
+        "kk": "səˈspɛkt",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈsʌˌspɛkt",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "tear": [
+      {
+        "kk": "tɛr",
+        "partOfSpeech": "verb",
+        "usage": "撕裂"
+      },
+      {
+        "kk": "tɪr",
+        "partOfSpeech": "noun",
+        "usage": "眼淚"
+      }
+    ],
+    "toothache": [
+      {
+        "kk": "ˈtuθˌek"
+      }
+    ],
+    "torment": [
+      {
+        "kk": "ˈtɔrˌmɛnt",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "tɔrˈmɛnt",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "transfer": [
+      {
+        "kk": "trænsˈfɝ",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈtrænsfɚ",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "transport": [
+      {
+        "kk": "trænsˈpɔrt",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈtrænspɔrt",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "update": [
+      {
+        "kk": "əpˈdet",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈʌpˌdet",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "upgrade": [
+      {
+        "kk": "əpˈɡred",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈʌpˌɡred",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "upset": [
+      {
+        "kk": "əpˈsɛt",
+        "partOfSpeech": "verb"
+      },
+      {
+        "kk": "ˈʌpˌsɛt",
+        "partOfSpeech": "noun"
+      }
+    ],
+    "use": [
+      {
+        "kk": "jus",
+        "partOfSpeech": "noun"
+      },
+      {
+        "kk": "juz",
+        "partOfSpeech": "verb"
+      }
+    ],
+    "wind": [
+      {
+        "kk": "wɪnd",
+        "usage": "風／使喘不過氣"
+      },
+      {
+        "kk": "waɪnd",
+        "partOfSpeech": "verb",
+        "usage": "纏繞／上發條"
+      }
+    ],
+    "wound": [
+      {
+        "kk": "waʊnd",
+        "partOfSpeech": "verb",
+        "usage": "wind 的過去式或過去分詞"
+      },
+      {
+        "kk": "wund",
+        "partOfSpeech": "noun",
+        "usage": "傷口"
+      },
+      {
+        "kk": "wund",
+        "partOfSpeech": "verb",
+        "usage": "使受傷"
+      }
+    ]
+  }
+}

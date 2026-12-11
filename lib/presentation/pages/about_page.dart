@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:package_info_plus/package_info_plus.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../widgets/section_card.dart';
 
@@ -59,6 +60,28 @@ class AboutPage extends StatelessWidget {
               Text('2. 每天打開 App 查看今日複習清單。'),
               SizedBox(height: 6),
               Text('3. 完成複習後點選「完成複習」。'),
+            ],
+          ),
+        ),
+        const SizedBox(height: 16),
+        SectionCard(
+          title: '詞表與音標來源',
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              TextButton(
+                onPressed: () => launchUrl(
+                  Uri.parse(
+                    'https://www.ceec.edu.tw/xmdoc?xsmsid=0K213553204833715309',
+                  ),
+                ),
+                child: const Text('大考中心《高中英文參考詞彙表》（111 學年度起適用）'),
+              ),
+              const Text('KK 音標由 CMU Pronouncing Dictionary 轉寫。'),
+              TextButton(
+                onPressed: () => showLicensePage(context: context),
+                child: const Text('查看第三方授權'),
+              ),
             ],
           ),
         ),

@@ -101,7 +101,7 @@ class PronunciationService {
 
     try {
       await _flutterTts.stop();
-      await _flutterTts.setSpeechRate(slow ? _rate * 0.5 : _rate);
+      await _flutterTts.setSpeechRate(slow ? _rate * 0.4 : _rate);
       await _setLanguageWithFallback(_locale);
       final result = await _flutterTts.speak(trimmed);
       return result == 1;

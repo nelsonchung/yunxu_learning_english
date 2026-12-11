@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
 
+import 'package:yunxu_learning_english/data/repositories/kk_pronunciation_repository.dart';
 import 'package:yunxu_learning_english/data/repositories/settings_repository.dart';
 import 'package:yunxu_learning_english/data/repositories/word_repository.dart';
 import 'package:yunxu_learning_english/data/storage/image_storage.dart';
@@ -19,16 +20,114 @@ import 'package:yunxu_learning_english/presentation/state/words_notifier.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
+  testWidgets('單字列表在發音控制換行時仍將單字對齊例句左緣', (tester) async {
+    await tester.binding.setSurfaceSize(const Size(390, 844));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
+    const examples = {
+      'internationalization': 'Internationalization takes planning.',
+      'cabbage': 'I bought a cabbage at the market.',
+      'sore': 'I have a sore throat.',
+    };
+    await _pumpWordsListPage(
+      tester,
+      pronunciationService: _FakePronunciationService(),
+      showImages: true,
+      initialCards: [
+        for (final MapEntry(key: word, value: sentence) in examples.entries)
+          _wordCard(id: word, word: word, meaning: '詞義', sentences: [sentence]),
+      ],
+    );
+
+    final listScroll = find.byWidgetPredicate(
+      (widget) =>
+          widget is Scrollable && widget.axisDirection == AxisDirection.down,
+    );
+    for (final MapEntry(key: word, value: sentence) in examples.entries) {
+      await tester.scrollUntilVisible(
+        find.text(sentence),
+        120,
+        scrollable: listScroll,
+      );
+      final title = tester.getRect(find.text(word));
+      final example = tester.getRect(find.text(sentence));
+      final playback = tester.getRect(find.byTooltip('播放「$word」的發音'));
+      expect(title.left, example.left, reason: word);
+      if (word == 'internationalization') {
+        expect(playback.top, greaterThan(title.bottom));
+      }
+      if (word == 'sore') {
+        expect(playback.center.dy, title.center.dy);
+      }
+    }
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('單字列表可以逐張播放正常與慢速發音', (tester) async {
+    await tester.binding.setSurfaceSize(const Size(390, 844));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
+    final pronunciationService = _FakePronunciationService();
+    await _pumpWordsListPage(
+      tester,
+      pronunciationService: pronunciationService,
+      initialCards: [
+        _wordCard(id: '1', word: 'apple', meaning: '蘋果'),
+        _wordCard(id: '2', word: 'bread', meaning: '麵包'),
+      ],
+    );
+
+    final listScroll = find.byWidgetPredicate(
+      (widget) =>
+          widget is Scrollable && widget.axisDirection == AxisDirection.down,
+    );
+    for (final word in ['apple', 'bread']) {
+      final playButton = find.byTooltip('播放「$word」的發音');
+      final slowButton = find.byTooltip('慢速播放「$word」的發音');
+      await tester.scrollUntilVisible(playButton, 150, scrollable: listScroll);
+      await tester.tap(playButton);
+      await tester.pumpAndSettle();
+      expect(find.byType(WordsListPage), findsOneWidget);
+
+      if (word == 'apple') {
+        await tester.tap(slowButton);
+        await tester.pumpAndSettle();
+        expect(find.byType(WordsListPage), findsOneWidget);
+      }
+    }
+    expect(pronunciationService.spokenWords, ['apple', 'bread']);
+    expect(pronunciationService.slowSpokenWords, ['apple']);
+
+    final settings = tester
+        .element(find.byType(WordsListPage))
+        .read<SettingsNotifier>();
+    await settings.setPronunciationEnabled(false);
+    await tester.pumpAndSettle();
+    expect(find.byIcon(Icons.volume_up_outlined), findsNothing);
+    expect(find.text('慢'), findsNothing);
+
+    await tester.scrollUntilVisible(
+      find.text('bread'),
+      150,
+      scrollable: listScroll,
+    );
+    await tester.tap(find.text('bread'));
+    await tester.pumpAndSettle();
+    expect(find.text('單字詳情 2'), findsOneWidget);
+  });
+
   testWidgets('單字列表預設依建立時間由新到舊，仍可切換為字母排序', (tester) async {
     final notifier = await _pumpWordsListPage(
       tester,
       initialCards: [
-        _wordCard(id: '1', word: 'apple', meaning: '蘋果').copyWith(
-          createdAt: DateTime(2026, 10, 1),
-        ),
-        _wordCard(id: '2', word: 'zebra', meaning: '斑馬').copyWith(
-          createdAt: DateTime(2026, 10, 2),
-        ),
+        _wordCard(
+          id: '1',
+          word: 'apple',
+          meaning: '蘋果',
+        ).copyWith(createdAt: DateTime(2026, 10, 1)),
+        _wordCard(
+          id: '2',
+          word: 'zebra',
+          meaning: '斑馬',
+        ).copyWith(createdAt: DateTime(2026, 10, 2)),
       ],
     );
 
@@ -251,16 +350,138 @@ void main() {
     expect(find.text('subtle'), findsOneWidget);
     expect(find.text('steady'), findsNothing);
   });
+
+  testWidgets('單字列表顯示精簡 KK 音標，並依單一詞性優先挑選代表讀音', (tester) async {
+    await tester.binding.setSurfaceSize(const Size(390, 844));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
+
+    final kkRepository = KkPronunciationRepository();
+    await tester.runAsync(kkRepository.ensureLoaded);
+    expect(kkRepository.isLoaded, isTrue);
+
+    final appleReadings = kkRepository.lookupSync('apple');
+    final recordReadings = kkRepository.lookupSync('record');
+    expect(appleReadings, isNotEmpty);
+    expect(recordReadings.length, greaterThan(1));
+
+    final recordVerbReading = recordReadings.firstWhere(
+      (reading) => reading.partOfSpeech == PartOfSpeech.verb.name,
+    );
+    final recordNounReading = recordReadings.firstWhere(
+      (reading) => reading.partOfSpeech == PartOfSpeech.noun.name,
+    );
+
+    await _pumpWordsListPage(
+      tester,
+      kkRepository: kkRepository,
+      initialCards: [
+        _wordCard(
+          id: 'apple',
+          word: 'apple',
+          meaning: '蘋果',
+          sentences: const ['An apple a day.'],
+        ),
+        _wordCard(
+          id: 'record-v',
+          word: 'record',
+          meaning: '記錄；錄音',
+          partOfSpeech: PartOfSpeech.verb,
+          sentences: const ['Please record the meeting.'],
+        ),
+        _wordCard(
+          id: 'record-n',
+          word: 'record',
+          meaning: '紀錄；唱片',
+          partOfSpeech: PartOfSpeech.noun,
+          sentences: const ['He broke the record.'],
+        ),
+        _wordCard(
+          id: 'custom',
+          word: 'customword',
+          meaning: '自訂字',
+          sentences: const ['A custom word sentence.'],
+        ),
+      ],
+    );
+
+    final listScroll = find.byWidgetPredicate(
+      (widget) =>
+          widget is Scrollable && widget.axisDirection == AxisDirection.down,
+    );
+
+    // 1. 單一讀音詞條：顯示 [kk]，不顯示 KK（美式）前綴，且左緣與單字對齊
+    final appleKkText = '[${appleReadings.first.kk}]';
+    await tester.scrollUntilVisible(
+      find.text(appleKkText),
+      120,
+      scrollable: listScroll,
+    );
+    expect(find.textContaining('KK（美式）'), findsNothing);
+    final appleTitleRect = tester.getRect(find.text('apple'));
+    final appleKkRect = tester.getRect(find.text(appleKkText));
+    expect(appleKkRect.left, appleTitleRect.left);
+    expect(appleKkRect.top, greaterThanOrEqualTo(appleTitleRect.bottom));
+
+    // 2. 多讀音詞條：依單一詞性挑選代表讀音，後方加上 +N 提示
+    final extraSuffix = ' +${recordReadings.length - 1}';
+    final verbKkText = '[${recordVerbReading.kk}]$extraSuffix';
+    await tester.scrollUntilVisible(
+      find.text(verbKkText),
+      120,
+      scrollable: listScroll,
+    );
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('record-v')),
+        matching: find.text(verbKkText),
+      ),
+      findsOneWidget,
+    );
+
+    final nounKkText = '[${recordNounReading.kk}]$extraSuffix';
+    await tester.scrollUntilVisible(
+      find.text(nounKkText),
+      120,
+      scrollable: listScroll,
+    );
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('record-n')),
+        matching: find.text(nounKkText),
+      ),
+      findsOneWidget,
+    );
+
+    // 3. 查無 KK 音標的自建單字：不顯示音標
+    await tester.scrollUntilVisible(
+      find.text('customword'),
+      120,
+      scrollable: listScroll,
+    );
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('custom')),
+        matching: find.textContaining('['),
+      ),
+      findsNothing,
+    );
+    expect(tester.takeException(), isNull);
+  });
 }
 
 Future<WordsNotifier> _pumpWordsListPage(
   WidgetTester tester, {
   required List<WordCard> initialCards,
+  PronunciationService? pronunciationService,
+  KkPronunciationRepository? kkRepository,
+  bool showImages = false,
 }) async {
   final wordsNotifier = _buildWordsNotifier(initialCards: initialCards);
   await wordsNotifier.load();
+  final service = pronunciationService ?? PronunciationService();
   final settingsNotifier = _buildSettingsNotifier(
-    initialSettings: AppSettings.defaults().copyWith(showImages: false),
+    initialSettings: AppSettings.defaults().copyWith(showImages: showImages),
+    pronunciationService: service,
   );
 
   await tester.pumpWidget(
@@ -268,8 +489,19 @@ Future<WordsNotifier> _pumpWordsListPage(
       providers: [
         ChangeNotifierProvider<WordsNotifier>.value(value: wordsNotifier),
         ChangeNotifierProvider<SettingsNotifier>.value(value: settingsNotifier),
+        Provider<PronunciationService>.value(value: service),
+        if (kkRepository != null)
+          Provider<KkPronunciationRepository>.value(value: kkRepository),
       ],
-      child: const MaterialApp(home: Scaffold(body: WordsListPage())),
+      child: MaterialApp(
+        home: const Scaffold(body: WordsListPage()),
+        routes: {
+          '/detail': (context) {
+            final wordId = ModalRoute.of(context)?.settings.arguments;
+            return Scaffold(body: Text('單字詳情 $wordId'));
+          },
+        },
+      ),
     ),
   );
   await tester.pumpAndSettle();
@@ -292,11 +524,12 @@ WordsNotifier _buildWordsNotifier({required List<WordCard> initialCards}) {
 
 SettingsNotifier _buildSettingsNotifier({
   required AppSettings initialSettings,
+  required PronunciationService pronunciationService,
 }) {
   return SettingsNotifier(
     repository: _FakeSettingsRepository(initialSettings: initialSettings),
     notificationService: NotificationService(),
-    pronunciationService: PronunciationService(),
+    pronunciationService: pronunciationService,
   );
 }
 
@@ -304,6 +537,7 @@ WordCard _wordCard({
   required String id,
   required String word,
   required String meaning,
+  PartOfSpeech partOfSpeech = PartOfSpeech.noun,
   List<String> sentences = const ['This is a sample sentence.'],
   List<String> customTags = const [],
   List<DateTime> history = const [],
@@ -314,7 +548,7 @@ WordCard _wordCard({
     id: id,
     word: word,
     meaning: meaning,
-    partOfSpeech: PartOfSpeech.noun,
+    partOfSpeech: partOfSpeech,
     sentences: sentences,
     origin: WordOrigin.manual,
     createdAt: now.add(Duration(minutes: id.hashCode.abs() % 1000)),
@@ -327,6 +561,29 @@ WordCard _wordCard({
     isDeleted: false,
     customTags: customTags,
   );
+}
+
+class _FakePronunciationService extends PronunciationService {
+  final spokenWords = <String>[];
+  final slowSpokenWords = <String>[];
+
+  @override
+  bool get isSupported => true;
+
+  @override
+  Future<void> applySettings(AppSettings settings) async {}
+
+  @override
+  Future<bool> speak(String text) async {
+    spokenWords.add(text);
+    return true;
+  }
+
+  @override
+  Future<bool> speakSlowly(String text) async {
+    slowSpokenWords.add(text);
+    return true;
+  }
 }
 
 class _FakeWordRepository implements WordRepository {

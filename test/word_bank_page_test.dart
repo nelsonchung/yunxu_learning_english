@@ -69,10 +69,13 @@ void main() {
     expect(find.widgetWithIcon(IconButton, Icons.close), findsNothing);
   });
 
-  testWidgets('搜尋結果會在 debounce 後才更新', (tester) async {
+  testWidgets('搜尋更新後，新結果以正常語速播放', (tester) async {
     final wordsNotifier = _buildWordsNotifier();
-    final settingsNotifier = _buildSettingsNotifier();
-    final pronunciationService = PronunciationService();
+    final pronunciationService = _RecordingPronunciationService();
+    final settingsNotifier = _buildSettingsNotifier(pronunciationService);
+    await settingsNotifier.setPronunciationEnabled(true);
+    await tester.binding.setSurfaceSize(const Size(375, 667));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
 
     await tester.pumpWidget(
       MultiProvider(
@@ -95,6 +98,10 @@ void main() {
     expect(find.text('bread'), findsOneWidget);
     expect(find.text('compensate'), findsOneWidget);
 
+    await tester.tap(find.byTooltip('慢速播放「bread」的發音'));
+    await tester.pumpAndSettle();
+    expect(pronunciationService.slowWords, ['bread']);
+
     await tester.enterText(find.byType(TextField), 'co');
     await tester.pump();
 
@@ -107,6 +114,9 @@ void main() {
     expect(find.text('bread'), findsNothing);
     expect(find.text('compensate'), findsOneWidget);
     expect(find.text('正在更新搜尋結果...'), findsNothing);
+    await tester.tap(find.byTooltip('播放「compensate」的發音'));
+    expect(pronunciationService.normalWords, ['compensate']);
+    expect(pronunciationService.slowWords, ['bread']);
   });
 
   testWidgets('搜尋結果可先查看完整字庫內容，再選擇加入複習庫', (tester) async {
@@ -266,14 +276,39 @@ WordsNotifier _buildWordsNotifier() {
   );
 }
 
-SettingsNotifier _buildSettingsNotifier() {
+SettingsNotifier _buildSettingsNotifier([
+  PronunciationService? pronunciationService,
+]) {
   return SettingsNotifier(
     repository: _FakeSettingsRepository(
       initialSettings: AppSettings.defaults(),
     ),
     notificationService: NotificationService(),
-    pronunciationService: PronunciationService(),
+    pronunciationService: pronunciationService ?? PronunciationService(),
   );
+}
+
+class _RecordingPronunciationService extends PronunciationService {
+  final normalWords = <String>[];
+  final slowWords = <String>[];
+
+  @override
+  bool get isSupported => true;
+
+  @override
+  Future<void> applySettings(AppSettings settings) async {}
+
+  @override
+  Future<bool> speak(String text) async {
+    normalWords.add(text);
+    return true;
+  }
+
+  @override
+  Future<bool> speakSlowly(String text) async {
+    slowWords.add(text);
+    return true;
+  }
 }
 
 class _FakeBuiltinWordBankRepository extends BuiltinWordBankRepository {

@@ -268,6 +268,93 @@ void main() {
     expect(find.textContaining('今天待複習 0 個'), findsOneWidget);
   });
 
+  testWidgets('今日複習可逐張切換慢速並遵循發音設定', (tester) async {
+    tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = const Size(393, 850);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    addTearDown(tester.view.resetPhysicalSize);
+
+    final now = DateTime.now();
+    final wordsNotifier = _buildWordsNotifier(
+      initialCards: [
+        _reviewWordCard(
+          id: 'spoken-word',
+          word: 'brisk',
+          nextReviewDate: now.subtract(const Duration(days: 1)),
+        ),
+        _reviewWordCard(
+          id: 'long-spoken-word',
+          word: 'electroencephalography',
+          nextReviewDate: now,
+        ),
+      ],
+    );
+    await wordsNotifier.load();
+    final pronunciationService = _FakePronunciationService();
+    final settingsNotifier = _buildSettingsNotifier(
+      pronunciationService: pronunciationService,
+    );
+    await settingsNotifier.setDailyNewWordsEnabled(false);
+
+    await tester.pumpWidget(
+      MultiProvider(
+        providers: [
+          ChangeNotifierProvider<WordsNotifier>.value(value: wordsNotifier),
+          ChangeNotifierProvider<SettingsNotifier>.value(
+            value: settingsNotifier,
+          ),
+          Provider<PronunciationService>.value(value: pronunciationService),
+        ],
+        child: const MaterialApp(home: Scaffold(body: TodayPage())),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    final playButton = find.byTooltip('播放「brisk」的發音');
+    final slowButton = find.byTooltip('慢速播放「brisk」的發音');
+    await tester.scrollUntilVisible(playButton, 200);
+    expect(tester.getCenter(slowButton).dy, tester.getCenter(playButton).dy);
+    expect(
+      tester.getCenter(find.text('brisk')).dy,
+      tester.getCenter(playButton).dy,
+    );
+    await tester.tap(playButton);
+    await tester.pumpAndSettle();
+    await tester.tap(slowButton);
+    await tester.pumpAndSettle();
+
+    expect(pronunciationService.spokenWords, ['brisk']);
+    expect(pronunciationService.slowSpokenWords, ['brisk']);
+    expect(wordsNotifier.findById('spoken-word')?.reviewRatings, isEmpty);
+
+    tester.view.physicalSize = const Size(320, 850);
+    await tester.pumpAndSettle();
+    final otherPlay = find.byTooltip('播放「electroencephalography」的發音');
+    final otherSlow = find.byTooltip('慢速播放「electroencephalography」的發音');
+    await tester.scrollUntilVisible(otherPlay, 200);
+    expect(
+      tester.getTopLeft(otherSlow).dy,
+      greaterThan(tester.getBottomLeft(find.text('electroencephalography')).dy),
+    );
+    await tester.tap(otherPlay);
+    await tester.pumpAndSettle();
+    expect(pronunciationService.spokenWords, [
+      'brisk',
+      'electroencephalography',
+    ]);
+    expect(pronunciationService.slowSpokenWords, ['brisk']);
+    expect(tester.takeException(), isNull);
+
+    await settingsNotifier.setPronunciationEnabled(false);
+    await tester.pumpAndSettle();
+
+    expect(playButton, findsNothing);
+    expect(slowButton, findsNothing);
+    expect(otherPlay, findsNothing);
+    expect(otherSlow, findsNothing);
+    expect(find.text('brisk'), findsOneWidget);
+  });
+
   testWidgets('可將今日複習單字標記為已掌握', (tester) async {
     final now = DateTime.now();
     final wordsNotifier = _buildWordsNotifier(
@@ -733,7 +820,10 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('🔥 已連續學習 4 天'), findsOneWidget);
-    expect(find.byKey(const ValueKey('streakAchievementBanner')), findsOneWidget);
+    expect(
+      find.byKey(const ValueKey('streakAchievementBanner')),
+      findsOneWidget,
+    );
     expect(find.text('已連續學習 4 天'), findsOneWidget);
   });
 }
@@ -784,14 +874,40 @@ WordCard _reviewWordCard({
   );
 }
 
-SettingsNotifier _buildSettingsNotifier({AppSettings? initialSettings}) {
+SettingsNotifier _buildSettingsNotifier({
+  AppSettings? initialSettings,
+  PronunciationService? pronunciationService,
+}) {
   return SettingsNotifier(
     repository: _FakeSettingsRepository(
       initialSettings: initialSettings ?? AppSettings.defaults(),
     ),
     notificationService: NotificationService(),
-    pronunciationService: PronunciationService(),
+    pronunciationService: pronunciationService ?? PronunciationService(),
   );
+}
+
+class _FakePronunciationService extends PronunciationService {
+  final spokenWords = <String>[];
+  final slowSpokenWords = <String>[];
+
+  @override
+  bool get isSupported => true;
+
+  @override
+  Future<void> applySettings(AppSettings settings) async {}
+
+  @override
+  Future<bool> speak(String text) async {
+    spokenWords.add(text);
+    return true;
+  }
+
+  @override
+  Future<bool> speakSlowly(String text) async {
+    slowSpokenWords.add(text);
+    return true;
+  }
 }
 
 class _FakeBuiltinWordBankRepository extends BuiltinWordBankRepository {
