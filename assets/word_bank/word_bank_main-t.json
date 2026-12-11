@@ -100478,6 +100478,18 @@
     ]
   },
   {
+    "word": "toothpaste",
+    "meaning": "牙膏（不可數）。",
+    "partOfSpeech": "noun",
+    "sentences": [
+      "Put some toothpaste on your toothbrush. 在牙刷上擠一點牙膏。",
+      "I bought a tube of toothpaste on my way home. 我在回家路上買了一條牙膏。"
+    ],
+    "audienceTags": [
+      "general"
+    ]
+  },
+  {
     "word": "toothpick",
     "meaning": "牙籤。",
     "partOfSpeech": "noun",
@@ -107746,7 +107758,7 @@
   },
   {
     "word": "touch",
-    "meaning": "觸碰；聯絡；少量",
+    "meaning": "（動）碰觸；使人感動；（名）觸碰；觸覺；keep in touch 保持聯絡；a touch of 一點點、少許",
     "partOfSpeech": "verb",
     "sentences": [
       "Please do not touch the wet paint. 請不要碰未乾的油漆。",

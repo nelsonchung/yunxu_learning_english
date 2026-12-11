@@ -76641,11 +76641,12 @@
   },
   {
     "word": "load",
-    "meaning": "載入",
+    "meaning": "（名詞）所載的貨物、負荷、負擔；（動詞）裝載、載入（資料或程式）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": ["noun", "verb"],
     "sentences": [
-      "The truck was carrying a heavy load of building materials. 卡車正運送著大量的建築材料。",
-      "Please wait a moment while the computer loads the program. 請稍等，電腦正在加載程式。"
+      "The truck was carrying a heavy load of bricks. 卡車載著一批很重的磚塊。",
+      "It took a few seconds to load the page. 載入這個網頁花了幾秒鐘。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [

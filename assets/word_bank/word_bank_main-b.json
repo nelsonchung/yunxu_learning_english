@@ -87641,11 +87641,15 @@
   },
   {
     "word": "boil",
-    "meaning": "熬",
-    "partOfSpeech": "noun",
+    "meaning": "動詞：煮沸、煮開（液體）；（液體）沸騰；用沸水煮（食物）；（比喻）怒火中燒。名詞：沸騰；癤（皮膚上疼痛、會化膿的腫塊）。",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "It takes about five minutes to boil a pot of water on the stove. 爐子上燒開一壺水大約需要五分鐘。",
-      "The soup started to boil, so I turned down the heat. 湯開始沸騰了，所以我調小了火力。"
+      "Once the water starts to boil, add the eggs and boil them for seven minutes. 水一開始沸騰，就放入雞蛋煮七分鐘。",
+      "Bring the soup to a boil, then turn down the heat. 把湯煮到沸騰，再轉小火。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [

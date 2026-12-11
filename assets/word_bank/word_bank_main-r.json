@@ -57389,11 +57389,11 @@
   },
   {
     "word": "remove",
-    "meaning": "消除",
+    "meaning": "移除、消除；脫下（鞋子、衣物等）；切除",
     "partOfSpeech": "verb",
     "sentences": [
-      "Please remove your shoes before you enter the house. 進入屋內前請先脫鞋。",
-      "The surgeon performed a difficult operation to remove the tumor. 外科醫生進行了一場艱難的手術以切除腫瘤。"
+      "Please remove your shoes before you enter the house. 進屋前請先脫鞋。",
+      "The surgeon performed a difficult operation to remove the tumor. 外科醫師為了切除腫瘤，進行了一場高難度的手術。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -120587,11 +120587,12 @@
   },
   {
     "word": "run",
-    "meaning": "跑步",
+    "meaning": "（動詞）跑步、經營或管理（店家、公司）、運轉或執行（機器、程式）、行駛（公車、列車）、流動、延伸、持續、參選；（名詞）一次跑步、一連串（事件）、連續演出的期間、（棒球）一分",
     "partOfSpeech": "verb",
+    "partsOfSpeech": ["verb", "noun"],
     "sentences": [
-      "I usually go for a run in the park every morning to stay fit. 我通常每天早上在公園跑步以保持體態。",
-      "The business is running smoothly under the new management team. 業務在新管理團隊的領導下運作順利。"
+      "She runs a café and goes for a run before work every day. 她經營一家咖啡店，每天上班前都會去跑步。",
+      "This machine can run for eight hours on a single charge. 這台機器充一次電就能運轉八小時。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [

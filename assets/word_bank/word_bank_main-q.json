@@ -11293,11 +11293,12 @@
   },
   {
     "word": "questions",
-    "meaning": "一種只准說問句的遊戲。",
+    "meaning": "（名詞複數）問題、疑問；（動詞第三人稱單數）質疑、詢問",
     "partOfSpeech": "noun",
+    "partsOfSpeech": ["noun", "verb"],
     "sentences": [
-      "Questions is our favorite warm-up game in drama class. 這個只准說問句的遊戲是我們戲劇課最愛的暖身活動。",
-      "During Questions, Ben lost when he made a statement. 玩這個遊戲時，班說成陳述句就輸了。"
+      "Do you have any questions about the assignment? 你對這份作業有任何疑問嗎？",
+      "She questions whether the plan will work. 她質疑這個計畫是否可行。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [

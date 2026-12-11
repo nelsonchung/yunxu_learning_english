@@ -15159,10 +15159,10 @@
   },
   {
     "word": "officer",
-    "meaning": "官",
+    "meaning": "警察；軍官；官員；（公司或組織的）高階主管",
     "partOfSpeech": "noun",
     "sentences": [
-      "The police officer gave me directions to the train station. 那位警察指給了我去火車站的路。",
+      "The police officer gave me directions to the train station. 那位警察告訴我怎麼去火車站。",
       "He is a senior officer in the army with a lot of experience. 他是軍中的高級軍官，擁有豐富的經驗。"
     ],
     "difficultyLevel": 1,
@@ -35451,11 +35451,12 @@
   },
   {
     "word": "orange",
-    "meaning": "橘子",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）柳橙（甜橙）、橙色；（形容詞）橙色的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": ["noun", "adjective"],
     "sentences": [
-      "Orange is a vibrant color that represents energy and warmth. 橘色是一種代表活力與溫暖的鮮艷顏色。",
-      "She bought a dozen fresh oranges at the local market. 她在當地市場買了一打新鮮橘子。"
+      "She peeled an orange for a snack. 她剝了一顆柳橙當點心。",
+      "I bought an orange jacket because orange is my favorite color. 我買了一件橙色的外套，因為橙色是我最喜歡的顏色。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [

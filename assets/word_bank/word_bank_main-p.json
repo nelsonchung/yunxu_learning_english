@@ -49506,11 +49506,11 @@
   },
   {
     "word": "peach",
-    "meaning": "桃",
+    "meaning": "桃子",
     "partOfSpeech": "noun",
     "sentences": [
-      "She carried peach into the workshop. 她把桃帶進工作室。",
-      "The discussion covered peach. 討論涵蓋了桃。"
+      "I ate a juicy peach after lunch. 我午餐後吃了一顆多汁的桃子。",
+      "We bought three ripe peaches at the market. 我們在市場買了三顆熟透的桃子。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -79585,11 +79585,11 @@
   },
   {
     "word": "perpetual",
-    "meaning": "設定為無限期有效或擁有任期。",
+    "meaning": "永久的；永恆的；持續不斷的；一再發生的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The teacher used perpetual to describe the example. 老師用這個形容詞描述例子。",
-      "She underlined perpetual because it was new to her. 她把這個形容詞畫線標起來。"
+      "The mountain peaks are covered in perpetual snow. 這些山峰終年覆蓋著積雪。",
+      "His perpetual complaints made it hard for the team to stay focused. 他一再抱怨，讓團隊很難專心。"
     ],
     "audienceTags": [
       "general"
@@ -107605,11 +107605,11 @@
   },
   {
     "word": "phrase",
-    "meaning": "短語",
+    "meaning": "片語；措辭、簡短的說法",
     "partOfSpeech": "noun",
     "sentences": [
-      "Could you please explain the meaning of this English phrase? 你能解釋一下這個英文短語的意思嗎？",
-      "The novel is full of beautiful and hauntingly poetic phrases. 這部小說充滿了優美且令人難忘的詩意語句。"
+      "The teacher asked us to underline the noun phrase in each sentence. 老師要我們在每個句子的名詞片語下面畫線。",
+      "She used the phrase \"room for improvement\" to give feedback politely. 她用「還有進步空間」這個說法來委婉地給予回饋。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -133751,11 +133751,11 @@
   },
   {
     "word": "plain",
-    "meaning": "清楚的",
+    "meaning": "（形容詞）清楚的、明顯的（plain to see），簡明易懂的（plain English），樸素的、無花紋的（a plain shirt），原味的、未加調味的（plain yogurt），相貌平平的；（名詞）平原（a coastal plain）；（副詞，口語）簡直、完全（plain wrong）",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The animal had a plain pattern. 這隻動物有清楚的的花紋。",
-      "The sample showed a plain surface. 樣本呈現清楚的的表面。"
+      "I ordered plain yogurt and added some fresh berries. 我點了原味優格，加了一些新鮮莓果。",
+      "The river winds across a wide plain before reaching the sea. 這條河蜿蜒流過一片廣闊的平原，最後匯入大海。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -229729,11 +229729,11 @@
   },
   {
     "word": "priest",
-    "meaning": "牧師",
+    "meaning": "神父（天主教）",
     "partOfSpeech": "noun",
     "sentences": [
-      "The priest gave a beautiful sermon during the Sunday service. 牧師在週日禮拜中做了一場精彩的講道。",
-      "He decided to become a priest and serve his religious community. 他決定成為一名牧師並服務他的宗教社區。"
+      "The priest celebrated Mass at the local Catholic church on Sunday. 神父週日在當地的天主教堂主持彌撒。",
+      "A Catholic priest baptized their baby last week. 上週，一位天主教神父為他們的寶寶施洗。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -230278,11 +230278,11 @@
   },
   {
     "word": "primary",
-    "meaning": "基本的",
+    "meaning": "首要的、主要的、初級的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "My younger brother is currently a third-grade student at primary school. 我弟弟目前就讀小學三年級。",
-      "The primary goal of our project is to reduce plastic waste. 我們專案的主要目標是減少塑料廢棄物。"
+      "My younger brother is in his third year of primary school. 我弟弟現在讀小學三年級。",
+      "The primary goal of our project is to reduce plastic waste. 我們專案的主要目標是減少塑膠廢棄物。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -279827,8 +279827,8 @@
     "meaning": "布丁",
     "partOfSpeech": "noun",
     "sentences": [
-      "She carried pudding into the workshop. 她把布丁帶進工作室。",
-      "The discussion covered pudding. 討論涵蓋了布丁。"
+      "We had chocolate pudding for dessert. 我們的餐後甜點是巧克力布丁。",
+      "Put the pudding in the fridge until it sets. 把布丁放進冰箱，冷藏到凝固為止。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -290583,11 +290583,15 @@
   },
   {
     "word": "puzzle",
-    "meaning": "謎",
+    "meaning": "（名詞）謎題、智力遊戲、拼圖、難以解釋的事；（動詞）使困惑、使不解（puzzle over 指反覆思索）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "The kids spent the afternoon solving a difficult jigsaw puzzle. 孩子們花了一下午在玩一個難度很高的拼圖。",
-      "The sudden disappearance of the keys is a complete puzzle to me. 鑰匙的突然消失對我來說完全是個謎。"
+      "We spent the afternoon putting together a jigsaw puzzle. 我們花了一下午拼一幅拼圖。",
+      "Her sudden change of mind puzzled everyone. 她突然改變主意，讓大家都很困惑。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [

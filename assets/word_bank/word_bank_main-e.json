@@ -1817,11 +1817,11 @@
   },
   {
     "word": "easygoing",
-    "meaning": "風格或方式上輕鬆隨興",
+    "meaning": "（個性）隨和的，凡事不太計較的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The note sounded easygoing, so the editor rewrote it. 這段文字聽起來很隨和，所以編輯把它改寫了。",
-      "She noticed an easygoing tone in the short message. 她注意到短訊裡有一種隨和的語氣。"
+      "My new roommate is easygoing and doesn't mind if I have friends over. 我的新室友個性很隨和，不介意我邀朋友來家裡。",
+      "Even when plans change at the last minute, our easygoing coach stays calm. 即使計畫臨時有變，我們個性隨和的教練還是很冷靜。"
     ],
     "audienceTags": [
       "general"
@@ -8251,11 +8251,15 @@
   },
   {
     "word": "effect",
-    "meaning": "影響",
+    "meaning": "（名詞）影響、效果、結果；（動詞，正式）使發生、促成、使實現",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "The global economic crisis had a devastating effect on many. 全球經濟危機對許多人產生了毀滅性的影響。",
-      "The new law will come into effect starting from next month. 新法律將於下個月開始生效。"
+      "Lack of sleep can have a negative effect on concentration. 睡眠不足可能會影響專注力。",
+      "The new policy aims to effect lasting change in the education system. 這項新政策旨在促成教育體系的長期變革。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -12567,7 +12571,7 @@
   },
   {
     "word": "elder",
-    "meaning": "長老",
+    "meaning": "【名詞】長輩、年長者；德高望重的長者（如 village elder，村中的長老）；教會長老（church elder）；接骨木（elder tree）。【形容詞】年紀較大的（放在名詞前，多用於家人，如 elder brother，哥哥）。",
     "partOfSpeech": "noun",
     "sentences": [
       "My elder brother is studying engineering at university. 我的哥哥正在大學攻讀工程學。",

@@ -31713,7 +31713,7 @@
   },
   {
     "word": "fix",
-    "meaning": "使固定",
+    "meaning": "修理、修好；解決（問題）、修正（錯誤）；確定（日期、時間）；使固定；（美式口語）準備（餐點）",
     "partOfSpeech": "verb",
     "sentences": [
       "The mechanic managed to fix the broken engine in just one hour. 技師在短短一小時內就修好了壞掉的引擎。",
@@ -39751,8 +39751,12 @@
   },
   {
     "word": "floor",
-    "meaning": "地面",
+    "meaning": "（名詞）地板、室內地面；樓層；底部（如海床、谷底）；特定活動區（如工廠作業區、交易大廳）；（價格、工資等的）下限；（會議、議會中的）發言權（the floor）。（動詞）鋪設地板；打倒、擊倒；使大吃一驚、使不知所措；把油門踩到底（floor it）。",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please don't leave your clothes on the floor. 請不要把衣服丟在地上。",
       "Our office is located on the tenth floor of the building. 我們的辦公室位於這棟建築的十樓。"
@@ -41338,11 +41342,15 @@
   },
   {
     "word": "flow",
-    "meaning": "流動",
+    "meaning": "（名詞）流動、流量、源源不絕的供應；（動詞）流動、流過、源源不絕地湧入",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "The river flows through the heart of the ancient city. 河流貫穿了這座古城的中心。",
-      "Regular physical exercise improves the flow of blood to the brain. 定期體能運動能改善大腦的血液流動。"
+      "Regular exercise improves the flow of blood to the brain. 規律運動能促進血液流向大腦。",
+      "The river flows through the heart of the ancient city. 這條河流經古城的中心。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -45808,11 +45816,11 @@
   },
   {
     "word": "fog",
-    "meaning": "多霧路段",
+    "meaning": "（名詞）霧；（動詞）起霧、使蒙上水氣",
     "partOfSpeech": "noun",
     "sentences": [
       "The airport was shut down for several hours due to a heavy fog. 由於大霧，機場被迫關閉了幾個小時。",
-      "Driving in thick fog can be extremely dangerous; please slow down. 在濃霧中行駛可能非常危險；請減速。"
+      "My glasses fogged up when I walked into the warm room. 我一走進溫暖的房間，眼鏡就起霧了。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [

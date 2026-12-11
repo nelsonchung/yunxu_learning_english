@@ -20777,11 +20777,11 @@
   },
   {
     "word": "manner",
-    "meaning": "方式",
+    "meaning": "方式、做法；態度、舉止；（藝術或寫作的）風格；（all manner of）各式各樣的",
     "partOfSpeech": "noun",
     "sentences": [
-      "Please complete the registration form in an orderly manner. 請按順序完成註冊表單。",
-      "He has a very polite manner when speaking with customers. 他與客戶交談時的態度非常有禮貌。"
+      "Please handle customer complaints in a professional manner. 請以專業的方式處理客戶投訴。",
+      "The doctor's calm manner helped me relax. 醫師沉穩的態度讓我放鬆下來。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -20967,10 +20967,10 @@
   },
   {
     "word": "manners",
-    "meaning": "特有的或慣常的行為方式：習慣",
+    "meaning": "禮貌、禮儀（table manners 指餐桌禮儀）；（某個社會或時代的）風俗、習俗",
     "partOfSpeech": "noun",
     "sentences": [
-      "It is bad manners to talk with your mouth full. 嘴裡含著食物說話是很失禮的。",
+      "Chewing with your mouth closed is part of good table manners. 閉著嘴咀嚼是良好餐桌禮儀的一部分。",
       "He has excellent manners and always says thank you. 他很有教養，總是會說謝謝。"
     ],
     "audienceTags": [
@@ -98403,11 +98403,11 @@
   },
   {
     "word": "miss",
-    "meaning": "錯過",
+    "meaning": "錯過；沒趕上；想念；未擊中；沒注意到",
     "partOfSpeech": "verb",
     "sentences": [
       "I missed the bus this morning, so I had to take a taxi. 我今天早上沒趕上公車，所以只好搭計程車。",
-      "I'll really miss my friends when I move to another city. 當我搬到另一個城市時，我會非常想念我的朋友們。"
+      "I'll really miss my friends when I move to another city. 搬到另一個城市後，我會很想念我的朋友。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -142884,10 +142884,11 @@
   },
   {
     "word": "musical",
-    "meaning": "音樂",
+    "meaning": "（形容詞）音樂的、與音樂有關的；有音樂天分的；悅耳的。（名詞）音樂劇",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": ["adjective", "noun"],
     "sentences": [
-      "She is a very talented musical performer who sings and dances. 她是一位非常有才華的音樂表演者，會唱歌也會跳舞。",
+      "Do you play a musical instrument? 你會演奏樂器嗎？",
       "They went to see a popular Broadway musical last night. 他們昨晚去看了一部熱門的百老匯音樂劇。"
     ],
     "difficultyLevel": 2,
