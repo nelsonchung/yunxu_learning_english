@@ -1,4 +1,3 @@
-import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:path/path.dart' as path;
@@ -15,7 +14,6 @@ import '../state/words_notifier.dart';
 import '../state/settings_notifier.dart';
 import '../state/learning_image_notifier.dart';
 import 'learning_image_page.dart';
-import 'voice_practice_page.dart';
 import '../widgets/app_background.dart';
 import '../widgets/date_utils.dart';
 import '../widgets/image_preview.dart';
@@ -25,7 +23,7 @@ import '../widgets/section_card.dart';
 import '../widgets/word_extension_section.dart';
 import '../widgets/word_pronunciation_button.dart';
 
-class WordDetailPage extends StatelessWidget {
+class WordDetailPage extends StatefulWidget {
   const WordDetailPage({super.key}) : entry = null, onAdd = null;
 
   const WordDetailPage.builtin({
@@ -36,6 +34,16 @@ class WordDetailPage extends StatelessWidget {
 
   final BuiltinWordEntry? entry;
   final VoidCallback? onAdd;
+
+  @override
+  State<WordDetailPage> createState() => _WordDetailPageState();
+}
+
+class _WordDetailPageState extends State<WordDetailPage> {
+  final _onlinePictureKey = GlobalKey<OnlinePictureButtonState>();
+
+  BuiltinWordEntry? get entry => widget.entry;
+  VoidCallback? get onAdd => widget.onAdd;
 
   WordCard _previewCard(BuiltinWordEntry entry) {
     final date = DateTime.fromMillisecondsSinceEpoch(0);
@@ -73,6 +81,8 @@ class WordDetailPage extends StatelessWidget {
         ? args.id
         : args as String?;
 
+    final onlinePictures = context.watch<OnlinePictureService?>();
+
     return Scaffold(
       appBar: AppBar(
         title: const Text('單字詳情'),
@@ -105,12 +115,25 @@ class WordDetailPage extends StatelessWidget {
               icon: const Icon(Icons.more_vert),
               onSelected: (action) {
                 switch (action) {
+                  case _WordDetailAction.updateOnlinePicture:
+                    _onlinePictureKey.currentState?.download();
                   case _WordDetailAction.delete:
                     _confirmDeleteWord(context, id);
                 }
               },
-              itemBuilder: (context) => const [
-                PopupMenuItem(
+              itemBuilder: (context) => [
+                if (onlinePictures != null)
+                  const PopupMenuItem(
+                    value: _WordDetailAction.updateOnlinePicture,
+                    child: Row(
+                      children: [
+                        Icon(Icons.cloud_download_outlined),
+                        SizedBox(width: 12),
+                        Text('更新線上圖片'),
+                      ],
+                    ),
+                  ),
+                const PopupMenuItem(
                   value: _WordDetailAction.delete,
                   child: Row(
                     children: [
@@ -140,7 +163,6 @@ class WordDetailPage extends StatelessWidget {
               final settings = context.watch<SettingsNotifier>();
               final showImages = settings.showImages;
               final learningImages = context.watch<LearningImageNotifier?>();
-              final onlinePictures = context.watch<OnlinePictureService?>();
               final meaning = card.meaning.trim();
               final meaningText = meaning.isEmpty ? '未填中文意義' : meaning;
               final memoryHint = card.memoryHint.trim();
@@ -198,60 +220,22 @@ class WordDetailPage extends StatelessWidget {
                           ],
                           if (isPreview && showImages && onlinePictures != null)
                             OnlinePictureButton(
-                              key: ValueKey(card.id),
+                              key: _onlinePictureKey,
                               card: card,
                               service: onlinePictures,
                               compact: true,
                               downloadIfMissing: true,
+                              hideButton: true,
                               previewHeight: imagePreviewHeight,
                             ),
-                          if (!isPreview &&
-                              (onlinePictures != null || learningImages != null))
-                            Row(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                if (onlinePictures != null)
-                                  Expanded(
-                                    child: OnlinePictureButton(
-                                      key: ValueKey(card.id),
-                                      card: card,
-                                      service: onlinePictures,
-                                      compact: true,
-                                      downloadIfMissing: true,
-                                    ),
-                                  ),
-                                if (onlinePictures != null &&
-                                    learningImages != null)
-                                  const SizedBox(width: 8),
-                                if (learningImages != null)
-                                  Expanded(
-                                    child: OutlinedButton.icon(
-                                      style: OutlinedButton.styleFrom(
-                                        minimumSize: const Size(0, 64),
-                                        padding: const EdgeInsets.symmetric(
-                                          horizontal: 8,
-                                          vertical: 8,
-                                        ),
-                                      ),
-                                      onPressed: () => Navigator.push(
-                                        context,
-                                        MaterialPageRoute<void>(
-                                          builder: (_) => LearningImagePage(
-                                            initialWord: card,
-                                          ),
-                                        ),
-                                      ),
-                                      icon: const Icon(
-                                        Icons.auto_awesome,
-                                        size: 18,
-                                      ),
-                                      label: const Text(
-                                        'AI 生成學習圖卡',
-                                        textAlign: TextAlign.center,
-                                      ),
-                                    ),
-                                  ),
-                              ],
+                          if (!isPreview && onlinePictures != null)
+                            OnlinePictureButton(
+                              key: _onlinePictureKey,
+                              card: card,
+                              service: onlinePictures,
+                              compact: true,
+                              downloadIfMissing: true,
+                              hideButton: true,
                             ),
                           if (!isPreview && learningImages != null) ...[
                             FutureBuilder<LearningImageMetadata?>(
@@ -514,20 +498,6 @@ class WordDetailPage extends StatelessWidget {
                           ),
                   ),
                   const SizedBox(height: 16),
-                  if (!isPreview &&
-                      !kIsWeb &&
-                      defaultTargetPlatform == TargetPlatform.iOS) ...[
-                    OutlinedButton.icon(
-                      icon: const Icon(Icons.record_voice_over_outlined),
-                      label: const Text('AI 口說練習'),
-                      onPressed: () => Navigator.of(context).push<void>(
-                        MaterialPageRoute(
-                          builder: (_) => VoicePracticePage(card: card),
-                        ),
-                      ),
-                    ),
-                    const SizedBox(height: 16),
-                  ],
                   WordExtensionSection(key: ValueKey(card.id), card: card),
                   if (!isPreview) ...[
                     const SizedBox(height: 16),
@@ -608,7 +578,7 @@ class WordDetailPage extends StatelessWidget {
   }
 }
 
-enum _WordDetailAction { delete }
+enum _WordDetailAction { updateOnlinePicture, delete }
 
 class _WordPronunciationHeader extends StatelessWidget {
   const _WordPronunciationHeader({

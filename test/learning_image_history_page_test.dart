@@ -9,7 +9,6 @@ import 'package:yunxu_learning_english/domain/models/learning_image_history.dart
 import 'package:yunxu_learning_english/domain/services/learning_image_service.dart';
 import 'package:yunxu_learning_english/presentation/pages/learning_image_history_page.dart';
 import 'package:yunxu_learning_english/presentation/state/learning_image_notifier.dart';
-import 'package:yunxu_learning_english/presentation/widgets/ai_learning_image_settings.dart';
 
 class _Credentials implements LearningImageCredentials {
   @override
@@ -265,27 +264,5 @@ void main() {
     expect(find.text('chirp'), findsOneWidget);
     expect(find.text('已知費用 US\$0.090000'), findsOneWidget);
     expect(find.text('尚無 AI 費用紀錄'), findsNothing);
-  });
-  testWidgets('settings history entry opens without a configured key', (
-    tester,
-  ) async {
-    final notifier = _notifier(_Store([]));
-    await notifier.initialize();
-    addTearDown(notifier.dispose);
-    await tester.pumpWidget(
-      ChangeNotifierProvider<LearningImageNotifier>.value(
-        value: notifier,
-        child: const MaterialApp(
-          home: Scaffold(
-            body: SingleChildScrollView(child: AiLearningImageSettings()),
-          ),
-        ),
-      ),
-    );
-    await tester.ensureVisible(find.text('AI 費用紀錄'));
-    await tester.tap(find.text('AI 費用紀錄'));
-    await tester.pumpAndSettle();
-    expect(find.byType(LearningImageHistoryPage), findsOneWidget);
-    expect(find.text('尚無 AI 費用紀錄'), findsOneWidget);
   });
 }

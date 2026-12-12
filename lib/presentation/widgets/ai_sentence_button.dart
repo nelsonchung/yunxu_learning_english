@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
+import '../../domain/models/ai_provider.dart';
 import '../../domain/models/sentence_level.dart';
 import '../../domain/models/word_card.dart';
 import '../state/learning_image_notifier.dart';
@@ -46,6 +47,18 @@ class _SentenceDialogState extends State<_SentenceDialog> {
       _busy = true;
       _error = null;
     });
+    if (ai.provider != AiProvider.openai) {
+      try {
+        await ai.setProvider(AiProvider.openai);
+      } catch (_) {
+        if (!mounted) return;
+        setState(() {
+          _busy = false;
+          _error = '無法切換至 OpenAI，請稍後再試。';
+        });
+        return;
+      }
+    }
     final result = await ai.generateSentences(source, _level!);
     if (!mounted) return;
     setState(() {
@@ -109,10 +122,15 @@ class _SentenceDialogState extends State<_SentenceDialog> {
                 ),
                 const SizedBox(height: 12),
                 const Text(
-                  '生成 3 句英文例句及繁中翻譯，預覽後可新增至此單字。使用已設定的 API Key，費用依 API 用量計算。',
+                  '生成 3 句英文例句及繁中翻譯，預覽後可新增至此單字。使用已設定的 OpenAI API Key，費用依 API 用量計算。',
                 ),
                 if (ai == null) const Text('AI 服務目前無法使用。'),
-                if (ai != null) Text('使用 ${ai.provider.label} 生成例句'),
+                if (ai != null)
+                  Text(
+                    ai.hasOpenAiKey
+                        ? 'OpenAI API Key 已設定'
+                        : '尚未設定 OpenAI API Key',
+                  ),
                 if (ai != null)
                   TextButton(
                     onPressed: _busy || _saving
@@ -127,7 +145,7 @@ class _SentenceDialogState extends State<_SentenceDialog> {
                             );
                             if (mounted) setState(() {});
                           },
-                    child: const Text('設定 API Key'),
+                    child: const Text('設定 OpenAI API Key'),
                   ),
                 if (ai != null && ai.isBusy && !_busy)
                   const Text('AI 正忙碌，請等待目前工作完成。'),

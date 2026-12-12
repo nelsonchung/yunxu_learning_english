@@ -18,19 +18,21 @@ class OnlinePictureButton extends StatefulWidget {
     required this.service,
     this.compact = false,
     this.downloadIfMissing = false,
+    this.hideButton = false,
     this.previewHeight,
   });
   final bool compact;
   final bool downloadIfMissing;
+  final bool hideButton;
   final double? previewHeight;
   final WordCard card;
   final OnlinePictureService service;
 
   @override
-  State<OnlinePictureButton> createState() => _OnlinePictureButtonState();
+  State<OnlinePictureButton> createState() => OnlinePictureButtonState();
 }
 
-class _OnlinePictureButtonState extends State<OnlinePictureButton> {
+class OnlinePictureButtonState extends State<OnlinePictureButton> {
   bool _busy = false;
   String? _progress;
   String? _message;
@@ -41,6 +43,8 @@ class _OnlinePictureButtonState extends State<OnlinePictureButton> {
     super.initState();
     if (widget.downloadIfMissing) unawaited(_download(automatic: true));
   }
+
+  Future<void> download() => _download();
 
   Future<void> _download({bool automatic = false}) async {
     if (_busy) return;
@@ -163,46 +167,80 @@ class _OnlinePictureButtonState extends State<OnlinePictureButton> {
   }
 
   @override
-  Widget build(BuildContext context) => Column(
-    crossAxisAlignment: widget.compact
-        ? CrossAxisAlignment.stretch
-        : CrossAxisAlignment.start,
-    children: [
-      if ((widget.previewHeight, _preview) case (
-        final double height,
-        final OnlinePicture picture,
-      )) ...[
-        ImagePreview(
-          imageFile: null,
-          imageBytes: picture.bytes,
-          height: height,
-          enableZoom: true,
+  Widget build(BuildContext context) {
+    final preview = switch ((widget.previewHeight, _preview)) {
+      (final double height, final OnlinePicture picture) => ImagePreview(
+        imageFile: null,
+        imageBytes: picture.bytes,
+        height: height,
+        enableZoom: true,
+      ),
+      _ => null,
+    };
+    if (widget.hideButton) {
+      if (preview == null && _progress == null && _message == null) {
+        return const SizedBox.shrink();
+      }
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          if (preview != null) ...[preview, const SizedBox(height: 8)],
+          if (_progress != null)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 8),
+              child: Row(
+                children: [
+                  const SizedBox(
+                    width: 16,
+                    height: 16,
+                    child: CircularProgressIndicator(strokeWidth: 2),
+                  ),
+                  const SizedBox(width: 8),
+                  Text(_progress!),
+                ],
+              ),
+            ),
+          if (_message != null)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 8),
+              child: Text(_message!, semanticsLabel: _message),
+            ),
+        ],
+      );
+    }
+    return Column(
+      crossAxisAlignment: widget.compact
+          ? CrossAxisAlignment.stretch
+          : CrossAxisAlignment.start,
+      children: [
+        if (preview != null) ...[preview, const SizedBox(height: 8)],
+        OutlinedButton.icon(
+          style: widget.compact
+              ? OutlinedButton.styleFrom(
+                  minimumSize: const Size(0, 64),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 8,
+                    vertical: 8,
+                  ),
+                )
+              : null,
+          onPressed: _busy ? null : _download,
+          icon: _progress != null
+              ? const SizedBox(
+                  width: 18,
+                  height: 18,
+                  child: CircularProgressIndicator(strokeWidth: 2),
+                )
+              : const Icon(Icons.cloud_download_outlined, size: 18),
+          label: Text(_progress ?? '下載線上圖片', textAlign: TextAlign.center),
         ),
+        if (_message != null)
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 8),
+            child: Text(_message!, semanticsLabel: _message),
+          ),
         const SizedBox(height: 8),
       ],
-      OutlinedButton.icon(
-        style: widget.compact
-            ? OutlinedButton.styleFrom(
-                minimumSize: const Size(0, 64),
-                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 8),
-              )
-            : null,
-        onPressed: _busy ? null : _download,
-        icon: _progress != null
-            ? const SizedBox(
-                width: 18,
-                height: 18,
-                child: CircularProgressIndicator(strokeWidth: 2),
-              )
-            : const Icon(Icons.cloud_download_outlined, size: 18),
-        label: Text(_progress ?? '下載線上圖片', textAlign: TextAlign.center),
-      ),
-      if (_message != null)
-        Padding(
-          padding: const EdgeInsets.symmetric(vertical: 8),
-          child: Text(_message!, semanticsLabel: _message),
-        ),
-      const SizedBox(height: 8),
-    ],
-  );
+    );
+  }
 }

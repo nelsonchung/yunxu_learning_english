@@ -208,16 +208,77 @@ Future<void> _pumpReady(
 }
 
 void main() {
-  testWidgets('switching provider clears drafts and edits only its own key', (
+  testWidgets(
+    'settings shows only OpenAI API Key and hides Claude and ChatGPT OAuth UI',
+    (tester) async {
+      final openai = _Credentials();
+      final claude = _Credentials()..key = 'existing-claude';
+      final store = _Store()..provider = AiProvider.claude;
+      final ai = LearningImageNotifier(
+        service: LearningImageService(),
+        store: store,
+        credentials: openai,
+        claudeCredentials: claude,
+      );
+      addTearDown(ai.dispose);
+      await ai.initialize();
+      await tester.pumpWidget(
+        ChangeNotifierProvider<LearningImageNotifier>.value(
+          value: ai,
+          child: const MaterialApp(
+            home: Scaffold(
+              body: SingleChildScrollView(child: AiLearningImageSettings()),
+            ),
+          ),
+        ),
+      );
+      expect(find.text('AI 生成例句'), findsOneWidget);
+      expect(find.text('尚未設定 OpenAI API Key'), findsOneWidget);
+      expect(find.text('OpenAI API Key'), findsOneWidget);
+      expect(find.textContaining('Claude'), findsNothing);
+      expect(find.textContaining('ChatGPT'), findsNothing);
+      expect(find.text('AI 費用紀錄'), findsNothing);
+
+      await tester.enterText(find.byType(TextField), 'sk-test-only');
+      expect(
+        tester.widget<TextField>(find.byType(TextField)).obscureText,
+        isTrue,
+      );
+      await tester.tap(find.byTooltip('顯示金鑰'));
+      await tester.pump();
+      expect(
+        tester.widget<TextField>(find.byType(TextField)).obscureText,
+        isFalse,
+      );
+      await tester.tap(find.text('儲存金鑰'));
+      await tester.pumpAndSettle();
+      expect(ai.provider, AiProvider.openai);
+      expect(openai.key, 'sk-test-only');
+      expect(claude.key, 'existing-claude');
+      expect(find.text('OpenAI API Key 已設定'), findsOneWidget);
+      expect(
+        tester.widget<TextField>(find.byType(TextField)).controller!.text,
+        isEmpty,
+      );
+
+      await tester.tap(find.text('刪除金鑰'));
+      await tester.pumpAndSettle();
+      expect(openai.key, isNull);
+      expect(claude.key, 'existing-claude');
+      expect(find.text('尚未設定 OpenAI API Key'), findsOneWidget);
+    },
+  );
+
+  testWidgets('storage failures preserve OpenAI key status and render error', (
     tester,
   ) async {
-    final openai = _Credentials()..key = 'original-openai';
-    final claude = _Credentials();
+    final credentials = _Credentials()
+      ..key = 'old'
+      ..fail = true;
     final ai = LearningImageNotifier(
       service: LearningImageService(),
       store: _Store(),
-      credentials: openai,
-      claudeCredentials: claude,
+      credentials: credentials,
     );
     addTearDown(ai.dispose);
     await ai.initialize();
@@ -231,34 +292,16 @@ void main() {
         ),
       ),
     );
-    await tester.enterText(find.byType(TextField), 'unsaved-openai');
-    await tester.tap(find.byTooltip('顯示金鑰'));
-    await tester.pump();
-    await tester.tap(find.byType(DropdownButtonFormField<AiProvider>));
-    await tester.pumpAndSettle();
-    await tester.tap(find.text('Claude').last);
-    await tester.pumpAndSettle();
-    expect(ai.provider, AiProvider.claude);
-    expect(find.text('Claude API Key'), findsOneWidget);
-    expect(find.text('尚未設定 API Key'), findsOneWidget);
-    expect(
-      tester.widget<TextField>(find.byType(TextField)).controller!.text,
-      isEmpty,
-    );
-    expect(
-      tester.widget<TextField>(find.byType(TextField)).obscureText,
-      isTrue,
-    );
-    await tester.enterText(find.byType(TextField), 'claude-key');
+    await tester.enterText(find.byType(TextField), 'new');
     await tester.pump();
     await tester.tap(find.text('儲存金鑰'));
     await tester.pumpAndSettle();
-    expect(claude.key, 'claude-key');
-    expect(openai.key, 'original-openai');
+    expect(find.text('無法更新金鑰，請確認裝置安全儲存可用'), findsOneWidget);
+    expect(credentials.key, 'old');
     await tester.tap(find.text('刪除金鑰'));
     await tester.pumpAndSettle();
-    expect(claude.key, isNull);
-    expect(openai.key, 'original-openai');
+    expect(credentials.key, 'old');
+    expect(tester.takeException(), isNull);
   });
 
   testWidgets(
@@ -329,92 +372,6 @@ void main() {
     },
   );
 
-  testWidgets('restored mode updates an already mounted dropdown', (
-    tester,
-  ) async {
-    final store = _Store()..mode = LearningImageMode.fast;
-    final ai = LearningImageNotifier(
-      service: LearningImageService(),
-      store: store,
-      credentials: _Credentials(),
-    );
-    await tester.pumpWidget(
-      ChangeNotifierProvider<LearningImageNotifier>.value(
-        value: ai,
-        child: const MaterialApp(
-          home: Scaffold(
-            body: SingleChildScrollView(child: AiLearningImageSettings()),
-          ),
-        ),
-      ),
-    );
-    await ai.initialize();
-    await tester.pumpAndSettle();
-    final state = tester.state<FormFieldState<LearningImageMode>>(
-      find.byType(DropdownButtonFormField<LearningImageMode>),
-    );
-    expect(state.value, LearningImageMode.fast);
-  });
-  testWidgets('storage failures preserve key status and render a local error', (
-    tester,
-  ) async {
-    final credentials = _Credentials()
-      ..key = 'old'
-      ..fail = true;
-    final ai = LearningImageNotifier(
-      service: LearningImageService(),
-      store: _Store(),
-      credentials: credentials,
-    );
-    await ai.initialize();
-    await tester.pumpWidget(
-      ChangeNotifierProvider<LearningImageNotifier>.value(
-        value: ai,
-        child: const MaterialApp(
-          home: Scaffold(
-            body: SingleChildScrollView(child: AiLearningImageSettings()),
-          ),
-        ),
-      ),
-    );
-    await tester.enterText(find.byType(TextField), 'new');
-    await tester.pump();
-    await tester.tap(find.text('儲存金鑰'));
-    await tester.pumpAndSettle();
-    expect(find.text('無法更新金鑰，請確認裝置安全儲存可用'), findsOneWidget);
-    expect(credentials.key, 'old');
-    await tester.tap(find.text('刪除金鑰'));
-    await tester.pumpAndSettle();
-    expect(credentials.key, 'old');
-    expect(tester.takeException(), isNull);
-  });
-  testWidgets('pending secure save can complete after leaving settings', (
-    tester,
-  ) async {
-    final credentials = _Credentials()..gate = Completer<void>();
-    final ai = LearningImageNotifier(
-      service: LearningImageService(),
-      store: _Store(),
-      credentials: credentials,
-    );
-    await tester.pumpWidget(
-      ChangeNotifierProvider<LearningImageNotifier>.value(
-        value: ai,
-        child: const MaterialApp(
-          home: Scaffold(
-            body: SingleChildScrollView(child: AiLearningImageSettings()),
-          ),
-        ),
-      ),
-    );
-    await tester.enterText(find.byType(TextField), 'new');
-    await tester.pump();
-    await tester.tap(find.text('儲存金鑰'));
-    await tester.pumpWidget(const SizedBox());
-    credentials.gate!.complete();
-    await tester.pumpAndSettle();
-    expect(tester.takeException(), isNull);
-  });
   testWidgets('deleted word blocks applying a ready image', (tester) async {
     final ai = _UiNotifier();
     final words = _Words(null);
@@ -501,52 +458,6 @@ void main() {
     await tester.pumpWidget(
       const MaterialApp(home: Scaffold(body: AiLearningImageSettings())),
     );
-    expect(find.text('AI 學習圖卡'), findsNothing);
-  });
-  testWidgets('key visibility, save and delete use credentials only', (
-    tester,
-  ) async {
-    final credentials = _Credentials();
-    final notifier = LearningImageNotifier(
-      service: LearningImageService(),
-      store: _Store(),
-      credentials: credentials,
-    );
-    await notifier.initialize();
-    await tester.pumpWidget(
-      ChangeNotifierProvider<LearningImageNotifier>.value(
-        value: notifier,
-        child: const MaterialApp(
-          home: Scaffold(
-            body: SingleChildScrollView(child: AiLearningImageSettings()),
-          ),
-        ),
-      ),
-    );
-    expect(find.text('尚未設定 API Key'), findsOneWidget);
-    await tester.enterText(find.byType(TextField), 'sk-test-only');
-    expect(
-      tester.widget<TextField>(find.byType(TextField)).obscureText,
-      isTrue,
-    );
-    await tester.tap(find.byTooltip('顯示金鑰'));
-    await tester.pump();
-    expect(
-      tester.widget<TextField>(find.byType(TextField)).obscureText,
-      isFalse,
-    );
-    await tester.pump();
-    await tester.tap(find.text('儲存金鑰'));
-    await tester.pumpAndSettle();
-    expect(credentials.key, 'sk-test-only');
-    expect(find.text('API Key 已設定'), findsOneWidget);
-    expect(
-      tester.widget<TextField>(find.byType(TextField)).controller!.text,
-      isEmpty,
-    );
-    await tester.tap(find.text('刪除金鑰'));
-    await tester.pumpAndSettle();
-    expect(credentials.key, isNull);
-    expect(find.text('尚未設定 API Key'), findsOneWidget);
+    expect(find.text('AI 生成例句'), findsNothing);
   });
 }

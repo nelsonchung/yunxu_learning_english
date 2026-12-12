@@ -27,6 +27,7 @@ import 'package:yunxu_learning_english/domain/services/review_schedule_service.d
 import 'package:yunxu_learning_english/domain/services/sort_service.dart';
 import 'package:yunxu_learning_english/domain/services/voice_practice_service.dart';
 import 'package:yunxu_learning_english/domain/services/word_contribution_import_service.dart';
+import 'package:yunxu_learning_english/presentation/pages/voice_practice_page.dart';
 import 'package:yunxu_learning_english/presentation/pages/word_detail_page.dart';
 import 'package:yunxu_learning_english/presentation/state/settings_notifier.dart';
 import 'package:yunxu_learning_english/presentation/state/words_notifier.dart';
@@ -162,8 +163,15 @@ void main() {
     );
     expect(pictures.requestedWords, ['apple']);
     expect(words.findById(card.id)!.imagePath, isNull);
-    expect(find.text('下載線上圖片'), findsOneWidget);
+    expect(find.text('下載線上圖片'), findsNothing);
     expect(find.textContaining('尚未提供線上圖片'), findsNothing);
+
+    await tester.tap(find.byTooltip('更多操作'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('更新線上圖片'));
+    await tester.pumpAndSettle();
+    expect(pictures.requestedWords, ['apple', 'apple']);
+    expect(find.textContaining('尚未提供線上圖片'), findsOneWidget);
   });
 
   for (final (guided, realtime, timeLimit) in [
@@ -273,12 +281,13 @@ void main() {
         final words = _buildWordsNotifier(initialCards: [card]);
         addTearDown(words.dispose);
         await words.load();
-        await _pumpDetailPage(
-          tester,
-          wordsNotifier: words,
-          wordId: card.id,
-          voicePractice: service,
+        await tester.pumpWidget(
+          Provider<VoicePracticeService>.value(
+            value: service,
+            child: MaterialApp(home: VoicePracticePage(card: card)),
+          ),
         );
+        await tester.pumpAndSettle();
 
         Future<void> tap(String label) async {
           final button = find.text(label);
@@ -288,7 +297,6 @@ void main() {
           await tester.pumpAndSettle();
         }
 
-        await tap('AI 口說練習');
         expect(find.byType(TextField), findsNothing);
         expect(
           tester
@@ -874,7 +882,9 @@ void main() {
   });
 
   for (final width in [375.0, 800.0]) {
-    testWidgets('圖片按鈕並排，依程度生成預覽後才新增例句 width=$width', (tester) async {
+    testWidgets('隱藏圖卡與口說入口，透過 OpenAI API Key 生成預覽後才新增例句 width=$width', (
+      tester,
+    ) async {
       tester.view.physicalSize = Size(width, 900);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.resetPhysicalSize);
@@ -913,6 +923,7 @@ void main() {
         store: MemoryStore(),
         credentials: MemoryCredentials(),
       );
+      await ai.initialize();
       addTearDown(ai.dispose);
       await _pumpDetailPage(
         tester,
@@ -920,14 +931,9 @@ void main() {
         wordId: card.id,
         ai: ai,
       );
-      final online = tester.getRect(
-        find.widgetWithText(OutlinedButton, '下載線上圖片'),
-      );
-      final image = tester.getRect(
-        find.widgetWithText(OutlinedButton, 'AI 生成學習圖卡'),
-      );
-      expect(online.top, image.top);
-      expect(online.right, lessThan(image.left));
+      expect(find.widgetWithText(OutlinedButton, '下載線上圖片'), findsNothing);
+      expect(find.widgetWithText(OutlinedButton, 'AI 生成學習圖卡'), findsNothing);
+      expect(find.text('AI 口說練習'), findsNothing);
       final button = find.text('AI 生成例句');
       await tester.ensureVisible(button);
       await tester.tap(button);
