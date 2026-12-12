@@ -52,12 +52,39 @@ class _AiLearningImageSettingsState extends State<AiLearningImageSettings> {
     final notifier = context.watch<LearningImageNotifier?>();
     if (notifier == null) return const SizedBox.shrink();
     final hasOpenAiKey = notifier.hasOpenAiKey;
+    final connected = notifier.chatGptAccount != null;
     return SectionCard(
       title: 'AI 生成例句',
-      subtitle: '使用 OpenAI API Key，金鑰只保存在此裝置',
+      subtitle: '可連線 ChatGPT 帳號（免 API Key），或使用 OpenAI API Key',
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
+          if (notifier.chatGptSupported) ...[
+            Text(
+              connected
+                  ? '已連線 ChatGPT · ${notifier.chatGptAccount}'
+                  : '使用 ChatGPT 訂閱帳號產生例句（推薦，免 API Key）',
+            ),
+            const SizedBox(height: 8),
+            if (connected)
+              OutlinedButton(
+                onPressed: notifier.isBusy ? null : notifier.disconnectChatGpt,
+                child: const Text('中斷 ChatGPT 連線'),
+              )
+            else
+              FilledButton(
+                onPressed: notifier.isBusy ? null : notifier.connectChatGpt,
+                child: const Text('使用 ChatGPT 繼續'),
+              ),
+            if (notifier.chatGptError case final error?) ...[
+              const SizedBox(height: 8),
+              Text(
+                error,
+                style: TextStyle(color: Theme.of(context).colorScheme.error),
+              ),
+            ],
+            const Divider(height: 24),
+          ],
           Text(hasOpenAiKey ? 'OpenAI API Key 已設定' : '尚未設定 OpenAI API Key'),
           const SizedBox(height: 12),
           TextField(
@@ -69,7 +96,7 @@ class _AiLearningImageSettingsState extends State<AiLearningImageSettings> {
             onChanged: (_) => setState(() {}),
             decoration: InputDecoration(
               labelText: 'OpenAI API Key',
-              hintText: hasOpenAiKey ? '輸入新金鑰以替換' : '輸入 OpenAI API Key',
+              hintText: hasOpenAiKey ? '輸入新金鑰以替換' : '輸入 OpenAI API Key（選填）',
               suffixIcon: IconButton(
                 tooltip: _visible ? '隱藏金鑰' : '顯示金鑰',
                 icon: Icon(_visible ? Icons.visibility_off : Icons.visibility),
@@ -104,7 +131,9 @@ class _AiLearningImageSettingsState extends State<AiLearningImageSettings> {
             ),
           ],
           const SizedBox(height: 12),
-          const Text('每次生成或重新生成例句皆依 OpenAI API 用量計費。金鑰不會隨 iCloud 同步。'),
+          const Text(
+            '已連線 ChatGPT 時優先使用 ChatGPT 方案額度；未連線時改用 OpenAI API Key。金鑰與登入資訊不會隨 iCloud 同步。',
+          ),
         ],
       ),
     );
@@ -115,7 +144,7 @@ class AiLearningImageSettingsPage extends StatelessWidget {
   const AiLearningImageSettingsPage({super.key});
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('OpenAI API Key 設定')),
+    appBar: AppBar(title: const Text('AI 生成例句設定')),
     body: const SingleChildScrollView(
       padding: EdgeInsets.all(16),
       child: AiLearningImageSettings(),

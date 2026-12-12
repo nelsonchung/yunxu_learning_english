@@ -12,6 +12,7 @@ import 'data/repositories/kk_pronunciation_repository.dart';
 import 'data/sources/word_local_db.dart';
 import 'data/storage/image_storage.dart';
 import 'data/storage/learning_image_store.dart';
+import 'domain/services/chatgpt_connection.dart';
 import 'domain/services/learning_image_service.dart';
 import 'domain/models/ai_provider.dart';
 import 'presentation/state/learning_image_notifier.dart';
@@ -116,6 +117,9 @@ Future<void> main() async {
             service: LearningImageService(),
             store: aiHistoryStore,
             credentials: openAiCredentials,
+            chatGptConnection: !kIsWeb && (Platform.isIOS || Platform.isMacOS)
+                ? ChatGptConnection()
+                : null,
             claudeCredentials: SecureLearningImageCredentials(
               provider: AiProvider.claude,
             ),

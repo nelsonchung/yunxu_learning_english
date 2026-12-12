@@ -121,15 +121,19 @@ class _SentenceDialogState extends State<_SentenceDialog> {
                       .toList(),
                 ),
                 const SizedBox(height: 12),
-                const Text(
-                  '生成 3 句英文例句及繁中翻譯，預覽後可新增至此單字。使用已設定的 OpenAI API Key，費用依 API 用量計算。',
+                Text(
+                  ai?.chatGptAccount != null
+                      ? '生成 3 句英文例句及繁中翻譯，預覽後可新增至此單字。透過已連線的 ChatGPT 帳號方案額度生成。'
+                      : '生成 3 句英文例句及繁中翻譯，預覽後可新增至此單字。可連線 ChatGPT 帳號（免 API Key），或使用 OpenAI API Key。',
                 ),
                 if (ai == null) const Text('AI 服務目前無法使用。'),
                 if (ai != null)
                   Text(
-                    ai.hasOpenAiKey
-                        ? 'OpenAI API Key 已設定'
-                        : '尚未設定 OpenAI API Key',
+                    ai.chatGptAccount != null
+                        ? '使用 ChatGPT 方案 · ${ai.chatGptAccount}'
+                        : ai.hasOpenAiKey
+                        ? '使用 OpenAI API Key'
+                        : '尚未連線 ChatGPT 或設定 OpenAI API Key',
                   ),
                 if (ai != null)
                   TextButton(
@@ -145,7 +149,9 @@ class _SentenceDialogState extends State<_SentenceDialog> {
                             );
                             if (mounted) setState(() {});
                           },
-                    child: const Text('設定 OpenAI API Key'),
+                    child: Text(
+                      ai.chatGptAccount != null ? '管理 AI 設定' : '前往 AI 設定',
+                    ),
                   ),
                 if (ai != null && ai.isBusy && !_busy)
                   const Text('AI 正忙碌，請等待目前工作完成。'),

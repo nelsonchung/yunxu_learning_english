@@ -236,7 +236,7 @@ void main() {
       expect(find.text('尚未設定 OpenAI API Key'), findsOneWidget);
       expect(find.text('OpenAI API Key'), findsOneWidget);
       expect(find.textContaining('Claude'), findsNothing);
-      expect(find.textContaining('ChatGPT'), findsNothing);
+      expect(find.text('使用 ChatGPT 繼續'), findsNothing);
       expect(find.text('AI 費用紀錄'), findsNothing);
 
       await tester.enterText(find.byType(TextField), 'sk-test-only');

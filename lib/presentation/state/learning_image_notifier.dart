@@ -6,6 +6,8 @@ import '../../domain/models/ai_provider.dart';
 import '../../domain/models/word_card.dart';
 import '../../domain/models/sentence_level.dart';
 import '../../domain/services/learning_image_service.dart';
+import '../../domain/services/chatgpt_connection.dart';
+import 'package:flutter/services.dart';
 
 class LearningImageNotifier extends ChangeNotifier {
   LearningImageNotifier({
@@ -13,9 +15,11 @@ class LearningImageNotifier extends ChangeNotifier {
     required LearningImageStore store,
     required LearningImageCredentials credentials,
     LearningImageCredentials? claudeCredentials,
+    ChatGptConnection? chatGptConnection,
   }) : _service = service,
        _store = store,
        _credentials = credentials,
+       _chatGptConnection = chatGptConnection,
        _claudeCredentials =
            claudeCredentials ??
            SecureLearningImageCredentials(provider: AiProvider.claude);
@@ -23,6 +27,10 @@ class LearningImageNotifier extends ChangeNotifier {
   final LearningImageStore _store;
   final LearningImageCredentials _credentials;
   final LearningImageCredentials _claudeCredentials;
+  final ChatGptConnection? _chatGptConnection;
+  bool chatGptSupported = false;
+  String? chatGptAccount;
+  String? chatGptError;
   AiProvider provider = AiProvider.openai;
   LearningImageCredentials get _selectedCredentials =>
       provider == AiProvider.openai ? _credentials : _claudeCredentials;
@@ -84,6 +92,17 @@ class LearningImageNotifier extends ChangeNotifier {
   Future<void> initialize() => _initialization ??= _initialize();
   Future<void> _initialize() async {
     await refreshHistory();
+    final connection = _chatGptConnection;
+    if (connection != null) {
+      try {
+        chatGptSupported = await connection.isSupported();
+        if (chatGptSupported) {
+          chatGptAccount = await connection.connectedAccount();
+        }
+      } catch (_) {
+        chatGptError = '無法讀取 ChatGPT 連線。';
+      }
+    }
     try {
       mode = await _store.loadMode();
       provider = await _store.loadProvider();
@@ -296,11 +315,89 @@ class LearningImageNotifier extends ChangeNotifier {
     _notify();
   }
 
+  Future<void> connectChatGpt() async {
+    final connection = _chatGptConnection;
+    if (!chatGptSupported || connection == null || isBusy) return;
+    await _changeSettings(() async {
+      chatGptError = null;
+      try {
+        chatGptAccount = await connection.connect();
+      } on ChatGptConnectionException catch (error) {
+        chatGptError = error.message;
+      } on PlatformException catch (error) {
+        if (error.code != 'cancelled') {
+          chatGptError = '無法完成 ChatGPT 登入。';
+        }
+      } catch (_) {
+        chatGptError = '無法完成 ChatGPT 登入，請再試一次。';
+      }
+    });
+  }
+
+  Future<void> disconnectChatGpt() async {
+    final connection = _chatGptConnection;
+    if (connection == null || isBusy) return;
+    await _changeSettings(() async {
+      chatGptError = null;
+      try {
+        await connection.disconnect();
+        chatGptAccount = null;
+      } catch (_) {
+        chatGptAccount = await connection.connectedAccount();
+        chatGptError = chatGptAccount == null
+            ? '已在此裝置登出。請到 ChatGPT 設定確認授權狀態。'
+            : '無法清除此裝置上的 ChatGPT 連線。';
+      }
+    });
+  }
+
+  Future<List<String>?> _generateChatGptSentences(
+    ChatGptConnection connection,
+    WordCard word,
+    SentenceLevel level,
+  ) async {
+    _active = true;
+    _cancelled = false;
+    error = null;
+    _notify();
+    try {
+      final credentials = await connection.sentenceCredentials();
+      if (_cancelled) return null;
+      final sentences = await _phase(
+        _service.generateChatGptSentences(
+          word,
+          level,
+          accessToken: credentials.accessToken,
+          model: credentials.model,
+        ),
+      );
+      return !_cancelled && connection.isCurrent(credentials.sessionVersion)
+          ? sentences
+          : null;
+    } on ChatGptConnectionException catch (failure) {
+      if (!_cancelled) error = failure.message;
+    } on LearningImageException catch (failure) {
+      if (!_cancelled) error = failure.message;
+    } catch (_) {
+      if (!_cancelled) error = '無法透過 ChatGPT 生成例句，請稍後重試。';
+    } finally {
+      _active = false;
+      _notify();
+    }
+    return null;
+  }
+
   Future<List<String>?> generateSentences(
     WordCard word,
     SentenceLevel level,
   ) async {
     if (isBusy) return null;
+    await initialize();
+    if (isBusy || _disposed) return null;
+    final connection = _chatGptConnection;
+    if (connection != null && chatGptAccount != null) {
+      return _generateChatGptSentences(connection, word, level);
+    }
     List<String>? sentences;
     await _run((key) async {
       final record = await _beginAttempt(provider.textModel, word: word);
@@ -456,6 +553,7 @@ class LearningImageNotifier extends ChangeNotifier {
   @override
   void dispose() {
     _disposed = true;
+    _chatGptConnection?.dispose();
     _cancelled = true;
     _service.dispose();
     super.dispose();
