@@ -17,6 +17,11 @@ class MainActivity : FlutterActivity() {
 
         MethodChannel(
             flutterEngine.dartExecutor.binaryMessenger,
+            "chatgpt_oauth",
+        ).setMethodCallHandler(ChatGptOAuth(this)::handle)
+
+        MethodChannel(
+            flutterEngine.dartExecutor.binaryMessenger,
             ANDROID_MAINTENANCE_CHANNEL,
         ).setMethodCallHandler { call, result ->
             when (call.method) {

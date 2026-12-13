@@ -116,7 +116,9 @@ Future<void> main() async {
             service: LearningImageService(),
             store: aiHistoryStore,
             credentials: openAiCredentials,
-            chatGptConnection: !kIsWeb && (Platform.isIOS || Platform.isMacOS)
+            chatGptConnection:
+                !kIsWeb &&
+                    (Platform.isAndroid || Platform.isIOS || Platform.isMacOS)
                 ? ChatGptConnection()
                 : null,
             claudeCredentials: SecureLearningImageCredentials(
