@@ -232,7 +232,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('AI 生成例句'), findsOneWidget);
+      expect(find.text('AI 學習助手'), findsOneWidget);
       expect(find.text('尚未設定 OpenAI API Key'), findsOneWidget);
       expect(find.text('OpenAI API Key'), findsOneWidget);
       expect(find.textContaining('Claude'), findsNothing);
@@ -458,6 +458,6 @@ void main() {
     await tester.pumpWidget(
       const MaterialApp(home: Scaffold(body: AiLearningImageSettings())),
     );
-    expect(find.text('AI 生成例句'), findsNothing);
+    expect(find.text('AI 學習助手'), findsNothing);
   });
 }

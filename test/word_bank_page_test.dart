@@ -19,7 +19,6 @@ import 'package:yunxu_learning_english/domain/services/review_schedule_service.d
 import 'package:yunxu_learning_english/domain/services/sort_service.dart';
 import 'package:yunxu_learning_english/domain/services/word_bank_search_service.dart';
 import 'package:yunxu_learning_english/domain/services/word_contribution_import_service.dart';
-import 'package:yunxu_learning_english/domain/services/word_extension_service.dart';
 import 'package:yunxu_learning_english/presentation/pages/word_bank_page.dart';
 import 'package:yunxu_learning_english/presentation/pages/word_detail_page.dart';
 import 'package:yunxu_learning_english/presentation/state/settings_notifier.dart';
@@ -123,7 +122,6 @@ void main() {
     final wordsNotifier = _buildWordsNotifier();
     final pictures = _PreviewPictures();
     addTearDown(pictures.dispose);
-    var extensionLoads = 0;
     tester.view.devicePixelRatio = 1;
     tester.view.physicalSize = const Size(375, 667);
     addTearDown(tester.view.resetDevicePixelRatio);
@@ -137,14 +135,6 @@ void main() {
           ),
           Provider<PronunciationService>.value(value: PronunciationService()),
           Provider<OnlinePictureService>.value(value: pictures),
-          Provider<WordExtensionService>(
-            create: (_) => WordExtensionService(
-              loadEntries: () async {
-                extensionLoads++;
-                return [];
-              },
-            ),
-          ),
           ChangeNotifierProvider<WordsNotifier>.value(value: wordsNotifier),
           ChangeNotifierProvider<SettingsNotifier>(
             create: (_) => _buildSettingsNotifier(),
@@ -174,20 +164,6 @@ void main() {
     expect(find.text('A loaf of bread.'), findsOne);
     expect(find.text('標籤'), findsOne);
     expect(find.textContaining('高中參考詞彙'), findsOne);
-    final extension = find.text('探索用法與相關字');
-    await tester.scrollUntilVisible(
-      extension.hitTestable(),
-      150,
-      duration: const Duration(milliseconds: 200),
-    );
-    await tester.tap(extension);
-    await tester.pumpAndSettle();
-    expect(extensionLoads, 1);
-    await tester.scrollUntilVisible(
-      find.text('用法例句').hitTestable(),
-      150,
-      duration: const Duration(milliseconds: 200),
-    );
     expect(wordsNotifier.words, isEmpty);
 
     await tester.tap(find.byType(BackButton));

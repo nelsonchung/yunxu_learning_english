@@ -54,7 +54,7 @@ class _AiLearningImageSettingsState extends State<AiLearningImageSettings> {
     final hasOpenAiKey = notifier.hasOpenAiKey;
     final connected = notifier.chatGptAccount != null;
     return SectionCard(
-      title: 'AI 生成例句',
+      title: 'AI 學習助手',
       subtitle: '可連線 ChatGPT 帳號（免 API Key），或使用 OpenAI API Key',
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -63,7 +63,7 @@ class _AiLearningImageSettingsState extends State<AiLearningImageSettings> {
             Text(
               connected
                   ? '已連線 ChatGPT · ${notifier.chatGptAccount}'
-                  : '使用 ChatGPT 訂閱帳號產生例句（推薦，免 API Key）',
+                  : '使用 ChatGPT 訂閱帳號生成例句與延伸學習（推薦，免 API Key）',
             ),
             const SizedBox(height: 8),
             if (connected)
@@ -144,7 +144,7 @@ class AiLearningImageSettingsPage extends StatelessWidget {
   const AiLearningImageSettingsPage({super.key});
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('AI 生成例句設定')),
+    appBar: AppBar(title: const Text('AI 學習助手設定')),
     body: const SingleChildScrollView(
       padding: EdgeInsets.all(16),
       child: AiLearningImageSettings(),

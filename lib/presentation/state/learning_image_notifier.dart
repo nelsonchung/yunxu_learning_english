@@ -1,9 +1,11 @@
 import 'dart:async';
 import 'package:flutter/foundation.dart';
 import '../../data/storage/learning_image_store.dart';
+import '../../data/storage/word_extension_cache.dart';
 import '../../domain/models/learning_image.dart';
 import '../../domain/models/ai_provider.dart';
 import '../../domain/models/word_card.dart';
+import '../../domain/models/word_extension.dart';
 import '../../domain/models/sentence_level.dart';
 import '../../domain/services/learning_image_service.dart';
 import '../../domain/services/chatgpt_connection.dart';
@@ -16,10 +18,16 @@ class LearningImageNotifier extends ChangeNotifier {
     required LearningImageCredentials credentials,
     LearningImageCredentials? claudeCredentials,
     ChatGptConnection? chatGptConnection,
+    WordExtensionCache? wordExtensionCache,
   }) : _service = service,
        _store = store,
        _credentials = credentials,
        _chatGptConnection = chatGptConnection,
+       _wordExtensionCache =
+           wordExtensionCache ??
+           (store is HiveLearningImageStore
+               ? HiveWordExtensionCache()
+               : MemoryWordExtensionCache()),
        _claudeCredentials =
            claudeCredentials ??
            SecureLearningImageCredentials(provider: AiProvider.claude);
@@ -28,6 +36,8 @@ class LearningImageNotifier extends ChangeNotifier {
   final LearningImageCredentials _credentials;
   final LearningImageCredentials _claudeCredentials;
   final ChatGptConnection? _chatGptConnection;
+  final WordExtensionCache _wordExtensionCache;
+  final Map<String, AiWordExtension> _extensionMemoryCache = {};
   bool chatGptSupported = false;
   String? chatGptAccount;
   String? chatGptError;
@@ -419,6 +429,93 @@ class LearningImageNotifier extends ChangeNotifier {
       if (!_cancelled) sentences = result;
     }, updateStage: false);
     return sentences;
+  }
+
+  Future<AiWordExtension?> cachedWordExtension(String wordId) async {
+    final cached = _extensionMemoryCache[wordId];
+    if (cached != null) return cached;
+    try {
+      final loaded = await _wordExtensionCache.load(wordId);
+      if (loaded != null) _extensionMemoryCache[wordId] = loaded;
+      return loaded;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  Future<AiWordExtension?> _generateChatGptWordExtension(
+    ChatGptConnection connection,
+    WordCard word,
+  ) async {
+    _active = true;
+    _cancelled = false;
+    error = null;
+    _notify();
+    try {
+      final credentials = await connection.sentenceCredentials();
+      if (_cancelled) return null;
+      final extension = await _phase(
+        _service.generateChatGptWordExtension(
+          word,
+          accessToken: credentials.accessToken,
+          model: credentials.model,
+        ),
+      );
+      if (_cancelled || !connection.isCurrent(credentials.sessionVersion)) {
+        return null;
+      }
+      _extensionMemoryCache[word.id] = extension;
+      try {
+        await _wordExtensionCache.save(word.id, extension);
+      } catch (_) {}
+      return extension;
+    } on ChatGptConnectionException catch (failure) {
+      if (!_cancelled) error = failure.message;
+    } on LearningImageException catch (failure) {
+      if (!_cancelled) error = failure.message;
+    } catch (_) {
+      if (!_cancelled) error = '無法透過 ChatGPT 生成延伸學習，請稍後重試。';
+    } finally {
+      _active = false;
+      _notify();
+    }
+    return null;
+  }
+
+  Future<AiWordExtension?> generateWordExtension(WordCard word) async {
+    if (isBusy) return null;
+    await initialize();
+    if (isBusy || _disposed) return null;
+    final connection = _chatGptConnection;
+    if (connection != null && chatGptAccount != null) {
+      return _generateChatGptWordExtension(connection, word);
+    }
+    AiWordExtension? extension;
+    await _run((key) async {
+      final record = await _beginAttempt(AiProvider.openai.textModel, word: word);
+      if (_cancelled) {
+        await _markNotSent();
+        return;
+      }
+      final result = await _phase(
+        _service.generateWordExtension(
+          word,
+          key,
+          record,
+          provider: AiProvider.openai,
+        ),
+      );
+      if (_cancelled) return;
+      await _finishAttempt('succeeded');
+      if (!_cancelled) {
+        extension = result;
+        _extensionMemoryCache[word.id] = result;
+        try {
+          await _wordExtensionCache.save(word.id, result);
+        } catch (_) {}
+      }
+    }, updateStage: false);
+    return extension;
   }
 
   Future<void> start(WordCard word) async {
