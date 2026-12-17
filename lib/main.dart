@@ -54,6 +54,7 @@ Future<void> main() async {
   PaintingBinding.instance.imageCache.maximumSize = 80;
   PaintingBinding.instance.imageCache.maximumSizeBytes = 40 << 20;
   await Hive.initFlutter();
+  final ignoredUpdates = await Hive.openBox<String>('ignored_word_bank_updates');
 
   final scheduleService = ReviewScheduleService();
   final repository = LocalWordRepository(
@@ -142,6 +143,10 @@ Future<void> main() async {
         Provider<WordBankRefreshService>(
           create: (_) => WordBankRefreshService(
             lookup: builtinWordBankRepository.findExact,
+            readIgnored: (id) => ignoredUpdates.get(id),
+            writeIgnored: (id, snapshot) => snapshot == null
+                ? ignoredUpdates.delete(id)
+                : ignoredUpdates.put(id, snapshot),
           ),
         ),
         Provider<DailyWordRecommendationService>.value(

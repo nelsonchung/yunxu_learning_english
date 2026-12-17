@@ -1,9 +1,62 @@
+import 'dart:io';
+import 'package:hive_flutter/hive_flutter.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yunxu_learning_english/domain/models/builtin_word_entry.dart';
 import 'package:yunxu_learning_english/domain/models/word_card.dart';
 import 'package:yunxu_learning_english/domain/services/word_bank_refresh_service.dart';
 
 void main() {
+  test('個人補充的釋義、詞性及例句不提醒，缺少字庫內容才提醒', () async {
+    final bank = entry('habit');
+    final service = WordBankRefreshService(lookup: (_) async => [bank]);
+    final personal = card().copyWith(
+      meaning: '個人補充，慣常的行為；習慣',
+      partsOfSpeech: const [PartOfSpeech.verb, PartOfSpeech.noun],
+      sentences: ['My example.', ...bank.sentences.reversed],
+    );
+    expect((await service.compare(personal)).shouldNotify, isFalse);
+    expect(
+      (await service.compare(
+        personal.copyWith(partsOfSpeech: const [PartOfSpeech.verb]),
+      )).shouldNotify,
+      isTrue,
+    );
+    expect(
+      (await service.compare(
+        personal.copyWith(meaning: '壞習慣；慣常的行為'),
+      )).shouldNotify,
+      isTrue,
+    );
+  });
+
+  test('忽略設定在 Hive 重開後仍有效，按卡片區分，字庫更新後再提醒', () async {
+    final dir = await Directory.systemTemp.createTemp('word-bank-test');
+    final hive = Hive..init(dir.path);
+    addTearDown(() async {
+      await hive.close();
+      await dir.delete(recursive: true);
+    });
+    var box = await hive.openBox<String>('ignored');
+    var bank = entry('habit');
+    WordBankRefreshService service() => WordBankRefreshService(
+      lookup: (_) async => [bank],
+      readIgnored: (id) => box.get(id),
+      writeIgnored: (id, value) =>
+          value == null ? box.delete(id) : box.put(id, value),
+    );
+    final original = await service().compare(card());
+    await service().setIgnored(original, true);
+    await box.close();
+    box = await hive.openBox<String>('ignored');
+    expect((await service().compare(card())).shouldNotify, isFalse);
+    expect(
+      (await service().compare(card().copyWith(id: 'other'))).shouldNotify,
+      isTrue,
+    );
+    bank = entry('habit', meaning: '習慣；慣常的行為；新釋義');
+    expect((await service().compare(card())).shouldNotify, isTrue);
+  });
+
   test(
     'matches only exact spelling after trimming and case normalization',
     () async {
@@ -70,7 +123,7 @@ void main() {
   );
 
   test(
-    'comparison ignores surrounding whitespace but retains sentence order',
+    'comparison ignores surrounding whitespace and sentence order',
     () async {
       final service = WordBankRefreshService(
         lookup: (_) async => [entry('habit')],
@@ -83,7 +136,7 @@ void main() {
       final reordered = value.copyWith(
         sentences: value.sentences.reversed.toList(),
       );
-      expect((await service.compare(reordered)).sentencesChanged, isTrue);
+      expect((await service.compare(reordered)).sentencesChanged, isFalse);
     },
   );
 
@@ -123,17 +176,18 @@ void main() {
   );
 }
 
-BuiltinWordEntry entry(String word) => BuiltinWordEntry(
-  word: word,
-  meaning: '習慣；慣常的行為',
-  partsOfSpeech: const [PartOfSpeech.noun],
-  sentences: const ['I read every night.', 'It is a good habit.'],
-  sourcePage: 1,
-  schoolLevels: const [],
-  examTags: const [],
-  audienceTags: const [],
-  sourceTags: const [],
-);
+BuiltinWordEntry entry(String word, {String meaning = '習慣；慣常的行為'}) =>
+    BuiltinWordEntry(
+      word: word,
+      meaning: meaning,
+      partsOfSpeech: const [PartOfSpeech.noun],
+      sentences: const ['I read every night.', 'It is a good habit.'],
+      sourcePage: 1,
+      schoolLevels: const [],
+      examTags: const [],
+      audienceTags: const [],
+      sourceTags: const [],
+    );
 
 WordCard card() {
   final now = DateTime(2026, 11, 20);

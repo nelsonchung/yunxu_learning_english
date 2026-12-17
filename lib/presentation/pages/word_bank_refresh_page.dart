@@ -75,6 +75,33 @@ class _WordBankRefreshPageState extends State<WordBankRefreshPage> {
     }
   }
 
+  Future<void> _toggleReminder(WordBankComparison comparison) async {
+    setState(() => _saving = true);
+    try {
+      await context.read<WordBankRefreshService>().setIgnored(
+        comparison,
+        !comparison.ignored,
+      );
+      if (!mounted) return;
+      setState(() {
+        _comparison = WordBankComparison(
+          card: comparison.card,
+          status: comparison.status,
+          entry: comparison.entry,
+          ignored: !comparison.ignored,
+        );
+      });
+    } catch (_) {
+      if (mounted) {
+        ScaffoldMessenger.of(
+          context,
+        ).showSnackBar(const SnackBar(content: Text('無法儲存提醒設定，請稍後再試。')));
+      }
+    } finally {
+      if (mounted) setState(() => _saving = false);
+    }
+  }
+
   List<String> _cleanSentences(Iterable<String> sentences) => sentences
       .map((sentence) => sentence.trim())
       .where((sentence) => sentence.isNotEmpty)
@@ -265,10 +292,19 @@ class _WordBankRefreshPageState extends State<WordBankRefreshPage> {
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      comparison.hasChanges
-                          ? '內容與目前 App 字庫不同。請選擇要保留或更新的內容，複習進度會保留。'
-                          : '已與目前字庫一致',
+                      !comparison.hasChanges
+                          ? '已收錄目前字庫的所有內容。'
+                          : comparison.ignored
+                          ? '已忽略此次差異。此字的字庫內容更新後，若有缺少的內容會再次提醒。'
+                          : '字庫有可補充的內容。請選擇要保留或更新的內容，複習進度會保留。',
                     ),
+                    if (comparison.hasChanges)
+                      TextButton(
+                        onPressed: busy
+                            ? null
+                            : () => _toggleReminder(comparison),
+                        child: Text(comparison.ignored ? '恢復提醒' : '忽略此次差異'),
+                      ),
                     const SizedBox(height: 16),
                     SectionCard(
                       title: '中文意思',
@@ -524,7 +560,7 @@ class _WordBankRefreshListPageState extends State<WordBankRefreshListPage> {
         if (!mounted) return;
         if (comparison.entry == null) {
           _unmatched++;
-        } else if (comparison.hasChanges) {
+        } else if (comparison.shouldNotify) {
           _differences.add(comparison);
         }
       }
@@ -560,7 +596,7 @@ class _WordBankRefreshListPageState extends State<WordBankRefreshListPage> {
               ],
               if (_unmatched > 0) Text('$_unmatched 個單字無唯一對應詞條，已略過。'),
               if (_differences.isEmpty && _error == null)
-                const Text('沒有需要比對的內容差異'),
+                const Text('目前沒有需要提醒的字庫更新'),
               for (final comparison in _differences)
                 ListTile(
                   title: Text(comparison.card.word),

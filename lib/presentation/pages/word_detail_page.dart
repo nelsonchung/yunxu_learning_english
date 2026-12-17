@@ -42,6 +42,10 @@ class WordDetailPage extends StatefulWidget {
 class _WordDetailPageState extends State<WordDetailPage> {
   final _onlinePictureKey = GlobalKey<OnlinePictureButtonState>();
 
+  WordCard? _comparedCard;
+  WordBankRefreshService? _comparisonService;
+  Future<WordBankComparison>? _comparison;
+
   BuiltinWordEntry? get entry => widget.entry;
   VoidCallback? get onAdd => widget.onAdd;
 
@@ -83,23 +87,46 @@ class _WordDetailPageState extends State<WordDetailPage> {
 
     final onlinePictures = context.watch<OnlinePictureService?>();
 
+    final service = context.watch<WordBankRefreshService?>();
+    final card = id == null || service == null
+        ? null
+        : context.watch<WordsNotifier>().findById(id);
+    if (card != _comparedCard || service != _comparisonService) {
+      _comparedCard = card;
+      _comparisonService = service;
+      _comparison = card != null && card.origin == WordOrigin.builtinWordBank
+          ? service?.compare(card)
+          : null;
+    }
+
     return Scaffold(
       appBar: AppBar(
         title: const Text('單字詳情'),
         actions: [
-          if (id != null &&
-              context.watch<WordBankRefreshService?>() != null &&
-              context.watch<WordsNotifier>().findById(id)?.origin ==
-                  WordOrigin.builtinWordBank)
-            IconButton(
-              tooltip: '比對字庫內容',
-              icon: const Icon(Icons.compare_arrows),
-              onPressed: () => Navigator.push<bool>(
-                context,
-                MaterialPageRoute(
-                  builder: (_) => WordBankRefreshPage(wordId: id),
-                ),
-              ),
+          if (id != null && _comparison != null)
+            FutureBuilder<WordBankComparison>(
+              future: _comparison,
+              builder: (context, snapshot) {
+                final changed =
+                    snapshot.connectionState == ConnectionState.done &&
+                    snapshot.data?.shouldNotify == true;
+                return IconButton(
+                  tooltip: changed ? '比對字庫內容（有差異）' : '比對字庫內容',
+                  icon: Icon(
+                    Icons.compare_arrows,
+                    color: changed ? Colors.amber : Colors.white,
+                  ),
+                  onPressed: () async {
+                    await Navigator.push<bool>(
+                      context,
+                      MaterialPageRoute(
+                        builder: (_) => WordBankRefreshPage(wordId: id),
+                      ),
+                    );
+                    if (mounted) setState(() => _comparedCard = null);
+                  },
+                );
+              },
             ),
           if (id != null)
             IconButton(

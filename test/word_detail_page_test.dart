@@ -30,8 +30,61 @@ import 'package:yunxu_learning_english/presentation/pages/word_detail_page.dart'
 import 'package:yunxu_learning_english/presentation/state/settings_notifier.dart';
 import 'package:yunxu_learning_english/presentation/state/words_notifier.dart';
 
+import 'package:yunxu_learning_english/domain/models/builtin_word_entry.dart';
+import 'package:yunxu_learning_english/domain/services/word_bank_refresh_service.dart';
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+
+  testWidgets('比對字庫有差異時亮琥珀色，內容一致後恢復白色', (tester) async {
+    final card = _wordCard(
+      id: 'habit',
+      word: 'habit',
+    ).copyWith(origin: WordOrigin.builtinWordBank);
+    final words = _buildWordsNotifier(initialCards: [card]);
+    addTearDown(words.dispose);
+    await words.load();
+    final entry = BuiltinWordEntry(
+      word: card.word,
+      meaning: '習慣',
+      sentences: card.sentences,
+      partsOfSpeech: card.partsOfSpeech,
+      sourcePage: 1,
+      schoolLevels: const [],
+      examTags: const [],
+      audienceTags: const [],
+      sourceTags: const [],
+    );
+    await _pumpDetailPage(
+      tester,
+      wordsNotifier: words,
+      wordId: card.id,
+      refresh: WordBankRefreshService(lookup: (_) async => [entry]),
+    );
+    Color? color() =>
+        tester.widget<Icon>(find.byIcon(Icons.compare_arrows)).color;
+    expect(color(), Colors.amber);
+    expect(find.byTooltip('比對字庫內容（有差異）'), findsOneWidget);
+    for (final action in ['忽略此次差異', '恢復提醒']) {
+      await tester.tap(find.byIcon(Icons.compare_arrows));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text(action));
+      await tester.pumpAndSettle();
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      expect(color(), action == '忽略此次差異' ? Colors.white : Colors.amber);
+    }
+    await words.updateWord(
+      card: card,
+      word: card.word,
+      meaning: entry.meaning,
+      sentences: card.sentences,
+      partsOfSpeech: card.partsOfSpeech,
+    );
+    await tester.pumpAndSettle();
+    expect(color(), Colors.white);
+    expect(find.byTooltip('比對字庫內容'), findsOneWidget);
+  });
 
   test('KK 字庫可查詢合併詞條、分開拼寫及既有 App 拼寫', () async {
     final repository = KkPronunciationRepository();
@@ -972,6 +1025,7 @@ Future<void> _pumpDetailPage(
   LearningImageNotifier? ai,
   OnlinePictureService? pictures,
   VoicePracticeService? voicePractice,
+  WordBankRefreshService? refresh,
   KkPronunciationRepository? kkRepository,
 }) async {
   final pronunciationService = PronunciationService();
@@ -991,6 +1045,8 @@ Future<void> _pumpDetailPage(
             create: (_) => _UnavailablePictures(),
             dispose: (_, service) => service.dispose(),
           ),
+        if (refresh != null)
+          Provider<WordBankRefreshService>.value(value: refresh),
         if (kkRepository != null)
           Provider<KkPronunciationRepository>.value(value: kkRepository),
         Provider<PronunciationService>.value(value: pronunciationService),
