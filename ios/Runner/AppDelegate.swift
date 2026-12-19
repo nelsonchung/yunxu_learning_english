@@ -80,7 +80,11 @@ import os
       case "fetchChanges":
         let sinceMillis = args["since"] as? Int ?? 0
         let sinceDate = Date(timeIntervalSince1970: Double(sinceMillis) / 1000.0)
-        handler.fetchChanges(since: sinceDate) { outcome in
+        guard let directory = args["imageDirectory"] as? String else {
+          result(FlutterError(code: "bad_args", message: "Missing image directory", details: nil))
+          return
+        }
+        handler.fetchChanges(since: sinceDate, imageDirectory: URL(fileURLWithPath: directory)) { outcome in
           DispatchQueue.main.async {
             switch outcome {
             case .success(let records):

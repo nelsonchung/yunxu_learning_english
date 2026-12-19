@@ -53,7 +53,8 @@ class WordsNotifier extends ChangeNotifier {
   static const int _autoSyncImageByteLimit = 20 * 1024 * 1024;
   SortMode _sortMode = SortMode.createdAtDesc;
   bool _isLoading = false;
-  bool _isSyncing = false;
+  Completer<void>? _activeSync;
+  bool get _isSyncing => _activeSync != null;
   bool _isUpdatingWordImage = false;
   bool _isRefreshingWordBank = false;
   bool _syncQueued = false;
@@ -277,6 +278,7 @@ class WordsNotifier extends ChangeNotifier {
       return false;
     }
     if (_isSyncing ||
+        _isBackingUp ||
         _pendingWordMutations > 0 ||
         _isUpdatingWordImage ||
         _isRefreshingWordBank ||
@@ -284,7 +286,7 @@ class WordsNotifier extends ChangeNotifier {
       _syncQueued = true;
       return false;
     }
-    _isSyncing = true;
+    _activeSync = Completer<void>();
     notifyListeners();
     var success = false;
     var shouldRunQueuedSync = false;
@@ -298,7 +300,8 @@ class WordsNotifier extends ChangeNotifier {
     } finally {
       shouldRunQueuedSync = _syncQueued && canSync;
       _syncQueued = false;
-      _isSyncing = false;
+      _activeSync!.complete();
+      _activeSync = null;
       notifyListeners();
       if (shouldRunQueuedSync) {
         unawaited(syncNow());
@@ -325,6 +328,10 @@ class WordsNotifier extends ChangeNotifier {
     } finally {
       _isBackingUp = false;
       notifyListeners();
+      if (_syncQueued && canSync) {
+        _syncQueued = false;
+        unawaited(syncNow());
+      }
     }
     return success;
   }
@@ -794,10 +801,15 @@ class WordsNotifier extends ChangeNotifier {
     List<int> bytes, {
     WordCard? expectedCard,
     bool allowImageReplacement = false,
-  }) {
+  }) async {
+    // Adding a word starts sync immediately. Wait outside the mutation queue
+    // so a slow network does not block unrelated local edits.
+    while (_activeSync != null) {
+      await _activeSync!.future;
+    }
     return _serializeWordMutation(() async {
-      if (_isSyncing || _isRestoring) {
-        throw StateError('正在同步或還原單字，請完成後再套用圖片');
+      if (_isRestoring) {
+        throw StateError('正在還原單字，請完成後再套用圖片');
       }
       _isUpdatingWordImage = true;
       try {
@@ -858,10 +870,6 @@ class WordsNotifier extends ChangeNotifier {
         }
       } finally {
         _isUpdatingWordImage = false;
-        if (_syncQueued && canSync && !_isSyncing) {
-          _syncQueued = false;
-          unawaited(syncNow());
-        }
       }
     });
   }

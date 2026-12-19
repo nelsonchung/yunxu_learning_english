@@ -37,6 +37,7 @@ class OnlinePictureButtonState extends State<OnlinePictureButton> {
   String? _progress;
   String? _message;
   OnlinePicture? _preview;
+  WordCard? _addedCard;
 
   @override
   void initState() {
@@ -44,11 +45,31 @@ class OnlinePictureButtonState extends State<OnlinePictureButton> {
     if (widget.downloadIfMissing) unawaited(_download(automatic: true));
   }
 
+  @override
+  void didUpdateWidget(OnlinePictureButton oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.previewHeight != null &&
+        widget.previewHeight == null &&
+        widget.downloadIfMissing &&
+        oldWidget.card.word == widget.card.word) {
+      if (_busy) _addedCard = widget.card;
+      final picture = _preview;
+      _preview = null;
+      if (picture != null && !widget.card.imageCleared) {
+        unawaited(_download(automatic: true, prepared: picture));
+      }
+    }
+  }
+
   Future<void> download() => _download();
 
-  Future<void> _download({bool automatic = false}) async {
+  Future<void> _download({
+    bool automatic = false,
+    OnlinePicture? prepared,
+  }) async {
     if (_busy) return;
-    final snapshot = widget.card;
+    final startedAsPreview = widget.previewHeight != null;
+    var snapshot = widget.card;
     final service = widget.service;
     setState(() {
       _busy = true;
@@ -64,14 +85,16 @@ class OnlinePictureButtonState extends State<OnlinePictureButton> {
         }
         if (!mounted) return;
       }
-      final picture = await service.download(
-        snapshot.word,
-        onDownloadStarted: automatic
-            ? () {
-                if (mounted) setState(() => _progress = '下載線上圖片中…');
-              }
-            : null,
-      );
+      final picture =
+          prepared ??
+          await service.download(
+            snapshot.word,
+            onDownloadStarted: automatic
+                ? () {
+                    if (mounted) setState(() => _progress = '下載線上圖片中…');
+                  }
+                : null,
+          );
       if (!mounted) return;
       if (picture == null) {
         if (!automatic) {
@@ -82,6 +105,16 @@ class OnlinePictureButtonState extends State<OnlinePictureButton> {
       if (widget.previewHeight != null) {
         setState(() => _preview = picture);
         return;
+      }
+      if (startedAsPreview) {
+        final added = _addedCard;
+        if (added == null || added.id != widget.card.id) return;
+        snapshot = added;
+        if (snapshot.imagePath != null ||
+            snapshot.imageBytes?.isNotEmpty == true ||
+            snapshot.imageCleared) {
+          return;
+        }
       }
       if (!automatic && !await _confirmPicture(snapshot, picture)) return;
       if (!mounted) return;
@@ -119,6 +152,7 @@ class OnlinePictureButtonState extends State<OnlinePictureButton> {
         );
       }
     } finally {
+      _addedCard = null;
       if (mounted) {
         setState(() {
           _busy = false;

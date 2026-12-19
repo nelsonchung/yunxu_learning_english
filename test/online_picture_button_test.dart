@@ -145,6 +145,44 @@ void main() {
     expect(words.appliedIds, isEmpty);
   });
 
+  for (final early in [true, false]) {
+    testWidgets('adding a preview saves its single download (early=$early)', (
+      tester,
+    ) async {
+      final pending = Completer<OnlinePicture?>();
+      final pictures = _Pictures(() => pending.future);
+      final words = _Words()..card = _card.copyWith(imagePath: null);
+      addTearDown(pictures.dispose);
+      addTearDown(words.dispose);
+      Future<void> show(bool preview) => tester.pumpWidget(
+        ChangeNotifierProvider<WordsNotifier>.value(
+          value: words,
+          child: MaterialApp(
+            home: Scaffold(
+              body: OnlinePictureButton(
+                card: preview ? words.card.copyWith(id: 'preview') : words.card,
+                previewHeight: preview ? 120 : null,
+                service: pictures,
+                downloadIfMissing: true,
+              ),
+            ),
+          ),
+        ),
+      );
+      await show(true);
+      if (early) {
+        pending.complete(OnlinePicture(_png, _url));
+        await tester.pumpAndSettle();
+      }
+      await show(false);
+      if (!early) pending.complete(OnlinePicture(_png, _url));
+      await tester.pumpAndSettle();
+      expect(pictures.requestedWords, ['apple']);
+      expect(words.appliedIds, [_card.id]);
+      expect(words.expected?.id, _card.id);
+    });
+  }
+
   testWidgets('mounting does not request a picture', (tester) async {
     final pictures = _Pictures(() async => null);
     await _mount(tester, pictures, _Words());

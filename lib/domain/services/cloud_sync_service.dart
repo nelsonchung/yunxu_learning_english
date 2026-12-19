@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import '../../data/repositories/settings_repository.dart';
 import '../../data/repositories/sync_state_repository.dart';
 import '../../data/repositories/word_repository.dart';
+import '../../data/storage/image_storage.dart';
 import '../models/app_settings.dart';
 import '../models/sync_state.dart';
 import '../models/word_card.dart';
@@ -17,11 +18,13 @@ class CloudSyncService {
     required SettingsRepository settingsRepository,
     required SyncStateRepository syncStateRepository,
     required String containerId,
+    ImageStorage? imageStorage,
     bool allowAutoRestoreWhenLocalEmpty = true,
   }) : _wordRepository = wordRepository,
        _settingsRepository = settingsRepository,
        _syncStateRepository = syncStateRepository,
        _containerId = containerId,
+       _imageStorage = imageStorage,
        _allowAutoRestoreWhenLocalEmpty = allowAutoRestoreWhenLocalEmpty;
 
   static const MethodChannel _channel = MethodChannel('cloud_sync');
@@ -30,6 +33,8 @@ class CloudSyncService {
   final SettingsRepository _settingsRepository;
   final SyncStateRepository _syncStateRepository;
   final String _containerId;
+  // iOS transfers assets by path. macOS still uses the byte-based channel.
+  final ImageStorage? _imageStorage;
   final bool _allowAutoRestoreWhenLocalEmpty;
 
   static const int _maxRecordsPerPushBatch = 6;
@@ -109,49 +114,8 @@ class CloudSyncService {
       await _syncStateRepository.save(lastKnownState);
 
       final epoch = DateTime.fromMillisecondsSinceEpoch(0);
-      final remoteRaw = await _channel.invokeMethod('fetchChanges', {
-        'containerId': _containerId,
-        'since': epoch.millisecondsSinceEpoch,
-      });
-
-      final remoteRecordsRaw = <Map<String, Object?>>[];
-      if (remoteRaw is List) {
-        for (final item in remoteRaw) {
-          if (item is Map) {
-            remoteRecordsRaw.add(item.cast<String, Object?>());
-          }
-        }
-      }
-
-      final remoteById = <String, WordCard>{};
-      DateTime? newestRemote;
-      for (final raw in remoteRecordsRaw) {
-        final remoteCard = _fromCloudMap(raw);
-        if (remoteCard.id.isEmpty) {
-          continue;
-        }
-        final current = remoteById[remoteCard.id];
-        if (current == null ||
-            current.updatedAt.isBefore(remoteCard.updatedAt)) {
-          remoteById[remoteCard.id] = remoteCard;
-        }
-        newestRemote = newestRemote == null
-            ? remoteCard.updatedAt
-            : remoteCard.updatedAt.isAfter(newestRemote)
-            ? remoteCard.updatedAt
-            : newestRemote;
-      }
-
       final localAll = await _wordRepository.fetchAll(includeDeleted: true);
-      final localById = {for (final card in localAll) card.id: card};
-      for (final remoteCard in remoteById.values) {
-        final local = localById[remoteCard.id];
-        if (local == null ||
-            local.updatedAt.isBefore(remoteCard.updatedAt) ||
-            _shouldRecoverImageFromRemote(local, remoteCard)) {
-          await _wordRepository.update(remoteCard);
-        }
-      }
+      final (remoteById, newestRemote) = await _mergeChanges(epoch, localAll);
 
       final remoteSettingsRaw = await _channel.invokeMethod('fetchSettings', {
         'containerId': _containerId,
@@ -250,55 +214,11 @@ class CloudSyncService {
               const Duration(minutes: 5),
             );
 
-      final remoteRaw = await _channel.invokeMethod('fetchChanges', {
-        'containerId': _containerId,
-        'since': since.millisecondsSinceEpoch,
-      });
-
-      final remoteRecordsRaw = <Map<String, Object?>>[];
-      if (remoteRaw is List) {
-        for (final item in remoteRaw) {
-          if (item is Map) {
-            remoteRecordsRaw.add(item.cast<String, Object?>());
-          }
-        }
-      }
-
-      final remoteById = <String, WordCard>{};
-      final hasRemoteWordData = remoteRecordsRaw.isNotEmpty;
-      DateTime? newestRemote;
-      for (final raw in remoteRecordsRaw) {
-        final remoteCard = _fromCloudMap(raw);
-        if (remoteCard.id.isEmpty) {
-          continue;
-        }
-        final current = remoteById[remoteCard.id];
-        if (current == null ||
-            current.updatedAt.isBefore(remoteCard.updatedAt)) {
-          remoteById[remoteCard.id] = remoteCard;
-        }
-        newestRemote = newestRemote == null
-            ? remoteCard.updatedAt
-            : remoteCard.updatedAt.isAfter(newestRemote)
-            ? remoteCard.updatedAt
-            : newestRemote;
-      }
-
-      final localByIdBeforeSync = {
-        for (final card in localAllBeforeSync) card.id: card,
-      };
-
-      for (final remoteCard in remoteById.values) {
-        final local = localByIdBeforeSync[remoteCard.id];
-        if (local == null) {
-          await _wordRepository.update(remoteCard);
-          continue;
-        }
-        if (local.updatedAt.isBefore(remoteCard.updatedAt) ||
-            _shouldRecoverImageFromRemote(local, remoteCard)) {
-          await _wordRepository.update(remoteCard);
-        }
-      }
+      final (remoteById, newestRemote) = await _mergeChanges(
+        since,
+        localAllBeforeSync,
+      );
+      final hasRemoteWordData = remoteById.isNotEmpty;
 
       final localChanges = localAllBeforeSync
           .where((card) => card.updatedAt.isAfter(lastSyncAt))
@@ -386,6 +306,76 @@ class CloudSyncService {
       return false;
     } finally {
       _isSyncing = false;
+    }
+  }
+
+  Future<(Map<String, WordCard>, DateTime?)> _mergeChanges(
+    DateTime since,
+    List<WordCard> localCards,
+  ) async {
+    final storage = _imageStorage;
+    final directory = storage == null
+        ? null
+        : await Directory.systemTemp.createTemp('cloud-images-');
+    try {
+      final remoteRaw = await _channel.invokeMethod('fetchChanges', {
+        'containerId': _containerId,
+        'since': since.millisecondsSinceEpoch,
+        if (directory != null) 'imageDirectory': directory.path,
+      });
+
+      final remoteRecordsRaw = <Map<String, Object?>>[];
+      if (remoteRaw is List) {
+        for (final item in remoteRaw) {
+          if (item is Map) {
+            remoteRecordsRaw.add(item.cast<String, Object?>());
+          }
+        }
+      }
+
+      final remoteById = <String, WordCard>{};
+      DateTime? newestRemote;
+      for (final raw in remoteRecordsRaw) {
+        final remoteCard = _fromCloudMap(raw);
+        if (remoteCard.id.isEmpty) {
+          continue;
+        }
+        final current = remoteById[remoteCard.id];
+        if (current == null ||
+            current.updatedAt.isBefore(remoteCard.updatedAt)) {
+          remoteById[remoteCard.id] = remoteCard;
+        }
+        newestRemote = newestRemote == null
+            ? remoteCard.updatedAt
+            : remoteCard.updatedAt.isAfter(newestRemote)
+            ? remoteCard.updatedAt
+            : newestRemote;
+      }
+
+      final localById = {for (final card in localCards) card.id: card};
+      for (final remote in remoteById.values) {
+        final local = localById[remote.id];
+        if (local != null &&
+            !local.updatedAt.isBefore(remote.updatedAt) &&
+            !_shouldRecoverImageFromRemote(local, remote)) {
+          continue;
+        }
+        final staged = remote.imagePath;
+        if (storage == null || staged == null) {
+          await _wordRepository.update(remote);
+          continue;
+        }
+        final path = await storage.saveImage(File(staged));
+        try {
+          await _wordRepository.update(remote.copyWith(imagePath: path));
+        } catch (_) {
+          await storage.deleteImage(path);
+          rethrow;
+        }
+      }
+      return (remoteById, newestRemote);
+    } finally {
+      if (directory != null) await directory.delete(recursive: true);
     }
   }
 
@@ -531,12 +521,15 @@ class CloudSyncService {
     }
 
     var imageBytes = card.imageBytes;
-    var hasImageSource = imageBytes != null && imageBytes.isNotEmpty;
+    String? imagePath;
     if ((imageBytes == null || imageBytes.isEmpty) && card.imagePath != null) {
-      hasImageSource = true;
       final file = File(card.imagePath!);
       if (await file.exists()) {
-        imageBytes = await file.readAsBytes();
+        if (_imageStorage != null) {
+          imagePath = file.path;
+        } else {
+          imageBytes = await file.readAsBytes();
+        }
       }
     }
 
@@ -572,13 +565,11 @@ class CloudSyncService {
       'masteredAt': card.masteredAt?.millisecondsSinceEpoch,
     };
 
-    if (typedImageBytes != null) {
+    // Omitting both keys preserves the asset when the local file is missing.
+    if (imagePath != null) {
+      map['imagePath'] = imagePath;
+    } else if (typedImageBytes != null && typedImageBytes.isNotEmpty) {
       map['imageBytes'] = typedImageBytes;
-    } else if (!hasImageSource) {
-      // Keep CloudKit asset untouched when local card has no image updates.
-    } else {
-      // Local card references an image but file is currently unavailable.
-      // Do not send image=nil; preserve existing cloud asset.
     }
 
     return map;
@@ -591,10 +582,12 @@ class CloudSyncService {
       final list = <PartOfSpeech>[];
       for (final raw in partsRaw) {
         if (raw is! String) continue;
-        list.add(PartOfSpeech.values.firstWhere(
-          (item) => item.name == raw,
-          orElse: () => PartOfSpeech.other,
-        ));
+        list.add(
+          PartOfSpeech.values.firstWhere(
+            (item) => item.name == raw,
+            orElse: () => PartOfSpeech.other,
+          ),
+        );
       }
       if (list.isNotEmpty) parts = WordCard.normalizePartsOfSpeech(list);
     }
@@ -706,7 +699,7 @@ class CloudSyncService {
       sentences: (data['sentences'] as List?)?.cast<String>() ?? <String>[],
       origin: origin,
       imageCleared: false,
-      imagePath: null,
+      imagePath: _imageStorage == null ? null : data['imagePath'] as String?,
       imageBytes: imageBytes,
       createdAt: createdAt,
       updatedAt: updatedAt,

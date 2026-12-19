@@ -87,12 +87,14 @@ Future<void> main() async {
     allowAutoRestoreWhenLocalEmpty = await installStateService
         .shouldAutoRestoreOnEmptyData();
   }
+  final imageStorage = ImageStorage();
   CloudSyncService? cloudSyncService;
   final cloudSyncAvailable =
       Platform.isMacOS || (Platform.isIOS && _enableIOSCloudSync);
   if (cloudSyncAvailable) {
     cloudSyncService = CloudSyncService(
       wordRepository: repository,
+      imageStorage: Platform.isIOS ? imageStorage : null,
       settingsRepository: settingsRepository,
       syncStateRepository: syncStateRepository,
       containerId: 'iCloud.com.yunxu.yunxulearn',
@@ -160,7 +162,7 @@ Future<void> main() async {
             repository: repository,
             scheduleService: scheduleService,
             sortService: SortService(),
-            imageStorage: ImageStorage(),
+            imageStorage: imageStorage,
             wordContributionImportService: wordContributionImportService,
             syncStateRepository: syncStateRepository,
             syncService: cloudSyncService,

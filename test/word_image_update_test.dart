@@ -1,21 +1,43 @@
 import 'dart:async';
 import 'dart:io';
 
+import 'package:flutter/services.dart';
+import 'package:yunxu_learning_english/data/repositories/settings_repository.dart';
+import 'package:yunxu_learning_english/data/repositories/sync_state_repository.dart';
+import 'package:yunxu_learning_english/domain/models/app_settings.dart';
+import 'package:yunxu_learning_english/domain/models/sync_state.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yunxu_learning_english/data/repositories/word_repository.dart';
 import 'package:yunxu_learning_english/data/storage/image_storage.dart';
 import 'package:yunxu_learning_english/domain/models/word_card.dart';
+import 'package:yunxu_learning_english/domain/services/cloud_sync_service.dart';
 import 'package:yunxu_learning_english/domain/services/review_schedule_service.dart';
 import 'package:yunxu_learning_english/domain/services/sort_service.dart';
 import 'package:yunxu_learning_english/domain/services/word_contribution_import_service.dart';
 import 'package:yunxu_learning_english/presentation/state/words_notifier.dart';
 
 void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
   late Directory directory;
   late _Storage storage;
   late _Repository repository;
   late WordsNotifier notifier;
   late WordCard original;
+
+  Future<void> initialize({CloudSyncService? cloud}) async {
+    final schedule = ReviewScheduleService();
+    notifier = WordsNotifier(
+      repository: repository,
+      scheduleService: schedule,
+      sortService: SortService(),
+      imageStorage: storage,
+      syncService: cloud,
+      wordContributionImportService: WordContributionImportService(
+        scheduleService: schedule,
+      ),
+    );
+    await notifier.load();
+  }
 
   setUp(() async {
     directory = await Directory.systemTemp.createTemp('word_image_test');
@@ -41,17 +63,83 @@ void main() {
     );
     await File(original.imagePath!).writeAsBytes([1, 2, 3]);
     repository = _Repository(original);
-    final schedule = ReviewScheduleService();
-    notifier = WordsNotifier(
-      repository: repository,
-      scheduleService: schedule,
-      sortService: SortService(),
+    await initialize();
+  });
+
+  for (final changed in [false, true]) {
+    test('download during add sync rechecks card (changed=$changed)', () async {
+      notifier.dispose();
+      final cloud = _Cloud();
+      await initialize(cloud: cloud);
+      await notifier.addWord(word: 'apple', meaning: '蘋果', sentences: []);
+      final added = repository.card;
+      expect(notifier.isSyncing, isTrue);
+      final save = notifier.updateWordImage(added.id, [
+        4,
+        5,
+      ], expectedCard: added);
+      await Future<void>.delayed(Duration.zero);
+      expect(storage.started.isCompleted, isFalse);
+      if (changed) repository.card = added.copyWith(meaning: '已修改');
+      cloud.gate.complete(true);
+      if (changed) {
+        await expectLater(save, throwsStateError);
+        expect(storage.started.isCompleted, isFalse);
+        expect(cloud.calls, 1);
+      } else {
+        await save;
+        expect(await File(repository.card.imagePath!).readAsBytes(), [4, 5]);
+        expect(cloud.calls, 2);
+      }
+      await Future<void>.delayed(Duration.zero);
+    });
+  }
+
+  test('cloud assets survive staging cleanup and upload by path', () async {
+    const channel = MethodChannel('cloud_sync');
+    final messenger =
+        TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
+    addTearDown(() => messenger.setMockMethodCallHandler(channel, null));
+    late Directory staging;
+    late Map uploaded;
+    messenger.setMockMethodCallHandler(channel, (call) async {
+      if (call.method == 'fetchChanges') {
+        staging = Directory(call.arguments['imageDirectory'] as String);
+        final file = await File(
+          '${staging.path}/cloud.jpg',
+        ).writeAsBytes([7, 8]);
+        return [
+          {
+            'id': original.id,
+            'word': original.word,
+            'updatedAt': original.updatedAt.millisecondsSinceEpoch + 1000,
+            'imagePath': file.path,
+          },
+        ];
+      }
+      if (call.method == 'pushChanges') {
+        uploaded = (call.arguments['records'] as List).single as Map;
+      }
+      return null;
+    });
+    final cloud = CloudSyncService(
+      wordRepository: repository,
+      settingsRepository: _Settings(),
+      syncStateRepository: _State(),
+      containerId: 'test',
       imageStorage: storage,
-      wordContributionImportService: WordContributionImportService(
-        scheduleService: schedule,
-      ),
     );
-    await notifier.load();
+    expect(await cloud.restoreNow(), isTrue);
+    expect(await staging.exists(), isFalse);
+    final path = repository.card.imagePath!;
+    expect(await File(path).readAsBytes(), [7, 8]);
+    expect(repository.card.imageBytes, isNull);
+    expect(await cloud.sync(), isTrue);
+    expect(await staging.exists(), isFalse);
+    expect(repository.card.imagePath, path);
+    expect(await cloud.backupNow(), isTrue);
+    expect(uploaded['imagePath'], path);
+    expect(uploaded.containsKey('imageBytes'), isFalse);
   });
 
   tearDown(() async {
@@ -192,6 +280,10 @@ class _Storage extends ImageStorage {
   int serial = 0;
 
   @override
+  Future<String> saveImage(File source) async =>
+      (await source.copy('${directory.path}/restored${serial++}.jpg')).path;
+
+  @override
   Future<String> saveBytes(List<int> bytes, {String extension = '.jpg'}) async {
     if (!started.isCompleted) started.complete();
     if (saveGate != null) await saveGate!.future;
@@ -231,4 +323,34 @@ class _Repository implements WordRepository {
   Future<int> migrateImageBytesToPaths({
     required Future<String> Function(List<int>) saveBytes,
   }) async => 0;
+}
+
+class _Cloud implements CloudSyncService {
+  final gate = Completer<bool>();
+  int calls = 0;
+  @override
+  Future<bool> sync() {
+    calls++;
+    return gate.future;
+  }
+
+  @override
+  dynamic noSuchMethod(Invocation invocation) => super.noSuchMethod(invocation);
+}
+
+class _State implements SyncStateRepository {
+  SyncState state = SyncState();
+  @override
+  Future<SyncState> fetch() async => state;
+  @override
+  Future<void> save(SyncState value) async => state = value;
+}
+
+class _Settings implements SettingsRepository {
+  @override
+  Future<AppSettings> fetch() async => AppSettings.defaults();
+  @override
+  Future<void> save(AppSettings settings) async {}
+  @override
+  Future<bool> hasSavedSettings() async => true;
 }

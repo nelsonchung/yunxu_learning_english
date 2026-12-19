@@ -89,7 +89,9 @@ final class CloudSyncHandler {
       let isDeleted = record["isDeleted"] as? Bool ?? false
       ckRecord["isDeleted"] = NSNumber(value: isDeleted)
 
-      if let imageValue = record["imageBytes"] {
+      if let path = record["imagePath"] as? String {
+        ckRecord["image"] = CKAsset(fileURL: URL(fileURLWithPath: path))
+      } else if let imageValue = record["imageBytes"] {
         if let bytes = imageValue as? FlutterStandardTypedData, !bytes.data.isEmpty {
           let data = bytes.data
           let tempUrl = FileManager.default.temporaryDirectory
@@ -126,29 +128,13 @@ final class CloudSyncHandler {
     database.add(operation)
   }
 
-  func fetchChanges(since: Date, completion: @escaping (Result<[[String: Any]], Error>) -> Void) {
+  func fetchChanges(since: Date, imageDirectory: URL, completion: @escaping (Result<[[String: Any]], Error>) -> Void) {
     let predicate = NSPredicate(format: "updatedAt > %@", since as NSDate)
     let query = CKQuery(recordType: Self.wordRecordType, predicate: predicate)
     query.sortDescriptors = [NSSortDescriptor(key: "updatedAt", ascending: true)]
 
-    var allRecords: [[String: Any]] = []
-    let operation = CKQueryOperation(query: query)
-    operation.recordFetchedBlock = { record in
-      allRecords.append(Self.mapRecord(record))
-    }
-    operation.queryCompletionBlock = { cursor, error in
-      if let error = error {
-        NSLog("CloudSync fetchChanges failed: %@", String(describing: error))
-        completion(.failure(error))
-        return
-      }
-      if let cursor = cursor {
-        self.fetchWithCursor(cursor, accumulator: allRecords, completion: completion)
-      } else {
-        completion(.success(allRecords))
-      }
-    }
-    database.add(operation)
+    fetchPage(CKQueryOperation(query: query), imageDirectory: imageDirectory,
+              accumulator: [], completion: completion)
   }
 
   func pushSettings(settings: [String: Any], completion: @escaping (Result<Void, Error>) -> Void) {
@@ -206,22 +192,25 @@ final class CloudSyncHandler {
     }
   }
 
-  private func fetchWithCursor(_ cursor: CKQueryOperation.Cursor,
-                               accumulator: [[String: Any]],
-                               completion: @escaping (Result<[[String: Any]], Error>) -> Void) {
+  private func fetchPage(_ operation: CKQueryOperation, imageDirectory: URL,
+                         accumulator: [[String: Any]],
+                         completion: @escaping (Result<[[String: Any]], Error>) -> Void) {
     var allRecords = accumulator
-    let operation = CKQueryOperation(cursor: cursor)
+    var stagingError: Error?
     operation.recordFetchedBlock = { record in
-      allRecords.append(Self.mapRecord(record))
+      guard stagingError == nil else { return }
+      do {
+        allRecords.append(try Self.mapRecord(record, imageDirectory: imageDirectory))
+      } catch {
+        stagingError = error
+      }
     }
     operation.queryCompletionBlock = { nextCursor, error in
-      if let error = error {
-        NSLog("CloudSync fetchWithCursor failed: %@", String(describing: error))
+      if let error = stagingError ?? error {
         completion(.failure(error))
-        return
-      }
-      if let nextCursor = nextCursor {
-        self.fetchWithCursor(nextCursor, accumulator: allRecords, completion: completion)
+      } else if let cursor = nextCursor {
+        self.fetchPage(CKQueryOperation(cursor: cursor), imageDirectory: imageDirectory,
+                       accumulator: allRecords, completion: completion)
       } else {
         completion(.success(allRecords))
       }
@@ -268,7 +257,7 @@ final class CloudSyncHandler {
     record["updatedAt"] = (Self.dateFromMillis(settings["updatedAt"]) ?? Date()) as NSDate
   }
 
-  private static func mapRecord(_ record: CKRecord) -> [String: Any] {
+  private static func mapRecord(_ record: CKRecord, imageDirectory: URL) throws -> [String: Any] {
     let parts = record["partsOfSpeech"] as? [String]
     let single = record["partOfSpeech"] as? String ?? ""
     var map: [String: Any] = [
@@ -304,10 +293,12 @@ final class CloudSyncHandler {
       map["masteredAt"] = Int(masteredAt.timeIntervalSince1970 * 1000.0)
     }
 
-    if let asset = record["image"] as? CKAsset,
-       let url = asset.fileURL,
-       let data = try? Data(contentsOf: url) {
-      map["imageBytes"] = FlutterStandardTypedData(bytes: data)
+    // CloudKit owns the asset URL. Keep a file copy until Dart finishes merging.
+    if let asset = record["image"] as? CKAsset {
+      guard let url = asset.fileURL else { throw CocoaError(.fileReadUnknown) }
+      let target = imageDirectory.appendingPathComponent(UUID().uuidString + ".jpg")
+      try FileManager.default.copyItem(at: url, to: target)
+      map["imagePath"] = target.path
     }
 
     return map
