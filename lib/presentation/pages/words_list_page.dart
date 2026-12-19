@@ -7,6 +7,7 @@ import 'package:provider/provider.dart';
 import '../../data/repositories/kk_pronunciation_repository.dart';
 import '../../domain/models/word_card.dart';
 import '../../domain/services/word_bank_refresh_service.dart';
+import 'tag_quiz_page.dart';
 import 'word_bank_refresh_page.dart';
 import '../state/words_notifier.dart';
 import '../state/settings_notifier.dart';
@@ -105,6 +106,58 @@ class _WordsListPageState extends State<WordsListPage> {
 
   String _normalizeSearchText(String value) {
     return value.trim().toLowerCase();
+  }
+
+  String _quizScopeLabel() {
+    final parts = <String>[];
+    final tag = _selectedTagFilter;
+    if (tag == _untaggedFilterValue) {
+      parts.add('未標籤');
+    } else if (tag != null) {
+      parts.add('標籤「$tag」');
+    }
+    switch (_listFilter) {
+      case _WordListFilter.all:
+        break;
+      case _WordListFilter.pending:
+        parts.add('待補單字');
+      case _WordListFilter.difficult:
+        parts.add('困難單字');
+    }
+    if (_searchQuery.trim().isNotEmpty) {
+      parts.add('搜尋「${_searchQuery.trim()}」');
+    }
+    if (parts.isEmpty) {
+      return '全部單字';
+    }
+    return parts.join(' · ');
+  }
+
+  Future<void> _openTagQuiz(
+    BuildContext context,
+    List<WordCard> visibleWords,
+  ) async {
+    if (visibleWords.isEmpty) {
+      return;
+    }
+    final scopeLabel = _quizScopeLabel();
+    final config = await showTagQuizStartSheet(
+      context,
+      scopeLabel: scopeLabel,
+      wordCount: visibleWords.length,
+    );
+    if (config == null || !context.mounted) {
+      return;
+    }
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => TagQuizPage(
+          scopeLabel: scopeLabel,
+          cards: List<WordCard>.unmodifiable(visibleWords),
+          config: config,
+        ),
+      ),
+    );
   }
 
   void _clearSearchQuery() {
@@ -385,6 +438,17 @@ class _WordsListPageState extends State<WordsListPage> {
                             ),
                           ),
                         ],
+                      ),
+                    ),
+                  ],
+                  if (visibleWords.isNotEmpty) ...[
+                    const SizedBox(height: 14),
+                    SizedBox(
+                      width: double.infinity,
+                      child: FilledButton.icon(
+                        onPressed: () => _openTagQuiz(context, visibleWords),
+                        icon: const Icon(Icons.quiz_outlined),
+                        label: Text('開始測驗這 ${visibleWords.length} 個單字'),
                       ),
                     ),
                   ],
