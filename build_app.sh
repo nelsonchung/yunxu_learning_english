@@ -92,7 +92,7 @@ build_and_run_ios_release() {
     # Invalidate Flutter's install stamps as well so it recreates the output.
     rm -rf build/native_assets/ios &&
     rm -f .dart_tool/flutter_build/*/install_code_assets.stamp &&
-    flutter build ios --release --dart-define=ENABLE_IOS_CLOUD_SYNC=false &&
+    flutter build ios --release --dart-define=ENABLE_IOS_CLOUD_SYNC=true &&
     flutter run -d "$ios_release_device_id" --release --use-application-binary=build/ios/iphoneos/YunxuLearn.app
 }
 

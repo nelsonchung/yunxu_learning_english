@@ -41,7 +41,10 @@ import 'presentation/pages/word_detail_page.dart';
 import 'presentation/state/settings_notifier.dart';
 import 'presentation/state/words_notifier.dart';
 
-const bool _enableIOSCloudSync = bool.fromEnvironment('ENABLE_IOS_CLOUD_SYNC');
+const bool _enableIOSCloudSync = bool.fromEnvironment(
+  'ENABLE_IOS_CLOUD_SYNC',
+  defaultValue: true,
+);
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
