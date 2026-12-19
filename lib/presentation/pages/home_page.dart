@@ -30,10 +30,8 @@ class _HomePageState extends State<HomePage> {
       case 2:
         return const WordBankPage();
       case 3:
-        return const SettingsPage();
-      case 4:
         return const RecordsPage();
-      case 5:
+      case 4:
       default:
         return const AboutPage();
     }
@@ -58,7 +56,23 @@ class _HomePageState extends State<HomePage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('英文學習')),
+      appBar: AppBar(
+        title: const Text('英文學習'),
+        actions: [
+          IconButton(
+            tooltip: '設定',
+            icon: const Icon(Icons.settings_outlined),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => Scaffold(
+                  appBar: AppBar(title: const Text('設定')),
+                  body: const AppBackground(child: SettingsPage()),
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
       body: AppBackground(child: _buildCurrentPage()),
       floatingActionButton: FloatingActionButton(
         onPressed: () => Navigator.pushNamed(context, '/add'),
@@ -78,10 +92,6 @@ class _HomePageState extends State<HomePage> {
           NavigationDestination(
             icon: Icon(Icons.travel_explore),
             label: '字庫搜尋',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.settings_outlined),
-            label: '設定',
           ),
           NavigationDestination(
             icon: Icon(Icons.receipt_long_outlined),

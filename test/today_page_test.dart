@@ -15,12 +15,67 @@ import 'package:yunxu_learning_english/domain/services/pronunciation_service.dar
 import 'package:yunxu_learning_english/domain/services/review_schedule_service.dart';
 import 'package:yunxu_learning_english/domain/services/sort_service.dart';
 import 'package:yunxu_learning_english/domain/services/word_contribution_import_service.dart';
+import 'package:yunxu_learning_english/domain/services/word_contribution_share_service.dart';
+import 'package:yunxu_learning_english/presentation/pages/home_page.dart';
+import 'package:yunxu_learning_english/presentation/pages/records_page.dart';
+import 'package:yunxu_learning_english/presentation/pages/settings_page.dart';
 import 'package:yunxu_learning_english/presentation/pages/today_page.dart';
 import 'package:yunxu_learning_english/presentation/state/settings_notifier.dart';
 import 'package:yunxu_learning_english/presentation/state/words_notifier.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+
+  testWidgets('從右上角開啟設定並返回原本的紀錄分頁', (tester) async {
+    final wordsNotifier = _buildWordsNotifier();
+    final settingsNotifier = SettingsNotifier(
+      repository: _FakeSettingsRepository(
+        initialSettings: AppSettings.defaults().copyWith(
+          reminderEnabled: false,
+        ),
+      ),
+      notificationService: _FakeNotificationService(),
+      pronunciationService: _FakePronunciationService(),
+    );
+    final builtinRepository = _FakeBuiltinWordBankRepository();
+
+    await tester.pumpWidget(
+      MultiProvider(
+        providers: [
+          Provider(create: (_) => WordContributionShareService()),
+          Provider<BuiltinWordBankRepository>.value(value: builtinRepository),
+          Provider<DailyWordRecommendationService>.value(
+            value: DailyWordRecommendationService(),
+          ),
+          ChangeNotifierProvider<WordsNotifier>.value(value: wordsNotifier),
+          ChangeNotifierProvider<SettingsNotifier>.value(
+            value: settingsNotifier,
+          ),
+        ],
+        child: const MaterialApp(home: HomePage()),
+      ),
+    );
+
+    await tester.pumpAndSettle();
+
+    expect(find.byType(NavigationDestination), findsNWidgets(5));
+    await tester.tap(find.text('紀錄'));
+    await tester.pumpAndSettle();
+    expect(find.byType(RecordsPage), findsOneWidget);
+    final bar = find.byType(AppBar);
+    final gear = find.descendant(of: bar, matching: find.byTooltip('設定'));
+    expect(
+      tester.getTopRight(bar).dx - tester.getCenter(gear).dx,
+      lessThan(48),
+    );
+    await tester.tap(gear);
+    await tester.pumpAndSettle();
+    expect(find.byType(SettingsPage), findsOneWidget);
+    expect(find.text('提醒功能'), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.byType(RecordsPage), findsOneWidget);
+  });
 
   testWidgets('換一個提示會在兩秒後自動消失', (tester) async {
     final wordsNotifier = _buildWordsNotifier();
@@ -885,6 +940,11 @@ SettingsNotifier _buildSettingsNotifier({
     notificationService: NotificationService(),
     pronunciationService: pronunciationService ?? PronunciationService(),
   );
+}
+
+class _FakeNotificationService extends NotificationService {
+  @override
+  Future<void> cancelDailyReminder() async {}
 }
 
 class _FakePronunciationService extends PronunciationService {
