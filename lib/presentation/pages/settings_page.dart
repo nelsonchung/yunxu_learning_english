@@ -312,7 +312,7 @@ class _SettingsPageState extends State<SettingsPage> {
         final bottomPadding = MediaQuery.of(context).padding.bottom + 120.0;
         const dailyReviewThresholdOptions = [5, 8, 10, 15, 20, 30, 40, 50];
         const dailyNewWordCountOptions = [1, 2, 3, 5];
-        const syncIntervals = [5, 10, 20, 30, 60, 3600];
+        const syncIntervals = [5, 10, 20, 30, 60, 3600, Duration.secondsPerDay];
         const pronunciationLocales = [('en-US', '美式英文'), ('en-GB', '英式英文')];
         final cloudSupported = wordsNotifier.syncSupported;
         final isCloudBusy =
