@@ -38,10 +38,10 @@ if len(matches) != 1:
 print(matches[0]["id"])
 ')
 
-printf '正在編譯並更新 nelsoniphone13 (%s)，使用 Release 模式並停用 iCloud 同步。\n' "$device_id"
+printf '正在編譯並更新 nelsoniphone13 (%s)，使用 Release 模式並啟用 iCloud 同步。\n' "$device_id"
 
 # 避免共用輸出目錄殘留模擬器 framework；同時使 Flutter 重建 native assets。
 rm -rf build/native_assets/ios
 rm -f .dart_tool/flutter_build/*/install_code_assets.stamp
-flutter build ios --release --dart-define=ENABLE_IOS_CLOUD_SYNC=false
+flutter build ios --release --dart-define=ENABLE_IOS_CLOUD_SYNC=true
 flutter run -d "$device_id" --release --use-application-binary=build/ios/iphoneos/YunxuLearn.app
