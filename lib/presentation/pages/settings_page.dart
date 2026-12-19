@@ -614,7 +614,7 @@ class _SettingsPageState extends State<SettingsPage> {
             SectionCard(
               title: '雲端備份與還原',
               subtitle: cloudSupported
-                  ? '手動備份本機資料，或立即從雲端還原'
+                  ? '個人照片與 AI 圖片會備份原檔。新版圖庫圖片只備份來源與版本，還原時會重新下載。'
                   : '目前版本未啟用 iCloud 同步',
               trailing: const Icon(
                 Icons.cloud_upload_outlined,

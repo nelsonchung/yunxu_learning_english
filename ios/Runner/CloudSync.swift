@@ -86,6 +86,10 @@ final class CloudSyncHandler {
         ckRecord["masteredAt"] = nil
       }
 
+      if let reference = record["pictureReference"] {
+        ckRecord["pictureReference"] = reference as? NSString
+      }
+
       let isDeleted = record["isDeleted"] as? Bool ?? false
       ckRecord["isDeleted"] = NSNumber(value: isDeleted)
 
@@ -101,7 +105,9 @@ final class CloudSyncHandler {
             ckRecord["image"] = CKAsset(fileURL: tempUrl)
             tempFiles.append(tempUrl)
           } catch {
-            // Ignore image if write fails
+            for url in tempFiles { try? FileManager.default.removeItem(at: url) }
+            completion(.failure(error))
+            return
           }
         } else {
           ckRecord["image"] = nil
@@ -294,6 +300,11 @@ final class CloudSyncHandler {
     }
 
     // CloudKit owns the asset URL. Keep a file copy until Dart finishes merging.
+    // Older clients can replace a shared picture with a personal asset
+    // without clearing the reference. Always prefer the actual asset.
+    if record["image"] == nil, let reference = record["pictureReference"] as? String {
+      map["pictureReference"] = reference
+    }
     if let asset = record["image"] as? CKAsset {
       guard let url = asset.fileURL else { throw CocoaError(.fileReadUnknown) }
       let target = imageDirectory.appendingPathComponent(UUID().uuidString + ".jpg")

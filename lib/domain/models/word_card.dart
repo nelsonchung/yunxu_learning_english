@@ -1,5 +1,7 @@
 import 'dart:typed_data';
 
+import 'picture_reference.dart';
+
 enum PartOfSpeech {
   noun,
   verb,
@@ -135,6 +137,8 @@ class WordCard {
     this.masteredAt,
     this.memoryHint = '',
     this.imagePath,
+    this.pictureReference,
+    this.retainCloudImage = false,
     this.imageBytes,
     @Deprecated('Use partsOfSpeech instead') PartOfSpeech? partOfSpeech,
   }) : partsOfSpeech = normalizePartsOfSpeech(
@@ -155,6 +159,9 @@ class WordCard {
   final List<String> sentences;
   final WordOrigin origin;
   final String? imagePath;
+  final PictureReference? pictureReference;
+  // Local migration hint. An older backup may still contain the same photo.
+  final bool retainCloudImage;
   final List<int>? imageBytes;
   final DateTime createdAt;
   final DateTime updatedAt;
@@ -273,6 +280,8 @@ class WordCard {
     List<String>? sentences,
     WordOrigin? origin,
     Object? imagePath = _unset,
+    Object? pictureReference = _unset,
+    bool? retainCloudImage,
     Object? imageBytes = _unset,
     DateTime? createdAt,
     DateTime? updatedAt,
@@ -296,6 +305,10 @@ class WordCard {
       partsOfSpeech: nextParts ?? this.partsOfSpeech,
       sentences: sentences ?? this.sentences,
       origin: origin ?? this.origin,
+      retainCloudImage: retainCloudImage ?? this.retainCloudImage,
+      pictureReference: identical(pictureReference, _unset)
+          ? this.pictureReference
+          : pictureReference as PictureReference?,
       imagePath: identical(imagePath, _unset)
           ? this.imagePath
           : imagePath as String?,
@@ -340,6 +353,9 @@ class WordCard {
       'sentences': normalizedSentences,
       'origin': origin.name,
       'imagePath': imagePath,
+      if (retainCloudImage) 'retainCloudImage': true,
+      if (pictureReference != null)
+        'pictureReference': encodePictureReference(pictureReference!),
       'imageBytes': normalizedImageBytes,
       'createdAt': createdAt.millisecondsSinceEpoch,
       'updatedAt': updatedAt.millisecondsSinceEpoch,
@@ -494,6 +510,8 @@ class WordCard {
       partsOfSpeech: parsedParts,
       sentences: sentences,
       origin: parsedOrigin,
+      retainCloudImage: data['retainCloudImage'] == true,
+      pictureReference: decodePictureReference(data['pictureReference']),
       imagePath: data['imagePath'] as String?,
       imageBytes: parsedBytes,
       createdAt: createdAt,

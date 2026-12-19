@@ -2,6 +2,8 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter/services.dart';
+import 'package:yunxu_learning_english/data/repositories/local_word_repository.dart';
+import 'package:yunxu_learning_english/data/sources/word_local_db.dart';
 import 'package:yunxu_learning_english/data/repositories/settings_repository.dart';
 import 'package:yunxu_learning_english/data/repositories/sync_state_repository.dart';
 import 'package:yunxu_learning_english/domain/models/app_settings.dart';
@@ -9,6 +11,8 @@ import 'package:yunxu_learning_english/domain/models/sync_state.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yunxu_learning_english/data/repositories/word_repository.dart';
 import 'package:yunxu_learning_english/data/storage/image_storage.dart';
+import 'package:yunxu_learning_english/domain/models/picture_reference.dart';
+import 'package:yunxu_learning_english/domain/services/online_picture_service.dart';
 import 'package:yunxu_learning_english/domain/models/word_card.dart';
 import 'package:yunxu_learning_english/domain/services/cloud_sync_service.dart';
 import 'package:yunxu_learning_english/domain/services/review_schedule_service.dart';
@@ -24,7 +28,10 @@ void main() {
   late WordsNotifier notifier;
   late WordCard original;
 
-  Future<void> initialize({CloudSyncService? cloud}) async {
+  Future<void> initialize({
+    CloudSyncService? cloud,
+    OnlinePictureService? pictures,
+  }) async {
     final schedule = ReviewScheduleService();
     notifier = WordsNotifier(
       repository: repository,
@@ -32,6 +39,7 @@ void main() {
       sortService: SortService(),
       imageStorage: storage,
       syncService: cloud,
+      onlinePictures: pictures,
       wordContributionImportService: WordContributionImportService(
         scheduleService: schedule,
       ),
@@ -94,6 +102,253 @@ void main() {
       await Future<void>.delayed(Duration.zero);
     });
   }
+
+  const ref = (word: 'chirp', etag: '"v1"');
+
+  test(
+    'iOS catalog cache is separate and sends no file in sync or backup',
+    () async {
+      notifier.dispose();
+      final cache = Directory(
+        '${directory.path}/Library/Caches/catalog-images',
+      );
+      storage = _Storage(directory, catalogCache: cache);
+      await initialize();
+      await notifier.updateWordImage(original.id, [
+        8,
+        9,
+      ], pictureReference: ref);
+      final file = File(repository.card.imagePath!);
+      expect(file.parent.path, cache.path);
+      expect(await file.readAsBytes(), [8, 9]);
+      final db = _MemoryDb();
+      final local = LocalWordRepository(
+        localDb: db,
+        scheduleService: ReviewScheduleService(),
+        catalogCache: cache,
+      );
+      await local.update(repository.card);
+      expect(db.data['imagePath'], startsWith('catalog-images/'));
+      expect(db.data['imageBytes'], isNull);
+      expect((await local.fetchAll()).single.imagePath, file.path);
+      const channel = MethodChannel('cloud_sync');
+      final messenger =
+          TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
+      addTearDown(() => messenger.setMockMethodCallHandler(channel, null));
+      final pushes = <Map>[];
+      messenger.setMockMethodCallHandler(channel, (call) async {
+        if (call.method == 'pushChanges') {
+          pushes.add((call.arguments['records'] as List).single as Map);
+        }
+        return null;
+      });
+      final cloud = CloudSyncService(
+        wordRepository: local,
+        settingsRepository: _Settings(),
+        syncStateRepository: _State(),
+        containerId: 'test',
+        imageStorage: storage,
+      );
+      expect(await cloud.sync(), true);
+      expect(await cloud.backupNow(), true);
+      expect(pushes, hasLength(2));
+      for (final upload in pushes) {
+        expect(upload.containsKey('imagePath'), false);
+        expect(upload['imageBytes'], isNull);
+        expect(decodePictureReference(upload['pictureReference']), ref);
+      }
+      await file.delete();
+      final evicted = (await local.fetchAll()).single;
+      expect(evicted.imagePath, isNull);
+      expect(evicted.pictureReference, ref);
+    },
+  );
+
+  test(
+    'verified old catalog photo moves out of Documents only after a successful write',
+    () async {
+      notifier.dispose();
+      final cache = Directory('${directory.path}/Caches/catalog-images');
+      storage = _Storage(directory, catalogCache: cache);
+      final pictures = _Pictures();
+      addTearDown(pictures.dispose);
+      await initialize(pictures: pictures);
+      pictures.result.complete(
+        OnlinePicture(Uint8List.fromList([1, 2, 3]), null, reference: ref),
+      );
+      repository.onUpdate = (_) async => throw StateError('write failed');
+      await notifier.refreshCatalogPicture(original);
+      expect(await File(original.imagePath!).exists(), true);
+      expect(await cache.list().length, 0);
+      repository.onUpdate = null;
+      await notifier.refreshCatalogPicture(original);
+      expect(repository.card.retainCloudImage, true);
+      expect(repository.card.updatedAt, original.updatedAt);
+      expect(File(repository.card.imagePath!).parent.path, cache.path);
+      expect(await File(original.imagePath!).exists(), false);
+      await notifier.updateWordImage(original.id, [3, 4]);
+      expect(File(repository.card.imagePath!).parent.path, directory.path);
+      expect(repository.card.pictureReference, isNull);
+    },
+  );
+
+  for (final matches in [true, false]) {
+    test(
+      'legacy file is classified only after content verification (matches=$matches)',
+      () async {
+        notifier.dispose();
+        final pictures = _Pictures();
+        addTearDown(pictures.dispose);
+        await initialize(pictures: pictures);
+        pictures.result.complete(
+          OnlinePicture(
+            Uint8List.fromList([1, 2, matches ? 3 : 4]),
+            null,
+            reference: ref,
+          ),
+        );
+        await notifier.refreshCatalogPicture(original);
+        expect(repository.card.pictureReference, matches ? ref : null);
+        expect(repository.card.retainCloudImage, matches);
+        expect(repository.card.imagePath, original.imagePath);
+        expect(repository.card.updatedAt, original.updatedAt);
+        expect(await File(original.imagePath!).readAsBytes(), [1, 2, 3]);
+      },
+    );
+  }
+
+  test(
+    'catalog backup omits files, preserves cached copies and clears references for private photos',
+    () async {
+      const channel = MethodChannel('cloud_sync');
+      final messenger =
+          TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
+      addTearDown(() => messenger.setMockMethodCallHandler(channel, null));
+      late Map uploaded;
+      messenger.setMockMethodCallHandler(channel, (call) async {
+        if (call.method == 'pushChanges') {
+          uploaded = (call.arguments['records'] as List).single as Map;
+        }
+        if (call.method == 'fetchChanges') {
+          return [
+            {
+              ...uploaded,
+              'updatedAt':
+                  repository.card.updatedAt.millisecondsSinceEpoch + 1000,
+            },
+          ];
+        }
+        return null;
+      });
+      final cloud = CloudSyncService(
+        wordRepository: repository,
+        settingsRepository: _Settings(),
+        syncStateRepository: _State(),
+        containerId: 'test',
+      );
+      await notifier.updateWordImage(original.id, [
+        8,
+        9,
+      ], pictureReference: ref);
+      final path = repository.card.imagePath!;
+      expect(WordCard.fromMap(repository.card.toMap()).pictureReference, ref);
+      expect(await cloud.backupNow(), true);
+      expect(uploaded.containsKey('imagePath'), false);
+      expect(uploaded['imageBytes'], isNull);
+      expect(decodePictureReference(uploaded['pictureReference']), ref);
+      repository.card = repository.card.copyWith(retainCloudImage: true);
+      expect(await cloud.backupNow(), true);
+      expect(uploaded.containsKey('imageBytes'), false);
+      expect(uploaded.containsKey('imagePath'), false);
+      expect(await cloud.restoreNow(), true);
+      expect(repository.card.imagePath, path);
+      repository.card = original.copyWith(imagePath: null);
+      expect(await cloud.restoreNow(), true);
+      expect(repository.card.pictureReference, ref);
+      expect(repository.card.imagePath, isNull);
+      await notifier.load();
+      await notifier.updateWordImage(original.id, [2, 3]);
+      expect(repository.card.pictureReference, isNull);
+      expect(await cloud.backupNow(), true);
+      expect(uploaded.containsKey('pictureReference'), true);
+      expect(uploaded['pictureReference'], isNull);
+      expect(uploaded['imageBytes'], [2, 3]);
+      await notifier.updateWord(
+        card: repository.card,
+        word: 'chirp',
+        meaning: '叫',
+        sentences: [],
+        removeImage: true,
+      );
+      expect(await cloud.backupNow(), true);
+      expect(uploaded['pictureReference'], 'none');
+      expect(await cloud.restoreNow(), true);
+      expect(repository.card.imageCleared, true);
+    },
+  );
+
+  test(
+    'due picture is restored once and cache-only writes keep the original date',
+    () async {
+      notifier.dispose();
+      repository.card = original.copyWith(
+        imagePath: null,
+        pictureReference: ref,
+        nextReviewDate: DateTime(2000),
+      );
+      final pictures = _Pictures();
+      addTearDown(pictures.dispose);
+      await initialize(pictures: pictures);
+      await pictures.started.future;
+      final concurrent = notifier.refreshCatalogPicture(repository.card);
+      pictures.result.complete(
+        OnlinePicture(Uint8List.fromList([1, 2]), null, reference: ref),
+      );
+      await concurrent;
+      expect(pictures.requests, 1);
+      expect(pictures.cached, false);
+      expect(repository.card.updatedAt, original.updatedAt);
+      expect(await File(repository.card.imagePath!).readAsBytes(), [1, 2]);
+    },
+  );
+
+  test('personal replacement wins over an in-flight catalog refresh', () async {
+    notifier.dispose();
+    repository.card = original.copyWith(pictureReference: ref);
+    final pictures = _Pictures();
+    addTearDown(pictures.dispose);
+    await initialize(pictures: pictures);
+    final pending = notifier.refreshCatalogPicture(repository.card);
+    await pictures.started.future;
+    expect(pictures.cached, true);
+    await notifier.updateWordImage(original.id, [9]);
+    pictures.result.complete(
+      OnlinePicture(
+        Uint8List.fromList([2]),
+        null,
+        reference: (word: 'chirp', etag: '"v2"'),
+      ),
+    );
+    await pending;
+    await notifier.refreshCatalogPicture(repository.card);
+    expect(pictures.requests, 1);
+    expect(repository.card.pictureReference, isNull);
+    expect(await File(repository.card.imagePath!).readAsBytes(), [9]);
+  });
+
+  test('offline catalog refresh retains cached file', () async {
+    notifier.dispose();
+    repository.card = original.copyWith(pictureReference: ref);
+    final pictures = _Pictures();
+    addTearDown(pictures.dispose);
+    await initialize(pictures: pictures);
+    final pending = notifier.refreshCatalogPicture(repository.card);
+    await pictures.started.future;
+    pictures.result.completeError(const OnlinePictureException('offline'));
+    await pending;
+    expect(repository.card.imagePath, original.imagePath);
+    expect(await File(original.imagePath!).exists(), true);
+  });
 
   test('cloud assets survive staging cleanup and upload by path', () async {
     const channel = MethodChannel('cloud_sync');
@@ -272,7 +527,7 @@ void main() {
 }
 
 class _Storage extends ImageStorage {
-  _Storage(this.directory);
+  _Storage(this.directory, {super.catalogCache});
   final Directory directory;
   final started = Completer<void>();
   Completer<void>? saveGate;
@@ -353,4 +608,36 @@ class _Settings implements SettingsRepository {
   Future<void> save(AppSettings settings) async {}
   @override
   Future<bool> hasSavedSettings() async => true;
+}
+
+class _Pictures extends OnlinePictureService {
+  final started = Completer<void>();
+  final result = Completer<OnlinePicture?>();
+  int requests = 0;
+  bool? cached;
+  @override
+  Future<OnlinePicture?> verifyLegacySource(String word, String filename) =>
+      result.future;
+  @override
+  Future<OnlinePicture?> refresh(
+    PictureReference reference, {
+    required bool cached,
+  }) {
+    this.cached = cached;
+    requests++;
+    if (!started.isCompleted) started.complete();
+    return result.future;
+  }
+}
+
+class _MemoryDb extends WordLocalDb {
+  late Map<String, Object?> data;
+  @override
+  Future<void> put(String id, Map<String, Object?> value) async => data = value;
+  @override
+  Future<void> forEach(
+    FutureOr<void> Function(String id, Map data) action,
+  ) async {
+    await action(data['id'] as String, data);
+  }
 }

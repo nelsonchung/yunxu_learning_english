@@ -4,6 +4,7 @@ import 'dart:convert';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
+import 'package:yunxu_learning_english/domain/models/picture_reference.dart';
 import 'package:yunxu_learning_english/domain/models/word_card.dart';
 import 'package:yunxu_learning_english/domain/services/online_picture_service.dart';
 import 'package:yunxu_learning_english/presentation/state/words_notifier.dart';
@@ -41,6 +42,7 @@ class _Pictures extends OnlinePictureService {
 class _Words extends ChangeNotifier implements WordsNotifier {
   WordCard card = _card;
   final appliedIds = <String>[];
+  PictureReference? appliedReference;
   WordCard? expected;
   List<int>? appliedBytes;
 
@@ -49,9 +51,12 @@ class _Words extends ChangeNotifier implements WordsNotifier {
     String id,
     List<int> bytes, {
     WordCard? expectedCard,
+    PictureReference? pictureReference,
+    bool retainCloudImage = false,
     bool allowImageReplacement = false,
   }) async {
     appliedIds.add(id);
+    appliedReference = pictureReference;
     expected = expectedCard;
     appliedBytes = bytes;
     card = card.copyWith(imagePath: '/images/downloaded.png');
@@ -108,13 +113,25 @@ void main() {
     expect(find.text('下載線上圖片中…'), findsOneWidget);
     expect(_button(tester).onPressed, isNull);
 
-    pending.complete(OnlinePicture(_png, _url));
+    const ref = (word: 'apple', etag: '"v1"');
+    pending.complete(OnlinePicture(_png, _url, reference: ref));
     await tester.pumpAndSettle();
     expect(words.appliedIds, [_card.id]);
     expect(words.appliedBytes, _png);
+    expect(words.appliedReference, ref);
     expect(sources, [_url.toString()]);
     expect(find.byType(AlertDialog), findsNothing);
     expect(find.text('下載線上圖片中…'), findsNothing);
+  });
+
+  testWidgets('a removed image stays removed', (tester) async {
+    final pictures = _Pictures(() async => OnlinePicture(_png, _url));
+    final words = _Words()
+      ..card = _card.copyWith(imageCleared: true, imagePath: null);
+    await _mount(tester, pictures, words, downloadIfMissing: true);
+    await tester.pumpAndSettle();
+    expect(pictures.requestedWords, isEmpty);
+    expect(words.appliedIds, isEmpty);
   });
 
   testWidgets('automatic lookup skips a card with a local picture', (

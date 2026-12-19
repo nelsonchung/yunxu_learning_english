@@ -18,6 +18,7 @@ import 'package:yunxu_learning_english/domain/services/word_contribution_import_
 import 'package:yunxu_learning_english/presentation/state/words_notifier.dart';
 import 'package:yunxu_learning_english/domain/models/learning_image.dart';
 import 'package:yunxu_learning_english/domain/models/ai_provider.dart';
+import 'package:yunxu_learning_english/domain/models/picture_reference.dart';
 import 'package:yunxu_learning_english/domain/models/word_card.dart';
 import 'package:yunxu_learning_english/presentation/pages/learning_image_page.dart';
 import 'package:yunxu_learning_english/domain/services/learning_image_service.dart';
@@ -171,6 +172,8 @@ class _Words extends WordsNotifier {
     String id,
     List<int> bytes, {
     WordCard? expectedCard,
+    PictureReference? pictureReference,
+    bool retainCloudImage = false,
     bool allowImageReplacement = false,
   }) async {
     applies++;

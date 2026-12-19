@@ -2,14 +2,17 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
+import 'package:path/path.dart' as path;
 import 'package:uuid/uuid.dart';
 
 import '../../data/repositories/sync_state_repository.dart';
 import '../../data/repositories/word_repository.dart';
 import '../../data/storage/image_storage.dart';
+import '../../domain/models/picture_reference.dart';
 import '../../domain/models/sync_state.dart';
 import '../../domain/models/word_card.dart';
 import '../../domain/services/cloud_sync_service.dart';
+import '../../domain/services/online_picture_service.dart';
 import '../../domain/services/review_schedule_service.dart';
 import '../../domain/services/sort_service.dart';
 import '../../domain/services/word_contribution_import_service.dart';
@@ -24,6 +27,7 @@ class WordsNotifier extends ChangeNotifier {
     required WordContributionImportService wordContributionImportService,
     SyncStateRepository? syncStateRepository,
     CloudSyncService? syncService,
+    OnlinePictureService? onlinePictures,
     bool initialSyncEnabled = true,
     int initialSyncIntervalSeconds = 60,
   }) : _repository = repository,
@@ -33,6 +37,7 @@ class WordsNotifier extends ChangeNotifier {
        _wordContributionImportService = wordContributionImportService,
        _syncStateRepository = syncStateRepository,
        _syncService = syncService,
+       _onlinePictures = onlinePictures,
        _syncEnabled = initialSyncEnabled,
        _syncIntervalSeconds = initialSyncIntervalSeconds > 0
            ? initialSyncIntervalSeconds
@@ -45,6 +50,10 @@ class WordsNotifier extends ChangeNotifier {
   final WordContributionImportService _wordContributionImportService;
   final SyncStateRepository? _syncStateRepository;
   final CloudSyncService? _syncService;
+  final OnlinePictureService? _onlinePictures;
+  final _pictureRequests = <String, Future<void>>{};
+  bool _prefetching = false;
+  bool _disposed = false;
   final _uuid = const Uuid();
 
   final List<WordCard> _words = [];
@@ -254,6 +263,7 @@ class WordsNotifier extends ChangeNotifier {
         ..clear()
         ..addAll(all);
       _logImageStats(_words);
+      unawaited(_prefetchDuePictures());
 
       if (_syncService != null) {
         await _refreshSyncState(notify: false);
@@ -307,6 +317,7 @@ class WordsNotifier extends ChangeNotifier {
         unawaited(syncNow());
       }
     }
+    if (success) unawaited(_prefetchDuePictures());
     return success;
   }
 
@@ -364,6 +375,7 @@ class WordsNotifier extends ChangeNotifier {
         unawaited(syncNow());
       }
     }
+    if (success) unawaited(_prefetchDuePictures());
     return success;
   }
 
@@ -445,6 +457,7 @@ class WordsNotifier extends ChangeNotifier {
     var totalBytes = 0;
     var maxBytes = 0;
     for (final card in cards) {
+      if (card.pictureReference != null) continue;
       var size = 0;
       final bytes = card.imageBytes;
       if (bytes != null && bytes.isNotEmpty) {
@@ -489,6 +502,7 @@ class WordsNotifier extends ChangeNotifier {
 
   @override
   void dispose() {
+    _disposed = true;
     _stopPolling();
     super.dispose();
   }
@@ -660,6 +674,11 @@ class WordsNotifier extends ChangeNotifier {
         sentences: cleanedSentences,
         customTags: cleanedCustomTags,
         imageCleared: imageCleared,
+        pictureReference: removeImage || imageFile != null
+            ? null
+            : card.pictureReference,
+        retainCloudImage:
+            !removeImage && imageFile == null && card.retainCloudImage,
         imagePath: legacyPath,
         imageBytes: null,
         updatedAt: DateTime.now(),
@@ -795,11 +814,121 @@ class WordsNotifier extends ChangeNotifier {
     return card;
   }
 
+  // Limit background traffic after restore. Other cards load when opened.
+  Future<void> _prefetchDuePictures() async {
+    if (_onlinePictures == null || _prefetching || _disposed) return;
+    _prefetching = true;
+    try {
+      final pending = reviewQueueFor(DateTime.now())
+          .where(
+            (card) =>
+                card.pictureReference != null &&
+                card.imagePath == null &&
+                card.imageBytes == null,
+          )
+          .take(5);
+      for (final card in pending) {
+        if (_disposed) break;
+        await refreshCatalogPicture(card);
+      }
+    } finally {
+      _prefetching = false;
+    }
+  }
+
+  Future<void> refreshCatalogPicture(WordCard card) {
+    final service = _onlinePictures;
+    final reference = card.pictureReference;
+    if (service == null || card.imageCleared || card.isDeleted || _disposed) {
+      return Future.value();
+    }
+    return _pictureRequests.putIfAbsent(card.id, () async {
+      try {
+        if (reference == null) {
+          await _verifyLegacyPicture(service, card);
+          return;
+        }
+        final cached =
+            card.imageBytes?.isNotEmpty == true ||
+            (card.imagePath != null && await File(card.imagePath!).exists());
+        final picture = await service.refresh(reference, cached: cached);
+        if (picture == null || picture.reference == null || _disposed) return;
+        await updateWordImage(
+          card.id,
+          picture.bytes,
+          expectedCard: card,
+          pictureReference: picture.reference,
+        );
+      } catch (error) {
+        // Offline, stale snapshot or a failed write: retain the last good file.
+        debugPrint('Catalog picture refresh skipped: ${error.runtimeType}');
+      } finally {
+        _pictureRequests.remove(card.id);
+      }
+    });
+  }
+
+  Future<void> _verifyLegacyPicture(
+    OnlinePictureService service,
+    WordCard card,
+  ) async {
+    final file = card.imagePath;
+    if (file == null || card.imageBytes != null) return;
+    final verified = await service.verifyLegacySource(
+      card.word,
+      path.basename(file),
+    );
+    if (verified == null || verified.reference == null || _disposed) {
+      return;
+    }
+    final local = File(file);
+    if (await local.length() != verified.bytes.length ||
+        !listEquals(await local.readAsBytes(), verified.bytes)) {
+      return;
+    }
+    if (_imageStorage.catalogCache != null) {
+      if (_disposed) return;
+      await updateWordImage(
+        card.id,
+        verified.bytes,
+        expectedCard: card,
+        pictureReference: verified.reference,
+        retainCloudImage: true,
+      );
+      return;
+    }
+    // Keep the original path, timestamp and cloud asset. Only attach
+    // provenance if the same card still owns this exact file.
+    if (_disposed || _isSyncing || _isRestoring) return;
+    await _serializeWordMutation(() async {
+      final current = findById(card.id);
+      if (current == null ||
+          current.isDeleted ||
+          current.imageCleared ||
+          current.imagePath != file ||
+          current.word != card.word ||
+          current.pictureReference != null ||
+          _isRestoring ||
+          _disposed) {
+        return;
+      }
+      final updated = current.copyWith(
+        pictureReference: verified.reference,
+        retainCloudImage: true,
+      );
+      await _repository.update(updated);
+      final index = _words.indexWhere((word) => word.id == card.id);
+      if (index >= 0) _words[index] = updated;
+    });
+  }
+
   /// Commit only the image, retaining the latest text and review state.
   Future<void> updateWordImage(
     String id,
     List<int> bytes, {
     WordCard? expectedCard,
+    PictureReference? pictureReference,
+    bool retainCloudImage = false,
     bool allowImageReplacement = false,
   }) async {
     // Adding a word starts sync immediately. Wait outside the mutation queue
@@ -827,7 +956,8 @@ class WordsNotifier extends ChangeNotifier {
             throw StateError('單字內容已變更，請重新生成圖片');
           }
           if (!allowImageReplacement &&
-              (current.imagePath != expected.imagePath ||
+              (current.pictureReference != expected.pictureReference ||
+                  current.imagePath != expected.imagePath ||
                   current.imageCleared != expected.imageCleared ||
                   !listEquals(current.imageBytes, expected.imageBytes))) {
             throw StateError('單字圖片已變更，請確認後再替換');
@@ -835,17 +965,30 @@ class WordsNotifier extends ChangeNotifier {
         }
 
         checkSnapshot(_requireCurrentWord(id));
-        final newPath = await _imageStorage.saveBytes(bytes, extension: '.png');
+        final newPath = pictureReference == null
+            ? await _imageStorage.saveBytes(bytes, extension: '.png')
+            : await _imageStorage.saveCatalogBytes(bytes);
         WordCard current;
         WordCard updated;
+        final bool cacheOnly;
         try {
           current = _requireCurrentWord(id);
           checkSnapshot(current);
+          cacheOnly =
+              retainCloudImage ||
+              (pictureReference != null &&
+                  current.pictureReference == pictureReference);
           updated = current.copyWith(
+            pictureReference: pictureReference,
+            retainCloudImage:
+                retainCloudImage ||
+                (current.retainCloudImage &&
+                    pictureReference == current.pictureReference),
             imagePath: newPath,
             imageBytes: null,
             imageCleared: false,
-            updatedAt: DateTime.now(),
+            // Rebuilding a local cache is not an edit to the cloud record.
+            updatedAt: cacheOnly ? current.updatedAt : DateTime.now(),
           );
           await _repository.update(updated);
         } catch (_) {
@@ -859,7 +1002,7 @@ class WordsNotifier extends ChangeNotifier {
         final index = _words.indexWhere((item) => item.id == id);
         if (index != -1) _words[index] = updated;
         notifyListeners();
-        if (canSync) unawaited(syncNow());
+        if (canSync && !cacheOnly) _syncQueued = true;
         final previousPath = current.imagePath;
         if (previousPath != null && previousPath != newPath) {
           try {

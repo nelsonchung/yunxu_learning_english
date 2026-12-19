@@ -35,6 +35,7 @@
 - `meaning` (String)
 - `memoryHint` (String)
 - `partOfSpeech` (String)
+- `partsOfSpeech` (String, List)
 - `origin` (String)
 - `sentences` (String, List)
 - `customTags` (String, List)
@@ -49,8 +50,19 @@
 - `masteredAt` (Date/Time)
 - `isDeleted` (Int64)
 - `image` (Asset)
+- `pictureReference` (String，圖庫識別與版本，手動移除時為 `none`)
 
 > 備註：若 UI 不提供 Boolean，可用 Int64（0/1）存 `isDeleted`。
+
+### 圖片備份與還原
+
+- 圖庫和內建圖片使用 `pictureReference`。格式為 JSON 陣列 `[1, 查詢用單字, ETag 或 null]`。還原時只查詢 App 指定的圖庫或本機資產。若有本機快取，開啟單字時可用 `If-None-Match` 檢查版本。
+- iOS 會把可重新取得的圖片存入 `Library/Caches/catalog-images`，避免被整機備份收錄。系統清除快取後，單字保留圖庫參照，待連線後再下載。
+- 新裝置先還原單字與複習進度。每次載入、同步或還原成功後，依今日複習順序逐張下載最多 5 張缺圖，其餘可在單字詳情取得。離線或下載失敗時保留既有快取。
+- 相機、相簿、AI 圖片及無法辨識來源的舊圖使用 `image` 原檔。手動移除圖片會清空原檔並寫入 `none`，避免自動下載。
+- 舊版圖庫圖片在開啟詳情時比對原始網址與檔案內容。完全符合才在本機標記來源，保留雲端既有原檔，後續主動換圖或取得新版時才替換。這不會立刻釋放舊備份空間。
+- 舊版 App 可能繼續上傳圖片原檔。雲端同時有原檔與參照時優先採用原檔，避免舊版上傳的私人照片被圖庫圖片取代。
+- 發佈前以同一 Apple 帳號的兩台裝置分別測試圖庫、個人照片、手動移除與離線重開。檢查切換圖片來源後的還原結果。
 
 ### 3. 建立 Index（updatedAt）
 - 需要兩個索引：
@@ -61,9 +73,14 @@
 - 左下 `Deploy Schema Changes...`
 - 切換到 Production 環境確認 `WordCard` 與 Index 存在
 
-新增記憶程度回饋功能後，必須先確認以下五個欄位全部部署到 Production，
+若同步出現 `sync_failed` 與 `Failed to modify some records`，這只是批次寫入失敗的摘要。
+請比對 Production 的 WordCard 與 iOS、macOS 的 `CloudSync.swift` 寫入欄位。
+舊版的 `partOfSpeech` 與多詞性清單 `partsOfSpeech` 必須同時存在。
+確認以下七個欄位全部部署到 Production，
 再發布使用 Production CloudKit 的 TestFlight 或正式版本：
 
+- `memoryHint`
+- `partsOfSpeech`
 - `origin`
 - `customTags`
 - `reviewState`

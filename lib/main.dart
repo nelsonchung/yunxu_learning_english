@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:hive_flutter/hive_flutter.dart';
+import 'package:path_provider/path_provider.dart';
 import 'package:provider/provider.dart';
 
 import 'data/repositories/builtin_word_bank_repository.dart';
@@ -59,7 +60,11 @@ Future<void> main() async {
   await Hive.initFlutter();
 
   final scheduleService = ReviewScheduleService();
+  final catalogCache = Platform.isIOS
+      ? Directory('${(await getApplicationCacheDirectory()).path}/catalog-images')
+      : null;
   final repository = LocalWordRepository(
+    catalogCache: catalogCache,
     localDb: WordLocalDb(),
     scheduleService: scheduleService,
   );
@@ -87,7 +92,7 @@ Future<void> main() async {
     allowAutoRestoreWhenLocalEmpty = await installStateService
         .shouldAutoRestoreOnEmptyData();
   }
-  final imageStorage = ImageStorage();
+  final imageStorage = ImageStorage(catalogCache: catalogCache);
   CloudSyncService? cloudSyncService;
   final cloudSyncAvailable =
       Platform.isMacOS || (Platform.isIOS && _enableIOSCloudSync);
@@ -112,6 +117,7 @@ Future<void> main() async {
               readCache: store.read,
               writeCache: store.write,
               saveSource: store.saveSource,
+              readSource: store.readSource,
             );
           },
           dispose: (_, service) => service.dispose(),
@@ -158,7 +164,8 @@ Future<void> main() async {
           create: (_) => WordContributionShareService(),
         ),
         ChangeNotifierProvider(
-          create: (_) => WordsNotifier(
+          create: (context) => WordsNotifier(
+            onlinePictures: context.read<OnlinePictureService>(),
             repository: repository,
             scheduleService: scheduleService,
             sortService: SortService(),

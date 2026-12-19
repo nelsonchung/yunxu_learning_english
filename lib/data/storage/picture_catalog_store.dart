@@ -9,6 +9,8 @@ class PictureCatalogStore {
   Future<String?> read() async => (await _box()).get('manifest');
   Future<void> write(String value) async =>
       (await _box()).put('manifest', value);
+  Future<String?> readSource(String imageIdentity) async =>
+      (await _box()).get('source:$imageIdentity');
   Future<void> saveSource(String imageIdentity, String source) async =>
       (await _box()).put('source:$imageIdentity', source);
 }

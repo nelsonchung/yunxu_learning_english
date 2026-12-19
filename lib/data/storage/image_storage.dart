@@ -4,6 +4,22 @@ import 'package:path/path.dart' as path;
 import 'package:path_provider/path_provider.dart';
 
 class ImageStorage {
+  ImageStorage({this.catalogCache});
+
+  // Only reproducible catalog files belong in the purgeable iOS cache.
+  final Directory? catalogCache;
+
+  Future<String> saveCatalogBytes(List<int> bytes) async {
+    final cache = catalogCache;
+    if (cache == null) return saveBytes(bytes, extension: '.png');
+    await cache.create(recursive: true);
+    final file = File(
+      path.join(cache.path, '${DateTime.now().microsecondsSinceEpoch}.png'),
+    );
+    await file.writeAsBytes(bytes, flush: true);
+    return file.path;
+  }
+
   Future<Directory> _ensureImagesDir() async {
     final directory = await getApplicationDocumentsDirectory();
     final imagesDir = Directory(path.join(directory.path, 'images'));

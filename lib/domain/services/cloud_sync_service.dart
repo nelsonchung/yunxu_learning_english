@@ -8,6 +8,7 @@ import '../../data/repositories/sync_state_repository.dart';
 import '../../data/repositories/word_repository.dart';
 import '../../data/storage/image_storage.dart';
 import '../models/app_settings.dart';
+import '../models/picture_reference.dart';
 import '../models/sync_state.dart';
 import '../models/word_card.dart';
 import 'review_schedule_service.dart';
@@ -360,6 +361,17 @@ class CloudSyncService {
             !_shouldRecoverImageFromRemote(local, remote)) {
           continue;
         }
+        if (remote.pictureReference != null &&
+            local?.pictureReference == remote.pictureReference &&
+            local?.imagePath != null) {
+          await _wordRepository.update(
+            remote.copyWith(
+              imagePath: local!.imagePath,
+              retainCloudImage: local.retainCloudImage,
+            ),
+          );
+          continue;
+        }
         final staged = remote.imagePath;
         if (storage == null || staged == null) {
           await _wordRepository.update(remote);
@@ -465,7 +477,7 @@ class CloudSyncService {
   }
 
   int _estimatePushPayloadBytes(WordCard card) {
-    if (card.imageCleared) {
+    if (card.imageCleared || card.pictureReference != null) {
       return 2048;
     }
 
@@ -492,53 +504,6 @@ class CloudSyncService {
   }
 
   Future<Map<String, Object?>> _toCloudMap(WordCard card) async {
-    if (card.imageCleared) {
-      return {
-        'id': card.id,
-        'word': card.word,
-        'meaning': card.meaning,
-        'memoryHint': card.memoryHint,
-        'partOfSpeech': card.partOfSpeech.name,
-        'sentences': card.sentences,
-        'origin': card.origin.name,
-        'customTags': card.customTags,
-        'imageBytes': null,
-        'createdAt': card.createdAt.millisecondsSinceEpoch,
-        'updatedAt': card.updatedAt.millisecondsSinceEpoch,
-        'reviewSchedule': card.reviewSchedule,
-        'nextReviewIndex': card.nextReviewIndex,
-        'nextReviewDate': card.nextReviewDate.millisecondsSinceEpoch,
-        'history': card.history
-            .map((item) => item.millisecondsSinceEpoch)
-            .toList(),
-        'reviewRatings': card.alignedReviewRatings
-            .map((rating) => rating.name)
-            .toList(),
-        'isDeleted': card.isDeleted,
-        'reviewState': card.reviewState.name,
-        'masteredAt': card.masteredAt?.millisecondsSinceEpoch,
-      };
-    }
-
-    var imageBytes = card.imageBytes;
-    String? imagePath;
-    if ((imageBytes == null || imageBytes.isEmpty) && card.imagePath != null) {
-      final file = File(card.imagePath!);
-      if (await file.exists()) {
-        if (_imageStorage != null) {
-          imagePath = file.path;
-        } else {
-          imageBytes = await file.readAsBytes();
-        }
-      }
-    }
-
-    final typedImageBytes = imageBytes == null
-        ? null
-        : imageBytes is Uint8List
-        ? imageBytes
-        : Uint8List.fromList(imageBytes);
-
     final map = <String, Object?>{
       'id': card.id,
       'word': card.word,
@@ -565,11 +530,35 @@ class CloudSyncService {
       'masteredAt': card.masteredAt?.millisecondsSinceEpoch,
     };
 
-    // Omitting both keys preserves the asset when the local file is missing.
-    if (imagePath != null) {
-      map['imagePath'] = imagePath;
-    } else if (typedImageBytes != null && typedImageBytes.isNotEmpty) {
-      map['imageBytes'] = typedImageBytes;
+    final reference = card.pictureReference;
+    if (card.imageCleared || reference != null) {
+      // An explicit null clears an obsolete CKAsset with .changedKeys.
+      if (card.imageCleared || !card.retainCloudImage) {
+        map['imageBytes'] = null;
+      }
+      map['pictureReference'] = card.imageCleared
+          ? 'none'
+          : encodePictureReference(reference!);
+      return map;
+    }
+
+    // Omit both fields for missing files. Never erase a recoverable cloud photo.
+    final bytes = card.imageBytes;
+    if (bytes != null && bytes.isNotEmpty) {
+      map['imageBytes'] = bytes is Uint8List
+          ? bytes
+          : Uint8List.fromList(bytes);
+      map['pictureReference'] = null;
+    } else if (card.imagePath != null) {
+      final file = File(card.imagePath!);
+      if (await file.exists()) {
+        if (_imageStorage != null) {
+          map['imagePath'] = file.path;
+        } else {
+          map['imageBytes'] = await file.readAsBytes();
+        }
+        map['pictureReference'] = null;
+      }
     }
 
     return map;
@@ -698,7 +687,8 @@ class CloudSyncService {
       partsOfSpeech: parts,
       sentences: (data['sentences'] as List?)?.cast<String>() ?? <String>[],
       origin: origin,
-      imageCleared: false,
+      imageCleared: data['pictureReference'] == 'none',
+      pictureReference: decodePictureReference(data['pictureReference']),
       imagePath: _imageStorage == null ? null : data['imagePath'] as String?,
       imageBytes: imageBytes,
       createdAt: createdAt,
@@ -830,7 +820,9 @@ class CloudSyncService {
     if (local.imageCleared) {
       return false;
     }
-    return !_hasImageData(local) && _hasImageData(remote);
+    return local.pictureReference == null &&
+        !_hasImageData(local) &&
+        (_hasImageData(remote) || remote.pictureReference != null);
   }
 
   bool _hasImageData(WordCard card) {

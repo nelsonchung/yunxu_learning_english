@@ -78,9 +78,17 @@ class OnlinePictureButtonState extends State<OnlinePictureButton> {
     });
     try {
       if (automatic) {
+        if (snapshot.imageCleared) return;
+        if (snapshot.pictureReference != null) {
+          await context.read<WordsNotifier>().refreshCatalogPicture(snapshot);
+          return;
+        }
         if (snapshot.imageBytes?.isNotEmpty == true) return;
         final imagePath = snapshot.imagePath;
         if (imagePath != null && (kIsWeb || await File(imagePath).exists())) {
+          if (mounted && !kIsWeb && service.readSource != null) {
+            await context.read<WordsNotifier>().refreshCatalogPicture(snapshot);
+          }
           return;
         }
         if (!mounted) return;
@@ -123,14 +131,16 @@ class OnlinePictureButtonState extends State<OnlinePictureButton> {
         snapshot.id,
         picture.bytes,
         expectedCard: snapshot,
+        pictureReference: picture.reference,
       );
       final saved = words.findById(snapshot.id);
+      final sourceUrl = picture.url;
       var sourceSaved = true;
-      if (saved?.imagePath != null) {
+      if (sourceUrl != null && saved?.imagePath != null) {
         try {
           await service.saveSource?.call(
             path.basename(saved!.imagePath!),
-            picture.url.toString(),
+            sourceUrl.toString(),
           );
         } catch (_) {
           sourceSaved = false;

@@ -26,6 +26,88 @@ void main() {
     picture.dispose();
   });
 
+  test('shoelace illustration loads without a network request', () async {
+    final service = OnlinePictureService(
+      client: MockClient((_) async => throw StateError('Unexpected request')),
+    );
+    addTearDown(service.dispose);
+
+    final picture = (await service.download(' Shoelace '))!;
+    final codec = await ui.instantiateImageCodec(picture.bytes);
+    final frame = await codec.getNextFrame();
+    expect(frame.image.width, greaterThan(0));
+    expect(picture.url, isNull);
+    expect(picture.reference?.word, 'shoelace');
+    expect(await service.refresh(picture.reference!, cached: true), isNull);
+    frame.image.dispose();
+    codec.dispose();
+  });
+
+  test(
+    'legacy lookup requires a matching catalog source and never requests a stored URL',
+    () async {
+      var hits = 0;
+      String? source;
+      final service = OnlinePictureService(
+        readSource: (_) async => source,
+        client: MockClient((request) async {
+          hits++;
+          expect(request.url.host, 'raw.githubusercontent.com');
+          if (request.url.path.endsWith('manifest.json')) {
+            return http.Response('', 404);
+          }
+          return http.Response.bytes(png, 200);
+        }),
+      );
+      addTearDown(service.dispose);
+      expect(await service.verifyLegacySource('apple', 'local.png'), isNull);
+      source = 'https://example.org/apple.png';
+      expect(await service.verifyLegacySource('apple', 'local.png'), isNull);
+      expect(hits, 0);
+      source =
+          'https://raw.githubusercontent.com/nelsonchung/yunxu_learning_english_pictures/main/pear.png';
+      expect(await service.verifyLegacySource('apple', 'local.png'), isNull);
+      source = source.replaceAll('pear.png', 'apple.png');
+      expect(
+        (await service.verifyLegacySource(
+          'apple',
+          'local.png',
+        ))?.reference?.word,
+        'apple',
+      );
+    },
+  );
+
+  test(
+    'ETag avoids unchanged downloads but a missing cache fetches the full file',
+    () async {
+      var version = '"v1"';
+      final tags = <String?>[];
+      final service = OnlinePictureService(
+        client: MockClient((request) async {
+          if (request.url.path.endsWith('manifest.json')) {
+            return http.Response('', 404);
+          }
+          final tag = request.headers['if-none-match'];
+          tags.add(tag);
+          if (tag == version) return http.Response('', 304);
+          return http.Response.bytes(png, 200, headers: {'etag': version});
+        }),
+      );
+      addTearDown(service.dispose);
+      final first = (await service.download('apple'))!.reference!;
+      expect(first, (word: 'apple', etag: '"v1"'));
+      expect(await service.refresh(first, cached: true), isNull);
+      expect((await service.refresh(first, cached: false))!.bytes, png);
+      version = '"v2"';
+      expect(
+        (await service.refresh(first, cached: true))!.reference?.etag,
+        version,
+      );
+      expect(tags, [null, '"v1"', null, '"v1"']);
+    },
+  );
+
   test(
     'manifest preserves path case; caches persist and avoid another lookup',
     () async {
@@ -50,7 +132,7 @@ void main() {
       );
       addTearDown(service.dispose);
       final first = await service.download(' APPLE ');
-      expect(first!.url.path, endsWith('/main/fruit/Apple.png'));
+      expect(first!.url!.path, endsWith('/main/fruit/Apple.png'));
       expect(first.bytes, png);
       await service.download('apple');
       expect(manifests, 1);

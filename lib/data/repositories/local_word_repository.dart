@@ -12,7 +12,11 @@ import 'word_repository.dart';
 class LocalWordRepository implements WordRepository {
   static const String _imagesDirectory = 'images';
 
+  static const _catalogDirectory = 'catalog-images';
+  final Directory? catalogCache;
+
   LocalWordRepository({
+    this.catalogCache,
     required WordLocalDb localDb,
     required ReviewScheduleService scheduleService,
   }) : _localDb = localDb,
@@ -186,6 +190,9 @@ class LocalWordRepository implements WordRepository {
       return normalized;
     }
 
+    if (catalogCache != null && path.dirname(value) == catalogCache!.path) {
+      return path.join(_catalogDirectory, path.basename(value));
+    }
     final docsDir = await getApplicationDocumentsDirectory();
     final docsPath = path.normalize(docsDir.path);
     final normalizedAbsolute = path.normalize(value);
@@ -210,6 +217,13 @@ class LocalWordRepository implements WordRepository {
       return null;
     }
 
+    if (path.dirname(storedPath) == _catalogDirectory) {
+      final cache = catalogCache;
+      if (cache == null) return null;
+      final file = File(path.join(cache.path, path.basename(storedPath)));
+      // An evicted cache must never fall back to a personal photo.
+      return await file.exists() ? file.path : null;
+    }
     final docsDir = await getApplicationDocumentsDirectory();
     if (path.isAbsolute(storedPath)) {
       final directFile = File(storedPath);

@@ -3,7 +3,10 @@ import 'dart:convert';
 import 'dart:typed_data';
 import 'dart:ui' as ui;
 
+import 'package:flutter/services.dart';
 import 'package:http/http.dart' as http;
+
+import '../models/picture_reference.dart';
 
 class OnlinePictureException implements Exception {
   const OnlinePictureException(this.message);
@@ -13,9 +16,10 @@ class OnlinePictureException implements Exception {
 }
 
 class OnlinePicture {
-  const OnlinePicture(this.bytes, this.url);
+  const OnlinePicture(this.bytes, this.url, {this.reference});
+  final PictureReference? reference;
   final Uint8List bytes;
-  final Uri url;
+  final Uri? url;
 }
 
 class OnlinePictureService {
@@ -24,6 +28,7 @@ class OnlinePictureService {
     this.readCache,
     this.writeCache,
     this.saveSource,
+    this.readSource,
     Future<void> Function(Uint8List)? validateImage,
     this.timeout = const Duration(seconds: 30),
     DateTime Function()? now,
@@ -35,6 +40,7 @@ class OnlinePictureService {
   final Future<String?> Function()? readCache;
   final Future<void> Function(String)? writeCache;
   final Future<void> Function(String, String)? saveSource;
+  final Future<String?> Function(String)? readSource;
   final Future<void> Function(Uint8List) _validateImage;
   final DateTime Function() _now;
   final Duration timeout;
@@ -76,15 +82,25 @@ class OnlinePictureService {
     Uri url,
     int limit, {
     void Function()? onDownloadStarted,
+    String? ifNoneMatch,
+    void Function(String?)? onVersion,
   }) async {
     final elapsed = Stopwatch()..start();
     final abort = Completer<void>();
     StreamIterator<List<int>>? chunks;
     try {
-      final response = await _client
-          .send(http.AbortableRequest('GET', url, abortTrigger: abort.future))
-          .timeout(timeout);
+      final request = http.AbortableRequest(
+        'GET',
+        url,
+        abortTrigger: abort.future,
+      );
+      if (ifNoneMatch != null) request.headers['If-None-Match'] = ifNoneMatch;
+      final response = await _client.send(request).timeout(timeout);
       chunks = StreamIterator(response.stream);
+      if (response.statusCode == 304 && ifNoneMatch != null) {
+        onVersion?.call(ifNoneMatch);
+        return null;
+      }
       if (response.statusCode == 404) return null;
       if (response.statusCode != 200) {
         throw const OnlinePictureException('目前無法連線圖庫，請稍後重試');
@@ -92,6 +108,7 @@ class OnlinePictureService {
       if ((response.contentLength ?? 0) > limit) {
         throw const OnlinePictureException('下載檔案過大，無法使用');
       }
+      onVersion?.call(response.headers['etag']);
       onDownloadStarted?.call();
       final bytes = BytesBuilder(copy: false);
       while (true) {
@@ -122,7 +139,7 @@ class OnlinePictureService {
     final raw = await _get(_base.resolve('manifest.json'), 5 * 1024 * 1024);
     if (raw == null) {
       _images = null;
-      _fetchedAt = null;
+      _fetchedAt = _now();
       return false;
     }
     final content = utf8.decode(raw);
@@ -144,10 +161,52 @@ class OnlinePictureService {
   Future<OnlinePicture?> download(
     String word, {
     void Function()? onDownloadStarted,
+  }) => _download(word, onDownloadStarted: onDownloadStarted);
+
+  /// Old builds saved the source separately, keyed by the local filename.
+  /// Never request a URL from this metadata. Resolve through our catalog.
+  Future<OnlinePicture?> verifyLegacySource(
+    String word,
+    String filename,
+  ) async {
+    final source = await readSource?.call(filename);
+    if (source == null || !source.startsWith(_base.toString())) return null;
+    final picture = await download(word);
+    return picture?.url?.toString() == source ? picture : null;
+  }
+
+  Future<OnlinePicture?> refresh(
+    PictureReference reference, {
+    required bool cached,
+  }) {
+    if (cached && reference.word.toLowerCase() == 'shoelace') {
+      return Future.value();
+    }
+    return _download(
+      reference.word,
+      ifNoneMatch: cached ? reference.etag : null,
+    );
+  }
+
+  Future<OnlinePicture?> _download(
+    String word, {
+    void Function()? onDownloadStarted,
+    String? ifNoneMatch,
   }) async {
     final exact = word.trim();
     if (exact.isEmpty) return null;
+    final key = exact.toLowerCase();
     try {
+      if (key == 'shoelace') {
+        final data = await rootBundle.load(
+          'assets/vocabulary_images/shoelace.png',
+        );
+        return OnlinePicture(
+          data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes),
+          null,
+          reference: (word: key, etag: null),
+        );
+      }
       if (!_loaded) {
         _loaded = true;
         try {
@@ -168,7 +227,6 @@ class OnlinePictureService {
         await _refresh();
         refreshed = true;
       }
-      final key = exact.toLowerCase();
       if (_images != null && !_images!.containsKey(key) && !refreshed) {
         await _refresh();
       }
@@ -198,11 +256,15 @@ class OnlinePictureService {
             ...segments,
           ],
         );
+        String? version;
         final bytes = await _get(
           url,
           maxImageBytes,
+          ifNoneMatch: ifNoneMatch,
+          onVersion: (value) => version = value,
           onDownloadStarted: onDownloadStarted,
         );
+        if (ifNoneMatch != null && version == ifNoneMatch) return null;
         if (bytes == null) continue;
         const signature = [137, 80, 78, 71, 13, 10, 26, 10];
         if (bytes.length < 8 ||
@@ -213,7 +275,8 @@ class OnlinePictureService {
           throw const OnlinePictureException('下載內容不是有效的 PNG 圖片');
         }
         await _validateImage(bytes);
-        return OnlinePicture(bytes, url);
+        final reference = (word: exact, etag: version);
+        return OnlinePicture(bytes, url, reference: reference);
       }
       return null;
     } on OnlinePictureException {
