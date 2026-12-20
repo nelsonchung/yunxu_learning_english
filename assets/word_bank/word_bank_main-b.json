@@ -20616,7 +20616,7 @@
   },
   {
     "word": "barrenness",
-    "meaning": "不孕，不育症",
+    "meaning": "不孕、不育；貧瘠、荒蕪；貧乏、空洞",
     "partOfSpeech": "noun",
     "sentences": [
       "They spoke gently about barrenness after the test. 檢查後，他們輕聲談到不孕。",
@@ -83393,8 +83393,12 @@
   },
   {
     "word": "blueprint",
-    "meaning": "藍圖，計畫",
+    "meaning": "（名詞）藍圖、計畫；（動詞）為…制定藍圖、詳細規劃",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The architect carefully studied the blueprints for the new library. 建築師仔細研究了新圖書館的藍圖。",
       "The government is developing a blueprint for national economic recovery. 政府正在制定一項國家經濟復甦的計畫（藍圖）。"
@@ -93201,8 +93205,12 @@
   },
   {
     "word": "bootstrap",
-    "meaning": "無需他人幫助即可幫助（自己）。",
+    "meaning": "（動詞）自力更生、靠自己努力完成；啟動電腦系統；（名詞）啟動程式、開機程式；靴帶",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Sam spent years bootstrapping himself through college. 薩姆花了數年時間自力更生地讀完了大學。",
       "People often bootstrap when the situation calls for it. 當情況需要時，人們常常會自力更生。"
@@ -93778,8 +93786,12 @@
   },
   {
     "word": "borderline",
-    "meaning": "幾乎;邊界或邊界的一側或另一側不明確，不明確。",
+    "meaning": "（形容詞）邊緣的、勉強合格的、難以明確界定的；（名詞）邊界、分界線",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "I would rather hire a talented layman than a university graduate with borderline qualifications. 我寧願僱用一個有才華的門外漢，也不願僱用一個資質有限的大學畢業生。",
       "Something described as borderline is nearly; not clearly on one side or the other of a border or boundary, ambiguous. 被描述為「邊緣」的東西幾乎是；邊界或邊界的一側或另一側不明確，含糊不清。"
@@ -129326,7 +129338,7 @@
   },
   {
     "word": "burner",
-    "meaning": "為實驗產生局部熱的裝置；本生燈。",
+    "meaning": "爐嘴、爐頭；燃燒器；（實驗用）本生燈",
     "partOfSpeech": "noun",
     "sentences": [
       "The burner kept the pot at a steady flame. 本生燈讓燒杯保持穩定火焰。",
@@ -129941,8 +129953,8 @@
   },
   {
     "word": "bursary",
-    "meaning": "獎學金,財務處",
-    "partOfSpeech": "adjective",
+    "meaning": "（英式）獎學金；（英國學校、大學的）財務處",
+    "partOfSpeech": "noun",
     "sentences": [
       "Her bursary paid for books. 她的獎學金付了書費。",
       "I walked to the bursary office for help. 我走到獎學金辦公室求助。"

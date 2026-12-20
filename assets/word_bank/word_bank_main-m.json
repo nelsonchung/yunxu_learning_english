@@ -22574,7 +22574,7 @@
   },
   {
     "word": "manually",
-    "meaning": "使用人類，而不是計算機。",
+    "meaning": "手動地、用人工、靠人力",
     "partOfSpeech": "adverb",
     "sentences": [
       "If the machine breaks, you will have to operate the pump manually. 如果機器壞了，你必須手動操作幫浦。",
@@ -33491,7 +33491,7 @@
   },
   {
     "word": "masturbation",
-    "meaning": "一種徒勞的活動，只是為了提供自我放縱的滿足感，沒有任何實際或外在價值。",
+    "meaning": "自慰、手淫；（比喻用法）徒勞無益、自我陶醉的行為",
     "partOfSpeech": "noun",
     "sentences": [
       "The long meeting about minor policy changes felt like bureaucratic masturbation. 這場關於微小政策變動的冗長會議，感覺像是官僚體制下毫無意義的自我滿足。",
@@ -34869,7 +34869,7 @@
   },
   {
     "word": "mathematics",
-    "meaning": "回 数学",
+    "meaning": "數學",
     "partOfSpeech": "noun",
     "sentences": [
       "She decided to major in mathematics at university. 她決定在大學主修數學。",
@@ -70213,7 +70213,7 @@
   },
   {
     "word": "methodical",
-    "meaning": "依方法安排；以適當的方式佈置，或以說明主題的方式佈置，或以方便實際觀察的方式佈置。",
+    "meaning": "有條理的、有條不紊的、井然有序的",
     "partOfSpeech": "adjective",
     "sentences": [
       "She is very methodical and always plans her weekly tasks in a spreadsheet. 她非常有條理，總是把每週的任務安排在試算表中。",
@@ -72835,8 +72835,12 @@
   },
   {
     "word": "mexican",
-    "meaning": "墨西哥的，墨西哥人",
+    "meaning": "（形容詞）墨西哥的；（名詞）墨西哥人",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "I love Mexican food, especially tacos and burritos. 我喜歡墨西哥料理，尤其是塔可餅和捲餅。",
       "She is studying Mexican history at university. 她正在大學學習墨西哥歷史。"
@@ -78963,7 +78967,7 @@
   },
   {
     "word": "microscopy",
-    "meaning": "顯微鏡的研究、設計與製造。",
+    "meaning": "顯微鏡技術；顯微鏡檢查",
     "partOfSpeech": "noun",
     "sentences": [
       "Modern microscopy allows scientists to see individual atoms in a crystal. 現代顯微鏡技術讓科學家能夠看見晶體中的單個原子。",
@@ -82687,7 +82691,7 @@
   },
   {
     "word": "mileage",
-    "meaning": "某事物已經產生或將來可能產生的服務量。",
+    "meaning": "里程、行駛英里數；剩餘使用壽命；效益、用處",
     "partOfSpeech": "noun",
     "sentences": [
       "This old PC has still got plenty of mileage in it. 這台舊電腦仍然有足夠的使用壽命。",
@@ -101760,7 +101764,7 @@
   },
   {
     "word": "mixed",
-    "meaning": "具有兩個或多個獨立的面向。",
+    "meaning": "混合的、混雜的；好壞參半的、喜憂參半的；複雜的",
     "partOfSpeech": "adjective",
     "sentences": [
       "I get a very mixed feeling from this puzzling painting. 我從這幅令人費解的畫中得到了一種非常複雜的感覺。",
@@ -122543,8 +122547,8 @@
   },
   {
     "word": "morbid",
-    "meaning": "病態的",
-    "partOfSpeech": "noun",
+    "meaning": "病態的、不健康的；對死亡或疾病病態著迷的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "He has a morbid fascination with ghost stories and haunted houses. 他對鬼故事和鬼屋有一種病態的著迷。",
       "The dark humor in the play was a bit too morbid for some viewers. 劇中陰暗的幽默感對某些觀眾來說有點太病態了。"
@@ -125114,7 +125118,7 @@
   },
   {
     "word": "morphology",
-    "meaning": "語素內部結構的研究（單字及其語意構件）。",
+    "meaning": "形態學；構詞學、詞法學",
     "partOfSpeech": "noun",
     "sentences": [
       "The professor taught us about English morphology this semester. 教授這學期教了我們關於英語語素內部結構的研究。",

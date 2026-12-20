@@ -82263,7 +82263,7 @@
   },
   {
     "word": "chiropodist",
-    "meaning": "四足病诊疗师",
+    "meaning": "（英式）足科醫師、足病診療師",
     "partOfSpeech": "noun",
     "sentences": [
       "The chiropodist checked my heel. 足病診療師檢查了我的腳跟。",
@@ -82341,7 +82341,7 @@
   },
   {
     "word": "chiropractor",
-    "meaning": "手療醫師",
+    "meaning": "脊骨神經醫師、脊椎矯正師",
     "partOfSpeech": "noun",
     "sentences": [
       "The chiropractor greeted everyone at the door. 脊骨神經醫師在門口向每個人打招呼。",
@@ -164651,8 +164651,12 @@
   },
   {
     "word": "conjugate",
-    "meaning": "（動詞）詞形變化，結合",
+    "meaning": "（動詞）列出動詞的詞形變化、使動詞產生詞形變化；（形容詞）共軛的、成對結合的",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "Students must learn how to conjugate verbs in the present tense. 學生必須學習如何變化動詞的現在式。",
       "The scientist studied the conjugate properties of the chemical compound. 科學家研究了該化合物的結合特性。"

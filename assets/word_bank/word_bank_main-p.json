@@ -29066,8 +29066,12 @@
   },
   {
     "word": "paranormal",
-    "meaning": "超自然現象；無法以通常科學解釋的事件",
-    "partOfSpeech": "noun",
+    "meaning": "（形容詞）超自然的、無法以科學解釋的；（名詞）超自然現象",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The documentary examined the paranormal with caution. 紀錄片謹慎檢視了超自然現象。",
       "She enjoys accounts of the paranormal but checks ordinary explanations first. 她喜歡超自然現象的記載，但會先查找普通解釋。"
@@ -44260,7 +44264,7 @@
   },
   {
     "word": "pathognomy",
-    "meaning": "中病症学",
+    "meaning": "病徵學；由面部表情推斷性格或病徵的學問",
     "partOfSpeech": "noun",
     "sentences": [
       "The doctor explained pathognomy in simple language. 醫生用簡單的話解釋中病症学。",
@@ -52614,7 +52618,7 @@
   },
   {
     "word": "pedagogy",
-    "meaning": "教學策略或方法；他們的學習與發展；一種教育理念。",
+    "meaning": "教學法；教育學",
     "partOfSpeech": "noun",
     "sentences": [
       "The team discussed pedagogy during the morning meeting. 團隊在早會中討論教學策略或方法。",
@@ -113185,7 +113189,7 @@
   },
   {
     "word": "physiology",
-    "meaning": "自然物體的研究和描述；自然科學。",
+    "meaning": "生理學",
     "partOfSpeech": "noun",
     "sentences": [
       "The team discussed physiology during the morning meeting. 團隊在早會中討論自然物體的研究和描述。",
@@ -152582,7 +152586,7 @@
   },
   {
     "word": "pneumoconiosis",
-    "meaning": "肺座病",
+    "meaning": "塵肺病、肺塵埃沉著病",
     "partOfSpeech": "noun",
     "sentences": [
       "The doctor explained pneumoconiosis in simple language. 醫生用簡單的話解釋肺座病。",
@@ -159591,7 +159595,7 @@
   },
   {
     "word": "poliomyelitis",
-    "meaning": "加小兒麻痹症",
+    "meaning": "小兒麻痺症、脊髓灰質炎",
     "partOfSpeech": "noun",
     "sentences": [
       "The doctor explained poliomyelitis in simple language. 醫生用簡單的話解釋加小兒麻痹症。",
@@ -170063,8 +170067,12 @@
   },
   {
     "word": "polytechnic",
-    "meaning": "教授應用藝術、科學、技術、工程和其他學科。",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）理工學院、工藝學院；（形容詞）教授應用技術的、多科工藝的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Something described as polytechnic is that teaches applied arts, sciences, technology, engineering and other academic subjects. 所謂理工學院是指教授應用藝術、科學、技術、工程和其他學科。",
       "The word polytechnic is often used to describe a person, thing, or situation. 理工學院這個詞常用來形容人、事物或情況。"
@@ -182495,8 +182503,12 @@
   },
   {
     "word": "postgraduate",
-    "meaning": "研究生，研究生的",
+    "meaning": "（名詞）研究生；（形容詞）研究所的、研究生階段的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "She is a postgraduate student studying archaeology. 她是一名攻讀考古學的研究生。",
       "The university offers a variety of postgraduate courses. 這所大學提供多種研究生課程。"
@@ -190671,7 +190683,7 @@
   },
   {
     "word": "pragmatic",
-    "meaning": "務實，專注於做出對實踐有用的決策和行動，而不僅僅是理論。",
+    "meaning": "務實的、講求實際的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The sturdy furniture in the student lounge was pragmatic, but unattractive. 學生休息室裡堅固的家具很實用，但缺乏吸引力。",
@@ -216934,7 +216946,7 @@
   },
   {
     "word": "preparatory",
-    "meaning": "屬於或關於準備的，目的是使某事或某人做好準備，準備。",
+    "meaning": "準備的、預備的",
     "partOfSpeech": "adjective",
     "sentences": [
       "I will conduct some preparatory research before choosing the new restaurant's location. 在選擇新餐廳的地點之前，我會進行一些準備性研究。",
@@ -230797,7 +230809,7 @@
   },
   {
     "word": "primer",
-    "meaning": "入門書；初級讀本；基礎教材。",
+    "meaning": "入門書、初級讀本、基礎教材；底漆、塗底料；妝前乳",
     "partOfSpeech": "noun",
     "sentences": [
       "I bought a short primer on economics before taking the full course. 我在修完整課程前先買了一本經濟學入門書。",
@@ -238769,8 +238781,12 @@
   },
   {
     "word": "proctor",
-    "meaning": "監考員；學監",
+    "meaning": "（名詞）監考員；學監；（動詞）監考",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "A stern proctor walked between the exam tables. 一名嚴厲的監考員在考桌間來回巡視。",
       "At Oxford, a proctor once had wide disciplinary powers. 在牛津，大學學監曾擁有很大的紀律處分權。"
@@ -242650,8 +242666,8 @@
   },
   {
     "word": "progeny",
-    "meaning": "創造性努力的結果。",
-    "partOfSpeech": "adjective",
+    "meaning": "後代、子孫、後裔；（事物的）產物、成果",
+    "partOfSpeech": "noun",
     "sentences": [
       "The progeny surface dried quickly after washing. 呈現創造性努力的結果特徵的表面清洗後很快乾了。",
       "The patient showed a progeny response to the treatment. 病人對治療出現了創造性努力的結果反應。"
@@ -292956,7 +292972,7 @@
   },
   {
     "word": "pyogenesis",
-    "meaning": "醫",
+    "meaning": "化膿、膿的形成",
     "partOfSpeech": "noun",
     "sentences": [
       "The doctor explained pyogenesis in simple language. 醫生用簡單的話解釋醫。",

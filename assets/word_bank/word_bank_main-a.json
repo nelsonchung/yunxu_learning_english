@@ -26257,7 +26257,7 @@
   },
   {
     "word": "acutely",
-    "meaning": "以一種尖銳的方式。",
+    "meaning": "敏銳地；強烈地、劇烈地；嚴重地",
     "partOfSpeech": "adverb",
     "sentences": [
       "He was acutely aware of the danger. 他敏銳地察覺到危險。",
@@ -79760,8 +79760,12 @@
   },
   {
     "word": "american",
-    "meaning": "美國的，美國人",
+    "meaning": "（形容詞）美國的；（名詞）美國人",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "He enjoys watching American movies and listening to American music. 他喜歡看美國電影和聽美國音樂。",
       "Many American students choose to study abroad in Europe for a year. 許多美國學生選擇去歐洲留學一年。"

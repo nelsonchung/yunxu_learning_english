@@ -2445,8 +2445,12 @@
   },
   {
     "word": "schematic",
-    "meaning": "科學家、工程師、技術人員和其他人用來抽像地說明系統的簡化線條圖。為了清晰起見，示意圖通常使用標準符號。",
+    "meaning": "（名詞）示意圖、簡圖；（形容詞）概略的、示意的、圖解式的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The engineer drew a schematic of the circuit. 工程師畫了一張電路示意圖。",
       "This schematic shows how the pipes connect. 這張示意圖顯示管線如何連接。"
@@ -5384,7 +5388,7 @@
   },
   {
     "word": "seminary",
-    "meaning": "一位在外國神學院接受教育的羅馬天主教神父；神學院學生。",
+    "meaning": "神學院",
     "partOfSpeech": "noun",
     "sentences": [
       "He studied theology at a seminary. 他在神學院讀神學。",
@@ -6484,7 +6488,7 @@
   },
   {
     "word": "setup",
-    "meaning": "為特定目的而設計的設備；一個裝置。",
+    "meaning": "配置、安排、設置；設備、裝置；圈套、陷害",
     "partOfSpeech": "noun",
     "sentences": [
       "The camera setup took less than ten minutes. 相機架設不到十分鐘就完成了。",
@@ -9347,7 +9351,7 @@
   },
   {
     "word": "sickness",
-    "meaning": "四疾病",
+    "meaning": "疾病、生病；噁心、想吐",
     "partOfSpeech": "noun",
     "sentences": [
       "Sickness kept him away from work for three days. 疾病讓他三天無法上班。",
@@ -13195,7 +13199,7 @@
   },
   {
     "word": "smallpox",
-    "meaning": "由痘病毒科天花病毒引起的一種急性、高度傳染性的、常常致命的疾病。它在 20 世紀 70 年代被徹底消滅，但實驗室中仍然存在。倖存下來的人都留下了麻子。",
+    "meaning": "天花",
     "partOfSpeech": "noun",
     "sentences": [
       "Smallpox was once a deadly disease. 天花曾經是一種致命疾病。",
@@ -21056,8 +21060,12 @@
   },
   {
     "word": "stern",
-    "meaning": "嚴厲的，船尾",
+    "meaning": "（形容詞）嚴厲的、嚴格的；（名詞）船尾",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The teacher gave the students a stern warning about cheating. 老師對學生作弊發出了嚴厲警告。",
       "We sat at the stern of the boat and watched the waves. 我們坐在船尾看著海浪。"
@@ -21469,8 +21477,12 @@
   },
   {
     "word": "stint",
-    "meaning": "節省，任期",
+    "meaning": "（動詞）節省、吝惜、限制；（名詞）一段任期、一段時間的工作",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Don't stint on the food; we have plenty for everyone! 別在食物上省（吝嗇）；我們有足夠每個人吃的！",
       "He served a short stint in the army before going to university. 他在上大學前在軍隊服役了一段短暫的任期。"

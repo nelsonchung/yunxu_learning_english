@@ -35,7 +35,7 @@
   },
   {
     "word": "vaagmer",
-    "meaning": "古語，指流浪者或四處漂泊的人",
+    "meaning": "粗鰭魚",
     "partOfSpeech": "noun",
     "sentences": [
       "Vaagmer walked from village to village without a fixed home. 這名流浪者沒有固定住所，在村落間行走。",
@@ -1550,7 +1550,7 @@
   },
   {
     "word": "vade",
-    "meaning": "古語，去、走或離開",
+    "meaning": "凋謝；消逝",
     "partOfSpeech": "verb",
     "sentences": [
       "Vade was written on the gate as a command to leave. 門上寫著這個古語，命人離開。",
@@ -1653,8 +1653,8 @@
   },
   {
     "word": "vady",
-    "meaning": "罕見或古老的詞形；不常見的名稱",
-    "partOfSpeech": "noun",
+    "meaning": "英格蘭西南部方言，潮濕的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "Vady appeared in a rare word list from an old book. 這個罕見詞形出現在一本舊書的詞表中。",
       "Vady was underlined because the reader had never seen it. 讀者因從未見過這個詞而把它畫了底線。"
@@ -1792,7 +1792,7 @@
   },
   {
     "word": "vagabondismus",
-    "meaning": "流浪習性；長期漂泊的生活狀態",
+    "meaning": "流浪者皮膚症：因不潔與長期曝曬造成的皮膚深褐色色素沉著",
     "partOfSpeech": "noun",
     "sentences": [
       "Vagabondismus kept the traveler moving from one town to another. 流浪習性使旅人不斷從一個城鎮移動到另一個城鎮。",
@@ -1879,7 +1879,7 @@
   },
   {
     "word": "vagarian",
-    "meaning": "流浪者；漂泊不定的人",
+    "meaning": "想法古怪的人、異想天開的人",
     "partOfSpeech": "noun",
     "sentences": [
       "The old tale described him as a vagarian with no permanent home. 那個古老故事把他描述成沒有固定住處的流浪者。",
@@ -2069,7 +2069,7 @@
   },
   {
     "word": "vagiform",
-    "meaning": "鞘狀的；鞘形的",
+    "meaning": "形狀不定的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The leaf base had a vagiform shape that wrapped around the stem. 葉基呈鞘狀，包住了莖部。",
@@ -3519,8 +3519,8 @@
   },
   {
     "word": "vaire",
-    "meaning": "紋章學用語，指 vair 的變體或帶有其圖樣的",
-    "partOfSpeech": "adjective",
+    "meaning": "vair 的變體；松鼠毛皮，或紋章中的毛皮圖樣",
+    "partOfSpeech": "noun",
     "sentences": [
       "Vaire formed a blue and gold border around the shield. 這種 vair 變體形成盾牌周圍的藍金邊飾。",
       "Vaire appeared in the medieval coat of arms. 中世紀紋章上出現了這種毛皮圖樣。"
@@ -3762,7 +3762,7 @@
   },
   {
     "word": "valanche",
-    "meaning": "短帷幔；裝飾性垂布",
+    "meaning": "雪崩，avalanche 的變體",
     "partOfSpeech": "noun",
     "sentences": [
       "The old house still had a valanche over the front window. 那棟老房子的前窗上方仍掛著一塊短帷幔。",
@@ -4382,7 +4382,7 @@
   },
   {
     "word": "valerin",
-    "meaning": "與纈草相關的萃取物或化合物名稱",
+    "meaning": "戊酸甘油酯",
     "partOfSpeech": "noun",
     "sentences": [
       "Valerin was measured in the chemical sample. 研究人員測量了化學樣本中的 valerin 含量。",
@@ -4433,7 +4433,7 @@
   },
   {
     "word": "valeryl",
-    "meaning": "戊酰基的；戊酰基",
+    "meaning": "戊醯基",
     "partOfSpeech": "noun",
     "sentences": [
       "Chemists described the molecule with a valeryl group. 化學家用戊酰基來描述那個分子。",
@@ -4479,7 +4479,7 @@
   },
   {
     "word": "valeta",
-    "meaning": "小溝；小排水溝；淺渠",
+    "meaning": "一種交際舞，veleta 的異拼",
     "partOfSpeech": "noun",
     "sentences": [
       "Rainwater ran through a narrow valeta beside the road. 雨水沿著路邊一條狹窄的小溝流過。",
@@ -5070,8 +5070,8 @@
   },
   {
     "word": "valiseful",
-    "meaning": "足以裝滿一只旅行箱的；一箱分量的",
-    "partOfSpeech": "adjective",
+    "meaning": "一旅行箱的量、一整箱",
+    "partOfSpeech": "noun",
     "sentences": [
       "He arrived with a valiseful stack of old letters. 他帶著一整箱舊信件來了。",
       "A valiseful load of documents sat by the door. 門邊放著一箱份量的文件。"
@@ -5190,7 +5190,7 @@
   },
   {
     "word": "vallancy",
-    "meaning": "堅定；勇毅；力量",
+    "meaning": "舊時遮臉用的大假髮",
     "partOfSpeech": "noun",
     "sentences": [
       "The knight's vallancy was praised in the old chronicle. 舊編年史中讚揚了那位騎士的堅毅與勇氣。",
@@ -5377,8 +5377,8 @@
   },
   {
     "word": "valleyful",
-    "meaning": "滿是山谷的；山谷很多的",
-    "partOfSpeech": "adjective",
+    "meaning": "一山谷的量",
+    "partOfSpeech": "noun",
     "sentences": [
       "The route was valleyful and difficult to map. 那條路線山谷很多，因此很難繪圖。",
       "They crossed a valleyful landscape of ridges and dips. 他們穿越了一片滿是山谷與起伏的地形。"
@@ -5394,7 +5394,7 @@
   },
   {
     "word": "valleyite",
-    "meaning": "一種礦物名稱；或指來自山谷的人",
+    "meaning": "山谷居民",
     "partOfSpeech": "noun",
     "sentences": [
       "Valleyite was identified from the field specimen. 研究人員從野外採集的標本中辨識出了 valleyite。",
@@ -5515,7 +5515,7 @@
   },
   {
     "word": "vallidom",
-    "meaning": "臣屬地位；附庸身份",
+    "meaning": "英格蘭方言舊用法，價值",
     "partOfSpeech": "noun",
     "sentences": [
       "The smaller state lived in vallidom for many years. 那個較小的國家多年來處於臣屬地位。",
@@ -6696,7 +6696,7 @@
   },
   {
     "word": "vamphorn",
-    "meaning": "鞋幫撐具；用來撐整鞋面或鞋幫的工具",
+    "meaning": "舊時擴唱歌聲用的號角",
     "partOfSpeech": "noun",
     "sentences": [
       "The cobbler used a vamphorn to shape the leather upper. 鞋匠用鞋幫撐具來塑形皮革鞋面。",
@@ -6954,8 +6954,8 @@
   },
   {
     "word": "vanadiate",
-    "meaning": "使釩化；使與釩結合",
-    "partOfSpeech": "verb",
+    "meaning": "釩酸鹽，vanadate 的舊拼法",
+    "partOfSpeech": "noun",
     "sentences": [
       "The chemist tried to vanadiate the alloy during the experiment. 化學家在實驗中試著讓合金釩化。",
       "They hoped to vanadiate the surface for better durability. 他們希望把表面釩化，讓它更耐用。"
@@ -7109,7 +7109,7 @@
   },
   {
     "word": "vanaprastha",
-    "meaning": "林棲期；印度傳統中人生第四階段的隱居時期",
+    "meaning": "林棲期；印度傳統中人生第三階段的隱居時期",
     "partOfSpeech": "noun",
     "sentences": [
       "Vanaprastha appeared in a museum display. 那篇文章把林棲期描述為退隱與反思的階段。",
@@ -7313,7 +7313,7 @@
   },
   {
     "word": "vandalroot",
-    "meaning": "一種罕見植物的名稱；舊式植物俗名",
+    "meaning": "纈草",
     "partOfSpeech": "noun",
     "sentences": [
       "Vandalroot was identified from the field specimen. 植物筆記把一種罕見植物的名稱列入舊有俗名之一。",
@@ -7551,7 +7551,7 @@
   },
   {
     "word": "vangee",
-    "meaning": "一種罕見的木材名稱；也可指其材色",
+    "meaning": "船用泵驅動裝置：以滾筒與曲柄操作船上水泵的裝置",
     "partOfSpeech": "noun",
     "sentences": [
       "Vangee appeared in a museum display. 那個櫃子是用深色一種罕見的木材名稱木材做的。",
@@ -7585,7 +7585,7 @@
   },
   {
     "word": "vanglo",
-    "meaning": "一個罕見的人名、姓氏或地名",
+    "meaning": "芝麻；西印度群島用語中的芝麻籽",
     "partOfSpeech": "noun",
     "sentences": [
       "Vanglo appeared in a museum display. 檔案把一個罕見的人名、姓氏或地名列為舊村名之一。",
@@ -7812,7 +7812,7 @@
   },
   {
     "word": "vanillism",
-    "meaning": "對香草味的過度偏好；香草香氣嗜好",
+    "meaning": "香草工人皮膚炎：與香草產業相關、由粉蟎引起的皮膚炎",
     "partOfSpeech": "noun",
     "sentences": [
       "He joked that his vanillism made him choose vanilla desserts every time. 他開玩笑說自己的香草偏好讓他每次都選香草甜點。",
@@ -7863,7 +7863,7 @@
   },
   {
     "word": "vanilloyl",
-    "meaning": "香草酰基；香草相關的化學基團",
+    "meaning": "香草醯基；香草相關的化學基團",
     "partOfSpeech": "noun",
     "sentences": [
       "Vanilloyl was measured in the chemical sample. 那篇論文討論了分子中的一個香草酰基基團。",
@@ -8004,7 +8004,7 @@
   },
   {
     "word": "Vanist",
-    "meaning": "虛榮主義者；過度重視外表的人",
+    "meaning": "英國政治家小亨利·范恩的追隨者",
     "partOfSpeech": "noun",
     "sentences": [
       "He behaved like a Vanist who cared only about appearance. 他的行為就像一個只在乎外表的虛榮主義者。",
@@ -8038,7 +8038,7 @@
   },
   {
     "word": "vanitied",
-    "meaning": "充滿虛榮的；帶有自負色彩的",
+    "meaning": "有梳妝台的",
     "partOfSpeech": "adjective",
     "sentences": [
       "His vanitied smile gave away how proud he felt. 他那帶著虛榮的微笑顯露出他有多自滿。",
@@ -8143,7 +8143,7 @@
   },
   {
     "word": "vanner",
-    "meaning": "洗礦工；分選礦石的人",
+    "meaning": "選礦機、礦石精選機；駕駛廂型車的人",
     "partOfSpeech": "noun",
     "sentences": [
       "The vanner separated lighter material from the ore. 洗礦工把較輕的物質從礦石中分離出來。",
@@ -8177,7 +8177,7 @@
   },
   {
     "word": "vannet",
-    "meaning": "一個罕見的器物名、地名或姓氏",
+    "meaning": "紋章中無鉸合部的扇貝殼圖形",
     "partOfSpeech": "noun",
     "sentences": [
       "Vannet was identified from the field specimen. 舊帳本把一個罕見的器物名、地名或姓氏列在當地名稱之中。",
@@ -8347,7 +8347,7 @@
   },
   {
     "word": "vantbrass",
-    "meaning": "前部加固用的黃銅件；黃銅護件",
+    "meaning": "前臂甲，vambrace 的變體",
     "partOfSpeech": "noun",
     "sentences": [
       "The old chest had a worn vantbrass on the front corner. 那個舊箱子的前角有一塊磨損的黃銅護件。",
@@ -8595,8 +8595,8 @@
   },
   {
     "word": "vaporary",
-    "meaning": "像蒸氣般短暫的；蒸氣的",
-    "partOfSpeech": "adjective",
+    "meaning": "蒸氣浴，vaporarium 的古稱",
+    "partOfSpeech": "noun",
     "sentences": [
       "The poem used a vaporary image of mist and light. 那首詩用了一種像蒸氣般短暫的意象。",
       "The designer wanted a vaporary effect over the stage. 設計師想在舞台上做出一種蒸氣般短暫的效果。"
@@ -8647,7 +8647,7 @@
   },
   {
     "word": "vaporer",
-    "meaning": "製造蒸氣的人或裝置",
+    "meaning": "愛吹牛的人；古毒蛾",
     "partOfSpeech": "noun",
     "sentences": [
       "A small vaporer hummed beside the stove. 爐子旁邊有一台小型蒸氣裝置嗡嗡作響。",
@@ -9328,7 +9328,7 @@
   },
   {
     "word": "varanid",
-    "meaning": "蜥蜴蜥屬科動物；巨蜥科動物",
+    "meaning": "巨蜥科動物；巨蜥",
     "partOfSpeech": "noun",
     "sentences": [
       "Varanid was observed in the reptile study. 博物館在爬蟲館旁展示了一具巨蜥科動物的骨骼。",
@@ -9449,7 +9449,7 @@
   },
   {
     "word": "vare",
-    "meaning": "古語或方言中的變體詞；舊式拼寫",
+    "meaning": "古語指權杖；英格蘭方言指鼬鼠",
     "partOfSpeech": "noun",
     "sentences": [
       "Vare appeared in a museum display. 編輯在頁邊把古語或方言中的變體詞標成一種古老的拼寫變體。",
@@ -9536,7 +9536,7 @@
   },
   {
     "word": "vari",
-    "meaning": "變體；變形；古舊或方言中的異形詞",
+    "meaning": "環尾狐猴",
     "partOfSpeech": "noun",
     "sentences": [
       "Vari appeared in a museum display. 那份手稿保留了地名的一個變體寫法。",
@@ -9930,7 +9930,7 @@
   },
   {
     "word": "varicellation",
-    "meaning": "水痘樣皮疹；痘樣小斑",
+    "meaning": "舊醫學用語，水痘接種",
     "partOfSpeech": "noun",
     "sentences": [
       "Varicellation appeared across the patient's chest. 病人的胸口出現水痘樣皮疹。",
@@ -10404,7 +10404,7 @@
   },
   {
     "word": "varietism",
-    "meaning": "強調品種差異的觀念或做法；多樣化傾向",
+    "meaning": "舊時指非單一伴侶的戀愛或性行為",
     "partOfSpeech": "noun",
     "sentences": [
       "The writer's varietism showed in his love of unusual forms. 這位作家對不尋常形式的喜愛，顯示出他的多樣化傾向。",
@@ -10421,7 +10421,7 @@
   },
   {
     "word": "varietist",
-    "meaning": "重視多樣性或品種差異的人",
+    "meaning": "舊時指非單一伴侶關係者",
     "partOfSpeech": "noun",
     "sentences": [
       "The varietist preferred many small differences over one fixed style. 這位重視多樣性的人偏好多種細微差異，而不是單一固定風格。",
@@ -10695,7 +10695,7 @@
   },
   {
     "word": "variolite",
-    "meaning": "杏仁狀斑晶岩；變斑岩",
+    "meaning": "球顆玄武岩，含球粒構造的岩石",
     "partOfSpeech": "noun",
     "sentences": [
       "Variolite formed beside the ancient lava flow. 杏仁狀斑晶岩形成於古老熔岩流旁。",
@@ -10712,7 +10712,7 @@
   },
   {
     "word": "variolitic",
-    "meaning": "杏仁狀斑晶岩的；具有變斑岩特徵的",
+    "meaning": "球顆玄武岩的；有斑點的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The rock showed a variolitic texture under the lens. 這塊岩石在放大鏡下呈現變斑岩質地。",
@@ -10955,7 +10955,7 @@
   },
   {
     "word": "varisse",
-    "meaning": "靜脈曲張；曲張靜脈",
+    "meaning": "馬後腿內側的腫塊或缺陷",
     "partOfSpeech": "noun",
     "sentences": [
       "Varisse caused a dark line under the skin. 靜脈曲張在皮膚下形成一條深色線條。",
@@ -11042,7 +11042,7 @@
   },
   {
     "word": "varletry",
-    "meaning": "流氓行為；惡棍群體",
+    "meaning": "下層民眾、烏合之眾",
     "partOfSpeech": "noun",
     "sentences": [
       "The town blamed the crime wave on a bit of varletry. 這個小鎮把犯罪浪潮歸咎於一群惡徒。",
@@ -11540,7 +11540,7 @@
   },
   {
     "word": "vasa",
-    "meaning": "解剖學上各種管道或血管的複數形式",
+    "meaning": "解剖學上的管、血管，vas 的複數；馬達加斯加的一種鸚鵡",
     "partOfSpeech": "noun",
     "sentences": [
       "Vasa carry fluids through different organs. 各種管道把液體送過不同器官。",
@@ -11715,7 +11715,7 @@
   },
   {
     "word": "vasculiferous",
-    "meaning": "具血管的；能形成或承載血管的。",
+    "meaning": "種子生於果實或種莢中的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The vasculiferous tissue helped move water through the stem. 那種具血管的組織幫助水分在莖內移動。",
@@ -11818,8 +11818,8 @@
   },
   {
     "word": "vasculose",
-    "meaning": "多血管的；血管狀的；與植物維管組織有關的",
-    "partOfSpeech": "adjective",
+    "meaning": "植物組織中的一種物質",
+    "partOfSpeech": "noun",
     "sentences": [
       "Vasculose leaves carried water through fine veins. 多血管的葉片透過細小葉脈輸送水分。",
       "Vasculose structure was noted in the plant sample. 植物學家注意到樣本的維管組織結構。"
@@ -12380,7 +12380,7 @@
   },
   {
     "word": "vasofactive",
-    "meaning": "作用於或影響血管的",
+    "meaning": "形成新血管的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Vasofactive chemicals altered the artery's tone. 影響血管的化學物質改變了動脈張力。",
@@ -12910,7 +12910,7 @@
   },
   {
     "word": "vasquine",
-    "meaning": "罕見或已廢用的藥物術語",
+    "meaning": "17 至 19 世紀西班牙的一種長袍、外衣",
     "partOfSpeech": "noun",
     "sentences": [
       "Vasquine appeared in an old pharmacology glossary. 罕見的藥物術語出現在古老藥理學詞彙表中。",
@@ -12978,8 +12978,8 @@
   },
   {
     "word": "vassaless",
-    "meaning": "沒有封臣的；不具附庸的",
-    "partOfSpeech": "adjective",
+    "meaning": "女封臣",
+    "partOfSpeech": "noun",
     "sentences": [
       "The kingdom was vassaless after the old alliances collapsed. 舊同盟瓦解後，這個王國變得沒有封臣。",
       "A vassaless ruler had little local support in the region. 一位沒有附庸的統治者在當地幾乎得不到支持。"
@@ -14182,7 +14182,7 @@
   },
   {
     "word": "vauntage",
-    "meaning": "吹噓；誇示；誇耀之詞",
+    "meaning": "優勢、有利地位，vantage 的變體",
     "partOfSpeech": "noun",
     "sentences": [
       "The speech was full of vauntage and empty claims. 那場演說充滿吹噓和空洞的說法。",
@@ -15020,7 +15020,7 @@
   },
   {
     "word": "vedika",
-    "meaning": "印度寺廟或祭儀中的高台、祭壇",
+    "meaning": "佛塔周圍的矮牆、欄楯",
     "partOfSpeech": "noun",
     "sentences": [
       "Vedika stood at the center of the wedding pavilion. 婚禮亭中央設置了一座祭壇高台。",
@@ -15071,7 +15071,7 @@
   },
   {
     "word": "Vedist",
-    "meaning": "吠陀的研究者或權威",
+    "meaning": "吠陀宗教的信徒",
     "partOfSpeech": "noun",
     "sentences": [
       "Vedist compared several versions of the hymn. 吠陀研究者比較了這首頌歌的數個版本。",
@@ -15380,7 +15380,7 @@
   },
   {
     "word": "vegetablize",
-    "meaning": "使像蔬菜；把...變得像植物性狀態",
+    "meaning": "使進入植物人狀態",
     "partOfSpeech": "verb",
     "sentences": [
       "She tried to vegetablize the soup by adding more greens. 她想多加一些青菜，讓湯更有蔬菜風味。",
@@ -16047,7 +16047,7 @@
   },
   {
     "word": "vei",
-    "meaning": "罕見或已過時的字形",
+    "meaning": "Vai 的異拼；西非賴比瑞亞、獅子山的 Vai 族或其語言",
     "partOfSpeech": "noun",
     "sentences": [
       "Vei is marked as obsolete in the historical glossary. 歷史詞彙表把這個字形標為過時用語。",
@@ -16359,8 +16359,8 @@
   },
   {
     "word": "veinbanding",
-    "meaning": "由葉脈形成的帶狀或條紋",
-    "partOfSpeech": "noun",
+    "meaning": "植物病毒造成葉脈沿線淡色帶紋的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "Veinbanding appeared as pale stripes on the leaf. 葉片上出現了由葉脈形成的淡色條紋。",
       "Veinbanding helped identify the plant variety. 葉脈帶紋幫助人們辨認植物品種。"
@@ -16780,7 +16780,7 @@
   },
   {
     "word": "velamentum",
-    "meaning": "覆膜；薄膜或屏幕狀覆蓋物",
+    "meaning": "覆膜；薄膜；包膜",
     "partOfSpeech": "noun",
     "sentences": [
       "Velamentum was evident when the specimen showed a thin velamentum around the tissue. 樣本顯示組織外圍有一層薄薄的這個術語。",
@@ -17815,7 +17815,7 @@
   },
   {
     "word": "Velutina",
-    "meaning": "屬，一類海螺的屬名",
+    "meaning": "海螺的一屬；該屬海螺",
     "partOfSpeech": "noun",
     "sentences": [
       "Velutina was evident when the specimen was classified under the genus Velutina. 那件標本被歸入這個術語屬。",
@@ -17980,7 +17980,7 @@
   },
   {
     "word": "velveting",
-    "meaning": "使表面變得柔軟光滑的處理；覆上絨面的過程",
+    "meaning": "天鵝絨的絨毛；天鵝絨製品",
     "partOfSpeech": "noun",
     "sentences": [
       "The factory used velveting to give the surface a softer touch. 工廠用覆絨處理讓表面摸起來更柔軟。",
@@ -18242,7 +18242,7 @@
   },
   {
     "word": "Venantes",
-    "meaning": "獵人們；拉丁文中的獵者複數形式",
+    "meaning": "游獵蜘蛛類",
     "partOfSpeech": "noun",
     "sentences": [
       "Venantes was evident when the poem referred to the Venantes as forest hunters. 那首詩把這種形式描寫成森林中的獵人們。",
@@ -18434,7 +18434,7 @@
   },
   {
     "word": "vencola",
-    "meaning": "冷僻的名詞、專名或術語",
+    "meaning": "熱帶美洲 Platymiscium 屬的一種豆科樹木或其木材",
     "partOfSpeech": "noun",
     "sentences": [
       "Vencola was listed by the old glossary as a rare term. 舊詞彙表把這個名稱列為罕見詞。",
@@ -19497,7 +19497,7 @@
   },
   {
     "word": "venerer",
-    "meaning": "崇敬者；敬仰者",
+    "meaning": "獵場看守人；獵人",
     "partOfSpeech": "noun",
     "sentences": [
       "The venerer placed flowers near the memorial. 那位敬仰者在紀念碑旁放了花。",
@@ -20273,7 +20273,7 @@
   {
     "word": "venoauricular",
     "meaning": "靜脈與耳狀部的；與靜脈和耳狀部有關的",
-    "partOfSpeech": "noun",
+    "partOfSpeech": "adjective",
     "sentences": [
       "The paper examined venoauricular drainage in the specimen. 這篇論文研究了標本中的靜脈-耳狀部引流。",
       "A venoauricular pathway can be important in anatomy. 靜脈-耳狀部通路在解剖學中可能很重要。"
@@ -21142,8 +21142,8 @@
   },
   {
     "word": "ventric",
-    "meaning": "腹側或腹部的腔室；小腹腔",
-    "partOfSpeech": "noun",
+    "meaning": "腹側的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "Ventric appears as a small belly-like chamber in the specimen. 標本中可見一個小型腹側腔室。",
       "Ventric is widest near the middle of the larva. 這個幼體的腹腔在中段最寬。"
@@ -21332,8 +21332,8 @@
   },
   {
     "word": "ventricularis",
-    "meaning": "心室的；與心室相關的",
-    "partOfSpeech": "adjective",
+    "meaning": "喉部的甲杓肌、室肌",
+    "partOfSpeech": "noun",
     "sentences": [
       "Ventricularis tissue surrounds the inner chamber. 心室組織包圍著內部腔室。",
       "Ventricularis features are marked on the anatomy chart. 解剖圖上標出了心室相關特徵。"
@@ -21538,8 +21538,8 @@
   },
   {
     "word": "ventriduct",
-    "meaning": "腹側導管；通往心室或腹側通道的管道",
-    "partOfSpeech": "noun",
+    "meaning": "使動物的頭等部位朝腹部方向彎曲",
+    "partOfSpeech": "verb",
     "sentences": [
       "Ventriduct carries fluid toward the lower chamber. 腹側導管把液體送往下方腔室。",
       "Ventriduct was blocked by a small deposit. 腹側導管被一小塊沉積物堵住了。"
@@ -22208,7 +22208,7 @@
   {
     "word": "ventromyel",
     "meaning": "腹側脊髓的；與脊髓腹側部分有關的",
-    "partOfSpeech": "noun",
+    "partOfSpeech": "adjective",
     "sentences": [
       "The report mentioned the ventromyel region during the scan. 報告在掃描結果中提到了脊髓腹側部分。",
       "Doctors reviewed the ventromyel pathway in the spinal cord. 醫師檢視了脊髓內的腹側通路。"
@@ -22705,7 +22705,7 @@
   },
   {
     "word": "venville",
-    "meaning": "小村落；小聚落",
+    "meaning": "英格蘭達特穆爾允許在荒原放牧與採集的土地保有制度",
     "partOfSpeech": "noun",
     "sentences": [
       "The old road passed through a quiet venville by the river. 舊道路穿過河邊一座安靜的小村落。",
@@ -23141,8 +23141,8 @@
   },
   {
     "word": "veratryl",
-    "meaning": "藜蘆基的；與藜蘆酸衍生基團有關的",
-    "partOfSpeech": "adjective",
+    "meaning": "藜蘆基",
+    "partOfSpeech": "noun",
     "sentences": [
       "Veratryl substitution changed the molecule's solubility. 藜蘆基取代改變了分子的溶解度。",
       "Veratryl groups were visible in the reaction formula. 反應式中可看見藜蘆基。"
@@ -23346,7 +23346,7 @@
   },
   {
     "word": "verbarium",
-    "meaning": "詞彙彙編；用語收藏",
+    "meaning": "一種拼字遊戲",
     "partOfSpeech": "noun",
     "sentences": [
       "The scholar kept a personal verbarium of unusual words. 那位學者保存了一本個人的罕見詞彙彙編。",
@@ -23534,7 +23534,7 @@
   },
   {
     "word": "Verbenarius",
-    "meaning": "與馬鞭草有關的古典植物名稱",
+    "meaning": "古羅馬攜帶神聖馬鞭草的祭司",
     "partOfSpeech": "noun",
     "sentences": [
       "Verbenarius appears in an old list of herb names. 這個名稱出現在古老的藥草名稱清單中。",
@@ -23551,8 +23551,8 @@
   },
   {
     "word": "verbenate",
-    "meaning": "馬鞭草酸鹽；馬鞭草酸衍生物",
-    "partOfSpeech": "noun",
+    "meaning": "撒上馬鞭草",
+    "partOfSpeech": "verb",
     "sentences": [
       "Verbenate formed a pale solid in the reaction tube. 馬鞭草酸鹽在反應管中形成淡色固體。",
       "Verbenate was dissolved before the sample was tested. 測試樣本前先把馬鞭草酸鹽溶解。"
@@ -24037,7 +24037,7 @@
   },
   {
     "word": "verchok",
-    "meaning": "小陀螺；旋轉玩具",
+    "meaning": "俄寸，俄式長度單位，約 4.4 公分，vershok 的變體",
     "partOfSpeech": "noun",
     "sentences": [
       "The child found a wooden verchok in the toy box. 那孩子在玩具箱裡找到一個木製小陀螺。",
@@ -24054,8 +24054,8 @@
   },
   {
     "word": "verd",
-    "meaning": "綠色的；青翠的",
-    "partOfSpeech": "adjective",
+    "meaning": "舊時指綠色；英國森林法中的採伐綠木權；森林放牧權",
+    "partOfSpeech": "noun",
     "sentences": [
       "Verd hills rose behind the village after the spring rain. 春雨後，村後升起一片青翠山丘。",
       "Verd moss covered the shaded stones. 綠色苔蘚覆蓋了陰影中的石頭。"
@@ -24136,7 +24136,7 @@
   },
   {
     "word": "verdea",
-    "meaning": "少見的專名或姓氏",
+    "meaning": "佛羅倫斯附近產的一種白葡萄酒",
     "partOfSpeech": "noun",
     "sentences": [
       "Verdea appears as a surname on the old family record. 這個詞在舊家族紀錄中作為姓氏出現。",
@@ -24312,8 +24312,8 @@
   },
   {
     "word": "verdoy",
-    "meaning": "綠蔭；草木繁盛的景象",
-    "partOfSpeech": "noun",
+    "meaning": "紋章用語，指邊框飾有葉、果、花等的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "The castle was framed by verdoy on both sides. 城堡兩側被綠蔭環繞。",
       "The tapestry showed a field of verdoy behind the knight. 掛毯上騎士身後是一片草木繁盛的景象。"
@@ -24505,7 +24505,7 @@
   },
   {
     "word": "verek",
-    "meaning": "少見的人名或姓氏 Verek",
+    "meaning": "阿拉伯膠樹的舊稱",
     "partOfSpeech": "noun",
     "sentences": [
       "Verek signed the guest list beside the engineering team. 這名工程師在賓客名單上簽了名。",
@@ -25181,8 +25181,8 @@
   },
   {
     "word": "verine",
-    "meaning": "真誠的；真實的；古語中的 truthful",
-    "partOfSpeech": "adjective",
+    "meaning": "藜蘆鹼分解產生的一種生物鹼",
+    "partOfSpeech": "noun",
     "sentences": [
       "The critic called the speech verine and plainspoken. 那位評論者說這場演說真誠而直白。",
       "Her verine answer left little room for doubt. 她真實的回答幾乎沒有留下懷疑空間。"
@@ -25969,8 +25969,8 @@
   },
   {
     "word": "vermiformis",
-    "meaning": "蠕蟲形的；拉丁化的解剖或分類用語",
-    "partOfSpeech": "adjective",
+    "meaning": "闌尾",
+    "partOfSpeech": "noun",
     "sentences": [
       "Vermiformis described the narrow, worm-shaped appendix. 這個拉丁化術語描述細長的蠕蟲形闌尾。",
       "Vermiformis was written beside the structure in the specimen record. 標本紀錄在該構造旁寫了這個術語。"
@@ -26435,7 +26435,7 @@
   },
   {
     "word": "verminousness",
-    "meaning": "生蟲的狀態；肮髒可憎的性質",
+    "meaning": "生蟲的狀態；骯髒可憎的性質",
     "partOfSpeech": "noun",
     "sentences": [
       "The inspector commented on the verminousness of the basement. 檢查員評論了地下室的生蟲狀態。",
@@ -26574,7 +26574,7 @@
   },
   {
     "word": "vermix",
-    "meaning": "蟲狀混合物；蠕動般的混合物",
+    "meaning": "闌尾；胎脂或小腦蚓部的變體寫法",
     "partOfSpeech": "noun",
     "sentences": [
       "The lab note described the sample as a dark vermix of mud and fibers. 實驗室筆記把那個樣本描述成泥土與纖維混成的蟲狀混合物。",
@@ -26697,7 +26697,7 @@
   },
   {
     "word": "vernacle",
-    "meaning": "罕見古詞；舊式專門名詞",
+    "meaning": "古語，耶穌聖容像，veronica 的古稱",
     "partOfSpeech": "noun",
     "sentences": [
       "Vernacle appeared in a glossary of obsolete terms. 這個罕見古詞出現在過時術語詞表中。",
@@ -27071,7 +27071,7 @@
   },
   {
     "word": "vernine",
-    "meaning": "罕見詞；特定語境中的專門名詞",
+    "meaning": "化學上從野豌豆、紅三葉草幼苗萃取的一種生物鹼",
     "partOfSpeech": "noun",
     "sentences": [
       "Vernine was found in a rare nineteenth-century reference. 這個罕見詞出現在一本十九世紀參考書中。",
@@ -27346,7 +27346,7 @@
   },
   {
     "word": "verrel",
-    "meaning": "罕見詞；舊式專門詞",
+    "meaning": "金屬箍、金屬環，ferrule 的古拼法",
     "partOfSpeech": "noun",
     "sentences": [
       "Verrel appeared in a glossary printed a century ago. 這個罕見詞出現在一百年前印刷的詞表中。",
@@ -27363,8 +27363,8 @@
   },
   {
     "word": "verriculate",
-    "meaning": "使呈疣狀；使表面長出小瘤",
-    "partOfSpeech": "verb",
+    "meaning": "具有直立毛簇的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "Verriculate the clay surface with a small modeling tool. 用小雕塑工具讓黏土表面呈現小瘤狀。",
       "Verriculate the coating before it dries completely. 在塗層完全乾燥前把表面做成疣狀。"
@@ -27397,7 +27397,7 @@
   },
   {
     "word": "verricule",
-    "meaning": "小疣；小乳突",
+    "meaning": "一簇直立的毛",
     "partOfSpeech": "noun",
     "sentences": [
       "Verricule appeared as a tiny bump on the leaf. 葉片上出現一個小小的乳突。",
@@ -27741,7 +27741,7 @@
   },
   {
     "word": "versal",
-    "meaning": "轉動的；改變方向或形式的",
+    "meaning": "舊時指全部的、整個的，universal 的縮略",
     "partOfSpeech": "adjective",
     "sentences": [
       "Versal movement turned the valve toward the outlet. 轉動動作把閥門轉向出口。",
@@ -28268,8 +28268,8 @@
   },
   {
     "word": "versicolorate",
-    "meaning": "使呈現多種顏色；變成多彩",
-    "partOfSpeech": "verb",
+    "meaning": "雜色的、多色的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "Versicolorate the fabric under the lamp. 染料在燈下開始讓布料變得五顏六色。",
       "Versicolorate as the season changes. 有些葉子會隨著季節變化而轉成多色。"
@@ -29900,7 +29900,7 @@
   },
   {
     "word": "vervelle",
-    "meaning": "腳環；鳥類或獵鷹用的小環",
+    "meaning": "中世紀頭盔上固定護頸甲的鉚釘或環扣",
     "partOfSpeech": "noun",
     "sentences": [
       "The handler attached a vervelle to the bird's leg. 照護員把一個小腳環扣在鳥腿上。",
@@ -30641,7 +30641,7 @@
   },
   {
     "word": "vesiculitis",
-    "meaning": "囊泡炎；膀胱炎",
+    "meaning": "小囊炎；精囊炎",
     "partOfSpeech": "noun",
     "sentences": [
       "Vesiculitis caused pain during urination. 囊泡炎讓病人在排尿時疼痛。",
@@ -31401,7 +31401,7 @@
   },
   {
     "word": "vessignon",
-    "meaning": "小容器；小船",
+    "meaning": "馬腿軟腫",
     "partOfSpeech": "noun",
     "sentences": [
       "Vessignon held the cook's spices. 小容器裝著廚師的香料。",
@@ -31560,7 +31560,7 @@
   },
   {
     "word": "vester",
-    "meaning": "授予權利或使某物歸屬的人",
+    "meaning": "法律上既得利益的確立",
     "partOfSpeech": "noun",
     "sentences": [
       "Vester signed the document granting the land rights. 授權人簽署了授予土地權利的文件。",
@@ -31681,8 +31681,8 @@
   },
   {
     "word": "vestibulate",
-    "meaning": "設置前廳；形成前庭",
-    "partOfSpeech": "verb",
+    "meaning": "前庭的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "Vestibulate the entrance to reduce winter drafts. 為入口設置前廳以減少冬季冷風。",
       "Vestibulate the new wing for better traffic flow. 建築工人為新翼增設前廳以改善人流。"
@@ -31969,7 +31969,7 @@
   },
   {
     "word": "vestiture",
-    "meaning": "授予權利、穿戴或著裝的行為",
+    "meaning": "生物體表的毛被；衣服；罕見用法指授職",
     "partOfSpeech": "noun",
     "sentences": [
       "Vestiture marked the new official's appointment. 授職儀式標誌著新官員的任命。",
@@ -32056,7 +32056,7 @@
   },
   {
     "word": "vestral",
-    "meaning": "與灶神或爐灶有關的",
+    "meaning": "與祭衣室或教區委員會有關的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Vestral symbols decorated the ancient hearth. 與灶神有關的符號裝飾著古老爐灶。",
@@ -32073,7 +32073,7 @@
   },
   {
     "word": "vestralization",
-    "meaning": "奉獻給灶神或使其具有灶神性質的行為",
+    "meaning": "使受教區委員會管轄或影響的過程",
     "partOfSpeech": "noun",
     "sentences": [
       "Vestralization turned the hearth into a sacred place. 奉獻給灶神的行為讓爐灶成為神聖場所。",
@@ -32294,8 +32294,8 @@
   },
   {
     "word": "vestuary",
-    "meaning": "與衣物或服飾有關的",
-    "partOfSpeech": "adjective",
+    "meaning": "祭衣室，vestry 的舊稱",
+    "partOfSpeech": "noun",
     "sentences": [
       "Vestuary design determined how the robes would hang. 服飾設計決定了長袍垂墜的方式。",
       "Vestuary details were recorded beside each costume. 每套服裝旁都記錄了服飾細節。"
@@ -32346,7 +32346,7 @@
   },
   {
     "word": "vesturer",
-    "meaning": "處理或販售服飾的人",
+    "meaning": "教堂的首席堂守",
     "partOfSpeech": "noun",
     "sentences": [
       "Vesturer selected wool for the ceremonial coat. 服飾商為禮服挑選了羊毛。",
@@ -32622,7 +32622,7 @@
   },
   {
     "word": "veteraness",
-    "meaning": "成為老兵或資深人士的狀態",
+    "meaning": "女性老兵；資深女性",
     "partOfSpeech": "noun",
     "sentences": [
       "Veteraness showed in her calm response to the emergency. 她面對緊急狀況時的沉著展現了資深老兵的狀態。",
@@ -32841,7 +32841,7 @@
   },
   {
     "word": "vetkousie",
-    "meaning": "罕見的地方詞，現代用法少見",
+    "meaning": "南非的一種開花植物，Carpanthea pomeridiana",
     "partOfSpeech": "noun",
     "sentences": [
       "Vetkousie appears in a record of regional speech. 這個罕見地方詞出現在一份地方口語記錄中。",
@@ -33317,8 +33317,8 @@
   },
   {
     "word": "vexillate",
-    "meaning": "懸掛或裝飾旗幟",
-    "partOfSpeech": "verb",
+    "meaning": "具有旗瓣的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "Vexillate the street before the national holiday. 國慶日前用旗幟裝飾街道。",
       "Vexillate the stage with the school colors. 用校色旗幟裝飾舞台。"
@@ -33543,7 +33543,7 @@
   },
   {
     "word": "viajaca",
-    "meaning": "罕見的地方詞",
+    "meaning": "古巴的一種小型淡水食用魚，屬慈鯛科，biajaca 的異拼",
     "partOfSpeech": "noun",
     "sentences": [
       "Viajaca appears in a small archive of regional words. 這個罕見地方詞出現在一份地方詞彙小檔案中。",
@@ -34717,8 +34717,8 @@
   },
   {
     "word": "vicarian",
-    "meaning": "代理的；副手的",
-    "partOfSpeech": "adjective",
+    "meaning": "古語中的牧師，vicar 的古稱",
+    "partOfSpeech": "noun",
     "sentences": [
       "Vicarian officer acted while the manager was away. 經理不在時，由那名代理官員處理事務。",
       "Vicarian was used by the old text in a very formal sense. 那部舊文獻以非常正式的方式使用這種特徵。"
@@ -34734,7 +34734,7 @@
   },
   {
     "word": "vicarianism",
-    "meaning": "由代理人或替代者行事的做法",
+    "meaning": "隔離分化說：認為物種差異源自地理隔離分化的生物地理學理論",
     "partOfSpeech": "noun",
     "sentences": [
       "Vicarianism was evident when the essay traced the rise of vicarianism in local government. 那篇文章追溯了地方政府中代理制度的興起。",
@@ -34838,8 +34838,8 @@
   },
   {
     "word": "vicarly",
-    "meaning": "以代理人或副手的方式",
-    "partOfSpeech": "adverb",
+    "meaning": "適合牧師的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "Vicarly, the delegate handled the meeting notes. 那名代表以代理的方式處理會議紀錄。",
       "Vicarly, he managed the estate during the owner's absence. 主人不在時，他以代理方式管理那座莊園。"
@@ -35962,7 +35962,7 @@
   },
   {
     "word": "victoriate",
-    "meaning": "勝利；獲勝的行為或狀態",
+    "meaning": "古羅馬鑄有勝利女神像的銀幣",
     "partOfSpeech": "noun",
     "sentences": [
       "Victoriate followed months of training and hard matches. 長達數月的訓練與艱苦比賽後終於取得勝利。",
@@ -36340,7 +36340,7 @@
   },
   {
     "word": "Viddhal",
-    "meaning": "印度來源的罕見人名或姓氏",
+    "meaning": "裏海東岸的一支土庫曼民族成員",
     "partOfSpeech": "noun",
     "sentences": [
       "Viddhal was written on the passport in clear black ink. 這個名字以清楚的黑墨水寫在護照上。",
@@ -36357,7 +36357,7 @@
   },
   {
     "word": "viddui",
-    "meaning": "來源不明的罕見人名或姓氏",
+    "meaning": "猶太教的告解、認罪禱告",
     "partOfSpeech": "noun",
     "sentences": [
       "Viddui appeared on a faded envelope from the estate sale. 這個名字出現在一封褪色的拍賣屋信封上。",
@@ -36479,7 +36479,7 @@
   },
   {
     "word": "vidonia",
-    "meaning": "罕見專名或晦澀術語",
+    "meaning": "特內里費島產的一種乾白葡萄酒",
     "partOfSpeech": "noun",
     "sentences": [
       "Vidonia was written in the margin of the inherited notebook. 這個罕見名稱寫在傳家筆記本的頁邊。",
@@ -36581,8 +36581,8 @@
   },
   {
     "word": "viduate",
-    "meaning": "使喪偶；使失去配偶",
-    "partOfSpeech": "adjective",
+    "meaning": "早期基督教會的寡婦聖職群體",
+    "partOfSpeech": "noun",
     "sentences": [
       "Viduate birds often call more loudly after losing a mate. 失去配偶的鳥常會叫得更大聲。",
       "Viduate adults searched the nesting area alone. 喪偶的成鳥獨自在築巢區搜尋。"
@@ -36806,7 +36806,7 @@
   },
   {
     "word": "vierling",
-    "meaning": "四胞胎中的一個；四胎之一",
+    "meaning": "四管長槍",
     "partOfSpeech": "noun",
     "sentences": [
       "Vierling slept in the smallest cradle beside the other three babies. 四胞胎中的一個睡在其他三名嬰兒旁最小的搖籃裡。",
@@ -37008,7 +37008,7 @@
   },
   {
     "word": "viewlessly",
-    "meaning": "看不見地；毫無景致地",
+    "meaning": "不被看見地、無形地、隱形地",
     "partOfSpeech": "adverb",
     "sentences": [
       "The road stretched viewlessly through the fog. 那條路在霧中看不清楚地延伸出去。",
@@ -37112,7 +37112,7 @@
   },
   {
     "word": "viewy",
-    "meaning": "很有景致的；適合觀看的",
+    "meaning": "好持己見的、空想而不切實際的；華而不實的、徒有外表的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The cabin had a viewy hilltop location. 那間小屋位在很有景致的山頂位置。",
@@ -37129,7 +37129,7 @@
   },
   {
     "word": "vifda",
-    "meaning": "古舊或罕見的方言詞",
+    "meaning": "奧克尼、昔德蘭的風乾但未醃牛肉或羊肉",
     "partOfSpeech": "noun",
     "sentences": [
       "Vifda appeared in a regional poem written by a village elder. 這個古舊方言詞出現在村中長者寫的地方詩裡。",
@@ -37214,7 +37214,7 @@
   },
   {
     "word": "vigia",
-    "meaning": "瞭望塔；警戒哨；守望者",
+    "meaning": "海圖上標示未確認暗礁或危險的警示記號",
     "partOfSpeech": "noun",
     "sentences": [
       "A vigia stood above the harbor and watched the ships. 瞭望者站在港口上方看守著船隻。",
@@ -37472,7 +37472,7 @@
   },
   {
     "word": "vignin",
-    "meaning": "罕見的古詞或專門詞",
+    "meaning": "豇豆球蛋白",
     "partOfSpeech": "noun",
     "sentences": [
       "Vignin appeared in a handwritten recipe from the coastal village. 這個罕見詞出現在沿海村莊的手寫食譜中。",
@@ -37731,7 +37731,7 @@
   },
   {
     "word": "vikingship",
-    "meaning": "維京精神；維京式風貌",
+    "meaning": "維京船",
     "partOfSpeech": "noun",
     "sentences": [
       "The poem praised vikingship and courage at sea. 那首詩讚揚了維京精神與海上的勇氣。",
@@ -38537,7 +38537,7 @@
   },
   {
     "word": "villakin",
-    "meaning": "小村莊；小村落",
+    "meaning": "小別墅",
     "partOfSpeech": "noun",
     "sentences": [
       "Villakin sat beside a stream under the cedar trees. 小村落坐落在雪松樹下的溪流旁。",
@@ -38640,7 +38640,7 @@
   },
   {
     "word": "villanette",
-    "meaning": "短小或輕快的仿 villanelle 詩",
+    "meaning": "小別墅",
     "partOfSpeech": "noun",
     "sentences": [
       "Villanette fit neatly on one page of the school magazine. 這首短小詩剛好刊在校刊的一頁上。",
@@ -38726,7 +38726,7 @@
   },
   {
     "word": "villar",
-    "meaning": "與別墅或村莊有關的；鄉村的",
+    "meaning": "解剖學上絨毛的、與絨毛有關的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Villar houses stood among the olive trees. 鄉村房屋坐落在橄欖樹之間。",
@@ -38830,7 +38830,7 @@
   },
   {
     "word": "villeiness",
-    "meaning": "農奴氣質；卑微的農奴地位",
+    "meaning": "女性農奴",
     "partOfSpeech": "noun",
     "sentences": [
       "The old chronicle hinted at the villeiness of his birth. 那份古老編年史暗示了他出身卑微的農奴背景。",
@@ -39264,7 +39264,7 @@
   },
   {
     "word": "vinage",
-    "meaning": "酒稅；酒捐",
+    "meaning": "舊時在葡萄酒中添加酒精",
     "partOfSpeech": "noun",
     "sentences": [
       "Vinage was collected from merchants at the town gate. 城門向商人收取酒稅。",
@@ -39281,7 +39281,7 @@
   },
   {
     "word": "vinagron",
-    "meaning": "罕見的酒類相關物質；酒類沉澱物",
+    "meaning": "醋蠍，一種鞭蛛，vinegaroon 的變體",
     "partOfSpeech": "noun",
     "sentences": [
       "Vinagron settled at the bottom of the old wine barrel. 這種酒類沉澱物沉在舊酒桶底部。",
@@ -39334,7 +39334,7 @@
   },
   {
     "word": "vinaigrier",
-    "meaning": "釀醋者；賣醋的人",
+    "meaning": "釀醋罐；醋瓶",
     "partOfSpeech": "noun",
     "sentences": [
       "The old market had a small stall run by a vinaigrier. 舊市場裡有個小攤位是由釀醋者經營的。",
@@ -40378,7 +40378,7 @@
   },
   {
     "word": "vinegerone",
-    "meaning": "醋酸狀物質；醋味液體",
+    "meaning": "醋蠍，一種鞭蛛，vinegaroon 的變體",
     "partOfSpeech": "noun",
     "sentences": [
       "The old recipe called for a spoonful of vinegerone. 那份老食譜要加入一匙醋酸狀液體。",
@@ -40412,7 +40412,7 @@
   },
   {
     "word": "vineity",
-    "meaning": "藤蔓性；像藤蔓的特質",
+    "meaning": "酒的性質、酒性",
     "partOfSpeech": "noun",
     "sentences": [
       "Vineity helped the plant climb the wooden trellis. 藤蔓特質幫助植物攀上木製棚架。",
@@ -41132,8 +41132,8 @@
   },
   {
     "word": "vinquish",
-    "meaning": "擊敗；征服；克服",
-    "partOfSpeech": "verb",
+    "meaning": "方言中綿羊的一種疾病",
+    "partOfSpeech": "noun",
     "sentences": [
       "The hero tried to vinquish his fear before the battle. 英雄在戰鬥前努力克服自己的恐懼。",
       "They hoped to vinquish the problem with patience. 他們希望用耐心克服這個問題。"
@@ -41149,7 +41149,7 @@
   },
   {
     "word": "vint",
-    "meaning": "少量酒；小杯酒",
+    "meaning": "一種俄羅斯紙牌遊戲",
     "partOfSpeech": "noun",
     "sentences": [
       "Vint was served in a small glass with the meal. 餐點搭配一小杯酒。",
@@ -41266,7 +41266,7 @@
   },
   {
     "word": "vintlite",
-    "meaning": "罕見名稱；可指稀少礦物或舊稱",
+    "meaning": "石英玢岩的一種",
     "partOfSpeech": "noun",
     "sentences": [
       "Vintlite appeared on the collector’s list of rare samples. 這個罕見名稱出現在收藏家的稀有樣本清單上。",
@@ -42113,7 +42113,7 @@
   },
   {
     "word": "violine",
-    "meaning": "小提琴；弦樂器",
+    "meaning": "舊時從堇菜萃取的一種催吐生物鹼；苯胺紫染料",
     "partOfSpeech": "noun",
     "sentences": [
       "The child held a small violine in the school orchestra. 那孩子在學校樂團裡拿著一把小提琴。",
@@ -43066,8 +43066,8 @@
   },
   {
     "word": "vire",
-    "meaning": "轉向；旋轉",
-    "partOfSpeech": "verb",
+    "meaning": "舊時弩用的旋轉箭",
+    "partOfSpeech": "noun",
     "sentences": [
       "The old ship began to vire toward the harbor. 那艘舊船開始轉向港口。",
       "The dancer seemed to vire gently with the music. 那位舞者似乎隨著音樂輕輕旋轉。"
@@ -43405,7 +43405,7 @@
   },
   {
     "word": "Virginale",
-    "meaning": "維爾吉納爾琴；一種小型鍵盤樂器",
+    "meaning": "聖母祈禱書",
     "partOfSpeech": "noun",
     "sentences": [
       "Virginale produced a bright sound in the museum demonstration. 這種小型鍵盤樂器在博物館示範中發出明亮聲音。",
@@ -43549,8 +43549,8 @@
   },
   {
     "word": "Virginid",
-    "meaning": "維吉尼亞的；與維吉尼亞有關的",
-    "partOfSpeech": "adjective",
+    "meaning": "室女座流星群的流星",
+    "partOfSpeech": "noun",
     "sentences": [
       "Virginid label appeared in an old atlas. 那個與維吉尼亞相關的標記出現在一本舊地圖集裡。",
       "Virginid accent was mentioned in the manuscript. 手稿裡提到了一種維吉尼亞風格的口音。"
@@ -43612,7 +43612,7 @@
   },
   {
     "word": "virginium",
-    "meaning": "冷僻或已廢用的化學、礦物名稱",
+    "meaning": "鈁的舊稱",
     "partOfSpeech": "noun",
     "sentences": [
       "The old catalog mentioned virginium in a short note. 舊目錄在一則短註中提到這個冷僻名稱。",
@@ -44199,7 +44199,7 @@
   },
   {
     "word": "virilist",
-    "meaning": "支持男性支配或男性理想的人",
+    "meaning": "匈牙利歷史上的一種非民選代表",
     "partOfSpeech": "noun",
     "sentences": [
       "Virilist appeared in a museum display. 那篇文章批評那場演說的男性主義語氣。",
@@ -44283,7 +44283,7 @@
   },
   {
     "word": "virl",
-    "meaning": "小旋渦；捲曲或螺旋",
+    "meaning": "蘇格蘭用語，金屬箍、金屬環",
     "partOfSpeech": "noun",
     "sentences": [
       "Virl appeared in a museum display. 緞帶末端形成了一個小小的旋捲。",
@@ -44318,7 +44318,7 @@
   },
   {
     "word": "viroled",
-    "meaning": "受病毒影響的；像病毒的",
+    "meaning": "紋章用語，指環帶顏色與號身不同的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Viroled features were visible on the specimen. 在顯微鏡下，這個樣本看起來像被病毒污染了。",
@@ -44400,7 +44400,7 @@
   },
   {
     "word": "virose",
-    "meaning": "由病毒引起的；像病毒的",
+    "meaning": "有惡臭的；有毒的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Virose features were visible on the specimen. 病人在旅程後出現疑似病毒性的症狀。",
@@ -45380,7 +45380,7 @@
   },
   {
     "word": "visceration",
-    "meaning": "移除內臟或腸肚的行為",
+    "meaning": "舊時喪禮中分發的生肉",
     "partOfSpeech": "noun",
     "sentences": [
       "Visceration appeared in a museum display. 醫生描述了這個標本的內臟剖除情形。",
@@ -46278,7 +46278,7 @@
   },
   {
     "word": "Vishnuvite",
-    "meaning": "韋什努礦；一種稀有磷酸鹽礦物",
+    "meaning": "毘濕奴派信徒",
     "partOfSpeech": "noun",
     "sentences": [
       "Vishnuvite formed in a phosphate-rich rock. 韋什努礦形成於富含磷酸鹽的岩石中。",
@@ -46449,8 +46449,8 @@
   },
   {
     "word": "visile",
-    "meaning": "可見的；能看見的",
-    "partOfSpeech": "adjective",
+    "meaning": "以視覺圖像思考的人",
+    "partOfSpeech": "noun",
     "sentences": [
       "At dusk, the mountain was still visile from the road. 黃昏時，那座山從公路上仍然看得見。",
       "The tiny mark was barely visile under the lamp. 那個小小的痕跡在燈下幾乎看不見。"
@@ -46709,7 +46709,7 @@
   },
   {
     "word": "visionproof",
-    "meaning": "防止視覺誤判的；不受幻象影響的",
+    "meaning": "無法透視的、防止窺視的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The design used a visionproof font for the elderly. 這款設計為年長者使用了不易看錯的字體。",
@@ -46965,8 +46965,8 @@
   },
   {
     "word": "visiting",
-    "meaning": "訪問的，探望中的",
-    "partOfSpeech": "verb",
+    "meaning": "（形容詞）來訪的、客座的；探訪用的；（名詞）訪問、探望",
+    "partOfSpeech": "adjective",
     "sentences": [
       "They are currently visiting their grandparents in the countryside. 他們目前正在鄉下探望祖父母。",
       "The visiting professor will give a lecture on economics tomorrow. 客座教授（訪問教授）明天將發表一場關於經濟學的演講。"
@@ -46976,6 +46976,10 @@
     ],
     "sourceTags": [
       "collegeSignals"
+    ],
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
     ]
   },
   {
@@ -47331,8 +47335,8 @@
   },
   {
     "word": "visto",
-    "meaning": "看過的；已見的；證明看過的標記",
-    "partOfSpeech": "adjective",
+    "meaning": "景色、遠景，vista 的舊稱",
+    "partOfSpeech": "noun",
     "sentences": [
       "The document had a visto mark in the corner. 那份文件角落上有一個已看過的標記。",
       "She treated the visto note as an approval sign. 她把那個看過的註記當作核准訊號。"
@@ -48016,7 +48020,7 @@
   },
   {
     "word": "vitapath",
-    "meaning": "生命之路；生存途徑",
+    "meaning": "vitapathy 療法的提倡者",
     "partOfSpeech": "noun",
     "sentences": [
       "Vitapath describes a person's route through illness. 生命之路描述一個人走過疾病的歷程。",
@@ -48033,7 +48037,7 @@
   },
   {
     "word": "vitapathy",
-    "meaning": "生命力衰弱；與生命狀態有關的病態",
+    "meaning": "19 世紀一種號稱促進身心健康的宗教科學療法",
     "partOfSpeech": "noun",
     "sentences": [
       "Vitapathy left the patient weak and tired. 生命力衰弱讓病人虛弱疲倦。",
@@ -48726,7 +48730,7 @@
   },
   {
     "word": "vitochemical",
-    "meaning": "與玻璃化學相關的",
+    "meaning": "生化的，biochemical 的古稱",
     "partOfSpeech": "adjective",
     "sentences": [
       "The vitochemical process changed the surface of the shard. 這種玻璃化學過程改變了碎片表面。",
@@ -48743,7 +48747,7 @@
   },
   {
     "word": "vitrage",
-    "meaning": "玻璃窗飾；彩色玻璃作品",
+    "meaning": "固定在落地窗或玻璃門上的輕薄窗簾",
     "partOfSpeech": "noun",
     "sentences": [
       "The church restored its old vitrage after the fire. 教堂在火災後修復了古老的彩色玻璃窗飾。",
@@ -49517,7 +49521,7 @@
   },
   {
     "word": "vitrite",
-    "meaning": "玻璃質岩；玻璃狀岩石",
+    "meaning": "一種硬質玻璃絕緣材料，用於電燈泡等",
     "partOfSpeech": "noun",
     "sentences": [
       "Vitrite formed when the volcanic ash cooled quickly. 玻璃質岩在火山灰快速冷卻時形成。",
@@ -50001,8 +50005,8 @@
   },
   {
     "word": "vivax",
-    "meaning": "有活力的；堅韌的",
-    "partOfSpeech": "adjective",
+    "meaning": "醫學上的間日瘧",
+    "partOfSpeech": "noun",
     "sentences": [
       "The plant was described as vivax and hard to kill. 那種植物被描述為有活力而且很難養死。",
       "A vivax species can survive in rough conditions. 堅韌的物種能在惡劣環境中存活。"
@@ -50277,7 +50281,7 @@
   },
   {
     "word": "vividiffusion",
-    "meaning": "鮮明擴散；清楚可見的散布",
+    "meaning": "醫學上的活體擴散法：不抽出血液而從活體血液中移除可擴散物質的方法",
     "partOfSpeech": "noun",
     "sentences": [
       "Vividiffusion spread the dye across the gel. 鮮明擴散讓染料遍布凝膠。",
@@ -50851,8 +50855,8 @@
   },
   {
     "word": "vixenly",
-    "meaning": "刁鑽地；潑辣地",
-    "partOfSpeech": "adverb",
+    "meaning": "像潑婦的、潑辣的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "She spoke vixenly when the conversation turned tense. 當談話變得緊繃時，她說話變得刁鑽。",
       "The character laughed vixenly after winning the argument. 那個角色在辯論勝出後狡黠地笑了。"
@@ -51134,7 +51138,7 @@
   },
   {
     "word": "vlei",
-    "meaning": "南部非洲的低地洼地或季節性乾涸沼地",
+    "meaning": "南非的窪地、季節性沼澤或淺湖",
     "partOfSpeech": "noun",
     "sentences": [
       "The guide pointed to a shallow vlei near the road. 導遊指著路邊一處淺洼地。",
@@ -52149,8 +52153,8 @@
   },
   {
     "word": "vog",
-    "meaning": "罕見用語，指緩慢前進或移動",
-    "partOfSpeech": "verb",
+    "meaning": "火山煙霧",
+    "partOfSpeech": "noun",
     "sentences": [
       "The cart seemed to vog through the muddy road. 那輛推車似乎在泥濘路上緩慢前進。",
       "They had to vog uphill because the path was steep. 因為坡道太陡，他們只能慢慢往上走。"
@@ -52537,7 +52541,7 @@
   },
   {
     "word": "voidee",
-    "meaning": "被撤銷或被作廢的對象",
+    "meaning": "舊時睡前或臨別時飲用的加香料葡萄酒",
     "partOfSpeech": "noun",
     "sentences": [
       "The lawyer treated the clause as a voidee in the dispute. 律師在爭議中把那條款視為被作廢的對象。",
@@ -52900,7 +52904,7 @@
   },
   {
     "word": "volata",
-    "meaning": "一躍；一飛；快速的移動",
+    "meaning": "義大利法西斯時期的一種足球運動",
     "partOfSpeech": "noun",
     "sentences": [
       "The cat made a volata from the table to the shelf. 貓從桌子一躍跳到架子上。",
@@ -54454,7 +54458,7 @@
   },
   {
     "word": "voltaplast",
-    "meaning": "以電成形或塑形程序製成的模製品",
+    "meaning": "舊時用於電鑄的一種電池",
     "partOfSpeech": "noun",
     "sentences": [
       "Voltaplast formed the smooth cover around the sensor. 電成形模製品形成了感測器外圍的平滑護罩。",
@@ -54574,8 +54578,8 @@
   },
   {
     "word": "volubilate",
-    "meaning": "流暢而快速地說話",
-    "partOfSpeech": "verb",
+    "meaning": "植物纏繞的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "Volubilate through the introduction without losing the audience. 流暢快速地說完開場，同時不要失去聽眾。",
       "Volubilate only after you have organized the main points. 先整理好重點，再流暢快速地發言。"
@@ -55197,8 +55201,8 @@
   },
   {
     "word": "voluntative",
-    "meaning": "表示意圖或意願的",
-    "partOfSpeech": "adjective",
+    "meaning": "文法上的意願式、表示意願的語法形式",
+    "partOfSpeech": "noun",
     "sentences": [
       "Voluntative language showed that the witness agreed freely. 表示意願的語句顯示證人是自由同意的。",
       "Voluntative gestures helped the volunteer understand the request. 表示意圖的手勢幫助志工了解要求。"
@@ -56050,7 +56054,7 @@
   },
   {
     "word": "vomito",
-    "meaning": "嘔吐；吐出的東西",
+    "meaning": "重症黃熱病；重症黃熱病伴隨的黑色嘔吐物",
     "partOfSpeech": "noun",
     "sentences": [
       "Vomito was used by the old text for violent vomiting. 舊文獻用這個術語指劇烈的嘔吐。",
@@ -56153,7 +56157,7 @@
   },
   {
     "word": "vondsira",
-    "meaning": "冷僻的專名或舊稱",
+    "meaning": "非洲、馬達加斯加的一種獴，vansire 的異拼",
     "partOfSpeech": "noun",
     "sentences": [
       "Vondsira was listed by the archive as an obscure proper name. 檔案把這個名稱列為一個冷僻的專名。",
@@ -56410,7 +56414,7 @@
   },
   {
     "word": "vorondreo",
-    "meaning": "冷僻的專名或舊稱",
+    "meaning": "冠鴗，馬達加斯加鳥類",
     "partOfSpeech": "noun",
     "sentences": [
       "Vorondreo was listed by the old register as a rare name. 舊名冊把這個名稱列成一個罕見名字。",
@@ -56503,7 +56507,7 @@
   },
   {
     "word": "vorticel",
-    "meaning": "小漩渦；旋轉的小渦流",
+    "meaning": "鐘形蟲，vorticella 的異拼",
     "partOfSpeech": "noun",
     "sentences": [
       "A tiny vorticel formed in the spinning stream. 旋轉的水流中形成了一個小漩渦。",
@@ -56742,7 +56746,7 @@
   },
   {
     "word": "vortiginous",
-    "meaning": "旋暈的；頭暈目眩的",
+    "meaning": "旋渦狀的、繞中心快速旋轉的",
     "partOfSpeech": "adjective",
     "sentences": [
       "After the fall, he felt vortiginous and dizzy. 跌倒後，他感到旋暈又頭暈。",
@@ -57041,8 +57045,8 @@
   },
   {
     "word": "Votish",
-    "meaning": "與誓言或還願供物有關的",
-    "partOfSpeech": "adjective",
+    "meaning": "瓦佳語，Votic 的異拼",
+    "partOfSpeech": "noun",
     "sentences": [
       "Votish, the altar had a inscription carved into the stone. 祭壇石面刻著與誓願供物有關的銘文。",
       "Votish symbols covered the old offering bowl. 博物館展示了一件古老的還願供品。"
@@ -58550,7 +58554,7 @@
   },
   {
     "word": "vulgus",
-    "meaning": "平民；一般大眾",
+    "meaning": "英國舊時學校的拉丁文或希臘文短詩習作",
     "partOfSpeech": "noun",
     "sentences": [
       "Vulgus gathered outside the palace to hear the announcement. 平民聚集在宮殿外聽取公告。",
@@ -58815,7 +58819,7 @@
   },
   {
     "word": "Vulpeculid",
-    "meaning": "狐科動物；似狐狸的動物",
+    "meaning": "狐狸座流星群的流星",
     "partOfSpeech": "noun",
     "sentences": [
       "Vulpeculid had a narrow muzzle and a long, bushy tail. 這種狐科動物有細長口鼻與蓬鬆長尾。",
@@ -58850,7 +58854,7 @@
   },
   {
     "word": "vulpic",
-    "meaning": "狐狸般的；像狐狸的",
+    "meaning": "狐衣酸的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Vulpic features helped the mask look cunning and alert. 狐狸般的特徵讓面具看起來機警狡猾。",
@@ -59398,8 +59402,8 @@
   },
   {
     "word": "vum",
-    "meaning": "古字或罕見的聲音形式",
-    "partOfSpeech": "noun",
+    "meaning": "發誓",
+    "partOfSpeech": "verb",
     "sentences": [
       "Vum appeared as a brief sound in the old comic strip. 這個古字在舊漫畫中表示短促聲音。",
       "Vum was preserved in a dialect note from the nineteenth century. 這個罕見形式保留在十九世紀的方言筆記中。"

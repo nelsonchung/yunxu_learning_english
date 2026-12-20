@@ -1132,7 +1132,7 @@
   },
   {
     "word": "racemation",
-    "meaning": "消旋化作用",
+    "meaning": "葡萄串；採集葡萄串；古義指消旋化作用",
     "partOfSpeech": "noun",
     "sentences": [
       "Heat during storage can accelerate racemation in some compounds. 儲存時的高溫可能加速某些化合物的消旋化作用。",
@@ -2983,7 +2983,7 @@
   },
   {
     "word": "radiative",
-    "meaning": "放射性的；輻射的",
+    "meaning": "輻射的；與輻射有關的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The radiative heat from the fire warmed the entire tent. 火堆散出的輻射熱把整個帳篷都烘暖了。",
@@ -3575,7 +3575,7 @@
   },
   {
     "word": "radioactinium",
-    "meaning": "放射錒；舊稱的放射性釷同位素。",
+    "meaning": "放射性釷-227 的舊稱",
     "partOfSpeech": "noun",
     "sentences": [
       "Radioactinium is an old name for a radioactive thorium isotope. 放射錒是某種放射性釷同位素的舊稱。",
@@ -10635,7 +10635,7 @@
   },
   {
     "word": "randan",
-    "meaning": "狂歡式的酒宴或喧鬧聚會；舊式舞曲",
+    "meaning": "蘇格蘭語指喧鬧、狂歡；三人划船用的小船；二次篩過的細麩皮",
     "partOfSpeech": "noun",
     "sentences": [
       "The students ended finals week with a noisy randan downtown. 學生們在市中心用一場喧鬧的狂歡結束了期末週。",
@@ -11181,7 +11181,7 @@
   },
   {
     "word": "ranid",
-    "meaning": "蛙科的；蛙科動物",
+    "meaning": "蛙科動物、真蛙科的蛙",
     "partOfSpeech": "noun",
     "sentences": [
       "The ranid leapt into the grass before I could take a photo. 那隻蛙科動物在我來得及拍照前就跳進了草叢。",
@@ -24239,7 +24239,7 @@
   },
   {
     "word": "rebore",
-    "meaning": "再度感到厭煩；重新弄得無聊",
+    "meaning": "重新鏜孔；擴大或修正既有孔洞",
     "partOfSpeech": "verb",
     "sentences": [
       "The lecture started to rebore the students after the long examples. 那場講座在冗長例子之後，開始讓學生又覺得無聊了。",
@@ -24788,7 +24788,7 @@
   },
   {
     "word": "rebuke",
-    "meaning": "責備；斥責",
+    "meaning": "（動詞）責備、斥責；（名詞）責備、斥責",
     "partOfSpeech": "verb",
     "sentences": [
       "The teacher rebuked the student for interrupting the class. 老師責備那名學生打斷上課。",
@@ -24799,6 +24799,10 @@
     ],
     "sourceTags": [
       "collegeSignals"
+    ],
+    "partsOfSpeech": [
+      "verb",
+      "noun"
     ]
   },
   {
@@ -30387,7 +30391,7 @@
   },
   {
     "word": "reconcert",
-    "meaning": "再次使不安",
+    "meaning": "重新共同策劃、再次協調",
     "partOfSpeech": "verb",
     "sentences": [
       "The sudden siren did not reconcert the trained dog. 突然的警報聲沒有再次讓受訓過的狗慌亂。",
@@ -41257,7 +41261,7 @@
   },
   {
     "word": "refined",
-    "meaning": "精確，沒有不精確，特別是： 睿智，有時過於微妙或假裝睿智。微妙、謹慎、深思熟慮。",
+    "meaning": "精緻的、優雅的、有教養的；精煉的、精製的；精密的、細緻的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The argument, while not persuasive, is quite refined. 這個論點雖然沒有說服力，但相當精煉。",
@@ -45877,8 +45881,8 @@
   },
   {
     "word": "registrary",
-    "meaning": "登記的；註冊處的",
-    "partOfSpeech": "adjective",
+    "meaning": "劍橋大學的註冊長、首席行政官；舊時指登記官",
+    "partOfSpeech": "noun",
     "sentences": [
       "The registrary desk stayed open until the last student arrived. 註冊櫃台一直開到最後一位學生抵達。",
       "They used a registrary stamp to mark the completed forms. 他們用註冊處印章來蓋已完成的表格。"
@@ -46982,7 +46986,7 @@
   },
   {
     "word": "Regularia",
-    "meaning": "拉丁化專名；罕見名稱",
+    "meaning": "舊分類中的規則海膽類，即圓形、輻射對稱的海膽",
     "partOfSpeech": "noun",
     "sentences": [
       "The catalog listed Regularia as a Latinized name that needed further identification. 目錄把它列為拉丁化專名，還需要再辨認。",
@@ -53173,7 +53177,7 @@
   },
   {
     "word": "reletter",
-    "meaning": "重新寫信給；再次寄信",
+    "meaning": "更改字母或字樣；重新標示文字",
     "partOfSpeech": "verb",
     "sentences": [
       "I had to reletter my professor with a clearer request. 我不得不重新寫信給教授，把請求說得更清楚。",
@@ -54140,7 +54144,7 @@
   },
   {
     "word": "reliquian",
-    "meaning": "與聖物有關的；聖物收藏者",
+    "meaning": "與聖物有關的；聖物的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The chapel had a quiet, reliquian atmosphere. 那座小教堂有一種安靜而帶聖物色彩的氣氛。",
@@ -54970,7 +54974,7 @@
   },
   {
     "word": "remanation",
-    "meaning": "再次散發；再發散",
+    "meaning": "回歸；再吸收",
     "partOfSpeech": "noun",
     "sentences": [
       "The sensor detected remanation of heat after the machine shut down. 感測器偵測到機器關閉後仍有熱量再散發。",
@@ -58267,7 +58271,7 @@
   },
   {
     "word": "rendzina",
-    "meaning": "黑鈣土；黑色石灰質土壤",
+    "meaning": "黑色石灰土",
     "partOfSpeech": "noun",
     "sentences": [
       "The valley's rendzina supports hardy grass and herbs. 山谷裡的黑鈣土適合耐旱草本生長。",
@@ -62261,7 +62265,7 @@
   },
   {
     "word": "repetitive",
-    "meaning": "類似的情況多次發生；包含重複；重複。",
+    "meaning": "重複的；反覆發生的；一再重複的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The lecture was too repetitive and lost its impact. 講座過於重複，失去了影響力。",
@@ -66002,7 +66006,7 @@
   },
   {
     "word": "reptatorial",
-    "meaning": "爬行類的",
+    "meaning": "爬行的；匍匐的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The museum displayed reptatorial fossils from ancient layers. 博物館展示了來自古老地層的爬行類化石。",
@@ -72844,7 +72848,7 @@
   },
   {
     "word": "respectant",
-    "meaning": "恭敬的；表示尊敬的",
+    "meaning": "紋章與錢幣學用語，面對面的、相向的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Her respectful smile gave the room a respectant mood. 她那抹恭敬的微笑讓房間裡充滿尊敬的氣氛。",
@@ -73774,7 +73778,7 @@
   },
   {
     "word": "ressala",
-    "meaning": "書信；短文",
+    "meaning": "英屬印度的騎兵團",
     "partOfSpeech": "noun",
     "sentences": [
       "The scholar wrote a ressala to explain his findings. 那位學者寫了一篇短文來說明他的研究發現。",
@@ -77721,7 +77725,7 @@
   },
   {
     "word": "retem",
-    "meaning": "重測；再試一次",
+    "meaning": "聖經中的一種開白花的灌木、羅騰樹",
     "partOfSpeech": "noun",
     "sentences": [
       "The lab scheduled a retem before the final review. 實驗室在最後審查前安排了一次重測。",
@@ -78405,7 +78409,7 @@
   },
   {
     "word": "Reticularia",
-    "meaning": "舊分類群",
+    "meaning": "舊分類中的網狀根足類，包含有孔蟲等的根足蟲類群",
     "partOfSpeech": "noun",
     "sentences": [
       "The old textbook grouped the specimen under Reticularia. 舊教科書把這個標本歸入舊分類群。",
@@ -78492,7 +78496,7 @@
   },
   {
     "word": "reticulation",
-    "meaning": "網狀結構；網紋；網絡化",
+    "meaning": "網狀結構；網紋；網路化",
     "partOfSpeech": "noun",
     "sentences": [
       "The reticulation on the skin was caused by the cold. 皮膚上的網紋是因為寒冷造成的。",
@@ -84412,8 +84416,8 @@
   },
   {
     "word": "rever",
-    "meaning": "敬仰；尊崇",
-    "partOfSpeech": "verb",
+    "meaning": "服裝的翻領；翻折而成的領片，revers 的變體",
+    "partOfSpeech": "noun",
     "sentences": [
       "Many students rever the teacher for her patience. 許多學生因為老師的耐心而敬仰她。",
       "The village began to rever the old bridge as a symbol of memory. 那個村莊開始把那座老橋尊崇為記憶的象徵。"
@@ -85354,8 +85358,8 @@
   },
   {
     "word": "revestiary",
-    "meaning": "禮服的；衣袍的",
-    "partOfSpeech": "adjective",
+    "meaning": "教堂的聖衣室、祭衣存放處，vestry 的舊稱",
+    "partOfSpeech": "noun",
     "sentences": [
       "The chest holds revestiary items used only on feast days. 那只箱子收著只有節日時才會用到的禮服用品。",
       "A small label marks the revestiary cloth from the altar set. 一張小標籤標出那塊屬於祭壇整組用品的禮服布料。"
@@ -89488,7 +89492,7 @@
   },
   {
     "word": "rhein",
-    "meaning": "大黃素",
+    "meaning": "大黃酸",
     "partOfSpeech": "noun",
     "sentences": [
       "Rhein is a compound found in rhubarb. 大黃素是大黃中含有的一種化合物。",
@@ -90407,7 +90411,7 @@
   },
   {
     "word": "Rhinanthaceae",
-    "meaning": "黃鷺草科",
+    "meaning": "鼻花科，舊分類中歸於玄參科的植物科名",
     "partOfSpeech": "noun",
     "sentences": [
       "Rhinanthaceae includes many meadow plants. 黃鷺草科包含許多草地植物。",
@@ -91915,7 +91919,7 @@
   },
   {
     "word": "rhizogen",
-    "meaning": "促根物質",
+    "meaning": "舊植物學術語，寄生於他種植物根部、無綠葉的開花植物",
     "partOfSpeech": "noun",
     "sentences": [
       "Gardeners sometimes use a rhizogen to encourage cuttings to root. 園丁有時會用這種物質來促進扦插生根。",
@@ -92329,7 +92333,7 @@
   },
   {
     "word": "Rhizopus",
-    "meaning": "根霉屬",
+    "meaning": "根黴屬",
     "partOfSpeech": "noun",
     "sentences": [
       "Rhizopus often grows quickly on bread kept too long. 根霉屬常常在放太久的麵包上迅速生長。",
@@ -92665,7 +92669,7 @@
   },
   {
     "word": "Rhodesian",
-    "meaning": "羅德西亞的；羅德西亞人",
+    "meaning": "（形容詞）羅德西亞的；（名詞）羅德西亞人",
     "partOfSpeech": "adjective",
     "sentences": [
       "The Rhodesian farm was famous for its wide fields. 那座羅德西亞的農場以寬闊的田地聞名。",
@@ -92680,6 +92684,10 @@
     "sourceTags": [
       "collegeSignals",
       "toeicSignals"
+    ],
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
     ]
   },
   {
@@ -96293,7 +96301,7 @@
   },
   {
     "word": "ricinium",
-    "meaning": "蓖麻相關化合物",
+    "meaning": "古羅馬婦女穿的披風、短斗篷",
     "partOfSpeech": "noun",
     "sentences": [
       "The old paper listed ricinium as a rare castor-bean compound. 舊文獻把它列為一種罕見的蓖麻化合物。",
@@ -97584,8 +97592,8 @@
   },
   {
     "word": "riempie",
-    "meaning": "義大利語第三人稱單數形式，表示填滿",
-    "partOfSpeech": "verb",
+    "meaning": "南非英語指皮條，尤指椅背交叉編織用的皮條",
+    "partOfSpeech": "noun",
     "sentences": [
       "In Italian, riempie means he or she fills. 在義大利語裡，這是表示第三人稱單數填滿的形式。",
       "The exercise asked students to recognize riempie in a short sentence. 這個練習要學生在短句中辨認這個形式。"
@@ -101977,7 +101985,7 @@
   },
   {
     "word": "ritling",
-    "meaning": "小儀式；小型典禮",
+    "meaning": "英國方言指一窩或一家中最弱小的幼崽；弱小者，reckling 的變體",
     "partOfSpeech": "noun",
     "sentences": [
       "The school held a ritling for the new students. 學校為新生舉行了一個小型典禮。",
@@ -104633,7 +104641,7 @@
   },
   {
     "word": "rochelime",
-    "meaning": "羅謝爾石灰；一種舊式化學物質",
+    "meaning": "英國用語指生石灰；塊狀石灰",
     "partOfSpeech": "noun",
     "sentences": [
       "The chemist wrote rochelime on the old jar. 化學家在那個舊罐子上寫著羅歇萊姆。",
@@ -105151,7 +105159,7 @@
   },
   {
     "word": "rocklay",
-    "meaning": "岩層；石層的鋪設",
+    "meaning": "蘇格蘭語的短斗篷，rokelay 的變體",
     "partOfSpeech": "noun",
     "sentences": [
       "The quarry exposed a clear rocklay. 採石場露出清楚的岩層。",
@@ -108283,7 +108291,7 @@
   },
   {
     "word": "Romany",
-    "meaning": "羅姆人；羅姆語",
+    "meaning": "（名詞）羅姆人；羅姆語；（形容詞）羅姆人的；羅姆語的",
     "partOfSpeech": "noun",
     "sentences": [
       "She studied Romany songs and family traditions for her thesis. 她為了論文研究羅姆人的歌曲與家族傳統。",
@@ -108294,6 +108302,10 @@
     ],
     "sourceTags": [
       "collegeSignals"
+    ],
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
     ]
   },
   {
@@ -111149,7 +111161,7 @@
   },
   {
     "word": "rosanilin",
-    "meaning": "玫瑰胺",
+    "meaning": "玫瑰苯胺，rosaniline 的變體，製造品紅染料的有機鹼",
     "partOfSpeech": "noun",
     "sentences": [
       "The chemist studied rosanilin in the lab. 那位化學家在實驗室研究玫瑰胺。",
@@ -111900,7 +111912,7 @@
   },
   {
     "word": "Rosicrucian",
-    "meaning": "玫瑰十字會的；玫瑰十字會成員",
+    "meaning": "（形容詞）玫瑰十字會的；（名詞）玫瑰十字會成員",
     "partOfSpeech": "adjective",
     "sentences": [
       "The book described a Rosicrucian tradition. 這本書描述了一種玫瑰十字會傳統。",
@@ -111911,6 +111923,10 @@
     ],
     "sourceTags": [
       "collegeSignals"
+    ],
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
     ]
   },
   {
@@ -112751,7 +112767,7 @@
   },
   {
     "word": "rotalian",
-    "meaning": "羅馬聖輪法院的",
+    "meaning": "Rotalia 屬有孔蟲的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The lawyer studied a rotalian ruling before the hearing. 開庭前，那位律師先研究了一份羅馬聖輪法院的裁定。",
@@ -116398,7 +116414,7 @@
   },
   {
     "word": "Roxburghiaceae",
-    "meaning": "羅克斯堡木科",
+    "meaning": "百部科的舊稱",
     "partOfSpeech": "noun",
     "sentences": [
       "The botanist placed the species in Roxburghiaceae. 植物學家把這個物種歸入羅克斯堡木科。",
@@ -116681,8 +116697,8 @@
   },
   {
     "word": "royt",
-    "meaning": "喧鬧；胡鬧",
-    "partOfSpeech": "verb",
+    "meaning": "頑皮的、吵鬧的、放縱的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "The boys began to royt in the hallway after lunch. 午餐後，那群男孩開始在走廊胡鬧。",
       "Do not royt near the sleeping baby. 不要在熟睡的嬰兒旁邊吵鬧。"
@@ -120212,7 +120228,7 @@
   },
   {
     "word": "Rumanian",
-    "meaning": "羅馬尼亞的",
+    "meaning": "（形容詞）羅馬尼亞的；（名詞）羅馬尼亞人；羅馬尼亞語",
     "partOfSpeech": "adjective",
     "sentences": [
       "She studies Rumanian folk dance at college. 她在大學研究羅馬尼亞民俗舞蹈。",
@@ -120223,6 +120239,10 @@
     ],
     "sourceTags": [
       "collegeSignals"
+    ],
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
     ]
   },
   {

@@ -17587,7 +17587,7 @@
   },
   {
     "word": "impending",
-    "meaning": "接近;臨近；即將發生或預期發生。",
+    "meaning": "即將發生的、迫近的、即將來臨的",
     "partOfSpeech": "adjective",
     "sentences": [
       "I have no time right now because of an impending paper submission deadline. 由於論文提交截止日期即將到來，我現在沒有時間。",
@@ -54270,7 +54270,7 @@
   },
   {
     "word": "informed",
-    "meaning": "受指示；了解某一事實或教育領域。",
+    "meaning": "見多識廣的、消息靈通的、知情的、了解情況的",
     "partOfSpeech": "adjective",
     "sentences": [
       "An informed young man delivered a lecture on the history of modern art. 一位見多識廣的年輕人發表了關於現代藝術史的講座。",
@@ -71632,8 +71632,8 @@
   },
   {
     "word": "inspoke",
-    "meaning": "輪輻插入（技術術語）",
-    "partOfSpeech": "adjective",
+    "meaning": "（古）對…說話、把…注入心中（inspeak 的過去式）",
+    "partOfSpeech": "verb",
     "sentences": [
       "The inspoke wheel design was unique. 輪輻插入的車輪設計很獨特。",
       "Inspoke patterns distribute weight evenly. 輪輻插入的模式均勻分配重量。"
@@ -75056,7 +75056,7 @@
   },
   {
     "word": "intechnicality",
-    "meaning": "技術性；技巧細節",
+    "meaning": "缺乏專業性、不符合專業規範；不合技術規範之處",
     "partOfSpeech": "noun",
     "sentences": [
       "The intechnicality of the process challenged beginners. 過程的技術性挑戰了初學者。",
@@ -76221,7 +76221,7 @@
   },
   {
     "word": "intemporal",
-    "meaning": "顳顬骨的（解剖學）",
+    "meaning": "非時間的、超越時間的、永恆的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The intemporal region is near the temple. 顳顬骨區域靠近太陽穴。",
@@ -76236,7 +76236,7 @@
   },
   {
     "word": "intemporally",
-    "meaning": "顳顬骨地（解剖學）",
+    "meaning": "超越時間地、永恆地",
     "partOfSpeech": "adverb",
     "sentences": [
       "The nerve runs intemporally across the skull. 神經在顱骨上顳顬骨地延伸。",
@@ -77601,8 +77601,8 @@
   },
   {
     "word": "interapplication",
-    "meaning": "應用程序間的；跨應用的",
-    "partOfSpeech": "noun",
+    "meaning": "應用程式之間的、跨應用程式的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "Interapplication communication enables data sharing. 應用程序間的通信使數據共享成為可能。",
       "Interapplication protocols standardize interactions. 跨應用協議使交互標準化。"
@@ -78066,7 +78066,7 @@
   },
   {
     "word": "interbonding",
-    "meaning": "相互鍵合；交叉鏈接",
+    "meaning": "相互鍵合；交叉連結",
     "partOfSpeech": "noun",
     "sentences": [
       "Interbonding between molecules creates strong materials. 分子之間的相互鍵合創造了堅固的材料。",
@@ -78561,7 +78561,7 @@
   },
   {
     "word": "intercatenated",
-    "meaning": "相互鏈接的；連環的",
+    "meaning": "相互連結的；連環的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The intercatenated chains formed a strong mesh. 相互鏈接的鏈條形成了堅固的網格。",
@@ -82315,8 +82315,8 @@
   },
   {
     "word": "interfederation",
-    "meaning": "聯邦之間的；聯盟之間的",
-    "partOfSpeech": "adjective",
+    "meaning": "聯邦之間的聯合；跨聯邦組織",
+    "partOfSpeech": "noun",
     "sentences": [
       "The treaty created an interfederation council. 那份條約成立了一個聯盟之間的議會。",
       "Interfederation trade grew after the border rules changed. 邊境規則改變後，聯邦之間的貿易成長了。"
@@ -86021,7 +86021,7 @@
   },
   {
     "word": "interlucation",
-    "meaning": "透光；透出的光線",
+    "meaning": "（古）疏伐林木以透光",
     "partOfSpeech": "noun",
     "sentences": [
       "The interlucation of the curtain made the room glow softly. 窗簾的透光讓房間柔和地發亮。",
@@ -86067,7 +86067,7 @@
   },
   {
     "word": "interluder",
-    "meaning": "闖入者；插話者",
+    "meaning": "幕間劇演員",
     "partOfSpeech": "noun",
     "sentences": [
       "The interluder broke into the meeting uninvited. 那名闖入者未經邀請就闖進了會議。",
@@ -86983,7 +86983,7 @@
   },
   {
     "word": "intermercurial",
-    "meaning": "與水星或水銀有關的；多變的",
+    "meaning": "（天文）水星與太陽之間的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The essay used intermercurial as a poetic term for change. 那篇文章把與水星或水銀有關當作描寫變化的詩性詞語。",
@@ -87171,7 +87171,7 @@
   },
   {
     "word": "intermewed",
-    "meaning": "被關住的；被封在裡面的",
+    "meaning": "（鷹獵，指鷹）在拘養中完成一次換羽的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The intermewed animals were released after the inspection. 檢查後，那些被關住的動物被放出來了。",
@@ -87765,7 +87765,7 @@
   },
   {
     "word": "intermodillion",
-    "meaning": "斗拱間小托座；建築上的小模塊",
+    "meaning": "（建築）兩托飾之間的空間",
     "partOfSpeech": "noun",
     "sentences": [
       "The old temple had a tiny intermodillion beneath the roof line. 那座古廟的屋簷下有一個小小的斗拱間托座。",
@@ -88110,7 +88110,7 @@
   },
   {
     "word": "intermutule",
-    "meaning": "建築小托座；小模件",
+    "meaning": "（建築）兩飛簷托塊之間的空間",
     "partOfSpeech": "noun",
     "sentences": [
       "The museum plaque described the stone intermutule below the cornice. 博物館牌示描述了簷口下方的石製小托座。",
@@ -88127,7 +88127,7 @@
   },
   {
     "word": "intern",
-    "meaning": "實習生，拘留",
+    "meaning": "（名詞）實習生；（動詞）拘留、拘禁；擔任實習生",
     "partOfSpeech": "noun",
     "sentences": [
       "He is working as an intern at a local technology company. 他在當地一家科技公司擔任實習生。",
@@ -88142,6 +88142,10 @@
     "sourceTags": [
       "collegeSignals",
       "toeicSignals"
+    ],
+    "partsOfSpeech": [
+      "noun",
+      "verb"
     ]
   },
   {
@@ -90288,7 +90292,7 @@
   },
   {
     "word": "interpolar",
-    "meaning": "在中間插入的；內插的",
+    "meaning": "兩極之間的、極間的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The interpolar mark was added between the two signs. 那個中間插入的記號加在兩個標記之間。",
@@ -90426,7 +90430,7 @@
   },
   {
     "word": "interpole",
-    "meaning": "中間的桿；插桿；過渡支點",
+    "meaning": "（電機）間極、換向極",
     "partOfSpeech": "noun",
     "sentences": [
       "The tent used an interpole for extra support. 那頂帳篷用了一根中間支桿來增加支撐。",
@@ -91955,7 +91959,7 @@
   },
   {
     "word": "interreticular",
-    "meaning": "網狀層之間的；網絡之間的",
+    "meaning": "網狀層之間的；網路之間的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The doctor studied interreticular tissue in the sample. 醫生研究了樣本中的網狀層之間組織。",
@@ -91972,7 +91976,7 @@
   },
   {
     "word": "interreticulation",
-    "meaning": "網狀交錯；網絡化結構",
+    "meaning": "網狀交錯；網路化結構",
     "partOfSpeech": "noun",
     "sentences": [
       "The map showed a dense interreticulation of streets and paths. 那張地圖顯示出街道與小徑密集交錯的網狀結構。",
@@ -93507,8 +93511,8 @@
   },
   {
     "word": "interspeaker",
-    "meaning": "說話者之間的；講者之間的互動",
-    "partOfSpeech": "noun",
+    "meaning": "（語言學）說話者之間的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "The podcast relied on clear interspeaker timing. 那個播客依賴清楚的說話者之間節奏。",
       "Good interspeaker balance makes a conversation easier to follow. 良好的講者間平衡讓對話更容易理解。"
@@ -93816,7 +93820,7 @@
   },
   {
     "word": "interstadial",
-    "meaning": "間冰期內較暖和的階段；冰期中的間暖期",
+    "meaning": "（地質）間冰段的、冰期中較暖短暫時期的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The geologist described an interstadial phase in the ice record. 地質學家描述了冰河紀錄中的一段間暖期。",
@@ -94148,8 +94152,8 @@
   },
   {
     "word": "interstreak",
-    "meaning": "夾有條紋；條紋間的",
-    "partOfSpeech": "noun",
+    "meaning": "條紋之間的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "The fabric had a pale interstreak of blue. 那塊布上夾著一條淡藍色的條紋。",
       "A dark interstreak ran through the stone. 一條深色條紋穿過那塊石頭。"
@@ -96953,7 +96957,7 @@
   },
   {
     "word": "intestable",
-    "meaning": "無法驗證的；無法測試的",
+    "meaning": "無立遺囑能力的、無資格立遺囑的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The claim was intestable, so the court could not settle it quickly. 那項主張無法驗證，所以法院無法很快裁定。",
@@ -97132,7 +97136,7 @@
   },
   {
     "word": "intextine",
-    "meaning": "文本中的插入部分；文中片段",
+    "meaning": "（花粉粒的）中層膜、外壁內層",
     "partOfSpeech": "noun",
     "sentences": [
       "The editor removed one intextine from the draft. 編輯從草稿中刪掉了一段文中片段。",
@@ -99655,8 +99659,8 @@
   },
   {
     "word": "intrait",
-    "meaning": "內在的；向內的",
-    "partOfSpeech": "adjective",
+    "meaning": "（植物藥）乾燥前先使酵素失活所製成的萃取物",
+    "partOfSpeech": "noun",
     "sentences": [
       "The author used intrait as a short label for inner details. 撰寫者用內在當作內部細節的簡寫標籤。",
       "The design has an intrait layer that is hidden from view. 這個設計有一層外觀看不到的內層。"
@@ -102358,7 +102362,7 @@
   },
   {
     "word": "intrenchant",
-    "meaning": "不尖銳的；不犀利的",
+    "meaning": "（古）不可割傷的、無法劃傷的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The editor thought the remark was intrenchant and vague. 編輯覺得那句評論不尖銳，而且很模糊。",
@@ -105049,8 +105053,8 @@
   },
   {
     "word": "inunct",
-    "meaning": "塗抹藥膏的；塗油膏的",
-    "partOfSpeech": "adjective",
+    "meaning": "塗抹藥膏、塗油膏、塗敷",
+    "partOfSpeech": "verb",
     "sentences": [
       "The inunct skin looked shiny after treatment. 塗過藥膏的皮膚在治療後看起來有光澤。",
       "An inunct wound should be kept clean and covered. 塗過藥膏的傷口應保持清潔並覆蓋。"
@@ -105701,7 +105705,7 @@
   },
   {
     "word": "invalescence",
-    "meaning": "病勢衰弱；日漸衰退",
+    "meaning": "（古）強壯、健康",
     "partOfSpeech": "noun",
     "sentences": [
       "The invalescence of the patient worried the family. 病人的病勢衰弱讓家人很擔心。",
@@ -105718,7 +105722,7 @@
   },
   {
     "word": "invalid",
-    "meaning": "病人, 殘疾者",
+    "meaning": "（名詞）病人、久病者、病弱者；（形容詞）無效的、無根據的、法律上無效的",
     "partOfSpeech": "noun",
     "sentences": [
       "Researchers are studying how to prevent invalid. 研究人員正在研究如何預防病人。",
@@ -105729,6 +105733,10 @@
     ],
     "sourceTags": [
       "collegeSignals"
+    ],
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
     ]
   },
   {
@@ -106135,7 +106143,7 @@
   },
   {
     "word": "invariantive",
-    "meaning": "不變的；保持恒定的",
+    "meaning": "不變的；保持恆定的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The scientist called the result invariantive across tests. 科學家稱這個結果在各次測試中都保持不變。",
@@ -106152,7 +106160,7 @@
   },
   {
     "word": "invariantively",
-    "meaning": "不變地；恒定地",
+    "meaning": "不變地；恆定地",
     "partOfSpeech": "adverb",
     "sentences": [
       "The value stayed invariantively the same. 這個數值始終保持不變。",
@@ -106288,7 +106296,7 @@
   },
   {
     "word": "invection",
-    "meaning": "傳送；輸送；運入",
+    "meaning": "（古）抨擊、譴責、罵詞",
     "partOfSpeech": "noun",
     "sentences": [
       "River water caused the invection of fine soil. 河水造成細土被帶入。",
@@ -107083,7 +107091,7 @@
   },
   {
     "word": "inversatile",
-    "meaning": "可反轉的；可向相反方向轉動的",
+    "meaning": "（植物，指花藥）不活動的、固定不轉動的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The device uses an inversatile hinge for easy folding. 那個裝置使用可反轉的鉸鏈，方便摺疊。",
@@ -108270,7 +108278,7 @@
   },
   {
     "word": "invinate",
-    "meaning": "使活化；使更有生氣",
+    "meaning": "（神學，古）使臨現於酒中",
     "partOfSpeech": "verb",
     "sentences": [
       "The color helped invinate the plain room. 那個顏色讓單調的房間變得更有生氣。",
@@ -108287,7 +108295,7 @@
   },
   {
     "word": "invination",
-    "meaning": "活化；注入生氣",
+    "meaning": "（神學）基督寶血臨在於聖餐酒中之說",
     "partOfSpeech": "noun",
     "sentences": [
       "The artist aimed for an invination of the whole gallery. 那位藝術家想讓整個展廳充滿活力。",
@@ -108589,7 +108597,7 @@
   },
   {
     "word": "inviscation",
-    "meaning": "使隱形；使看不見的過程",
+    "meaning": "（古）與唾液混合、唾液浸潤",
     "partOfSpeech": "noun",
     "sentences": [
       "The story described an inviscation spell. 那個故事描述了一個讓人隱形的咒語。",
@@ -108640,8 +108648,8 @@
   },
   {
     "word": "invised",
-    "meaning": "使隱形的；被隱去的",
-    "partOfSpeech": "verb",
+    "meaning": "（古）看不見的、未被看見的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "The editor invised the background so the title stood out. 編輯把背景隱去，讓標題更突出。",
       "A shadow invised the shape against the wall. 陰影把牆上的形狀藏得幾乎看不見。"
@@ -108912,8 +108920,8 @@
   },
   {
     "word": "invitiate",
-    "meaning": "邀請；引入；吸引進來",
-    "partOfSpeech": "verb",
+    "meaning": "未敗壞的、未受損害的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "The host tried to invitiate the shy students into the group. 主人試著把害羞的學生邀請進團體裡。",
       "A bright sign can invitiate customers into the store. 鮮明的招牌可以吸引顧客走進店裡。"
@@ -109000,7 +109008,7 @@
   },
   {
     "word": "invitrifiable",
-    "meaning": "可變得更有吸引力的；可被邀請化的",
+    "meaning": "不能玻璃化的、無法燒製成玻璃的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The plain room was invitrifiable with a few plants. 那個樸素的房間只要放幾盆植物就能變得更有吸引力。",
@@ -109786,7 +109794,7 @@
   },
   {
     "word": "invultuation",
-    "meaning": "以神聖形象包裝；神化的做法",
+    "meaning": "以蠟像或泥像施針咒害人的巫術",
     "partOfSpeech": "noun",
     "sentences": [
       "The article warned against the invultuation of public figures. 那篇文章提醒人們不要把公眾人物神化。",
@@ -109990,8 +109998,8 @@
   },
   {
     "word": "inwick",
-    "meaning": "把燈芯塞入；導入燈芯",
-    "partOfSpeech": "verb",
+    "meaning": "（冰壺）內擊球；使己方壺擦過另一顆壺內側後滑近圓心的擊法",
+    "partOfSpeech": "noun",
     "sentences": [
       "She inwicked the candle before lighting it. 她先把燈芯整理好，才點燃蠟燭。",
       "The craft lesson showed how to inwick a small lamp. 手作課示範了如何把燈芯裝入小燈。"
@@ -110669,7 +110677,7 @@
   },
   {
     "word": "iodo",
-    "meaning": "含碘的；碘基的前綴",
+    "meaning": "表示含碘或碘基的構詞前綴",
     "partOfSpeech": "noun",
     "sentences": [
       "The prefix iodo appears in many chemistry terms. 含碘這個前綴常出現在許多化學名詞裡。",
@@ -110720,7 +110728,7 @@
   },
   {
     "word": "iodobromite",
-    "meaning": "碘溴酸鹽；含碘與溴的化合物",
+    "meaning": "碘溴銀礦",
     "partOfSpeech": "noun",
     "sentences": [
       "The lab record mentioned iodobromite in the mixture. 實驗記錄提到混合物中有碘溴酸鹽。",
@@ -110924,7 +110932,7 @@
   },
   {
     "word": "iodol",
-    "meaning": "碘醇；一種含碘化合物",
+    "meaning": "碘咯、四碘吡咯（一種外用防腐劑）",
     "partOfSpeech": "noun",
     "sentences": [
       "The chemist labeled the specimen as iodol. 化學家把樣本標記為碘醇。",
@@ -111060,7 +111068,7 @@
   },
   {
     "word": "iodopsin",
-    "meaning": "視紫質中的一類色素；碘紫質",
+    "meaning": "視紫藍質；視錐細胞中負責色覺的感光蛋白",
     "partOfSpeech": "noun",
     "sentences": [
       "The biology text described iodopsin in the eye. 生物課本描述了眼睛中的碘紫質。",
@@ -111415,7 +111423,7 @@
   },
   {
     "word": "Ionidium",
-    "meaning": "紫堇屬植物；一種小型草本植物屬名",
+    "meaning": "堇菜科的一屬；部分種類可作吐根代用品",
     "partOfSpeech": "noun",
     "sentences": [
       "Ionidium is mentioned in old botanical books. 紫堇屬植物在舊植物學書中有提到。",
@@ -112082,8 +112090,8 @@
   },
   {
     "word": "ipseand",
-    "meaning": "與自我相關的；偏向內在自我的",
-    "partOfSpeech": "adjective",
+    "meaning": "& 符號的舊稱（ampersand 的訛寫）",
+    "partOfSpeech": "noun",
     "sentences": [
       "The essay had an ipseand tone focused on the self. 那篇文章帶有偏向自我的語氣。",
       "He used an ipseand idea to describe inner identity. 他用一種與自我相關的概念來描述內在認同。"
@@ -112460,7 +112468,7 @@
   },
   {
     "word": "irascent",
-    "meaning": "帶紅色的；微紅發亮的",
+    "meaning": "發怒的、漸漸生氣的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The irascent sky looked red at sunset. 那片帶紅色的天空在日落時顯得特別鮮明。",
@@ -112872,7 +112880,7 @@
   },
   {
     "word": "Iresine",
-    "meaning": "雜色苋屬植物；彩葉植物屬",
+    "meaning": "彩葉草屬、血莧屬植物；彩葉植物屬",
     "partOfSpeech": "noun",
     "sentences": [
       "The gardener planted Iresine along the path. 園丁沿著小路種了雜色苋屬植物。",
@@ -112992,7 +113000,7 @@
   },
   {
     "word": "Iricism",
-    "meaning": "虹彩感；帶有虹彩的風格",
+    "meaning": "愛爾蘭式英語用法、愛爾蘭語特有的說法",
     "partOfSpeech": "noun",
     "sentences": [
       "The artist used Iricism to describe the glow in the paint. 藝術家用虹彩感來形容顏料中的光澤。",
@@ -113009,7 +113017,7 @@
   },
   {
     "word": "Iricize",
-    "meaning": "使帶有虹彩色彩；使呈現虹膜般效果",
+    "meaning": "使愛爾蘭化",
     "partOfSpeech": "verb",
     "sentences": [
       "The designer tried to Iricize the poster edges. 設計師嘗試讓海報邊緣呈現虹彩效果。",
@@ -113128,7 +113136,7 @@
   },
   {
     "word": "iridate",
-    "meaning": "鈧酸鹽；含銥的鹽類化合物",
+    "meaning": "銥酸鹽；含銥的鹽類化合物",
     "partOfSpeech": "noun",
     "sentences": [
       "The chemist identified an iridate in the sample. 化學家在樣本中辨認出一種鈧酸鹽。",
@@ -114459,7 +114467,7 @@
   },
   {
     "word": "irisin",
-    "meaning": "鸢尾素；運動相關的荷爾蒙",
+    "meaning": "鳶尾素；運動相關的荷爾蒙",
     "partOfSpeech": "noun",
     "sentences": [
       "Exercise may increase irisin in the body. 運動可能會提升體內的鸢尾素。",
@@ -114633,7 +114641,7 @@
   },
   {
     "word": "Iroha",
-    "meaning": "Iroha，日文傳統詩歌；字母排序用語",
+    "meaning": "伊呂波歌；日本傳統詩歌，亦用作假名排序",
     "partOfSpeech": "noun",
     "sentences": [
       "For Iroha, my mentor asked me to remember \"Iroha\" for tomorrow. 導師要我記住這個詞，明天會用到。",
@@ -114790,7 +114798,7 @@
   },
   {
     "word": "irone",
-    "meaning": "鐵器；鐵製物",
+    "meaning": "鳶尾酮；鳶尾根油中的芳香酮類",
     "partOfSpeech": "noun",
     "sentences": [
       "The inventory listed an irone among the old tools. 那份清單把一件鐵器列在舊工具中。",
@@ -115083,8 +115091,8 @@
   },
   {
     "word": "ironice",
-    "meaning": "鐵色的；像鐵的",
-    "partOfSpeech": "adjective",
+    "meaning": "（古）諷刺地、以反諷方式",
+    "partOfSpeech": "adverb",
     "sentences": [
       "The old box had an ironice gray surface. 那個舊盒子表面是鐵色的灰。",
       "An ironice coating gave the tool a dull look. 一層像鐵的塗層讓那工具看起來很暗。"
@@ -115862,7 +115870,7 @@
   },
   {
     "word": "irradicable",
-    "meaning": "可根除的；可消除的",
+    "meaning": "無法根除的、根深蒂固的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The doctor said the infection was irradicable with treatment. 醫生說這種感染可透過治療根除。",
@@ -115879,7 +115887,7 @@
   },
   {
     "word": "irradicate",
-    "meaning": "連根拔除；根除",
+    "meaning": "（罕）深植、使根深蒂固",
     "partOfSpeech": "verb",
     "sentences": [
       "They worked to irradicate the weeds from the garden. 他們努力把花園裡的雜草連根拔除。",
@@ -118927,7 +118935,7 @@
   },
   {
     "word": "irreprovable",
-    "meaning": "無法證明的；無法反駁的",
+    "meaning": "無可指責的、無可非議的、清白的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The claim was irreprovable without more evidence. 沒有更多證據時，那個主張無法證明。",
@@ -118944,7 +118952,7 @@
   },
   {
     "word": "irreprovableness",
-    "meaning": "無法證明；無法反駁的狀態",
+    "meaning": "無可指責、無可非議",
     "partOfSpeech": "noun",
     "sentences": [
       "The irreprovableness of the claim made the debate longer. 那個主張無法證明，所以辯論拖得更久。",
@@ -118961,7 +118969,7 @@
   },
   {
     "word": "irreprovably",
-    "meaning": "無法證明地；無法反駁地",
+    "meaning": "無可指責地、無可非議地",
     "partOfSpeech": "adverb",
     "sentences": [
       "The accusation was presented irreprovably by the speaker. 講者把那項指控說得像是無法反駁。",
@@ -120840,7 +120848,7 @@
   {
     "word": "Irritila",
     "meaning": "Irritila 族；墨西哥北部的一個原住民族群",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "The article described the history of the Irritila. 這篇文章介紹了這個名字的歷史。",
       "The Irritila lived in parts of northern Mexico. 這個名字人曾居住在墨西哥北部地區。"
@@ -121133,7 +121141,7 @@
   },
   {
     "word": "Irvingite",
-    "meaning": "Catholic Apostolic Church 的成員；Irving 派信徒",
+    "meaning": "歐文派信徒；使徒公教會（Edward Irving 創立的教派）成員",
     "partOfSpeech": "noun",
     "sentences": [
       "The historian referred to him as an Irvingite. 那位歷史學家把他稱為這個詞信徒。",
@@ -122538,7 +122546,7 @@
   },
   {
     "word": "ischiorrhogic",
-    "meaning": "希臘古典詩律中一種罕見的節奏形式",
+    "meaning": "古希臘詩律中指抑揚格詩行第二、四、六音步為揚揚格的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The scholar explained the ischiorrhogic line in lesson. 學者在課堂上解釋了這個詞詩行。",
@@ -123698,7 +123706,7 @@
   },
   {
     "word": "islay",
-    "meaning": "艾雷島；蘇格蘭的一座島",
+    "meaning": "冬青葉櫻桃；加州南部原住民傳統食用的一種櫻桃",
     "partOfSpeech": "noun",
     "sentences": [
       "We visited Islay during the summer. 我們在夏天造訪了艾雷島。",
@@ -123957,7 +123965,7 @@
   },
   {
     "word": "Ismaili",
-    "meaning": "伊斯瑪儀派信徒；伊斯瑪儀派的",
+    "meaning": "（名詞）伊斯瑪儀派信徒；（形容詞）伊斯瑪儀派的",
     "partOfSpeech": "noun",
     "sentences": [
       "The Ismaili family attended the ceremony. 那個伊斯瑪儀派家庭參加了儀式。",
@@ -123970,6 +123978,10 @@
     "sourceTags": [],
     "audienceTags": [
       "general"
+    ],
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
     ]
   },
   {
@@ -124127,8 +124139,8 @@
   },
   {
     "word": "iso",
-    "meaning": "表示同、等、相似或異構的前綴",
-    "partOfSpeech": "combining form",
+    "meaning": "表示相同、相等、相似或異構的構詞前綴",
+    "partOfSpeech": "noun",
     "sentences": [
       "Iso- often marks a word that means equal or similar. 前綴表示同、等、相似或異構的前綴- 常用來表示相等或相似。",
       "In chemistry, iso- can signal an isomeric relationship. 在化學裡，表示同、等、相似或異構的前綴- 可以表示異構關係。"
@@ -124688,7 +124700,7 @@
   },
   {
     "word": "isobenzofuran",
-    "meaning": "一種含氧稠環芳香化合物；苯并呋喃的異構名稱",
+    "meaning": "異苯並呋喃；苯並呋喃的異構物，一種含氧稠環芳香化合物",
     "partOfSpeech": "noun",
     "sentences": [
       "The chemist drew the ring system of isobenzofuran. 化學家畫出了一種含氧稠環芳香化合物的環系。",
@@ -125521,7 +125533,7 @@
   },
   {
     "word": "isochronic",
-    "meaning": "等時的；周期相同的",
+    "meaning": "等時的；週期相同的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The instrument produced an isochronic beat. 這件樂器產生了等時的節拍。",
@@ -125708,7 +125720,7 @@
   },
   {
     "word": "isoclasite",
-    "meaning": "等裂岩；裂片相近的岩石或礦物",
+    "meaning": "一種含水的鹼式磷酸鈣礦物",
     "partOfSpeech": "noun",
     "sentences": [
       "The geologist examined the isoclasite in the sample. 地質學家檢視了樣本中的等裂岩。",
@@ -126456,7 +126468,7 @@
   },
   {
     "word": "isodomic",
-    "meaning": "同頂的；與同類晶頂有關的",
+    "meaning": "（建築）等層砌築的、各層石塊等高砌法的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The crystal showed an isodomic form. 這顆晶體呈現同頂的形態。",
@@ -126473,7 +126485,7 @@
   },
   {
     "word": "isodomous",
-    "meaning": "同頂的；具相同頂面的",
+    "meaning": "（建築）等層砌築的、各層石塊等高砌法的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The mineral was described as isodomous. 這種礦物被描述為同頂的。",
@@ -126490,7 +126502,7 @@
   },
   {
     "word": "isodomum",
-    "meaning": "同頂晶體；一種具有相同頂面的晶體",
+    "meaning": "（建築）等層砌築法",
     "partOfSpeech": "noun",
     "sentences": [
       "The specimen was labeled an isodomum in the catalog. 樣本在目錄中被標為同頂晶體。",
@@ -126558,7 +126570,7 @@
   },
   {
     "word": "isodulcite",
-    "meaning": "異山梨醇；山梨醇的異構體",
+    "meaning": "鼠李糖（舊稱 isodulcite）",
     "partOfSpeech": "noun",
     "sentences": [
       "The chemist isolated isodulcite from the mixture. 化學家從混合物中分離出異山梨醇。",
@@ -126694,7 +126706,7 @@
   },
   {
     "word": "isoelemicin",
-    "meaning": "異電木素；一種有機化合物",
+    "meaning": "異欖香素；欖香素的異構物",
     "partOfSpeech": "noun",
     "sentences": [
       "Isoelemicin was isolated from the plant extract. 異電木素是從植物萃取物中分離出的。",
@@ -128073,7 +128085,7 @@
   },
   {
     "word": "isolationist",
-    "meaning": "孤立主義者；孤立主義的",
+    "meaning": "（名詞）孤立主義者；（形容詞）孤立主義的",
     "partOfSpeech": "noun",
     "sentences": [
       "The senator was seen as an isolationist in foreign policy. 那位參議員在外交政策上被視為孤立主義者。",
@@ -128086,6 +128098,10 @@
     "sourceTags": [],
     "audienceTags": [
       "general"
+    ],
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
     ]
   },
   {
@@ -128141,7 +128157,7 @@
   },
   {
     "word": "isoleucine",
-    "meaning": "異亮氨酸；一種必需胺基酸",
+    "meaning": "異白胺酸；一種必需胺基酸",
     "partOfSpeech": "noun",
     "sentences": [
       "Isoleucine is one of the essential amino acids. 異亮氨酸是必需胺基酸之一。",
@@ -128209,7 +128225,7 @@
   },
   {
     "word": "isologue",
-    "meaning": "同義對應語；同源對應詞",
+    "meaning": "（化學）同系類似物；結構相似而組成相差固定單元的化合物",
     "partOfSpeech": "noun",
     "sentences": [
       "The linguist treated the two words as isologues. 語言學家把這兩個詞視為同義對應語。",
@@ -128770,7 +128786,7 @@
   },
   {
     "word": "Isomyaria",
-    "meaning": "異肌類；雙殼類中一個具有相等閉殼肌的分類群",
+    "meaning": "等肌類；雙殼類中前後閉殼肌大小相等的類群",
     "partOfSpeech": "noun",
     "sentences": [
       "The fossil was classified within Isomyaria. 這件化石被歸入異肌類。",
@@ -130004,7 +130020,7 @@
   },
   {
     "word": "isopulegone",
-    "meaning": "異薄荷酮；一種萜類酮",
+    "meaning": "異胡薄荷酮；一種萜類酮",
     "partOfSpeech": "noun",
     "sentences": [
       "The chemist isolated isopulegone from mint oil. 化學家從薄荷油中分離出異薄荷酮。",
@@ -130055,7 +130071,7 @@
   },
   {
     "word": "isopyre",
-    "meaning": "等熱線；地圖上連接相同熱度或溫度點的線",
+    "meaning": "含鐵雜質的蛋白石；鐵蛋白石",
     "partOfSpeech": "noun",
     "sentences": [
       "The old chart drew each isopyre in red. 舊圖上把每條等熱線畫成紅色。",
@@ -131065,8 +131081,8 @@
   },
   {
     "word": "isotherombrose",
-    "meaning": "等熱的；與相同熱量分布有關的",
-    "partOfSpeech": "adjective",
+    "meaning": "等夏雨線；連接夏季平均雨量相同地點的線",
+    "partOfSpeech": "noun",
     "sentences": [
       "The map uses an isotherombrose pattern. 地圖使用等熱分布圖樣。",
       "An isotherombrose area receives a similar heat supply. 等熱區域得到相近的熱量供應。"
@@ -131167,7 +131183,7 @@
   },
   {
     "word": "isotome",
-    "meaning": "同切體；可均等切分的物體",
+    "meaning": "（形態學）標示同源體節的連線",
     "partOfSpeech": "noun",
     "sentences": [
       "The diagram showed the isotome as two equal halves. 圖中把同切體畫成兩個相等的部分。",
@@ -131417,7 +131433,7 @@
   },
   {
     "word": "isotron",
-    "meaning": "同位旋器；一種與粒子或同位素相關的裝置",
+    "meaning": "同位素分離器（用於分離鈾同位素）；一種短波天線",
     "partOfSpeech": "noun",
     "sentences": [
       "The engineer explained how the isotron worked. 工程師解釋了同位旋器的運作方式。",
@@ -132017,7 +132033,7 @@
   {
     "word": "Issedoi",
     "meaning": "伊塞多伊人；古代中亞民族",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "The historian wrote about the Issedoi in Central Asia. 那位歷史學家寫到了中亞的伊塞多伊人。",
       "The Issedoi appear in ancient Greek accounts. 伊塞多伊人出現在古希臘記載中。"
@@ -132034,7 +132050,7 @@
   {
     "word": "Issedones",
     "meaning": "伊塞多尼斯人；古代中亞民族",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "The Issedones were mentioned by Herodotus. 伊塞多尼斯人曾被希羅多德提及。",
       "Historians still debate where the Issedones lived. 歷史學家至今仍在爭論伊塞多尼斯人的居住地。"
@@ -132216,7 +132232,7 @@
   },
   {
     "word": "ist",
-    "meaning": "心臟病學家",
+    "meaning": "某一主義的信奉者或支持者",
     "partOfSpeech": "noun",
     "sentences": [
       "The ist explained how chest pain should be checked. 心臟病學家說明胸痛應如何檢查。",
@@ -132258,7 +132274,7 @@
   },
   {
     "word": "isthmi",
-    "meaning": "isthmus 的複數；地峽們",
+    "meaning": "地峽（isthmus 的複數）",
     "partOfSpeech": "noun",
     "sentences": [
       "Several isthmi connect larger landmasses on the map. 地圖上有幾處地峽連接著更大的陸地。",
@@ -132276,7 +132292,7 @@
   {
     "word": "Isthmia",
     "meaning": "伊斯米亞節；古希臘在科林斯地峽舉行的祭典或運動會",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "Isthmia was an important festival in ancient Greece. 伊斯米亞節是古希臘的重要祭典。",
       "Athletes traveled to Isthmia to compete in the games. 運動員前往伊斯米亞參加比賽。"
@@ -132309,8 +132325,8 @@
   },
   {
     "word": "isthmian",
-    "meaning": "地峽的；尤其與科林斯地峽或地峽運動會有關的；地峽居民",
-    "partOfSpeech": "adjective, noun",
+    "meaning": "地峽的；與科林斯地峽或古希臘地峽運動會有關的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "Records connect Corinth with isthmian games. 記錄將科林斯與地峽運動會聯繫起來。",
       "Narrow land bridges host regional festivals, including isthmian celebrations. 狹長的陸地連接處會舉辦地方節慶，包括地峽相關的慶典。"
@@ -132412,7 +132428,7 @@
   {
     "word": "Istiophoridae",
     "meaning": "旗魚科；旗魚、馬林魚與槍魚所在的魚科",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "Istiophoridae includes sailfish and marlins. 旗魚科包含旗魚和馬林魚。",
       "Scientists studied the swimming speed of Istiophoridae. 科學家研究了旗魚科魚類的游速。"
@@ -132429,7 +132445,7 @@
   {
     "word": "Istiophorus",
     "meaning": "旗魚屬；旗魚的屬名",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "Istiophorus is the genus of sailfish. 旗魚屬是旗魚的屬名。",
       "The specimen belonged to the genus Istiophorus. 這個標本屬於旗魚屬。"
@@ -132501,7 +132517,7 @@
   {
     "word": "Istvaeones",
     "meaning": "伊斯特韋奧內斯人；古代日耳曼部族",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "The Istvaeones were one of the early Germanic peoples. 伊斯特韋奧內斯人是早期日耳曼民族之一。",
       "Histories of the Istvaeones are largely reconstructed. 關於伊斯特韋奧內斯人的歷史大多是後人重建的。"
@@ -132551,8 +132567,8 @@
   },
   {
     "word": "Isuridae",
-    "meaning": "鯊魚科名；某些分類中等同於 Lamnidae",
-    "partOfSpeech": "proper noun",
+    "meaning": "鼠鯊科的舊稱；某些分類中等同於鼠鯊科",
+    "partOfSpeech": "noun",
     "sentences": [
       "Isuridae is another name used for the mako shark family. 鯊魚科名也是馬可鯊科常見的另一個名稱。",
       "Some older books place mako sharks in Isuridae. 一些舊書把馬可鯊歸入鯊魚科名。"
@@ -132585,8 +132601,8 @@
   },
   {
     "word": "Isurus",
-    "meaning": "鼠鯊屬；馬可鯊屬",
-    "partOfSpeech": "proper noun",
+    "meaning": "灰鯖鯊屬；馬加鯊屬",
+    "partOfSpeech": "noun",
     "sentences": [
       "Isurus includes the shortfin mako shark. 鼠鯊屬包含短鰭馬可鯊。",
       "The specimen was cataloged under Isurus. 這個標本被編入鼠鯊屬屬。"
@@ -132603,7 +132619,7 @@
   {
     "word": "Iswara",
     "meaning": "濕婆神的名稱；印度教中的主神或主宰",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "The temple honored Iswara with daily prayers. 這座寺廟每天都向濕婆神的名稱獻上祈禱。",
       "In Hindu tradition, Iswara can refer to Shiva. 在印度教傳統中，濕婆神的名稱可指濕婆神。"
@@ -132852,7 +132868,7 @@
   },
   {
     "word": "Italian",
-    "meaning": "義大利的；義大利人",
+    "meaning": "（形容詞）義大利的；（名詞）義大利人；義大利語",
     "partOfSpeech": "adjective",
     "sentences": [
       "She enjoyed Italian cooking and music. 她喜歡義大利料理和音樂。",
@@ -132865,6 +132881,10 @@
     "sourceTags": [],
     "audienceTags": [
       "general"
+    ],
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
     ]
   },
   {
@@ -133073,7 +133093,7 @@
   },
   {
     "word": "Italic",
-    "meaning": "斜體的；斜體字；義大利語族的",
+    "meaning": "（形容詞）斜體的；義大利語族的；（名詞）斜體字、斜體",
     "partOfSpeech": "adjective",
     "sentences": [
       "Please put the title in italic type. 請把標題設成斜體字。",
@@ -133086,6 +133106,10 @@
     "sourceTags": [],
     "audienceTags": [
       "general"
+    ],
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
     ]
   },
   {
@@ -133255,7 +133279,7 @@
   },
   {
     "word": "italite",
-    "meaning": "一種礦物；伊塔石",
+    "meaning": "白榴岩的一種；幾乎全由白榴石組成的火成岩",
     "partOfSpeech": "noun",
     "sentences": [
       "The geologist identified italite in the rock specimen. 地質學家在岩石樣本中辨認出一種礦物。",
@@ -133452,7 +133476,7 @@
   },
   {
     "word": "itching",
-    "meaning": "發癢；搔癢的",
+    "meaning": "（名詞）發癢、搔癢感；（形容詞）發癢的、搔癢的",
     "partOfSpeech": "noun",
     "sentences": [
       "The itching kept him awake all night. 搔癢讓他整晚都睡不著。",
@@ -133465,6 +133489,10 @@
     "sourceTags": [],
     "audienceTags": [
       "general"
+    ],
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
     ]
   },
   {
@@ -133583,7 +133611,7 @@
   },
   {
     "word": "Itea",
-    "meaning": "桂柳屬；一種灌木屬",
+    "meaning": "鼠刺屬；一種灌木屬",
     "partOfSpeech": "noun",
     "sentences": [
       "Itea grows well in moist garden soil. 桂柳屬植物在潮濕的園土中長得很好。",
@@ -133734,7 +133762,7 @@
   {
     "word": "Iten",
     "meaning": "肯亞的伊滕鎮；一個地名",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "Iten is known as a high-altitude training town in Kenya. 肯亞的伊滕鎮是肯亞一座以高海拔訓練聞名的小鎮。",
       "Runners often visit Iten for the thin air. 跑者常到肯亞的伊滕鎮享受稀薄空氣訓練。"
@@ -133933,7 +133961,7 @@
   {
     "word": "Ithaca",
     "meaning": "伊薩卡；希臘愛奧尼亞海中的島嶼",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "Ithaca lies in the Ionian Sea. 伊薩卡位於愛奧尼亞海中。",
       "We visited Ithaca on a ferry trip. 我們搭渡輪造訪了伊薩卡。"
@@ -133966,7 +133994,7 @@
   },
   {
     "word": "Ithacensian",
-    "meaning": "伊薩卡的；伊薩卡居民",
+    "meaning": "伊薩卡的；來自伊薩卡的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The Ithacensian market was busy at noon. 伊薩卡的市集在中午很熱鬧。",
@@ -134001,7 +134029,7 @@
   {
     "word": "Ithaginis",
     "meaning": "血雉屬；一個鳥類屬",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "Ithaginis is the genus of the blood pheasant. 血雉屬是血雉的屬名。",
       "The book placed the bird in Ithaginis. 那本書把這種鳥歸入血雉屬。"
@@ -134034,8 +134062,8 @@
   },
   {
     "word": "Ithiel",
-    "meaning": "Ithiel；希伯來男性名",
-    "partOfSpeech": "proper noun",
+    "meaning": "伊提爾；聖經中的希伯來男性名",
+    "partOfSpeech": "noun",
     "sentences": [
       "Ithiel appears in a biblical verse. 這個名字出現在一段聖經經文中。",
       "The baby was named Ithiel after a family ancestor. 這個嬰兒以家族祖先這個名字命名。"
@@ -134069,7 +134097,7 @@
   {
     "word": "Ithomiidae",
     "meaning": "透翅蝶科；一個蝶類科",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "Ithomiidae includes many clearwing butterflies. 透翅蝶科包含許多透翅蝶。",
       "The museum placed the butterfly under Ithomiidae. 博物館把這種蝴蝶列入透翅蝶科。"
@@ -134086,7 +134114,7 @@
   {
     "word": "Ithomiinae",
     "meaning": "透翅蝶亞科；一個蝶類亞科",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "Ithomiinae includes many clearwing butterflies. 透翅蝶亞科包含許多透翅蝶。",
       "The drawer contained several Ithomiinae specimens. 抽屜裡放著幾個透翅蝶亞科標本。"
@@ -134317,7 +134345,7 @@
   {
     "word": "Ito",
     "meaning": "伊藤；日本姓氏",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "Ito is a common Japanese surname. 伊藤是常見的日本姓氏。",
       "Mr; Ito spoke softly in the meeting. 伊藤先生在會議中輕聲發言。"
@@ -134333,7 +134361,7 @@
   },
   {
     "word": "Itoism",
-    "meaning": "對猶太領土組織的支持；伊藤主義",
+    "meaning": "對猶太領土組織的支持",
     "partOfSpeech": "noun",
     "sentences": [
       "The article explained Itoism in simple terms. 文章用簡單的方式說明了對猶太領土組織的支持。",
@@ -134350,7 +134378,7 @@
   },
   {
     "word": "Itoist",
-    "meaning": "猶太領土組織的支持者；伊藤主義者",
+    "meaning": "猶太領土組織的支持者",
     "partOfSpeech": "noun",
     "sentences": [
       "The Itoist supported the movement’s goals. 那位伊藤主義者支持這場運動的目標。",
@@ -134367,8 +134395,8 @@
   },
   {
     "word": "Itoland",
-    "meaning": "ITOland；猶太領土組織的擬議家園",
-    "partOfSpeech": "proper noun",
+    "meaning": "伊托蘭；猶太領土組織的擬議家園",
+    "partOfSpeech": "noun",
     "sentences": [
       "The manifesto described Itoland as a homeland. 宣言把這個名字描述成一個家園。",
       "Supporters spoke about Itoland at the rally. 支持者在集會上談到這個名字。"
@@ -134385,7 +134413,7 @@
   {
     "word": "Itonama",
     "meaning": "伊托納馬人；玻利維亞亞馬遜地區的一個民族",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "The Itonama live in northeastern Bolivia. 伊托納馬人人住在玻利維亞東北部。",
       "Itonama is also the name of their language. 伊托納馬人也是他們語言的名稱。"
@@ -134419,7 +134447,7 @@
   {
     "word": "Itonia",
     "meaning": "伊托尼亞；雅典娜的別稱",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "The shrine of Itonia honored Athena. 伊托尼亞神殿供奉雅典娜。",
       "Poets invoked Athena Itonia in their verses. 詩人們在詩句中呼喚雅典娜伊托尼亞。"
@@ -134453,7 +134481,7 @@
   {
     "word": "Itonididae",
     "meaning": "癭蠅科；一科雙翅目昆蟲",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "Itonididae includes gall midges. 癭蠅科包含癭蠅。",
       "The entomologist identified the specimen as Itonididae. 昆蟲學家把標本辨認為癭蠅科。"
@@ -134549,8 +134577,8 @@
   },
   {
     "word": "Itylus",
-    "meaning": "Itylus；希臘神話人物",
-    "partOfSpeech": "proper noun",
+    "meaning": "伊堤羅斯；希臘神話人物",
+    "partOfSpeech": "noun",
     "sentences": [
       "The poem mourns Itylus. 這首詩哀悼這個名字。",
       "Itylus appears in an ancient Greek tale. 這個名字出現在古希臘故事中。"
@@ -134566,8 +134594,8 @@
   },
   {
     "word": "Itys",
-    "meaning": "Itys；希臘神話中的少年",
-    "partOfSpeech": "proper noun",
+    "meaning": "伊堤斯；希臘神話中的少年",
+    "partOfSpeech": "noun",
     "sentences": [
       "The myth tells how Itys was slain. 神話講述伊堤斯如何被殺。",
       "Artists often painted Itys in tragic scenes. 藝術家常把伊堤斯畫進悲劇場景。"
@@ -134617,7 +134645,7 @@
   },
   {
     "word": "iva",
-    "meaning": "嘲諷；譏笑",
+    "meaning": "假蒼耳屬植物、沼澤菊屬植物",
     "partOfSpeech": "noun",
     "sentences": [
       "His reply carried a note of iva. 他的回答帶著一絲譏笑。",
@@ -134635,7 +134663,7 @@
   {
     "word": "Ivan",
     "meaning": "男子名；伊凡",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "Ivan arrived early for the meeting. 伊凡很早就來開會了。",
       "Everyone called Ivan when the plan changed. 計畫改變時，大家都打電話給伊凡。"
@@ -134668,8 +134696,8 @@
   },
   {
     "word": "ivin",
-    "meaning": "罕見的人名或姓氏",
-    "partOfSpeech": "proper noun",
+    "meaning": "艾文；姓氏",
+    "partOfSpeech": "noun",
     "sentences": [
       "The article mentioned ivin in a footnote. 文章在註腳裡提到罕見的人名或姓氏。",
       "Ivin sounded unfamiliar to most readers. 罕見的人名或姓氏對大多數讀者來說都很陌生。"
@@ -134787,7 +134815,7 @@
   },
   {
     "word": "ivorytype",
-    "meaning": "象牙類型的；象牙樣式",
+    "meaning": "象牙版照相；疊合上色透明相片以呈現自然色效果的照片",
     "partOfSpeech": "noun",
     "sentences": [
       "The designer described the finish as an ivorytype coating. 設計師把這種表面處理稱為象牙式塗層。",
@@ -134959,8 +134987,8 @@
   },
   {
     "word": "iwa",
-    "meaning": "罕見專名或地名",
-    "partOfSpeech": "proper noun",
+    "meaning": "（夏威夷）大軍艦鳥",
+    "partOfSpeech": "noun",
     "sentences": [
       "The guidebook mentioned iwa as a small settlement. 旅遊指南把罕見專名或地名提到是一個小聚落。",
       "Few visitors had heard of iwa before the trip. 這趟旅行前，幾乎沒有人聽過罕見專名或地名。"
@@ -135010,7 +135038,7 @@
   },
   {
     "word": "Ixia",
-    "meaning": "小蒼蘭屬近緣植物；Ixia 屬的開花植物",
+    "meaning": "非洲鳶尾屬；鳶尾科的南非球根花卉屬",
     "partOfSpeech": "noun",
     "sentences": [
       "The greenhouse displayed a row of Ixia blooms. 溫室裡展示了一排小蒼蘭屬近緣植物花朵。",
@@ -135027,7 +135055,7 @@
   },
   {
     "word": "Ixiaceae",
-    "meaning": "Ixia 科；一類開花植物科名",
+    "meaning": "鳶尾科的異名、舊稱",
     "partOfSpeech": "noun",
     "sentences": [
       "The botanist placed the plant in Ixiaceae. 植物學家把這株植物歸入這種植物。",
@@ -135044,8 +135072,8 @@
   },
   {
     "word": "Ixiama",
-    "meaning": "罕見專名或族名",
-    "partOfSpeech": "proper noun",
+    "meaning": "伊希亞馬語；塔卡納語的一個已滅絕方言",
+    "partOfSpeech": "noun",
     "sentences": [
       "The traveler wrote about Ixiama in his notes. 那位旅人把罕見專名或族名寫進了筆記裡。",
       "Ixiama appeared on the map only once. 地圖上只出現過一次罕見專名或族名。"
@@ -135079,7 +135107,7 @@
   {
     "word": "Ixion",
     "meaning": "伊克西翁；希臘神話中的人物",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "The poem compared the prisoner to Ixion. 那首詩把囚犯比作伊克西翁。",
       "In myth, Ixion suffered a severe punishment. 在神話中，伊克西翁受到嚴厲懲罰。"
@@ -135214,8 +135242,8 @@
   },
   {
     "word": "iyo",
-    "meaning": "罕見專名或詞形",
-    "partOfSpeech": "proper noun",
+    "meaning": "非洲酒椰纖維；菲律賓一種葡萄科木質藤本植物",
+    "partOfSpeech": "noun",
     "sentences": [
       "The traveler marked iyo on the margin of the map. 旅人把罕見專名或詞形記在地圖邊上。",
       "Iyo appeared in the document as a local name. 罕見專名或詞形在文件中被當作地方名稱出現。"
@@ -135231,8 +135259,8 @@
   },
   {
     "word": "Izar",
-    "meaning": "大角座中的一顆恆星；也可作人名",
-    "partOfSpeech": "proper noun",
+    "meaning": "伊薩爾星；牧夫座 ε 星；也可作人名",
+    "partOfSpeech": "noun",
     "sentences": [
       "Astronomers pointed out Izar in the night sky. 天文學家在夜空中指出大角座中的一顆恆星。",
       "The star Izar is known for its bright color contrast. 恆星大角座中的一顆恆星以鮮明的色彩對比聞名。"
@@ -135300,7 +135328,7 @@
   {
     "word": "Izchak",
     "meaning": "以撒的變體名字；希伯來語人名",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "Izchak was printed in the family record. 家族紀錄上寫著以撒的變體名字。",
       "The mentor explained that Izchak is a Hebrew name. 老師解釋說以撒的變體名字是一個希伯來名字。"
@@ -135317,7 +135345,7 @@
   {
     "word": "Izdubar",
     "meaning": "吉爾伽美什的舊式譯名或別稱",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "The translation used Izdubar for the ancient hero. 那個譯本用吉爾伽美什的舊式譯名或別稱指稱這位古代英雄。",
       "Izdubar appears in older literary references. 吉爾伽美什的舊式譯名或別稱出現在較早期的文學引用中。"
@@ -135333,8 +135361,8 @@
   },
   {
     "word": "izle",
-    "meaning": "罕見專名或詞形",
-    "partOfSpeech": "proper noun",
+    "meaning": "（蘇格蘭方言）火花、餘燼、火灰",
+    "partOfSpeech": "noun",
     "sentences": [
       "The registry listed izle as a place name. 登記冊把罕見專名或詞形列為地名。",
       "Izle was hard to place on the old map. 舊地圖上很難找到罕見專名或詞形。"
@@ -135385,7 +135413,7 @@
   {
     "word": "Izumi",
     "meaning": "泉；日文姓氏或名字，也可作地名",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "Izumi signed the letter at the bottom. 泉在信件底部簽了名。",
       "The train stopped near Izumi Station. 火車停在泉車站附近。"
@@ -135419,7 +135447,7 @@
   {
     "word": "Izzy",
     "meaning": "伊茲；常見的暱稱",
-    "partOfSpeech": "proper noun",
+    "partOfSpeech": "noun",
     "sentences": [
       "Izzy waved from the front row. 伊茲在前排揮手。",
       "Everyone knew Izzy as the fastest runner on the team. 大家都知道伊茲是隊上跑得最快的人。"

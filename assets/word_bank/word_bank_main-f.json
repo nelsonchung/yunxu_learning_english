@@ -26638,7 +26638,7 @@
   },
   {
     "word": "finalist",
-    "meaning": "正在學習最後一年的大學生；一名高級。",
+    "meaning": "決賽入圍者、進入決賽的選手或參賽者",
     "partOfSpeech": "noun",
     "sentences": [
       "The term finalist refers to a university student in their final year of study; a senior. 「決賽入圍者」一詞是指處於最後一年學習的大學生；一位前輩。",
@@ -57275,7 +57275,7 @@
   },
   {
     "word": "forgo",
-    "meaning": "沒有（令人愉快的事）；放棄。",
+    "meaning": "放棄、捨棄（想要或令人愉快的事物）；不作、不做",
     "partOfSpeech": "verb",
     "sentences": [
       "I've had to forgo my student discount in exchange for taking the job. 我不得不放棄學生折扣來換取這份工作。",
@@ -58026,7 +58026,7 @@
   },
   {
     "word": "formality",
-    "meaning": "沒有實質內容、真正後果或獨特意義的習慣儀式。",
+    "meaning": "例行手續、形式上的程序；形式、慣例；拘謹、拘泥形式",
     "partOfSpeech": "noun",
     "sentences": [
       "The examination for priesthood is no mere formality, so we have to study well. 祭司考試不只是形式，所以我們要好好學習。",
@@ -66929,8 +66929,12 @@
   },
   {
     "word": "french",
-    "meaning": "法國的，法語",
+    "meaning": "（形容詞）法國的；（名詞）法語；法國人",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "She is studying French at university. 她正在大學學習法語。",
       "I love French cuisine, especially the pastries. 我喜歡法國料理，尤其是甜點。"

@@ -3732,8 +3732,12 @@
   },
   {
     "word": "japanese",
-    "meaning": "日本的，日語，日本人",
+    "meaning": "（形容詞）日本的；（名詞）日語；日本人",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "She is studying Japanese at university. 她正在大學學習日語。",
       "I love Japanese cuisine, especially sushi and ramen. 我喜歡日本料理，尤其是壽司和拉麵。"
@@ -17189,8 +17193,12 @@
   },
   {
     "word": "jumble",
-    "meaning": "以混亂的方式相遇或結合。",
+    "meaning": "（動詞）使混雜、弄亂；混雜在一起；（名詞）雜亂的一堆、混亂",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I tried to study, but in my half-awake state, all of the concepts seemed to jumble together. 我試著學習，但在半醒的狀態下，所有的概念似乎都混在一起了。",
       "People often jumble when the situation calls for it. 當情況需要時，人們常常會陷入混亂。"

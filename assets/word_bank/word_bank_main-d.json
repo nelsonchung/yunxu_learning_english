@@ -10153,8 +10153,12 @@
   },
   {
     "word": "daydream",
-    "meaning": "白日夢，幻想",
+    "meaning": "（名詞）白日夢、幻想；（動詞）做白日夢、幻想",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She sat at her desk and began to daydream about her holiday. 她坐在桌前，開始幻想起她的假期。",
       "He is often caught daydreaming during the lectures. 他經常在講座期間被發現做白日夢。"
@@ -29894,7 +29898,7 @@
   },
   {
     "word": "delve",
-    "meaning": "挖地，尤指用鏟子。",
+    "meaning": "深入研究、探究、鑽研；翻找",
     "partOfSpeech": "verb",
     "sentences": [
       "To delve means to dig into the ground, especially with a shovel. 鑽探意味著挖掘地面，尤其是用鏟子。",
@@ -56336,7 +56340,7 @@
   },
   {
     "word": "diagnostics",
-    "meaning": "得出診斷的過程（透過診斷工作：測試、分析、思考）。綜合考慮的診斷方法。",
+    "meaning": "診斷；診斷學；診斷方法、診斷工具",
     "partOfSpeech": "noun",
     "sentences": [
       "Diagnostics is the area in which this molecule is most useful, whereas it is not a treatment target in itself. 診斷是該分子最有用的領域，但它本身並不是治療目標。",
@@ -88207,7 +88211,7 @@
   },
   {
     "word": "disorderly",
-    "meaning": "不按順序；以無序或混亂為標誌。",
+    "meaning": "雜亂的、無秩序的、混亂的；妨害秩序的、擾亂治安的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The books and papers are in a disorderly state. 書籍和論文都處於雜亂狀態。",
@@ -97277,8 +97281,12 @@
   },
   {
     "word": "ditto",
-    "meaning": "同上符號；複製品",
+    "meaning": "（名詞）同上符號、表示同上的記號；複製品；（副詞）同上、我也一樣",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adverb"
+    ],
     "sentences": [
       "A ditto beneath the name indicates that it is repeated. 名字下方的同上符號表示重複相同名字。",
       "The clerk used a ditto instead of writing the address again. 職員用同上符號代替再次寫出地址。"
@@ -106949,8 +106957,12 @@
   },
   {
     "word": "doodle",
-    "meaning": "漫無目的地畫畫或亂塗亂畫。",
+    "meaning": "（動詞）漫無目的地亂畫、塗鴉；（名詞）隨手塗鴉、亂畫的圖",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The bored student doodled a submarine in his notebook. 無聊的學生在筆記本上塗鴉了一艘潛水艇。",
       "To doodle means to draw or scribble aimlessly. 塗鴉的意思是漫無目的地畫畫或亂塗亂畫。"
@@ -121283,7 +121295,7 @@
   },
   {
     "word": "druggist",
-    "meaning": "各藥劑師",
+    "meaning": "藥劑師",
     "partOfSpeech": "noun",
     "sentences": [
       "The druggist checked the label before handing over the syrup. 藥劑師在交出糖漿前先看了標籤。",
