@@ -538,7 +538,7 @@
   },
   {
     "word": "abandon",
-    "meaning": "放棄",
+    "meaning": "放棄；遺棄、拋棄",
     "partOfSpeech": "verb",
     "sentences": [
       "The sailors had to abandon the sinking ship during the storm. 水手們在風暴期間不得不放棄那艘正在下沉的船。",
@@ -548,13 +548,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -3752,7 +3752,7 @@
   },
   {
     "word": "able",
-    "meaning": "有能力的",
+    "meaning": "有能力的；能夠的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Will you be able to attend the meeting tomorrow morning? 你明天早上能參加會議嗎？",
@@ -3764,13 +3764,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -4313,8 +4313,12 @@
   },
   {
     "word": "aboard",
-    "meaning": "船上",
+    "meaning": "（介系詞）在（船、飛機、車等）上、上（船、車等）；（副詞）在船上、在機上、在車上",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "The captain welcomed all the passengers aboard the cruise ship. 船長歡迎所有乘客登上郵輪。",
       "It is exciting to be aboard a high-speed train for the first time. 第一次搭乘高鐵是很令人興奮的。"
@@ -4712,8 +4716,12 @@
   },
   {
     "word": "aboriginal",
-    "meaning": "原住民的；原住民",
+    "meaning": "（形容詞）原住民的、土著的；（名詞）原住民",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The museum features a large collection of Aboriginal art from Australia. 這家博物館收藏了大量來自澳洲的土著藝術品。",
       "The researchers studied the traditions and customs of the aboriginal tribes. 研究人員研究了土著部落的傳統與習俗。"
@@ -4851,7 +4859,7 @@
   },
   {
     "word": "abortion",
-    "meaning": "流產",
+    "meaning": "墮胎、人工流產；流產",
     "partOfSpeech": "noun",
     "sentences": [
       "Her pregnancy ended in abortion after the accident. 她在那次意外後流產了。",
@@ -4961,8 +4969,12 @@
   },
   {
     "word": "about",
-    "meaning": "關於",
+    "meaning": "（介系詞）關於；（副詞）大約；到處",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "We had a long conversation about our future plans. 我們就未來的計畫進行了長談。",
       "I'm worried about the upcoming exam next week. 我很擔心下週即將到來的考試。"
@@ -4992,8 +5004,13 @@
   },
   {
     "word": "above",
-    "meaning": "在……上方；超過",
+    "meaning": "（介系詞）在……上方；超過；（副詞）在上方；在上文；（形容詞）上述的",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adverb",
+      "adjective"
+    ],
     "sentences": [
       "The birds were flying high above the trees. 鳥兒在樹林上方高高地飛翔。",
       "Please write your name in the space above the line. 請在線條上方的空白處寫下你的名字。"
@@ -5557,7 +5574,7 @@
   },
   {
     "word": "abroad",
-    "meaning": "國外",
+    "meaning": "在國外；到國外",
     "partOfSpeech": "adverb",
     "sentences": [
       "Many students dream of studying abroad to broaden their horizons. 許多學生夢想出國留學以開闊視野。",
@@ -6288,7 +6305,7 @@
   },
   {
     "word": "absolute",
-    "meaning": "絕對",
+    "meaning": "絕對的、完全的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He has absolute confidence in his team's ability to succeed. 他對自己團隊取得成功的能力有著絕對的信心。",
@@ -7057,8 +7074,12 @@
   },
   {
     "word": "abstract",
-    "meaning": "抽象的",
+    "meaning": "（形容詞）抽象的；（名詞）摘要；抽象畫、抽象概念",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The concept of justice is an abstract idea that varies by culture. 正義的概念是一個因文化而異的抽象想法。",
       "The museum has a large collection of modern abstract paintings. 博物館收藏了大量的現代抽象畫。"
@@ -7769,8 +7790,12 @@
   },
   {
     "word": "abuse",
-    "meaning": "虐待、辱罵、濫用、惡習",
+    "meaning": "（名詞）虐待、辱罵、濫用、惡習（讀作 /əˈbjuːs/）；（動詞）虐待、辱罵、濫用（讀作 /əˈbjuːz/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The organization works to protect children from physical and emotional abuse. 該組織致力於保護兒童免受身體和情感上的虐待。",
       "Drug abuse is a serious problem that affects many families in the community. 藥物濫用是一個影響社區許多家庭的嚴重問題。"
@@ -8283,8 +8308,12 @@
   },
   {
     "word": "academic",
-    "meaning": "學術的",
+    "meaning": "（形容詞）學術的、學業的；（名詞）學者、大學教師",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "She was awarded a full scholarship for her academic excellence. 她因卓越的學術表現而獲頒全額獎學金。",
       "The university is known for its high-standard academic research. 該大學以其高水準的學術研究聞名。"
@@ -10345,7 +10374,7 @@
   },
   {
     "word": "accent",
-    "meaning": "口音",
+    "meaning": "口音；重音、重音符號",
     "partOfSpeech": "noun",
     "sentences": [
       "He speaks English with a very distinct and charming French accent. 他說英語帶著一種非常獨特且迷人的法國口音。",
@@ -10516,7 +10545,7 @@
   },
   {
     "word": "acceptable",
-    "meaning": "可以接受",
+    "meaning": "可以接受的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Is it acceptable to arrive ten minutes late for the meeting? 晚到十分鐘參加會議是可以接受的嗎？",
@@ -10526,13 +10555,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -10763,8 +10792,12 @@
   },
   {
     "word": "access",
-    "meaning": "使用權",
+    "meaning": "（名詞）使用權、通道、管道、存取；（動詞）存取、進入、取得",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The building has been modified to provide wheelchair access. 該建築已改建為輪椅使用者提供無障礙通道。",
       "Users need a secure password to gain access to the data system. 使用者需要安全的密碼才能存取資料系統。"
@@ -11064,7 +11097,7 @@
   },
   {
     "word": "accidental",
-    "meaning": "偶然",
+    "meaning": "偶然的、意外的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The discovery of the ancient ruins was completely accidental. 古代遺跡的發現完全是偶然的。",
@@ -11324,8 +11357,12 @@
   },
   {
     "word": "acclaim",
-    "meaning": "稱讚；喝采",
+    "meaning": "（動詞）稱讚、喝采、讚譽；（名詞）喝采、讚譽、好評",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "His debut novel was highly acclaimed by both critics and readers. 他的第一部小說受到評論家和讀者的高度稱讚。",
       "The young musician's performance was met with loud acclaim from the crowd. 這位年輕音樂家的表演贏得了人群熱烈的喝采。"
@@ -11922,7 +11959,7 @@
   },
   {
     "word": "accompany",
-    "meaning": "陪伴",
+    "meaning": "陪伴、陪同；伴奏",
     "partOfSpeech": "verb",
     "sentences": [
       "The pianist decided to accompany the singer during the concert. 鋼琴家決定在音樂會期間為歌手伴奏（陪伴）。",
@@ -11932,13 +11969,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -12015,8 +12052,12 @@
   },
   {
     "word": "accomplish(ment)",
-    "meaning": "成就）",
+    "meaning": "（動詞）完成、達成（accomplish）；（名詞）成就、成績（accomplishment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "We managed to accomplish the difficult task before the deadline. 我們設法在截止日期前完成了這項艱鉅的任務。",
       "Winning the gold medal was his greatest professional accomplishment. 贏得金牌是他最大的職業成就。"
@@ -12103,8 +12144,12 @@
   },
   {
     "word": "accord",
-    "meaning": "一致、符合、協議、給予",
+    "meaning": "（名詞）協議；一致、符合；（動詞）給予；一致、符合",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The two countries signed a historic peace accord to end the long-running conflict. 兩國簽署了一份歷史性的和平協議，以結束長期的衝突。",
       "These results are in full accord with our earlier findings on the subject. 這些結果與我們早先關於該主題的研究結果完全一致。"
@@ -12368,8 +12413,12 @@
   },
   {
     "word": "account",
-    "meaning": "帳戶",
+    "meaning": "（名詞）帳戶；帳號；敘述；（動詞）說明；佔（比例）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I need to open a new savings account at the local bank. 我需要去當地的銀行開一個新的儲蓄帳戶。",
       "Could you please give me a detailed account of the event? 你能詳細敘述一下這起事件的經過嗎？"
@@ -12379,13 +12428,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -12480,7 +12529,7 @@
   },
   {
     "word": "accountant",
-    "meaning": "會計",
+    "meaning": "會計師、會計人員",
     "partOfSpeech": "noun",
     "sentences": [
       "He works as a professional certified public accountant in Taipei. 他在台北擔任專業的開業會計師。",
@@ -12490,13 +12539,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -13093,11 +13142,11 @@
   },
   {
     "word": "accuracy",
-    "meaning": "準確性",
+    "meaning": "準確性、精確度",
     "partOfSpeech": "noun",
     "sentences": [
-      "The weather forecast was surprisingly accurate this entire week. 這整週的天氣預報出奇地準確（準確性高）。",
-      "Please check the data carefully to ensure the accuracy of report. 請仔細檢查數據以確保報告的準確性。"
+      "The accuracy of the weather forecast surprised everyone this week. 這週天氣預報的準確性讓每個人都很驚訝。",
+      "Please check the data carefully to ensure the accuracy of the report. 請仔細檢查數據，以確保報告的準確性。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -13350,7 +13399,7 @@
   },
   {
     "word": "accuse",
-    "meaning": "控",
+    "meaning": "指控、控告、指責",
     "partOfSpeech": "verb",
     "sentences": [
       "The politician was accused of making dishonest statements. 該政治家被指控發表不誠實的言論。",
@@ -16242,8 +16291,12 @@
   },
   {
     "word": "ache",
-    "meaning": "疼痛",
+    "meaning": "（名詞）疼痛、隱痛；（動詞）疼痛；渴望",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I have a dull ache in my lower back after sitting all day. 坐了一整天後，我下背部有一種隱痛。",
       "His heart ached with sadness after hearing the tragic news. 聽到悲慘的消息後，他的心因悲傷而疼痛。"
@@ -16526,8 +16579,12 @@
   },
   {
     "word": "achieve(ment)",
-    "meaning": "成就）",
+    "meaning": "（動詞）達成、實現（achieve）；（名詞）成就、成績（achievement）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "You can achieve anything you want if you work hard enough. 只要妳足夠努力，妳可以實現任何目標。",
       "Winning the gold medal was his greatest professional achievement. 贏得金牌是他最大的職業成就。"
@@ -17853,8 +17910,12 @@
   },
   {
     "word": "acid",
-    "meaning": "酸",
+    "meaning": "（名詞）酸、酸性物質；（形容詞）酸的、酸性的；尖刻的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Lemon juice contains a natural acid that gives it a sour taste. 檸檬汁含有天然的酸，使其具有酸味。",
       "The researchers are studying the effects of acid rain on forest. 研究人員正研究酸雨對森林的影響。"
@@ -23149,8 +23210,12 @@
   },
   {
     "word": "across",
-    "meaning": "穿過",
+    "meaning": "（介系詞）穿過；橫越；在……對面；（副詞）橫過；在對面",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "They walked across the street to the grocery store. 他們穿過街道走去雜貨店。",
       "The bridge goes across the river and connects the two towns. 這座橋橫跨河流，連接了這兩個小鎮。"
@@ -23564,8 +23629,12 @@
   },
   {
     "word": "act",
-    "meaning": "行為",
+    "meaning": "（名詞）行為；舉動；（戲劇的）一幕；法案；（動詞）行動；表現；演出",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "It was a brave act to rescue the child from the fire. 從火場中救出孩子是英勇的行為。",
       "The first act of the play was very exciting. 這場戲的第一幕非常精彩。"
@@ -25107,7 +25176,7 @@
   },
   {
     "word": "action",
-    "meaning": "行動",
+    "meaning": "行動；舉動；動作",
     "partOfSpeech": "noun",
     "sentences": [
       "Her action at the door ended the argument. 她在門口的舉動讓爭執停了下來。",
@@ -25282,7 +25351,7 @@
   },
   {
     "word": "active",
-    "meaning": "積極的",
+    "meaning": "活躍的；積極的",
     "partOfSpeech": "adjective",
     "sentences": [
       "She leads a very active lifestyle and goes jogging every morning. 她過著非常積極的生活方式，每天早上都去慢跑。",
@@ -27103,7 +27172,7 @@
   },
   {
     "word": "adapt",
-    "meaning": "適應",
+    "meaning": "適應、調整；改編",
     "partOfSpeech": "verb",
     "sentences": [
       "It takes a while to adapt to a new culture and environment. 適應新文化與環境需要一段時間。",
@@ -27529,7 +27598,7 @@
   },
   {
     "word": "add",
-    "meaning": "添加",
+    "meaning": "添加；增加；加；補充說",
     "partOfSpeech": "verb",
     "sentences": [
       "Don't forget to add some salt to the soup. 別忘了在湯裡加點鹽。",
@@ -27776,8 +27845,12 @@
   },
   {
     "word": "addict",
-    "meaning": "癮君子",
+    "meaning": "（名詞）成癮者、癮君子（讀作 /ˈædɪkt/）；（動詞）使沉迷、使上癮（讀作 /əˈdɪkt/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He is a dedicated computer game addict who plays all night long. 他是一個玩上一整晚的電腦遊戲成癮者（癮君子）。",
       "The organization aims to help drug addicts with rehabilitation. 該組織旨在幫助毒癮者進行更生。"
@@ -27920,7 +27993,7 @@
   },
   {
     "word": "addition",
-    "meaning": "添加",
+    "meaning": "增加；新增；加法",
     "partOfSpeech": "noun",
     "sentences": [
       "The new library will be a great addition to our neighborhood. 新圖書館將成為我們社區的一個重要補充。",
@@ -28247,8 +28320,12 @@
   },
   {
     "word": "address",
-    "meaning": "地址",
-    "partOfSpeech": "verb",
+    "meaning": "（名詞）地址；演說；（動詞）處理；向……說話；寫地址",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please write your name and address clearly on the form. 請在表格上清楚寫下你的姓名和地址。",
       "The manager will address the employees' concerns at the meeting. 經理將在會議上處理員工們關心的問題。"
@@ -28258,13 +28335,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -31794,8 +31871,12 @@
   },
   {
     "word": "adjust(ment)",
-    "meaning": "調整）",
+    "meaning": "（動詞）調整、適應（adjust）；（名詞）調整、調節（adjustment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "It took him a while to adjust to his new job and colleagues. 他花了一段時間才適應（調整）他的新工作與同事。",
       "The manager made a small adjustment to the project schedule. 經理對專案行程做了一個微小的調整。"
@@ -31804,12 +31885,12 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -32787,7 +32868,7 @@
   },
   {
     "word": "admission",
-    "meaning": "入場",
+    "meaning": "入場、入場費；入學許可；承認",
     "partOfSpeech": "noun",
     "sentences": [
       "The museum offers free admission on the first Sunday of month. 博物館在每個月的第一個週日提供免費入場。",
@@ -33333,8 +33414,12 @@
   },
   {
     "word": "adolescent",
-    "meaning": "青少年的、青春期的、青少年",
+    "meaning": "（形容詞）青少年的、青春期的；（名詞）青少年",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Adolescent behavior can be difficult to understand at times due to rapid changes. 青少年的行為有時因快速變化而難以理解。",
       "The program is designed to help adolescents develop important life skills. 該計畫旨在幫助青少年培養重要的生活技能。"
@@ -33460,23 +33545,23 @@
   },
   {
     "word": "adopt",
-    "meaning": "採納",
+    "meaning": "採用、採納；領養、收養",
     "partOfSpeech": "verb",
     "sentences": [
-      "They decided to adopt a child from the local animal shelter. 他們決定從當地收容所領養（採用）一個孩子（誤，應為領養小孩或從收容所領養寵物）。",
-      "The company decided to adopt a more aggressive marketing policy. 公司決定採用一項更具侵略性的行銷政策。"
+      "They decided to adopt a dog from the local animal shelter. 他們決定從當地的動物收容所領養一隻狗。",
+      "The company decided to adopt a more flexible marketing policy. 公司決定採納一項更有彈性的行銷政策。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -34859,8 +34944,12 @@
   },
   {
     "word": "adult",
-    "meaning": "成人",
+    "meaning": "（名詞）成人；成年人；（形容詞）成年的；成人的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The movie is specifically designed for adults and mature audiences. 這部電影是專門為成人和成熟觀眾設計的。",
       "As an adult, you are responsible for your own actions and choices. 作為一名成年人，你要為自己的行為與選擇負責。"
@@ -35297,8 +35386,12 @@
   },
   {
     "word": "advance",
-    "meaning": "進步",
+    "meaning": "（名詞）進步；前進；（動詞）前進；提升；提前",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Recent advances in medical technology have saved many lives. 最近醫療科技的進步挽救了許多生命。",
       "You should book your flight tickets well in advance to save money. 你應該儘早預訂機票以節省開支。"
@@ -35308,13 +35401,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -35331,7 +35424,7 @@
   },
   {
     "word": "advanced",
-    "meaning": "先進的",
+    "meaning": "先進的；進階的、高級的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The university offers several advanced courses in computer science. 該大學提供幾門計算機科學的進階課程。",
@@ -35422,7 +35515,7 @@
   },
   {
     "word": "advantage",
-    "meaning": "優勢",
+    "meaning": "優勢、優點、好處",
     "partOfSpeech": "noun",
     "sentences": [
       "One major advantage of living in the city is convenience. 住在城市的一個主要優點是方便。",
@@ -36422,7 +36515,7 @@
   },
   {
     "word": "adviser/advisor",
-    "meaning": "顧問/顧問",
+    "meaning": "顧問（adviser 與 advisor 皆為通用拼法）",
     "partOfSpeech": "noun",
     "sentences": [
       "He works as a senior financial adviser for a large bank. 他在一家大型銀行擔任高級財務顧問。",
@@ -36507,8 +36600,12 @@
   },
   {
     "word": "advisory",
-    "meaning": "顧問的、諮詢的",
+    "meaning": "（形容詞）顧問的、諮詢的；（名詞）公告、警告、諮詢意見",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "He serves in an advisory role to the board of directors on financial matters. 他在董事會中擔任財務方面的顧問。",
       "The government issued a travel advisory due to the civil unrest in the region. 由於該地區的內亂，政府發布了旅遊警告（建議）。"
@@ -36518,14 +36615,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -36542,8 +36639,12 @@
   },
   {
     "word": "advocate",
-    "meaning": "擁護者、提倡者、提倡",
+    "meaning": "（名詞）擁護者、提倡者（讀作 /ˈædvəkət/）；（動詞）提倡、擁護（讀作 /ˈædvəkeɪt/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She is a strong advocate for animal rights and works for a local charity. 她是動物權利的堅定擁護者，在一家當地慈善機構工作。",
       "The group advocates for better public transportation in rural areas. 該團體提倡改善農村地區的公共交通。"
@@ -40737,8 +40838,12 @@
   },
   {
     "word": "affiliate",
-    "meaning": "附屬、分支機構",
+    "meaning": "（動詞）使附屬、加入（讀作 /əˈfɪlieɪt/）；（名詞）附屬機構、分支機構（讀作 /əˈfɪliət/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The local hospital decided to affiliate with a major medical school. 當地醫院決定加入（附屬）一家大型醫學院。",
       "The company has several affiliates in various countries across Europe. 該公司在歐洲各國設有幾家分支機構。"
@@ -40748,14 +40853,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -41355,7 +41460,7 @@
   },
   {
     "word": "afford",
-    "meaning": "買得起",
+    "meaning": "買得起、負擔得起",
     "partOfSpeech": "verb",
     "sentences": [
       "She could afford the train ticket without borrowing money. 她不用借錢就買得起火車票。",
@@ -42224,7 +42329,7 @@
   },
   {
     "word": "afraid",
-    "meaning": "害怕的",
+    "meaning": "害怕的；擔心的；恐怕",
     "partOfSpeech": "adjective",
     "sentences": [
       "Don't be afraid to make mistakes when learning English. 學英文時不要害怕犯錯。",
@@ -42603,8 +42708,13 @@
   },
   {
     "word": "after",
-    "meaning": "後",
+    "meaning": "（介系詞）在……之後；追趕；（連接詞）在……之後；（副詞）後來；之後",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "conjunction",
+      "adverb"
+    ],
     "sentences": [
       "Let's go for a walk in the park after dinner. 晚餐後我們去公園散散步吧。",
       "The cat ran after the mouse but couldn't catch it. 貓在老鼠後面追，但沒抓到。"
@@ -43705,7 +43815,7 @@
   },
   {
     "word": "afternoon",
-    "meaning": "午安",
+    "meaning": "下午",
     "partOfSpeech": "noun",
     "sentences": [
       "I usually feel a bit sleepy in the middle of the afternoon. 我通常在下午三四點時會感到有點睏。",
@@ -44763,7 +44873,7 @@
   },
   {
     "word": "against",
-    "meaning": "反對",
+    "meaning": "反對；對抗；靠著",
     "partOfSpeech": "preposition",
     "sentences": [
       "They fought for many years against social injustice and poverty. 他們為反對社會不公與貧困奮鬥了多年。",
@@ -46017,8 +46127,12 @@
   },
   {
     "word": "age",
-    "meaning": "年齡",
+    "meaning": "（名詞）年齡；時代；（動詞）變老；使衰老",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She looks very young for her age. 以她的年齡來說，她看起來非常年輕。",
       "At the age of five, he started learning the piano. 五歲時，他開始學習鋼琴。"
@@ -46292,7 +46406,7 @@
   },
   {
     "word": "agent",
-    "meaning": "代理人",
+    "meaning": "代理人、經紀人；特務",
     "partOfSpeech": "noun",
     "sentences": [
       "He works as a successful real estate agent in the city center. 他在市中心擔任成功的房地產經紀人（代理人）。",
@@ -47132,7 +47246,7 @@
   },
   {
     "word": "aggressive",
-    "meaning": "挑釁的",
+    "meaning": "好鬥的、具侵略性的；積極進取的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The company decided to take an aggressive marketing approach. 公司決定採取一種具侵略性的行銷方式。",
@@ -47142,13 +47256,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -48620,7 +48734,7 @@
   },
   {
     "word": "ago",
-    "meaning": "前",
+    "meaning": "以前；……前",
     "partOfSpeech": "adverb",
     "sentences": [
       "I finished my project two hours ago. 我兩小時前就完成專案了。",
@@ -48632,13 +48746,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -49397,8 +49511,12 @@
   },
   {
     "word": "agree(ment)",
-    "meaning": "協定)",
+    "meaning": "（動詞）同意；（名詞）協議；協定",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I totally agree with your opinion on this matter. 我完全同意你在這件事上的看法。",
       "They finally reached an agreement after a long discussion. 經過長時間討論，他們終於達成了協議。"
@@ -50959,7 +51077,7 @@
   },
   {
     "word": "ahead",
-    "meaning": "前面",
+    "meaning": "在前面；向前；提前",
     "partOfSpeech": "adverb",
     "sentences": [
       "Please look ahead and stay focused on the road while driving. 駕駛時請向前看並保持專注。",
@@ -50970,13 +51088,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -51509,8 +51627,12 @@
   },
   {
     "word": "aid",
-    "meaning": "援助",
+    "meaning": "（名詞）援助；幫助；（動詞）援助；協助",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The organization provides emergency aid to victims of natural disasters. 該組織為自然災害的受害者提供緊急援助。",
       "Foreign aid is essential for the development of poor countries. 外國援助對於開發中國家的發展至關重要。"
@@ -52088,8 +52210,12 @@
   },
   {
     "word": "aim",
-    "meaning": "目的",
+    "meaning": "（名詞）目標；目的；（動詞）瞄準；致力於；打算",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The main aim of our project is to reduce plastic waste in oceans. 我們專案的主要目的是減少海洋中的塑料廢棄物。",
       "He is a determined student who aims to become a world-class doctor. 他是一個有決心的學生，目標是成為一名世界級的醫生。"
@@ -52100,14 +52226,14 @@
       "juniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -52352,8 +52478,12 @@
   },
   {
     "word": "air",
-    "meaning": "空氣",
+    "meaning": "（名詞）空氣；大氣；空中；（動詞）通風；播出；公開表達",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The air in the mountains is very fresh and clean. 山上的空氣非常清新乾淨。",
       "We need to open the window to let some fresh air in. 我們需要開窗讓新鮮空氣進來。"
@@ -52945,7 +53075,7 @@
   },
   {
     "word": "airline",
-    "meaning": "航空",
+    "meaning": "航空公司、航線",
     "partOfSpeech": "noun",
     "sentences": [
       "Which airline are you flying with for your trip to London? 妳去倫敦的旅行是搭哪家航空公司的？",
@@ -52955,13 +53085,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -53113,7 +53243,7 @@
   },
   {
     "word": "airplane/plane",
-    "meaning": "飛機/飛機",
+    "meaning": "飛機",
     "partOfSpeech": "noun",
     "sentences": [
       "The airplane took off on time despite the heavy rain. 儘管下大雨，飛機仍準時起飛。",
@@ -53125,12 +53255,12 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -55811,8 +55941,12 @@
   },
   {
     "word": "alarm",
-    "meaning": "警報",
+    "meaning": "（名詞）警報；鬧鐘；（動詞）使驚恐；警告",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The smoke alarm went off and woke up everyone in the building. 煙霧警報器響了，驚醒了樓裡的每個人。",
       "Please don't be alarmed by the loud noise; it's just a test. 請不要被巨大的響聲驚嚇，那只是測試。"
@@ -57317,7 +57451,7 @@
   },
   {
     "word": "album",
-    "meaning": "專輯",
+    "meaning": "專輯；相簿",
     "partOfSpeech": "noun",
     "sentences": [
       "The famous band will release its new studio album next month. 那支著名樂團將於下個月發行新的錄音室專輯。",
@@ -58564,8 +58698,12 @@
   },
   {
     "word": "alcoholic",
-    "meaning": "含酒精的、酗酒者",
+    "meaning": "（形容詞）含酒精的；酗酒的；（名詞）酗酒者、酒鬼",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "He decided to seek help for his alcoholic problem and joined a support group. 他決定尋求幫助來解決他的酗酒問題。",
       "The store sells a wide variety of alcoholic and non-alcoholic beverages. 這家商店出售各式各樣的含酒精和不含酒精的飲料。"
@@ -60470,11 +60608,16 @@
   },
   {
     "word": "alert",
-    "meaning": "警報",
+    "meaning": "（形容詞）警覺的、機警的；（動詞）向……發出警報、提醒；（名詞）警報、警戒",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Please stay alert and focused while driving on the highway. 駕駛在高速公路上時請保持警覺（警報狀態）並專注。",
-      "The security system is designed to alert users of unauthorized. 保全系統旨在對未經授權（進入）的使用者發出警報。"
+      "Please stay alert and focused while driving on the highway. 在高速公路上開車時請保持警覺並專注。",
+      "The security system is designed to alert users of unauthorized access. 保全系統會在偵測到未經授權的進入時提醒使用者。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -63038,8 +63181,12 @@
   },
   {
     "word": "alien",
-    "meaning": "外星人的、陌生的",
+    "meaning": "（形容詞）陌生的、異質的、外國的；（名詞）外星人；外僑",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Many people enjoy watching movies about aliens from distant galaxies. 許多人喜歡看關於外星人的電影。",
       "The whole concept of working from home was completely alien to him at first. 遠端辦公的整個概念起初對他來說完全是陌生的。"
@@ -63414,8 +63561,12 @@
   },
   {
     "word": "alike",
-    "meaning": "一樣",
-    "partOfSpeech": "adverb",
+    "meaning": "（形容詞）相似的；一樣的；（副詞）同樣地；一樣地",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The two brothers look very much alike, especially their smiles. 這兩兄弟長得很像，尤其是笑容。",
       "Music is a universal language that appeals to old and young alike. 音樂是吸引老少咸宜的通用語言。"
@@ -65250,8 +65401,13 @@
   },
   {
     "word": "all",
-    "meaning": "全部",
+    "meaning": "（形容詞）全部的；所有的；（代名詞）全部；一切；（副詞）完全地；全部地",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "pronoun",
+      "adverb"
+    ],
     "sentences": [
       "All the students were present in class today. 今天所有學生都出席了。",
       "I have finished all my work for the day. 我已經完成今天所有的工作了。"
@@ -66532,7 +66688,7 @@
   },
   {
     "word": "alley",
-    "meaning": "胡同",
+    "meaning": "小巷、巷弄",
     "partOfSpeech": "noun",
     "sentences": [
       "The cozy little café is hidden in a narrow city alleyway. 那家溫馨的小咖啡館隱藏在城市的一條狹窄小巷裡。",
@@ -66542,13 +66698,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -68920,7 +69076,7 @@
   },
   {
     "word": "allowance",
-    "meaning": "津貼",
+    "meaning": "零用錢；津貼；限額",
     "partOfSpeech": "noun",
     "sentences": [
       "My parents gave me a weekly allowance when I was a small child. 當我還是一個小孩時，父母每週給我零用錢（津貼）。",
@@ -68930,13 +69086,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -69421,8 +69577,12 @@
   },
   {
     "word": "ally",
-    "meaning": "盟友、同盟國",
+    "meaning": "（名詞）盟友、同盟國；（動詞）結盟、聯合",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The two countries have been close allies for several decades and cooperate on many issues. 這兩個國家幾十年來一直是親密盟友。",
       "She found an unexpected ally in her colleague, who supported her new proposal. 她在同事中找到了一位意想不到的盟友，後者支持她的新提案。"
@@ -70880,8 +71040,12 @@
   },
   {
     "word": "alone",
-    "meaning": "獨自的",
-    "partOfSpeech": "adverb",
+    "meaning": "（形容詞）獨自的；單獨的；（副詞）單獨地；獨自",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "I like to spend some time alone to clear my mind and relax. 我喜歡獨自待一會兒以清醒頭腦並放鬆。",
       "She decided to travel to Japan alone to challenge herself. 她決定獨自去日本旅行以挑戰自我。"
@@ -70891,13 +71055,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -70914,8 +71078,12 @@
   },
   {
     "word": "along",
-    "meaning": "沿著",
+    "meaning": "（介系詞）沿著；順著；（副詞）向前；一起；一同",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "We took a pleasant walk along the beach at sunset. 我們在日落時分沿著海灘愉快地散步。",
       "Follow this road along the river and you will find the house. 沿著這條路順著河走，你就會找到那間房子。"
@@ -70957,8 +71125,12 @@
   },
   {
     "word": "alongside",
-    "meaning": "在...旁邊、與...一起",
+    "meaning": "（介系詞）在……旁邊、與……一起；（副詞）在旁邊、並排",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "The ship was moored alongside the pier, and the passengers started to disembark. 船停靠在碼頭邊，乘客們開始下船。",
       "New technologies are being developed alongside traditional methods to improve efficiency. 新技術正與傳統方法一起開發，以提高效率。"
@@ -71476,7 +71648,7 @@
   },
   {
     "word": "alphabet",
-    "meaning": "字母",
+    "meaning": "字母表、字母",
     "partOfSpeech": "noun",
     "sentences": [
       "There are twenty-six letters in the standard English alphabet. 英語字母表中有二十六個字母。",
@@ -72802,8 +72974,12 @@
   },
   {
     "word": "alternate",
-    "meaning": "交替的、輪流的",
+    "meaning": "（動詞）交替、輪流（讀作 /ˈɔːltərneɪt/）；（形容詞）交替的、輪流的、替代的（讀作 /ˈɔːltərnət/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "The students alternate between classroom lectures and practical laboratory sessions. 學生們在課堂講座和實驗室實踐課之間交替進行。",
       "Wet weather alternates with sunny days in this tropical region. 在這個熱帶地區，陰雨天氣與晴天交替出現。"
@@ -72896,8 +73072,12 @@
   },
   {
     "word": "alternative",
-    "meaning": "選擇",
+    "meaning": "（形容詞）替代的、供選擇的；（名詞）替代方案、選擇",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "If you don't like this one, we have several other alternatives. 如果妳不喜歡這個，我們還有幾個其他的選擇。",
       "Using solar energy is a sustainable alternative to fossil fuels. 使用太陽能是化石燃料的一種永續替代方案。"
@@ -73467,7 +73647,7 @@
   },
   {
     "word": "altogether",
-    "meaning": "共",
+    "meaning": "總共；完全地；總的來說",
     "partOfSpeech": "adverb",
     "sentences": [
       "There were ten participants in the conference altogether. 這次會議共有十名參與者。",
@@ -73478,13 +73658,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -75015,7 +75195,7 @@
   },
   {
     "word": "am/a.m",
-    "meaning": "上午/上午",
+    "meaning": "上午",
     "partOfSpeech": "adverb",
     "sentences": [
       "The meeting will start at 9:00 a.m. sharp. 會議將在上午九點準時開始。",
@@ -75027,12 +75207,12 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -76237,8 +76417,12 @@
   },
   {
     "word": "amateur",
-    "meaning": "業餘",
+    "meaning": "（形容詞）業餘的；（名詞）業餘愛好者、外行",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "He is a talented amateur photographer who loves taking photos. 他是一位熱愛拍照的有才華的業餘攝影師。",
       "The play was performed by a local amateur dramatic society. 這部戲是由當地一個業餘戲劇社團演出的。"
@@ -76494,11 +76678,15 @@
   },
   {
     "word": "amaze(ment)",
-    "meaning": "驚愕）",
+    "meaning": "（動詞）使驚奇、使驚訝（amaze）；（名詞）驚奇、驚訝（amazement）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The sunset was so beautiful that it left us in amazement. 日落太美了，讓我們驚嘆不已。",
-      "It's amazing how much technology has changed our daily lives. 科技改變我們日常生活的程度之大，令人驚訝。"
+      "The magician's clever trick amazed everyone in the room. 魔術師巧妙的戲法讓房間裡的每個人都驚嘆不已。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -77302,7 +77490,7 @@
   },
   {
     "word": "ambiguous",
-    "meaning": "模糊的",
+    "meaning": "模稜兩可的、含糊不清的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The instructions were very ambiguous and managed to confuse us. 說明非常模糊（含糊不清），竟然把我們搞糊塗了。",
@@ -77312,13 +77500,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -77580,23 +77768,23 @@
   },
   {
     "word": "ambitious",
-    "meaning": "雄心勃勃的",
+    "meaning": "雄心勃勃的、有抱負的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "She is a very ambitious young woman who wants to lead company. 她是一位非常有抱負、想要領導公司的年輕女性。",
+      "She is a very ambitious young woman who wants to lead a company. 她是一位非常有抱負、想要領導公司的年輕女性。",
       "The project was highly ambitious and required a lot of funding. 該專案極具雄心，需要大量的資金。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -83709,7 +83897,7 @@
   },
   {
     "word": "among",
-    "meaning": "之中",
+    "meaning": "在……之中",
     "partOfSpeech": "preposition",
     "sentences": [
       "Taiwan is among the most popular tourist destinations in Asia. 台灣是亞洲最熱門的旅遊目的地之一。",
@@ -84330,8 +84518,12 @@
   },
   {
     "word": "amount",
-    "meaning": "數量",
+    "meaning": "（名詞）數量；總額；（動詞）總計；相當於",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "A large amount of money was donated to the earthquake victims. 大量資金被捐贈給了地震災民。",
       "You should try to reduce the amount of sugar in your daily diet. 你應該嘗試減少日常飲食中的糖分。"
@@ -88182,8 +88374,12 @@
   },
   {
     "word": "amuse(ment)",
-    "meaning": "娛樂）",
+    "meaning": "（動詞）逗樂、使娛樂（amuse）；（名詞）娛樂、消遣（amusement）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The funny clown managed to amuse all the children at the party. 有趣的小丑竟然逗樂了派對上的所有孩子。",
       "Disneyland is a world-famous amusement park for families. 迪士尼樂園是舉世聞名的家庭遊樂園（娛樂）。"
@@ -96282,8 +96478,12 @@
   },
   {
     "word": "anchor",
-    "meaning": "錨、主持人",
+    "meaning": "（名詞）錨；新聞主播；（動詞）拋錨、固定；擔任主播",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The ship dropped its heavy iron anchor and prepared to stay for the night. 船落下了沈重的鐵錨，準備在此過夜。",
       "She serves as the news anchor for a major television network. 她擔任一家主要電視網絡的新聞主持人。"
@@ -100738,8 +100938,12 @@
   },
   {
     "word": "anger",
-    "meaning": "憤怒",
+    "meaning": "（名詞）憤怒；氣憤；（動詞）激怒；使生氣",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He struggled to control his anger when he heard the unfair news. 聽到不公平的消息時，他努力控制自己的憤怒。",
       "Anger is a natural emotion, but it's important to handle it properly. 憤怒是自然的的情緒，但妥善處理它很重要。"
@@ -105067,8 +105271,12 @@
   },
   {
     "word": "animate",
-    "meaning": "使有活力",
+    "meaning": "（動詞）使有活力、製成動畫（讀作 /ˈænɪmeɪt/）；（形容詞）有生命的、活生生的（讀作 /ˈænɪmət/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "The artist used modern technology to animate the characters in the movie. 藝術家利用現代技術使電影中的角色鮮活起來（動畫化）。",
       "The discussion became more animated when the topic of travel was raised. 當提到旅行話題時，討論變得更加熱烈（有活力）了。"
@@ -105078,14 +105286,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -106764,7 +106972,7 @@
   },
   {
     "word": "ankle",
-    "meaning": "踝",
+    "meaning": "腳踝",
     "partOfSpeech": "noun",
     "sentences": [
       "She twisted her ankle while running in the park yesterday morning. 她昨天早上在公園跑步時扭傷了腳踝。",
@@ -108232,8 +108440,12 @@
   },
   {
     "word": "announce(ment)",
-    "meaning": "公告）",
+    "meaning": "（動詞）宣布、公告（announce）；（名詞）公告、聲明、廣播（announcement）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The company will announce its new global project next month. 公司將於下個月宣佈其新的全球專案。",
       "The airport announcement said that the flight was delayed. 機場廣播說航班延誤了。"
@@ -108242,12 +108454,12 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -109985,8 +110197,8 @@
     "meaning": "匿名的、不知名的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The teacher used anonymous to describe the example. 老師用「匿名的、不知名」來描述這個例子。",
-      "She chose an anonymous example for class. 她選了一個「匿名的、不知名」的課堂例子。"
+      "The charity received a large donation from an anonymous donor. 這個慈善機構收到了一位匿名捐贈者的大筆捐款。",
+      "She prefers to remain anonymous when reporting the issue. 她在回報這個問題時希望保持匿名。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -110889,8 +111101,12 @@
   },
   {
     "word": "another",
-    "meaning": "其他",
+    "meaning": "（形容詞）另一個的；再一個的；（代名詞）另一個；又一個",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "pronoun"
+    ],
     "sentences": [
       "Would you like another cup of tea? 你想要再喝一杯茶嗎？",
       "I'm busy today; can we meet another time? 我今天很忙，我們可以換個時間見面嗎？"
@@ -111352,8 +111568,12 @@
   },
   {
     "word": "answer",
-    "meaning": "回答",
+    "meaning": "（名詞）答案；回答；答覆；（動詞）回答；回覆；接（電話等）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I don't know the answer to this difficult question. 我不知道這個難題的答案。",
       "Please give me a clear answer by tomorrow morning. 請在明天早上前給我一個明確的答覆。"
@@ -128191,8 +128411,12 @@
   },
   {
     "word": "antique",
-    "meaning": "古董、古老的",
+    "meaning": "（名詞）古董、文物；（形容詞）古董的、古老的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The antique shop sells a variety of furniture, paintings, and ornaments from the 19th century. 這家古董店出售 19 世紀的各種家具和繪畫。",
       "She inherited a beautiful antique necklace that had been in her family for generations. 她繼承了一條精美的手工古董項鍊。"
@@ -132787,7 +133011,7 @@
   },
   {
     "word": "anxious",
-    "meaning": "焦慮的",
+    "meaning": "焦慮的、擔憂的；渴望的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The students were very anxious before the final math exam. 學生們在期末數學考試前非常焦慮。",
@@ -132830,8 +133054,13 @@
   },
   {
     "word": "any",
-    "meaning": "任何",
-    "partOfSpeech": "pronoun",
+    "meaning": "（形容詞）任何的；一些；（代名詞）任何（人或事物）；（副詞）稍微；絲毫",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "pronoun",
+      "adverb"
+    ],
     "sentences": [
       "Is there any milk left in the fridge? 冰箱裡還有牛奶嗎？",
       "You can choose any color you like for your room. 你可以為你的房間選擇任何你喜歡的顏色。"
@@ -132861,7 +133090,7 @@
   },
   {
     "word": "anybody/anyone",
-    "meaning": "任何人/任何人",
+    "meaning": "任何人",
     "partOfSpeech": "pronoun",
     "sentences": [
       "Does anybody have any questions before we finish? 在我們結束前，有人有任何問題嗎？",
@@ -133063,7 +133292,7 @@
   },
   {
     "word": "anywhere/anyplace",
-    "meaning": "任何地方/任何地方",
+    "meaning": "任何地方；隨處",
     "partOfSpeech": "adverb",
     "sentences": [
       "I can't find my keys anywhere; have you seen them? 我到處都找不到鑰匙，你看到了嗎？",
@@ -141518,11 +141747,11 @@
   },
   {
     "word": "apparent",
-    "meaning": "明顯的",
+    "meaning": "明顯的；表面上的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The teacher used apparent to describe the example. 老師用「明顯」來描述這個例子。",
-      "She chose an apparent example for class. 她選了一個「明顯」的課堂例子。"
+      "It was apparent to everyone that she was very tired. 大家都能明顯看出她非常累了。",
+      "The real cause of the accident was not immediately apparent. 事故的真正原因一時還不明顯。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -141631,8 +141860,12 @@
   },
   {
     "word": "appeal",
-    "meaning": "上訴",
+    "meaning": "（名詞）吸引力；呼籲；上訴；（動詞）吸引；呼籲；上訴",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The charity organization launched an appeal for donations. 慈善組織發起了捐款呼籲。",
       "Modern art doesn't really appeal to my personal taste. 現代藝術並不真正符合我的個人品味（吸引我）。"
@@ -141720,7 +141953,7 @@
   },
   {
     "word": "appear",
-    "meaning": "出現",
+    "meaning": "出現；似乎；看起來",
     "partOfSpeech": "verb",
     "sentences": [
       "A rainbow appeared in the sky after the rain stopped. 雨停後，天空中出現了一道彩虹。",
@@ -141739,7 +141972,7 @@
   },
   {
     "word": "appearance",
-    "meaning": "外貌",
+    "meaning": "外貌；外表；出現",
     "partOfSpeech": "noun",
     "sentences": [
       "She pays a lot of attention to her physical appearance and style. 她非常注重自己的外表和風格。",
@@ -143294,19 +143527,19 @@
     "partOfSpeech": "noun",
     "sentences": [
       "The company interviewed ten different applicants for the job. 公司為這份工作面試了十位不同的申請人。",
-      "Each applicant is required to submit a detailed resume and cover. 每位申請人都被要求提交一份詳細的簡歷與自薦信。"
+      "Each applicant is required to submit a detailed resume and cover letter. 每位申請人都必須提交詳細的履歷表與求職信。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -143323,7 +143556,7 @@
   },
   {
     "word": "application",
-    "meaning": "應用",
+    "meaning": "申請、申請書；應用；應用程式",
     "partOfSpeech": "noun",
     "sentences": [
       "Please fill out the job application form and submit it by Friday. 請填寫求職申請表並在週五前提交。",
@@ -143333,13 +143566,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -143500,7 +143733,7 @@
   },
   {
     "word": "apply",
-    "meaning": "申請",
+    "meaning": "申請；應用；塗抹",
     "partOfSpeech": "verb",
     "sentences": [
       "He decided to apply for a scholarship to study abroad next year. 他決定申請獎學金明年出國留學。",
@@ -143568,8 +143801,12 @@
   },
   {
     "word": "appoint(ment)",
-    "meaning": "預約）",
+    "meaning": "（動詞）任命、指派、約定（appoint）；（名詞）預約、約會、任命（appointment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He was recently appointed as the new head of the department. 他最近被任命為該部門的新主管。",
       "I have a doctor's appointment at 3:00 p.m. this afternoon. 我今天下午三點預約了醫生。"
@@ -143578,12 +143815,12 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -144047,7 +144284,7 @@
   },
   {
     "word": "appreciate",
-    "meaning": "欣賞",
+    "meaning": "感激；欣賞",
     "partOfSpeech": "verb",
     "sentences": [
       "I really appreciate all the help and support you've given me. 我非常感激你給我的一切幫助與支持。",
@@ -144077,7 +144314,7 @@
   },
   {
     "word": "appreciation",
-    "meaning": "欣賞",
+    "meaning": "感激、感謝；欣賞",
     "partOfSpeech": "noun",
     "sentences": [
       "I really appreciate all the help and support you've given me. 我非常感激（欣賞）妳給我的一切幫助與支持。",
@@ -144512,8 +144749,12 @@
   },
   {
     "word": "approach",
-    "meaning": "方法",
+    "meaning": "（名詞）方法；接近；（動詞）接近；靠近；處理",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The scientific approach to solving problems is based on evidence. 解決問題的科學方法是基於證據的。",
       "As winter approaches, the days become shorter and the nights longer. 隨著冬天臨近，白天變短，夜晚變長。"
@@ -144772,23 +145013,23 @@
   },
   {
     "word": "appropriate",
-    "meaning": "合適的",
+    "meaning": "合適的、適當的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "Please ensure that your clothing is appropriate for the wedding. 請確保您的著裝適合參加婚禮。",
-      "The manager decided to take appropriate action to solve problem. 經理決定採取適當的行動來解決問題。"
+      "Please ensure that your clothing is appropriate for the wedding. 請確保您的穿著適合參加婚禮。",
+      "The manager decided to take appropriate action to solve the problem. 經理決定採取適當的行動來解決問題。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -144889,7 +145130,7 @@
   },
   {
     "word": "approval",
-    "meaning": "贊同",
+    "meaning": "批准、贊同、認可",
     "partOfSpeech": "noun",
     "sentences": [
       "The board of directors decided to give their formal approval. 董事會決定給予正式的批准（贊同）。",
@@ -144918,7 +145159,7 @@
   },
   {
     "word": "approve",
-    "meaning": "核准",
+    "meaning": "核准、批准；贊成",
     "partOfSpeech": "verb",
     "sentences": [
       "The board of directors decided to approve the new proposal. 董事會決定批准這項新提案。",
@@ -145007,7 +145248,7 @@
   },
   {
     "word": "approximate",
-    "meaning": "大約的、接近",
+    "meaning": "大約的、近似的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The approximate total cost of the trip is about five hundred dollars. 這次旅行的估計總花費約為五百美元。",
@@ -150152,11 +150393,11 @@
   },
   {
     "word": "arch",
-    "meaning": "拱",
+    "meaning": "拱門、拱形結構",
     "partOfSpeech": "noun",
     "sentences": [
-      "The ancient stone arch managing to stand for over five centuries. 那座古代石拱門竟然屹立了超過五個世紀。",
-      "The path led through a beautiful natural arch in the forest. 小路穿過森林裡一個美麗的天然拱門。"
+      "The ancient stone arch has stood for over five centuries. 那座古老的石拱門已經屹立了超過五個世紀。",
+      "The path led through a beautiful natural arch in the forest. 小路穿過森林裡一座美麗的天然拱門。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -153694,8 +153935,12 @@
   },
   {
     "word": "archive",
-    "meaning": "檔案、存檔",
+    "meaning": "（名詞）檔案、檔案館；（動詞）存檔、歸檔",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The university's archive contains many rare historical documents and maps. 大學檔案館收藏了許多珍貴的歷史文獻和地圖。",
       "The software allows users to archive their files safely in the cloud. 該軟體允許使用者將文件安全地存檔到雲端。"
@@ -156296,7 +156541,7 @@
   },
   {
     "word": "area",
-    "meaning": "區域",
+    "meaning": "區域；地區；面積；領域",
     "partOfSpeech": "noun",
     "sentences": [
       "This area is known for its beautiful scenery and hiking trails. 這個地區以其美麗的風景和健行步道聞名。",
@@ -158437,8 +158682,12 @@
   },
   {
     "word": "argue(argument)",
-    "meaning": "爭論（爭論）",
+    "meaning": "（動詞）爭論；爭辯；（名詞）爭論；論點",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "They often argue about politics, but they are still good friends. 他們經常爭論政治，但仍然是好朋友。",
       "We had a long argument about which movie to watch tonight. 我們為了今晚看哪部電影爭論了很久。"
@@ -159642,11 +159891,11 @@
   },
   {
     "word": "arise",
-    "meaning": "出現",
+    "meaning": "出現、產生、發生",
     "partOfSpeech": "verb",
     "sentences": [
-      "Several serious environmental problems manage to arise lately. 最近竟然（設法）出現了幾個嚴重的環境問題。",
-      "A sudden conflict managed to arise between the two different groups. 兩個不同團體之間竟然突然爆發了衝突。"
+      "Several serious environmental problems have arisen recently. 最近出現了幾個嚴重的環境問題。",
+      "A sudden conflict arose between the two groups. 兩個團體之間突然爆發了衝突。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -160650,8 +160899,12 @@
   },
   {
     "word": "arm",
-    "meaning": "手臂",
+    "meaning": "（名詞）手臂；武器（常用複數）；（動詞）武裝；裝備",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He broke his arm while playing football yesterday. 他昨天在踢足球時折斷了手臂。",
       "She held the baby in her arms and sang a song. 她把寶寶抱在懷裡並唱了一首歌。"
@@ -162284,8 +162537,12 @@
   },
   {
     "word": "around",
-    "meaning": "大約",
+    "meaning": "（介系詞）在……周圍；環繞；大約；（副詞）大約；到處；在周圍",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "We will meet around 7:00 p.m. for dinner. 我們大約晚上七點碰面吃晚餐。",
       "The children were running around the playground. 孩子們在操場周圍跑來跑去。"
@@ -162625,8 +162882,12 @@
   },
   {
     "word": "arrange(ment)",
-    "meaning": "安排）",
+    "meaning": "（動詞）安排；整理；（名詞）安排；佈置",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Can you please help me arrange a meeting with the manager? 你能幫我安排一次與經理的會議嗎？",
       "They finally reached a satisfactory arrangement for both parties. 他們最終達成了一個雙方都滿意的安排。"
@@ -162636,12 +162897,12 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -162989,8 +163250,12 @@
   },
   {
     "word": "arrest",
-    "meaning": "逮捕",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）逮捕、拘留；（名詞）逮捕、拘留",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The police arrived at the scene and managed to arrest the thief. 警察趕到現場並設法逮捕了小偷。",
       "He was arrested and charged with several financial crimes. 他因犯下幾項金融罪行而被捕並起訴。"
@@ -163709,7 +163974,7 @@
   },
   {
     "word": "arrow",
-    "meaning": "箭",
+    "meaning": "箭；箭頭",
     "partOfSpeech": "noun",
     "sentences": [
       "Follow the green arrows to find the exit of the building. 順著綠色箭頭走即可找到建築物的出口。",
@@ -167373,8 +167638,12 @@
   },
   {
     "word": "articulate",
-    "meaning": "口齒清晰的、清晰地表達",
+    "meaning": "（形容詞）口齒清晰的、表達清楚的（讀作 /ɑːrˈtɪkjələt/）；（動詞）清楚地表達（讀作 /ɑːrˈtɪkjəleɪt/）",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "She is a very articulate speaker who can present her ideas clearly and logically. 她是一位口齒清晰的演講者，能邏輯清晰地表達想法。",
       "It can be difficult to articulate your feelings when you are under a lot of stress. 壓力大時可能很難清晰地表達自己的感受。"
@@ -168758,8 +169027,13 @@
   },
   {
     "word": "as",
-    "meaning": "作為",
+    "meaning": "（連接詞）當……時；因為；如同；（介系詞）作為；擔任；（副詞）一樣地；同樣地",
     "partOfSpeech": "conjunction",
+    "partsOfSpeech": [
+      "conjunction",
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "He works as a software engineer at a big company. 他在一間大公司擔任軟體工程師。",
       "As it was getting dark, we decided to head home. 因為天快黑了，我們決定回家。"
@@ -168770,13 +169044,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -172238,7 +172512,7 @@
   },
   {
     "word": "ask",
-    "meaning": "問",
+    "meaning": "問；詢問；請求；要求",
     "partOfSpeech": "verb",
     "sentences": [
       "If you don't know the way, you can ask someone for directions. 如果你不認路，可以向某人問路。",
@@ -172449,7 +172723,7 @@
   },
   {
     "word": "asleep",
-    "meaning": "睡著了",
+    "meaning": "睡著的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The baby is sound asleep in her crib, so please be quiet. 寶寶在嬰兒床裡睡得很香，請保持安靜。",
@@ -173947,7 +174221,7 @@
     "meaning": "熱望、立志",
     "partOfSpeech": "verb",
     "sentences": [
-      "Many young musicians aspire to perform on the world's most famous stages. 許多輕音樂家熱望（立志）在世界最著名的舞台上演出。",
+      "Many young musicians aspire to perform on the world's most famous stages. 許多年輕音樂家立志在世界最著名的舞台上演出。",
       "She aspires to become a professional doctor and help people in need. 她立志成為一名專業醫生，幫助有需要的人。"
     ],
     "difficultyLevel": 6,
@@ -173975,7 +174249,7 @@
   },
   {
     "word": "aspirin",
-    "meaning": "阿斯匹林",
+    "meaning": "阿斯匹靈",
     "partOfSpeech": "noun",
     "sentences": [
       "The doctor advised him to take an aspirin to help lower his fever. 醫生建議他吃一顆阿斯匹林來幫他退燒。",
@@ -174642,8 +174916,12 @@
   },
   {
     "word": "assault",
-    "meaning": "攻擊、襲擊",
+    "meaning": "（名詞）攻擊、襲擊；（動詞）攻擊、襲擊、毆打",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The police arrested the suspect following a violent assault in the city center. 警方在市中心發生一起暴力襲擊事件後逮捕了嫌疑人。",
       "The army launched a massive assault on the enemy's base early this morning. 軍隊今天清晨對敵軍基地發動了大規模進攻。"
@@ -174853,7 +175131,7 @@
   },
   {
     "word": "assemble",
-    "meaning": "集合",
+    "meaning": "集合、聚集；組裝",
     "partOfSpeech": "verb",
     "sentences": [
       "The students were asked to assemble in the school gymnasium. 學生們被要求在學校體育館集合。",
@@ -174884,11 +175162,11 @@
   },
   {
     "word": "assembly",
-    "meaning": "集會",
+    "meaning": "集會、議會；組裝",
     "partOfSpeech": "noun",
     "sentences": [
       "The school holds a general assembly for students every Monday. 學校每週一為學生舉行一次全體集會。",
-      "The assembly of the new car model managing to be done in an hour. 新車型的組裝（集會）竟然在一個小時內就完成了。"
+      "The assembly of the new car model was completed in just an hour. 新車型的組裝在短短一小時內就完成了。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -175366,8 +175644,12 @@
   },
   {
     "word": "assess(ment)",
-    "meaning": "評估、估價",
+    "meaning": "（動詞）評估、評定（assess）；（名詞）評估、評量（assessment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The insurance company needs to assess the damage to the car before processing the claim. 保險公司需要評估車輛的損壞情況。",
       "Continuous assessment throughout the semester helps students to stay on track. 學期中的持續評估有助於學生保持學習進度。"
@@ -175377,13 +175659,13 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -175841,8 +176123,12 @@
   },
   {
     "word": "assign(ment)",
-    "meaning": "任務）",
+    "meaning": "（動詞）指派、分配（assign）；（名詞）作業、任務（assignment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The teacher decided to assign a new project to the students. 老師決定分配給學生一個新專案。",
       "Please complete your homework assignment before the deadline. 請在截止日期前完成妳的家庭作業（任務）。"
@@ -175852,13 +176138,13 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -176485,8 +176771,13 @@
   },
   {
     "word": "associate",
-    "meaning": "聯繫",
-    "partOfSpeech": "adjective",
+    "meaning": "（動詞）聯想、聯繫、交往（讀作 /əˈsoʊsieɪt/）；（名詞）同事、夥伴、研究員（讀作 /əˈsoʊsiət/）；（形容詞）副的、關聯的（讀作 /əˈsoʊsiət/）",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Most people associate the color green with nature and growth. 大多數人將綠色與自然和成長聯繫在一起。",
       "He is a senior research associate at a leading tech university. 他是一所領先科技大學的高級研究員（聯繫人）。"
@@ -176543,7 +176834,7 @@
   },
   {
     "word": "association",
-    "meaning": "協會",
+    "meaning": "協會、社團；關聯、聯想",
     "partOfSpeech": "noun",
     "sentences": [
       "The local association is working hard to promote community safety. 當地協會正努力提升社區安全。",
@@ -177009,7 +177300,7 @@
   },
   {
     "word": "assume",
-    "meaning": "認為",
+    "meaning": "假設、假定、認為；承擔",
     "partOfSpeech": "verb",
     "sentences": [
       "I assume that we will reach our destination in about an hour. 我假設我們大約在一小時後會到達目的地。",
@@ -178864,8 +179155,12 @@
   },
   {
     "word": "astonish(ment)",
-    "meaning": "使驚訝、驚訝",
+    "meaning": "（動詞）使驚訝、使大吃一驚（astonish）；（名詞）驚訝、驚愕（astonishment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The news of his sudden departure astonished everyone who knew him. 他突然離開的消息讓所有認識他的人都感到驚訝。",
       "To our astonishment, the small team managed to win the championship. 令我們驚訝的是，這支小團隊竟然贏得了冠軍。"
@@ -184438,7 +184733,7 @@
   },
   {
     "word": "atmosphere",
-    "meaning": "氣氛",
+    "meaning": "氣氛、氛圍；大氣層",
     "partOfSpeech": "noun",
     "sentences": [
       "The cozy little café has a very relaxing and pleasant atmosphere. 那家溫馨的小咖啡館有一種非常放鬆且宜人的氣氛。",
@@ -184716,7 +185011,7 @@
   },
   {
     "word": "atomic",
-    "meaning": "原子",
+    "meaning": "原子的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The discovery of atomic energy was a major milestone in science. 原子能的發現是科學界的一個重大里程碑。",
@@ -186262,8 +186557,12 @@
   },
   {
     "word": "attach(ment)",
-    "meaning": "依戀）",
+    "meaning": "（動詞）附上、貼上、附著（attach）；（名詞）附件、依戀、愛慕（attachment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please remember to attach your resume to the email you send. 請記得在發送的郵件中附上（附加）妳的簡歷。",
       "The little child has a strong emotional attachment to his mother. 那個小孩對他的母親有著強烈的情感依戀。"
@@ -186374,8 +186673,12 @@
   },
   {
     "word": "attack",
-    "meaning": "攻擊",
+    "meaning": "（名詞）攻擊；襲擊；發作；（動詞）攻擊；襲擊",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The army launched a surprise attack on the enemy base. 軍隊對敵軍基地發動了突襲。",
       "Heart disease remains a major cause of heart attacks. 心臟病仍然是心臟病發作的主要原因。"
@@ -186489,8 +186792,12 @@
   },
   {
     "word": "attain(ment)",
-    "meaning": "達到、成就",
+    "meaning": "（動詞）達到、獲得（attain）；（名詞）成就、造詣（attainment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He worked extremely hard to attain his goals and become a successful doctor. 他非常努力工作以達成（獲得）自己的目標並成為一名成功的醫生。",
       "The attainment of peace and stability is a major goal for the country. 實現（獲得）和平與穩定是該國的一個重大目標。"
@@ -186774,8 +187081,12 @@
   },
   {
     "word": "attempt",
-    "meaning": "試圖",
+    "meaning": "（名詞）嘗試；企圖；（動詞）嘗試；試圖",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "This is his second attempt to pass the difficult driving test. 這是他第二次嘗試通過艱難的駕駛考試。",
       "The hikers made an attempt to reach the mountain peak before dark. 登山者嘗試在天黑前到達山頂。"
@@ -186891,7 +187202,7 @@
   },
   {
     "word": "attendant",
-    "meaning": "侍從、隨從",
+    "meaning": "服務員、侍從、隨從",
     "partOfSpeech": "noun",
     "sentences": [
       "The flight attendant was very helpful and provided excellent service to us. 空服員（侍從）非常有幫助，為我們提供了出色的服務。",
@@ -186902,14 +187213,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -187840,10 +188151,10 @@
   },
   {
     "word": "attraction",
-    "meaning": "景點",
+    "meaning": "吸引力、吸引；景點",
     "partOfSpeech": "noun",
     "sentences": [
-      "The National Palace Museum is a popular tourist attraction in city. 國立故宮博物院是市內熱門的旅遊景點。",
+      "The National Palace Museum is a popular tourist attraction in the city. 國立故宮博物院是市內熱門的旅遊景點。",
       "There is a strong natural attraction between these two elements. 這兩種元素之間存在著強大的自然吸引力。"
     ],
     "difficultyLevel": 4,
@@ -187986,8 +188297,12 @@
   },
   {
     "word": "attribute",
-    "meaning": "特徵、歸因於",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）歸因於、把……歸於（讀作 /əˈtrɪbjuːt/）；（名詞）特質、屬性、特徵（讀作 /ˈætrɪbjuːt/）",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Patience and persistence are essential attributes for a successful entrepreneur. 耐心和毅力是成功企業家必備的特質（屬性）。",
       "The scientists attribute the recent changes in climate to human activity. 科學家們將最近的氣候變化歸因於人類活動。"
@@ -188617,8 +188932,12 @@
   },
   {
     "word": "auction",
-    "meaning": "拍賣",
+    "meaning": "（名詞）拍賣、拍賣會；（動詞）拍賣",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The rare diamond was sold for a record price at the auction in London. 這顆稀有鑽石在倫敦的拍賣會上以創紀錄的價格售出。",
       "They decided to put their old house up for auction next month. 他們決定下個月把舊房子拿去拍賣。"
@@ -188893,7 +189212,7 @@
   },
   {
     "word": "audio",
-    "meaning": "聲音的",
+    "meaning": "音訊的、聲音的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The new mobile application provides high-quality audio recordings. 這款新行動應用程式提供高品質的音訊錄製。",
@@ -189042,8 +189361,12 @@
   },
   {
     "word": "audit",
-    "meaning": "審計、旁聽",
+    "meaning": "（動詞）審計、查帳；旁聽；（名詞）審計、查帳",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The company is required to undergo an external audit every financial year. 法律要求公司每年接受一次外部審計（查帳）。",
       "She decided to audit the history course to broaden her knowledge of the past. 她決定旁聽歷史課程以擴大對過去的了解。"
@@ -189053,14 +189376,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -193015,10 +193338,10 @@
   },
   {
     "word": "authentic",
-    "meaning": "真正的",
+    "meaning": "真正的、道地的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The restaurant is famous for its delicious and authentic Italian. 這家餐廳以其美味地道的（真正的）義大利菜聞名。",
+      "The restaurant is famous for its delicious and authentic Italian food. 這家餐廳以其美味道地的義大利菜聞名。",
       "We decided to visit the local market to buy some authentic artifacts. 我們決定去當地市場買一些道地的手工藝品。"
     ],
     "difficultyLevel": 4,
@@ -195611,8 +195934,12 @@
   },
   {
     "word": "autograph",
-    "meaning": "簽名",
+    "meaning": "（名詞）親筆簽名；（動詞）在……上親筆簽名",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The fans were eager to get the famous actor's autograph earlier. 粉絲們剛才渴望得到那位著名演員的簽名。",
       "Could you please autograph this copy of your new book for me? 能請您在您的這本新書上為我簽名嗎？"
@@ -196773,7 +197100,7 @@
   },
   {
     "word": "automobile/auto",
-    "meaning": "汽車/汽車",
+    "meaning": "汽車（auto 為簡稱）",
     "partOfSpeech": "noun",
     "sentences": [
       "The factory produces thousands of automobiles every single day. 該工廠每天生產數千輛汽車。",
@@ -200079,7 +200406,7 @@
   },
   {
     "word": "available",
-    "meaning": "可用的",
+    "meaning": "可用的；有空的；可取得的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Is there anyone available to help me with this task right now? 現在有人有空幫我處理這項任務嗎？",
@@ -200774,8 +201101,12 @@
   },
   {
     "word": "average",
-    "meaning": "平均的",
+    "meaning": "（形容詞）平均的；普通的；（名詞）平均；平均數",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The average temperature in this city during the summer is 30 degrees. 這座城市夏天的平均氣溫是 30 度。",
       "She is an average student who works hard to improve her marks. 她是一個為了提升成績而努力的普通學生。"
@@ -202631,8 +202962,12 @@
   },
   {
     "word": "awake",
-    "meaning": "醒",
+    "meaning": "（形容詞）醒著的；（動詞）醒來、喚醒",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The loud noise from the construction site kept me awake all night. 建築工地傳來的巨大噪音讓我徹夜難眠。",
       "Is the baby awake yet, or is she still sleeping peacefully? 寶寶醒了嗎？還是她還在安靜地睡覺？"
@@ -202809,8 +203144,12 @@
   },
   {
     "word": "award",
-    "meaning": "獎",
+    "meaning": "（名詞）獎項、獎金；（動詞）頒發、授予",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She won the 'Teacher of the Year' award for her dedication. 她因其奉獻精神而贏得了「年度最佳教師獎」。",
       "The movie received several prestigious international film awards. 這部電影獲得了幾項享有盛譽的國際電影獎。"
@@ -202987,7 +203326,7 @@
   },
   {
     "word": "away",
-    "meaning": "離開",
+    "meaning": "離開；遠離；不在；向別處",
     "partOfSpeech": "adverb",
     "sentences": [
       "Please stay away from the edge of the cliff. 請遠離懸崖邊緣。",
@@ -202999,13 +203338,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -203264,7 +203603,7 @@
   },
   {
     "word": "awful",
-    "meaning": "可怕",
+    "meaning": "可怕的；糟糕的、極差的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The weather was absolutely awful yesterday, so we stayed home. 昨天天氣簡直糟透了，所以我們待在家裡。",

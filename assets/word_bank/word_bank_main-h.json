@@ -2827,8 +2827,12 @@
   },
   {
     "word": "hail",
-    "meaning": "冰雹；向……歡呼／致敬",
+    "meaning": "（名詞）冰雹；（動詞）下冰雹；向……歡呼、讚揚；招手（叫計程車）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The sudden storm brought heavy rain and large hail yesterday. 昨天的暴風雨帶來大雨和大顆冰雹。",
       "The crowd gathered to hail the team's victory with loud cheers and applause. 人群聚集在一起，以響亮的歡呼和掌聲來慶賀（歡呼）球隊的勝利。"
@@ -3081,7 +3085,7 @@
   },
   {
     "word": "haircut",
-    "meaning": "理髮",
+    "meaning": "理髮；髮型",
     "partOfSpeech": "noun",
     "sentences": [
       "He went to the barber to get a professional haircut for the interview. 他去理髮師那裡理了個專業的髮型，為面試做準備。",
@@ -3960,8 +3964,13 @@
   },
   {
     "word": "half",
-    "meaning": "一半",
+    "meaning": "（名詞）一半；半數；（形容詞）一半的；半個的；（副詞）一半地；半",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "I'll meet you in half an hour at the cinema entrance. 我半小時後在電影院門口等妳。",
       "She cut the apple in half and gave one piece to me. 她把蘋果切成兩半，並分了一塊給我。"
@@ -4483,7 +4492,7 @@
   },
   {
     "word": "hall",
-    "meaning": "大廳",
+    "meaning": "大廳、門廳；禮堂、演奏廳；走廊",
     "partOfSpeech": "noun",
     "sentences": [
       "The concert hall was packed with thousands of music lovers. 音樂廳擠滿了數以千計的音樂愛好者。",
@@ -4494,13 +4503,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -4976,7 +4985,7 @@
   },
   {
     "word": "hallway",
-    "meaning": "門廳",
+    "meaning": "走廊、通道、門廳",
     "partOfSpeech": "noun",
     "sentences": [
       "There is a long and narrow hallway leading to the guest rooms. 有一條長而窄的走廊通往客房。",
@@ -4986,13 +4995,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -5417,8 +5426,12 @@
   },
   {
     "word": "halt",
-    "meaning": "停止",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）停止、中斷、阻止；（名詞）停止、停頓",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The manager ordered the team to halt all work on the project now. 經理命令團隊現在停止（中斷）專案的所有工作。",
       "The train managed to come to a sudden halt at the small station. 火車在小站竟然突然停了下來（停止）。"
@@ -5427,13 +5440,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -6170,8 +6183,12 @@
   },
   {
     "word": "hammer",
-    "meaning": "槌",
+    "meaning": "（名詞）鐵鎚、槌子；（動詞）用鎚子敲打、猛擊",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He used a hammer and a few nails to fix the broken garden fence. 他用錘子和幾根釘子修好了壞掉的花園圍欄。",
       "The auctioneer struck the table with his hammer to seal the deal. 拍賣師用木槌敲擊桌面以促成交易。"
@@ -6798,8 +6815,12 @@
   },
   {
     "word": "hand",
-    "meaning": "手",
+    "meaning": "（名詞）手；（動詞）遞；交給",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please wash your hands thoroughly before you eat. 吃東西前請徹底洗手。",
       "They walked along the beach holding hands. 他們手牽手在海灘上散步。"
@@ -7201,7 +7222,7 @@
   },
   {
     "word": "handful",
-    "meaning": "少數",
+    "meaning": "一把；少數；難以管教的人或物",
     "partOfSpeech": "noun",
     "sentences": [
       "She picked a handful of fresh wild flowers from the field. 她從田野裡採了一把新鮮的野花。",
@@ -7542,8 +7563,12 @@
   },
   {
     "word": "handle",
-    "meaning": "處理",
+    "meaning": "（動詞）處理、應付；操作、觸碰；（名詞）把手、握柄、門把",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please try to stay calm and handle the situation carefully. 請試著保持冷靜並謹慎處理這種局面。",
       "The manager handled the difficult customer complaint very well. 經理妥善處理了那位難纏顧客的抱怨。"
@@ -7553,13 +7578,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -8146,7 +8171,7 @@
   },
   {
     "word": "handwriting",
-    "meaning": "手寫",
+    "meaning": "筆跡、字跡、書寫",
     "partOfSpeech": "noun",
     "sentences": [
       "She has very neat and beautiful handwriting that everyone loves. 她字跡（手寫）非常整潔漂亮，每個人都喜歡。",
@@ -8163,7 +8188,7 @@
   },
   {
     "word": "handy",
-    "meaning": "便利",
+    "meaning": "方便的、實用的；在手邊的；手巧的",
     "partOfSpeech": "adjective",
     "sentences": [
       "A small pocket knife can be very handy during a camping trip. 一把小口袋刀在露營旅行中會非常便利（好用）。",
@@ -9748,24 +9773,28 @@
   },
   {
     "word": "harass(ment)",
-    "meaning": "騷擾、煩擾",
+    "meaning": "（動詞）騷擾、煩擾（harass）；（名詞）騷擾行為（harassment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The form lists harass(ment) as both an action and a related noun. 表格用這個標示同時代表騷擾的動作與名詞。",
-      "The lesson explains how harass(ment) can happen at work or online. 這堂課說明職場或網路上可能出現的騷擾行為。"
+      "He was fired after a coworker reported him to the manager for trying to harass her. 一名同事向經理舉報他企圖騷擾她後，他被解僱了。",
+      "The company has a strict policy against any form of workplace harassment. 公司對任何形式的職場騷擾都有嚴格的政策。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -9914,8 +9943,12 @@
   },
   {
     "word": "harbor",
-    "meaning": "港口",
+    "meaning": "（名詞）港口、海港；（動詞）心懷（想法或情緒）；庇護、藏匿",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The huge cargo ship arrived at the city harbor early this morning. 巨大的貨輪今天一早抵達了城市港口。",
       "Keelung is a very important international harbor city in Taiwan. 基隆是台灣一個非常重要的國際港口城市。"
@@ -10003,8 +10036,12 @@
   },
   {
     "word": "hard",
-    "meaning": "困難的；堅硬的；努力地",
+    "meaning": "（形容詞）困難的；堅硬的；（副詞）努力地；猛烈地",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "He worked very hard to support his family. 他非常努力工作以扶養家人。",
       "The exam was much harder than I had expected. 考試比我預想的要難得多。"
@@ -11173,8 +11210,12 @@
   },
   {
     "word": "harm",
-    "meaning": "傷害；損害",
+    "meaning": "（名詞）傷害、損害；（動詞）傷害、損害",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I'm sorry, I didn't mean any harm by my earlier comments. 對不起，我剛才的話並沒有惡意（傷害）。",
       "Smoking can cause a lot of harm to your overall physical health. 吸菸會對妳的整體身體健康造成很大傷害。"
@@ -11807,8 +11848,12 @@
   },
   {
     "word": "harness",
-    "meaning": "馬具、利用",
+    "meaning": "（動詞）利用（自然資源或力量）；給……套上挽具；（名詞）馬具、挽具；安全帶",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The project aims to harness the power of the sun to generate clean electricity. 該專案旨在利用太陽能來產生清潔電力。",
       "He carefully placed the leather harness on the horse before starting the trip. 在出發前，他小心地為馬套上皮革馬具。"
@@ -11818,14 +11863,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -12274,7 +12319,7 @@
   },
   {
     "word": "harsh",
-    "meaning": "殘酷的",
+    "meaning": "嚴厲的、嚴酷的；惡劣的；刺耳的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The desert has a very harsh and dry climate with little rainfall. 沙漠的氣候非常惡劣（殘酷的）且乾燥，降雨很少。",
@@ -12567,8 +12612,12 @@
   },
   {
     "word": "harvest",
-    "meaning": "收成",
+    "meaning": "（名詞）收成、收穫；（動詞）收割、收穫",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The farmers are working hard to harvest the crops before the rain. 農夫們正努力在下雨前收割莊稼。",
       "This region is famous for its rich harvest of tropical fruit. 這個地區以其豐富的熱帶水果收成而聞名。"
@@ -13033,11 +13082,11 @@
   },
   {
     "word": "hasten",
-    "meaning": "趨",
+    "meaning": "加快、加速；催促、趕緊",
     "partOfSpeech": "verb",
     "sentences": [
-      "The new system will help to hasten the entire production process. 新系統將有助於加快（趨）整個生產過程。",
-      "The government decided to hasten the implementation of policy. 政府決定加快（趨）這項政策的實施。"
+      "The new system will help to hasten the entire production process. 新系統將有助於加快整個生產過程。",
+      "The government decided to hasten the implementation of the policy. 政府決定加快這項政策的實施。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -13281,8 +13330,12 @@
   },
   {
     "word": "hatch",
-    "meaning": "孵",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）孵化、孵出；策劃；（名詞）艙口、小門",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The little birds finally started to hatch from their eggs. 小鳥們終於開始從蛋裡孵化出來了。",
       "The mother hen was carefully tending to her eggs until they hatched. 母雞在小雞孵出前一直悉心照料著她的蛋。"
@@ -13574,8 +13627,12 @@
   },
   {
     "word": "hate",
-    "meaning": "恨",
+    "meaning": "（動詞）討厭；恨；（名詞）憎恨；怨恨",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I really hate the cold winter weather in this city. 我真的很討厭這座城市寒冷的冬日天氣。",
       "She hates being late for meetings and always arrives early. 她討厭開會遲到，總是很早就到。"
@@ -13586,13 +13643,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -14150,8 +14207,12 @@
   },
   {
     "word": "haul",
-    "meaning": "拖運、拖拉",
+    "meaning": "（動詞）拖運、拖拉；（名詞）拖拉；一網的漁獲量；贓物",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The heavy truck was used to haul construction materials to the site. 重型卡車被用來將建築材料拖運到施工現場。",
       "The fishermen were happy with their large haul of fish after a long night at sea. 漁民們對在海上忙碌一整晚後獲得的大量漁獲感到很高興。"
@@ -14710,7 +14771,7 @@
   },
   {
     "word": "have",
-    "meaning": "有",
+    "meaning": "有；擁有；吃；喝；進行",
     "partOfSpeech": "verb",
     "sentences": [
       "Do you have any brothers or sisters? 你有任何兄弟姊妹嗎？",
@@ -14722,13 +14783,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -16232,8 +16293,12 @@
   },
   {
     "word": "head",
-    "meaning": "頭",
+    "meaning": "（名詞）頭；主管；（動詞）前往；朝……移動",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She had a big smile on her face and nodded her head. 她臉上帶著燦爛的笑容，並點了點頭。",
       "The company is searching for a new head of marketing. 公司正在尋找新的行銷部門主管。"
@@ -16244,13 +16309,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -16897,11 +16962,11 @@
   },
   {
     "word": "headphone(s)",
-    "meaning": "耳機",
+    "meaning": "耳機（常用複數）",
     "partOfSpeech": "noun",
     "sentences": [
-      "The label headphone(s) means that either the singular or plural form may appear. 這個標示表示單數或複數形式都可能出現。",
-      "Please bring your headphone(s) if you want to listen privately. 如果想自己聽，請帶耳機。"
+      "Please bring your headphones if you want to watch the movie on the plane. 如果你想在飛機上看電影，請帶上你的耳機。",
+      "She put on a headphone to hear the music while keeping the other ear free. 她戴上一邊的耳機聽音樂，同時讓另一隻耳朵空著。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -17580,7 +17645,7 @@
   },
   {
     "word": "health",
-    "meaning": "健康的；有益健康的",
+    "meaning": "健康；身體狀況",
     "partOfSpeech": "noun",
     "sentences": [
       "Regular exercise and a balanced diet are essential for good health. 定期運動和均衡飲食對健康至關重要。",
@@ -17798,7 +17863,7 @@
   },
   {
     "word": "healthy",
-    "meaning": "健康",
+    "meaning": "健康的；有益健康的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Eating lots of vegetables and fruits is part of a healthy diet. 吃大量的蔬菜和水果是健康飲食的一部分。",
@@ -17817,8 +17882,12 @@
   },
   {
     "word": "heap",
-    "meaning": "堆疊",
+    "meaning": "（名詞）一堆、許多；（動詞）堆積、堆滿",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "There was a large heap of colorful autumn leaves in the yard. 院子裡有一大堆繽紛的秋天落葉。",
       "He piled his books into a disorganized heap on the desk. 他把書在書桌上堆成雜亂無章的一堆。"
@@ -19019,8 +19088,12 @@
   },
   {
     "word": "heat",
-    "meaning": "熱",
+    "meaning": "（名詞）熱；熱度；暖氣；（動詞）加熱；使變熱",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The intense heat of the sun was almost unbearable. 烈日下的酷熱幾乎讓人難以忍受。",
       "Turn up the heat; it's getting quite chilly in here. 把暖氣調大一點，這裡變得很冷。"
@@ -20952,8 +21025,12 @@
   },
   {
     "word": "hedge",
-    "meaning": "樹籬、規避",
+    "meaning": "（名詞）樹籬；避險措施；（動詞）規避（風險）；迴避（直接回答）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The garden is surrounded by a tall green hedge that provides privacy. 花園周圍環繞著一圈高大的綠色樹籬，提供了隱私。",
       "He tried to hedge his bets by investing in several different companies. 他試圖透過投資幾家不同的公司來規避風險（分散賭注）。"
@@ -20963,14 +21040,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -22048,7 +22125,7 @@
   },
   {
     "word": "height",
-    "meaning": "高度",
+    "meaning": "高度；身高",
     "partOfSpeech": "noun",
     "sentences": [
       "The mountain peak has a height of over three thousand meters. 這座山峰的高度超過三千公尺。",
@@ -24251,8 +24328,12 @@
   },
   {
     "word": "hello",
-    "meaning": "你好",
-    "partOfSpeech": "noun",
+    "meaning": "（感嘆詞）你好；哈囉；（名詞）問候；招呼",
+    "partOfSpeech": "exclamation",
+    "partsOfSpeech": [
+      "interjection",
+      "noun"
+    ],
     "sentences": [
       "He said hello to everyone as he entered the room. 他進入房間時向每個人打了聲招呼。",
       "Hello! How are you doing today? 哈囉！你今天過得怎麼樣？"
@@ -24830,8 +24911,12 @@
   },
   {
     "word": "help",
-    "meaning": "幫助",
+    "meaning": "（動詞）幫助；協助；（名詞）幫助；協助",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Is there anything I can do to help you with your project? 有什麼我可以幫你的嗎？",
       "The local charity organization provides help to homeless people. 當地的慈善機構為無家可歸的人提供幫助。"
@@ -24842,13 +24927,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -34999,8 +35084,12 @@
   },
   {
     "word": "herd",
-    "meaning": "一群",
+    "meaning": "（名詞）獸群、牧群；（動詞）放牧、聚集",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "A large herd of cattle was peacefully grazing in the meadow now. 一大群牛現在正草地上平靜地吃草。",
       "We saw a huge herd of wild buffaloes grazing in the vast plains. 我們看到一大群野生水牛在廣闊的平原上吃草。"
@@ -45897,8 +45986,12 @@
   },
   {
     "word": "high",
-    "meaning": "高的",
+    "meaning": "（形容詞）高的；高級的；（副詞）高高地",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The birds were flying high above the clouds. 鳥兒在雲層上方高高地飛翔。",
       "The cost of living in this city is extremely high. 這座城市的物價非常高。"
@@ -46216,8 +46309,12 @@
   },
   {
     "word": "highlight",
-    "meaning": "強調、最精彩部分",
+    "meaning": "（動詞）強調、突顯；用螢光筆標出；（名詞）最精彩的部分、亮點",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The manager used a highlighter to highlight the key points in the report. 經理用螢光筆強調了報告中的關鍵點。",
       "The highlight of the trip was visiting the magnificent ancient temples in Kyoto. 旅行中最精彩的部分是參觀京都宏偉的古寺。"
@@ -46227,14 +46324,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -46251,7 +46348,7 @@
   },
   {
     "word": "highly",
-    "meaning": "高度",
+    "meaning": "高度地；非常、極為",
     "partOfSpeech": "adverb",
     "sentences": [
       "The professor is highly respected for his research in science. 這位教授因其在科學領域的研究而深受尊敬。",
@@ -46436,8 +46533,12 @@
   },
   {
     "word": "hike",
-    "meaning": "遠足",
+    "meaning": "（名詞）健行、遠足；（價格等）大幅上漲；（動詞）去健行、遠足；大幅調漲",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "We decided to go for a long hike in the mountains on Sunday. 我們決定週日去山裡進行一次長距離健行。",
       "The price of gold experienced a sudden hike yesterday morning. 金價昨天早上經歷了突然的大幅上漲。"
@@ -47508,8 +47609,12 @@
   },
   {
     "word": "hint",
-    "meaning": "暗示",
+    "meaning": "（名詞）暗示、線索、一絲；（動詞）暗示、示意",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Could you please give me a hint to help me solve the puzzle? 你能給我一點暗示，幫我解開這個謎題嗎？",
       "There was a hint of sarcasm in her voice during the meeting. 她的語氣中帶有一絲諷刺。"
@@ -47518,13 +47623,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -47625,8 +47730,12 @@
   },
   {
     "word": "hip",
-    "meaning": "時髦的",
+    "meaning": "（名詞）髖部、臀部；（形容詞）（口語）時髦的、新潮的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "He hurt his hip while playing football and had to see a doctor. 他踢足球時弄傷了髖部，不得不去看醫生。",
       "She wore a colorful silk scarf tied around her hips at the beach. 她在海灘上圍著一條鮮豔的絲巾。"
@@ -50781,8 +50890,12 @@
   },
   {
     "word": "hit",
-    "meaning": "打",
+    "meaning": "（動詞）打；擊中；撞擊；（名詞）打擊；熱門作品",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He hit the ball hard and it flew over the fence. 他用力擊球，球飛過了圍欄。",
       "The movie was a massive hit and won several awards. 這部電影大受歡迎，並贏得了多項獎項。"
@@ -50992,11 +51105,11 @@
   },
   {
     "word": "hive",
-    "meaning": "蜂巢",
+    "meaning": "蜂巢、蜂箱；熱鬧的場所",
     "partOfSpeech": "noun",
     "sentences": [
       "We could hear the constant buzz of bees from the nearby hive. 我們能聽到附近蜂巢傳來的持續嗡嗡聲。",
-      "The city center managing to be a busy hive of activity at night. 市中心在夜晚竟然（能）成了一個忙碌的活動中心（蜂巢）。"
+      "The city center turns into a busy hive of activity at night. 市中心在夜晚會變成一個熱鬧繁忙的活動場所。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -52962,8 +53075,12 @@
   },
   {
     "word": "hold",
-    "meaning": "抓住",
+    "meaning": "（動詞）抓住；握住；舉行；（名詞）抓握；控制；保留",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please hold the ladder steady while I climb up. 我爬上去時請扶穩梯子。",
       "She was holding a bouquet of fresh flowers in her hands. 她手裡拿著一束鮮花。"
@@ -55463,8 +55580,12 @@
   },
   {
     "word": "home",
-    "meaning": "家",
+    "meaning": "（名詞）家；住處；（副詞）回家；在家",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adverb"
+    ],
     "sentences": [
       "I'm so tired that I just want to go home and rest. 我太累了，只想回家休息。",
       "Taiwan is my home, and I love living here. 台灣是我的家，我喜歡住在這。"
@@ -59481,8 +59602,12 @@
   },
   {
     "word": "homosexual",
-    "meaning": "同性戀的、同性戀者",
+    "meaning": "（形容詞）同性戀的；（名詞）同性戀者",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The organization works to protect the rights of homosexual individuals. 該組織致力於保護同性戀者的權利。",
       "Many countries have recently recognized the legality of homosexual marriage. 許多國家最近已經承認了同性婚姻的合法性。"
@@ -60519,23 +60644,23 @@
   },
   {
     "word": "honeymoon",
-    "meaning": "蜜月",
+    "meaning": "蜜月；蜜月期",
     "partOfSpeech": "noun",
     "sentences": [
-      "The young couple decided to spend their honeymoon in Italy now. 這對年輕情侶現在決定在義大利度過他們的蜜月。",
-      "The project's honeymoon period managing to be over very quickly. 專案的磨合（蜜月）期竟然很快就結束了。"
+      "The young couple decided to spend their honeymoon in Italy. 這對年輕夫妻決定在義大利度蜜月。",
+      "The project's honeymoon period was over very quickly. 專案的蜜月期很快就結束了。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -60804,8 +60929,12 @@
   },
   {
     "word": "honor",
-    "meaning": "榮譽",
+    "meaning": "（名詞）榮譽、榮幸、敬意；（動詞）表彰、向……致敬；履行（承諾）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "It was a great honor to meet the famous author in person. 能親自見到那位著名作家是我莫大的榮幸。",
       "The school held a ceremony to honor its top-performing students. 學校舉行典禮以表彰成績優異的學生。"
@@ -61597,8 +61726,12 @@
   },
   {
     "word": "hook",
-    "meaning": "鉤",
+    "meaning": "（名詞）鉤子、掛鉤；（流行音樂的）記憶點；（動詞）鉤住、釣（魚）；吸引",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I used a small metal hook to hang my keys on the wall earlier. 我剛才用一個小金屬鉤把鑰匙掛在牆上。",
       "The song manages to have a very catchy hook that everyone loves. 這首歌竟然（能）有一個每個人都喜愛的、非常好聽的旋律（鉤）。"
@@ -62352,8 +62485,12 @@
   },
   {
     "word": "hope",
-    "meaning": "希望",
+    "meaning": "（動詞）希望；期盼；（名詞）希望；期盼",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I hope that you will achieve all your dreams in the future. 我希望你未來能實現所有的夢想。",
       "We hope the weather stays dry for our outdoor wedding. 我們希望戶外婚禮當天天氣晴朗無雨。"
@@ -63445,7 +63582,7 @@
   },
   {
     "word": "horn",
-    "meaning": "喇叭",
+    "meaning": "（車輛的）喇叭；號角；（動物的）角",
     "partOfSpeech": "noun",
     "sentences": [
       "The driver blew his car horn to warn the passing pedestrian. 司機鳴響車喇叭以警告路過的行人。",
@@ -66450,7 +66587,7 @@
   },
   {
     "word": "hot",
-    "meaning": "熱的",
+    "meaning": "熱的；燙的；辣的",
     "partOfSpeech": "adjective",
     "sentences": [
       "It's extremely hot today; we should stay inside. 今天天氣熱極了，我們應該待在室內。",
@@ -67200,8 +67337,12 @@
   },
   {
     "word": "hourly",
-    "meaning": "每小時",
+    "meaning": "（形容詞）每小時的、按小時計的；（副詞）每小時地、按小時計算",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The bus service provides an hourly shuttle to the city center. 公車服務提供每小時一班往返市中心的接駁車。",
       "The worker receives a decent hourly wage for his hard work. 該工人因其辛勤工作而獲得了不錯的時薪。"
@@ -67241,8 +67382,12 @@
   },
   {
     "word": "house",
-    "meaning": "房子",
+    "meaning": "（名詞）房子；住宅（讀作 /haʊs/）；（動詞）容納；提供住處（讀作 /haʊz/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "They live in a beautiful house with a large garden. 他們住在有一座大花園的漂亮房子裡。",
       "We are planning to buy a new house in the suburbs. 我們計劃在郊區買一棟新房子。"
@@ -67524,8 +67669,12 @@
   },
   {
     "word": "household",
-    "meaning": "家庭",
+    "meaning": "（名詞）家庭、一家人；（形容詞）家庭的、家用的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The store sells a wide variety of essential household items now. 這家店現在銷售各式各樣的必備家庭用品。",
       "Most households in this city depend heavily on public transport. 這座城市的大多數家庭嚴重依賴大眾運輸。"
@@ -68129,11 +68278,11 @@
   },
   {
     "word": "housework",
-    "meaning": "家務",
+    "meaning": "家務、家事",
     "partOfSpeech": "noun",
     "sentences": [
-      "I usually do all the housework on Saturday mornings, inclusive. 我通常在週六早上做所有的家務，包括（一切）。",
-      "Technology has provided many new tools to help with housework. 科技提供了許多新工具來協助家務。"
+      "I usually do all the housework on Saturday mornings. 我通常在週六早上做所有的家務。",
+      "Technology has provided many new tools to help with housework. 科技提供了許多新工具來協助做家務。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -69568,8 +69717,12 @@
   },
   {
     "word": "hug",
-    "meaning": "擁抱",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）擁抱、緊抱；（名詞）擁抱",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "She gave her mother a big warm hug when she arrived home. 當她回到家時，給了母親一個大大的溫暖擁抱。",
       "The little boy managed to hug his favorite teddy bear tightly. 小男孩緊緊地擁抱著他最喜歡的泰迪熊。"
@@ -70071,8 +70224,12 @@
   },
   {
     "word": "hum",
-    "meaning": "哼",
+    "meaning": "（動詞）哼唱；發出嗡嗡聲；（名詞）嗡嗡聲；哼唱聲",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He hummed a simple melody while he was working in the garden. 他在花園裡忙活時哼著一段簡單的旋律。",
       "I could hear the constant hum of the air conditioner all night. 我能聽到空調一整晚持續發出的嗡嗡聲。"
@@ -70088,8 +70245,12 @@
   },
   {
     "word": "human",
-    "meaning": "人類的；人的",
+    "meaning": "（形容詞）人類的、人的；（名詞）人類、人",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Human beings are social creatures who need companionship. 人類是需要陪伴的社交生物。",
       "The doctor is dedicated to improving human health and well-being. 醫生致力於提升人類健康與福祉。"
@@ -71145,11 +71306,11 @@
   },
   {
     "word": "humidity",
-    "meaning": "濕度",
+    "meaning": "濕度、潮濕",
     "partOfSpeech": "noun",
     "sentences": [
-      "Taiwan has a very humid climate with high levels of humidity. 台灣的氣候非常潮濕，濕度（水平）很高。",
-      "The morning humidity managing to make me feel quite sticky now. 早晨的濕度現在竟然（能）讓我感到全身黏答答的。"
+      "Taiwan has a very humid climate with high levels of humidity. 台灣的氣候非常潮濕，濕度很高。",
+      "The morning humidity made me feel quite sticky. 早晨的濕度讓我感到全身黏答答的。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -72118,8 +72279,12 @@
   },
   {
     "word": "hundred",
-    "meaning": "百",
+    "meaning": "（名詞）百；（形容詞）一百的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The library has hundreds of books on various topics. 圖書館有數百本關於各種主題的書籍。",
       "I have a hundred dollars in my wallet right now. 我錢包裡現在有一百美元。"
@@ -72521,8 +72686,12 @@
   },
   {
     "word": "hunt",
-    "meaning": "打獵",
+    "meaning": "（動詞）打獵、獵捕；尋找；（名詞）打獵、狩獵；搜尋",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The lion was hunting for prey across the vast savannah. 獅子正在廣闊的草原上獵捕獵物。",
       "We spent the afternoon hunting for shells on the beach. 我們下午在海灘上尋找貝殼。"
@@ -73012,7 +73181,7 @@
     "partOfSpeech": "noun",
     "sentences": [
       "The city was hit by a violent hurricane yesterday afternoon. 這座城市昨天下午遭受了一場猛烈的颶風襲擊。",
-      "The news of the discovery managing to cause a media hurricane. 發現的消息竟然引起了一場媒體風暴（颶風）。"
+      "The news of the discovery caused a media hurricane. 這個發現的消息引起了一場媒體風暴。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -73145,8 +73314,12 @@
   },
   {
     "word": "hurry",
-    "meaning": "匆忙",
+    "meaning": "（動詞）趕快、急忙、催促；（名詞）匆忙、急忙",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please hurry up, or we'll miss the beginning of the movie. 請快點，否則我們會錯過電影開頭。",
       "He was in a hurry to catch the last train home. 他正急著趕最後一班回家的火車。"
@@ -73211,8 +73384,12 @@
   },
   {
     "word": "hurt",
-    "meaning": "傷害",
+    "meaning": "（動詞）傷害；使疼痛；疼痛；（形容詞）受傷的；痛苦的",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "He hurt his leg while playing basketball yesterday. 他昨天打籃球時弄傷了腿。",
       "I'm sorry if I hurt your feelings; I didn't mean to. 如果我傷了妳的感情，我很抱歉，我不是故意的。"
@@ -73621,11 +73798,16 @@
   },
   {
     "word": "hush",
-    "meaning": "噓",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）使安靜、安撫、噤聲；（名詞）寂靜、安靜；（感嘆詞）噓、安靜",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun",
+      "interjection"
+    ],
     "sentences": [
-      "A sudden hush managing to fall over the entire audience tonight. 今晚全場聽眾竟然突然安靜了下來（噓，指寂靜）。",
-      "The mother managing to hush her crying baby with a gentle song. 母親竟然用一首溫柔的歌哄（噓）好了她哭泣的寶寶。"
+      "A sudden hush fell over the entire audience before the speech began. 演講開始前，全場聽眾突然一片寂靜。",
+      "The mother tried to hush her crying baby with a gentle song. 母親試著用一首溫柔的歌安撫哭泣的寶寶。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -74855,8 +75037,12 @@
   },
   {
     "word": "hybrid",
-    "meaning": "混合的、混合物",
+    "meaning": "（形容詞）混合的、雜交的；（名詞）混合體、混合物、雜交種",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Hybrid cars use both gasoline and electricity to improve fuel efficiency. 混合動力汽車同時使用汽油和電力以提高燃油效率。",
       "The new project is a hybrid of traditional methods and modern technology. 這個新專案是傳統方法與現代技術的混合體。"
@@ -74866,14 +75052,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {

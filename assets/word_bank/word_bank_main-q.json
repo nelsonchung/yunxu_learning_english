@@ -4757,10 +4757,14 @@
   },
   {
     "word": "quake",
-    "meaning": "顫抖；震動。",
+    "meaning": "（動詞）顫抖；震動；（名詞）地震；震動",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "quake makes the window panes rattle when the truck passes. 卡車經過時，窗玻璃會被震得作響。",
+      "A slight quake made the window panes rattle as the truck passed. 卡車經過時，一陣輕微的震動讓窗玻璃作響。",
       "My hands quake before a hard speech. 上台講難題前，我的手會發抖。"
     ],
     "difficultyLevel": 6,
@@ -6514,8 +6518,12 @@
   },
   {
     "word": "quarrel",
-    "meaning": "爭吵、不和",
+    "meaning": "（名詞）爭吵；不和；（動詞）爭吵；吵架",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The two neighbors had a bitter quarrel over the fence between their houses. 這兩個鄰居因為房子之間的籬笆發生了激烈的爭吵。",
       "They had a small quarrel this morning, but they have already made up. 他們今天早上發生了一點小口角，但現在已經和好了。"
@@ -6888,7 +6896,7 @@
   },
   {
     "word": "quarter",
-    "meaning": "四分之一",
+    "meaning": "四分之一；一刻鐘；一季；二十五分硬幣",
     "partOfSpeech": "noun",
     "sentences": [
       "I'll meet you at the station at a quarter past ten. 我十點一刻在車站等妳。",
@@ -6900,13 +6908,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -9473,7 +9481,7 @@
   },
   {
     "word": "queer",
-    "meaning": "酷兒",
+    "meaning": "奇怪的；古怪的；酷兒的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The movie tells a beautiful and touching story about queer identity. 這部電影講述了一個關於酷兒身分認同的美麗感人故事。",
@@ -10999,8 +11007,12 @@
   },
   {
     "word": "question",
-    "meaning": "問題",
+    "meaning": "（名詞）問題；疑問；（動詞）質問；懷疑",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please ask one question at a time. 請一次問一個問題。",
       "The question of how to reduce pollution is very complex. 如何減少污染的問題非常複雜。"
@@ -11295,7 +11307,10 @@
     "word": "questions",
     "meaning": "（名詞複數）問題、疑問；（動詞第三人稱單數）質疑、詢問",
     "partOfSpeech": "noun",
-    "partsOfSpeech": ["noun", "verb"],
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Do you have any questions about the assignment? 你對這份作業有任何疑問嗎？",
       "She questions whether the plan will work. 她質疑這個計畫是否可行。"
@@ -11907,7 +11922,7 @@
   },
   {
     "word": "quickly",
-    "meaning": "迅速",
+    "meaning": "迅速地、很快地",
     "partOfSpeech": "adverb",
     "sentences": [
       "She looked quickly at the note on the door. 她快速地看了看門上的紙條。",
@@ -13138,7 +13153,7 @@
   },
   {
     "word": "quilt",
-    "meaning": "被子、羽絨被",
+    "meaning": "被子；棉被；拼布被",
     "partOfSpeech": "noun",
     "sentences": [
       "My grandmother spent months sewing this beautiful handmade quilt for me. 我祖母花了幾個月的時間為我縫製了這床漂亮的手工被（拼布被）。",
@@ -17895,7 +17910,7 @@
   },
   {
     "word": "quit",
-    "meaning": "辭職",
+    "meaning": "辭職；停止；放棄；離開",
     "partOfSpeech": "verb",
     "sentences": [
       "He decided to quit his job and start his own business in Taipei. 他決定辭職並在台北創立自己的事業。",
@@ -17905,13 +17920,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -18410,8 +18425,12 @@
   },
   {
     "word": "quiz",
-    "meaning": "測驗",
+    "meaning": "（名詞）小測驗、隨堂考；（動詞）測驗、盤問",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The teacher gave a surprise pop quiz on history this morning. 老師今天早上進行了一場歷史科的突擊小測驗。",
       "You can take an online quiz to test your English vocabulary skills. 你可以參加線上測驗來測試你的英文詞彙能力。"
@@ -19409,8 +19428,12 @@
   },
   {
     "word": "quote",
-    "meaning": "引用；報價",
+    "meaning": "（動詞）引用；引述；報價；（名詞）引文；引言；報價",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please quote the author accurately in your essay. 請在文章中正確引用這位作者的話。",
       "The mechanic quoted me a price for the repair. 技師向我報了維修價格。"

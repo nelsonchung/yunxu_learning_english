@@ -234,8 +234,12 @@
   },
   {
     "word": "label",
-    "meaning": "標籤",
+    "meaning": "（名詞）標籤；品牌；（動詞）貼標籤於、標明；稱……為",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please read the information on the food label before you buy it. 購買前請閱讀食品標籤上的資訊。",
       "The company is planning to launch a new line under its own label. 公司計劃推出自己品牌（標籤）下的新系列產品。"
@@ -244,13 +248,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -959,8 +963,12 @@
   },
   {
     "word": "labor",
-    "meaning": "勞動",
+    "meaning": "（名詞）勞動、勞工、勞動力；分娩；（動詞）辛勤工作、努力",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The construction work required a lot of heavy physical labor now. 建築工作現在需要大量的重體力勞動。",
       "The government is taking steps to improve the national labor market. 政府正採取措施改善國家的勞動力（勞動）市場。"
@@ -1095,11 +1103,11 @@
   },
   {
     "word": "laboratory/lab",
-    "meaning": "實驗室",
+    "meaning": "實驗室（lab 為常用簡稱）",
     "partOfSpeech": "noun",
     "sentences": [
-      "The laboratory/lab stores acids behind a locked safety door. 實驗室把酸液存放在上鎖的安全門後。",
-      "She carried the culture dish into the laboratory/lab before noon. 她在中午前把培養皿帶進實驗室。"
+      "The laboratory stores chemicals behind a locked safety door. 實驗室將化學藥品存放在上鎖的安全門後。",
+      "She carried the sample into the lab before noon. 她在中午前把樣本帶進實驗室。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -2462,8 +2470,12 @@
   },
   {
     "word": "lace",
-    "meaning": "蕾絲",
+    "meaning": "（名詞）蕾絲；鞋帶；（動詞）繫（鞋帶）、穿孔繫緊",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She wore a beautiful white dress decorated with delicate silk lace. 她穿了一件裝飾著精緻絲綢蕾絲的漂亮白洋裝。",
       "Please remember to lace up your shoes tightly before you start running. 跑步前請記得把鞋帶繫緊。"
@@ -3919,8 +3931,12 @@
   },
   {
     "word": "lack",
-    "meaning": "缺少",
+    "meaning": "（名詞）缺乏、缺少；（動詞）缺乏、缺少",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The project was a failure due to the lack of proper planning. 由於缺乏適當規劃，這個專案失敗了。",
       "Some people in the world still suffer from a lack of food. 世界上仍有一些人遭受食物缺乏之苦。"
@@ -3930,13 +3946,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -7775,11 +7791,15 @@
   },
   {
     "word": "lag",
-    "meaning": "落後",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）落後、滯後；（名詞）落後、延遲",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The student managed to lag behind his classmates due to illness now. 該學生現在因為生病而在同學中落後（延遲）了。",
-      "The video stream manages to have a significant lag on this network. 影片串流在這個網路上竟然（能）有顯著的延遲。"
+      "He began to lag behind his classmates after missing a week of school. 請假一週後，他的進度開始落後同學。",
+      "The video call had a noticeable lag on the slow network. 視訊通話在較慢的網路下有明顯的延遲。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -10174,7 +10194,7 @@
   },
   {
     "word": "lamb",
-    "meaning": "羊肉",
+    "meaning": "小羊、羔羊；羊肉",
     "partOfSpeech": "noun",
     "sentences": [
       "The little white lamb was happily skipping in the green field. 小白羊正開心地在綠色田野中跳躍。",
@@ -14122,8 +14142,12 @@
   },
   {
     "word": "land",
-    "meaning": "土地",
+    "meaning": "（名詞）土地；陸地；（動詞）降落；著陸",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The airplane landed safely at the airport despite the heavy rain. 儘管下著大雨，飛機仍安全降落在機場。",
       "The farmer owns a large piece of fertile land in the countryside. 那位農夫在鄉下擁有一大片肥沃的土地。"
@@ -15041,11 +15065,11 @@
   },
   {
     "word": "landmark",
-    "meaning": "地標",
+    "meaning": "地標；里程碑",
     "partOfSpeech": "noun",
     "sentences": [
-      "The Eiffel Tower is a world-famous landmark in the city of Paris. 艾菲爾鐵塔是巴黎市舉世聞名的地標。",
-      "The discovery of fire managed to be a landmark in human history now. 火的發現現在竟然成了人類史上的一個里程碑（地標）。"
+      "The Eiffel Tower is a world-famous landmark in Paris. 艾菲爾鐵塔是巴黎舉世聞名的地標。",
+      "The discovery of penicillin was a major landmark in medical history. 青黴素的發現是醫學史上的一個重要里程碑。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -15760,7 +15784,7 @@
   },
   {
     "word": "lane",
-    "meaning": "車道",
+    "meaning": "小巷、小路；車道、跑道",
     "partOfSpeech": "noun",
     "sentences": [
       "Turn left at the next intersection into the narrow lane. 在下一個路口左轉進入那條小巷。",
@@ -17688,7 +17712,7 @@
   },
   {
     "word": "lap",
-    "meaning": "圈",
+    "meaning": "（坐著時的）大腿部、膝上；（跑道等的）一圈",
     "partOfSpeech": "noun",
     "sentences": [
       "The little girl was sitting on her grandmother's lap. 小女孩正坐在祖母的腿上。",
@@ -20481,23 +20505,23 @@
   },
   {
     "word": "largely",
-    "meaning": "很大程度上",
+    "meaning": "很大程度上、主要地",
     "partOfSpeech": "adverb",
     "sentences": [
-      "The success of the project was largely due to our teamwork today. 專案的成功很大程度上（很大程度上）歸功於我們今天的團隊合作。",
-      "The city's population managing to be largely from local areas now. 這座城市的人口現在竟然（能）大多來自當地。"
+      "The success of the project was largely due to good teamwork. 專案的成功很大程度上歸功於良好的團隊合作。",
+      "The city's growth was largely driven by new technology industries. 這座城市的成長主要由新科技產業帶動。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -23436,8 +23460,13 @@
   },
   {
     "word": "last",
-    "meaning": "最後的",
-    "partOfSpeech": "noun",
+    "meaning": "（形容詞）最後的；上一個的；（動詞）持續；（副詞）最後；上一次",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb",
+      "adverb"
+    ],
     "sentences": [
       "December is the last month of the year. 十二月是一年中的最後一個月。",
       "I missed the last bus home, so I had to take a taxi. 我沒趕上最後一班回家的公車，所以只好搭計程車。"
@@ -23874,8 +23903,12 @@
   },
   {
     "word": "late",
-    "meaning": "晚的",
+    "meaning": "（形容詞）晚的；遲到的；（副詞）晚；遲",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "I'm sorry for being late; the traffic was terrible this morning. 抱歉我遲到了，今天早上的交通太糟糕了。",
       "She stayed up late last night to finish her project. 她昨晚熬夜以完成她的專案。"
@@ -23886,13 +23919,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -24192,8 +24225,12 @@
   },
   {
     "word": "later",
-    "meaning": "之後",
+    "meaning": "（副詞）之後；稍後；（形容詞）較晚的；後期的",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "adjective"
+    ],
     "sentences": [
       "I'm busy right now; can I call you back a bit later? 我現在很忙，可以等會兒再給你回電話嗎？",
       "Later, we decided to go for a movie after dinner. 稍後我們決定晚餐後去看電影。"
@@ -26643,8 +26680,12 @@
   },
   {
     "word": "latter",
-    "meaning": "後者",
+    "meaning": "（形容詞）後者的、後面的；（名詞）後者（常用 the latter）",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "I like both tea and coffee, but I prefer the latter in the morning. 茶和咖啡我都喜歡，但我早上更喜歡後者。",
       "The former plan was good, but the latter one is much better. 前一個計畫很好，但後一個要好得多。"
@@ -27297,8 +27338,12 @@
   },
   {
     "word": "laugh",
-    "meaning": "笑",
+    "meaning": "（動詞）笑；大笑；（名詞）笑；笑聲",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He told a funny joke that made everyone in the room laugh. 他講了一個有趣的笑話，逗得房間裡的每個人都笑了起來。",
       "Laughter is the best medicine for a stressful day. 對於充滿壓力的一天來說，笑聲是最好的良藥。"
@@ -27654,23 +27699,27 @@
   },
   {
     "word": "launch",
-    "meaning": "發射",
+    "meaning": "（動詞）發射；推出、發起；（名詞）發射；上市、推出",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The company is planning to launch its new smartphone model soon. 公司正計劃近期推出（發射）其新款智慧型手機型號。",
-      "The rocket successfully managed to launch into the outer space now. 火箭現在成功地（設法）發射到了外太空中。"
+      "The company is planning to launch its new smartphone next month. 公司計畫下個月推出新款智慧型手機。",
+      "Thousands of viewers watched the rocket launch on live television. 數千名觀眾透過電視直播觀看了火箭發射。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -27813,7 +27862,7 @@
   },
   {
     "word": "laundry",
-    "meaning": "洗衣店",
+    "meaning": "待洗衣物、洗衣服；洗衣店",
     "partOfSpeech": "noun",
     "sentences": [
       "I need to do my laundry this afternoon because I'm out of clothes. 我今天下午需要洗衣服，因為我沒衣服穿了。",
@@ -31316,8 +31365,12 @@
   },
   {
     "word": "lead",
-    "meaning": "帶領",
+    "meaning": "（動詞）帶領；領先；通往（讀作 /liːd/）；（名詞）領先；線索（讀作 /liːd/）；鉛（讀作 /lɛd/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The experienced guide will lead us through the forest. 經驗豐富的導遊將帶領我們穿過森林。",
       "Hard work and dedication will lead you to success. 努力和奉獻將帶領你走向成功。"
@@ -31336,7 +31389,7 @@
   {
     "word": "Lead",
     "meaning": "領先者；帶頭的人或事物",
-    "partOfSpeech": "adjective",
+    "partOfSpeech": "noun",
     "sentences": [
       "At the concert, Lead players opened with a bright duet. 音樂會中，主奏者以明亮二重奏開場。",
       "Before the vote, Lead candidates debated housing policy. 投票前，主要候選人辯論住房政策。"
@@ -32327,8 +32380,12 @@
   },
   {
     "word": "leak",
-    "meaning": "洩漏",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）洩漏、漏出、滲漏；（名詞）洩漏、漏洞、滲漏",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The plumber is here to fix the leaking water pipe in the kitchen. 水電工來修理廚房漏水的噴水管了。",
       "The secret information was leaked to the media by an unknown source. 秘密資訊由不明來源洩露給了媒體。"
@@ -32572,11 +32629,15 @@
   },
   {
     "word": "lean",
-    "meaning": "傾斜",
+    "meaning": "（動詞）傾斜、倚靠；（形容詞）瘦的、精瘦的；精簡的",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective"
+    ],
     "sentences": [
-      "The old wooden fence managed to lean to one side after the storm. 舊木籬笆在暴風雨後竟然（傾斜）歪向了一邊。",
-      "I like to eat lean meat and vegetables for a healthy family dinner. 我喜歡在健康的家庭晚餐吃瘦（傾斜）肉和蔬菜。"
+      "The old wooden fence leaned to one side after the storm. 暴風雨過後，舊木籬笆歪向了一邊。",
+      "She prefers to eat lean meat and fresh vegetables for dinner. 她晚餐偏好吃瘦肉和新鮮蔬菜。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -32708,8 +32769,12 @@
   },
   {
     "word": "leap",
-    "meaning": "飛躍",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）跳躍、飛躍、猛衝；（名詞）跳躍、飛躍、激增",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The athlete made a spectacular leap and won the gold medal. 那位運動員完成了一次精彩的跳躍並贏得了金牌。",
       "The company decided to take a giant leap into the global market. 公司決定邁出一大步，進入全球市場。"
@@ -32718,13 +32783,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -32950,7 +33015,7 @@
   },
   {
     "word": "learned",
-    "meaning": "學到了",
+    "meaning": "博學的、學識淵博的（讀作 /ˈlɜːrnɪd/）",
     "partOfSpeech": "adjective",
     "sentences": [
       "He is a very learned professor who has written several great books. 他是一位學識淵博（學到了）的教授，寫過幾本偉大的著作。",
@@ -33100,8 +33165,12 @@
   },
   {
     "word": "lease",
-    "meaning": "租約",
+    "meaning": "（名詞）租約、租賃；（動詞）租用、出租",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "They signed a three-year lease for the small office in the city center. 他們為市中心的小辦公室簽署了一份為期三年的租約。",
       "The company decided to lease a large warehouse to store its products. 公司決定租用一個大倉庫來存放產品。"
@@ -33111,14 +33180,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -33293,8 +33362,13 @@
   },
   {
     "word": "least",
-    "meaning": "至少",
+    "meaning": "（副詞）最少；最不；（形容詞）最少的；（代名詞）最少；最小限度",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "adjective",
+      "pronoun"
+    ],
     "sentences": [
       "You should drink at least eight glasses of water every day. 你每天應該喝至少八杯水。",
       "That's the least I can do to help you. 那是我能幫你的最基本的事情。"
@@ -33992,7 +34066,7 @@
   },
   {
     "word": "leave",
-    "meaning": "離開",
+    "meaning": "離開；留下；遺忘",
     "partOfSpeech": "verb",
     "sentences": [
       "What time does the train leave the station? 火車幾點離開車站？",
@@ -35284,11 +35358,15 @@
   },
   {
     "word": "lecture",
-    "meaning": "演講",
+    "meaning": "（名詞）演講、講座；（動詞）演講、授課；訓斥",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "The history professor gave a fascinating lecture on ancient Egypt. 歷史系教授做了一場關於古代埃及的精彩講座（演講）。",
-      "I need to attend a professional lecture on computer science tonight. 我今晚需要參加一場關於計算機科學的專業講座。"
+      "The history professor gave a fascinating lecture on ancient Egypt. 歷史系教授做了一場關於古埃及的精彩講座。",
+      "He plans to lecture on computer science at the university tonight. 他今晚計畫在大學講授資訊科學。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -36437,8 +36515,13 @@
   },
   {
     "word": "left",
-    "meaning": "左邊",
+    "meaning": "（形容詞）左邊的；剩下的；（副詞）向左；（名詞）左邊；左側",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb",
+      "noun"
+    ],
     "sentences": [
       "Turn left at the next intersection to reach the hospital. 在下一個路口左轉即可到達醫院。",
       "He wrote the message with his left hand. 他用左手寫下了這則訊息。"
@@ -39287,8 +39370,12 @@
   },
   {
     "word": "leisurely",
-    "meaning": "悠閒",
+    "meaning": "（形容詞）悠閒的；（副詞）悠閒地、從容地",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "We took a leisurely walk along the beautiful beach at sunset now. 我們現在在日落時分沿著美麗的海灘悠閒地（悠閒）散步。",
       "They spent a leisurely afternoon drinking tea and talking in garden. 他們花了一個悠閒的下午在花園喝茶聊天。"
@@ -40530,11 +40617,11 @@
   },
   {
     "word": "lend",
-    "meaning": "借",
+    "meaning": "借出、借給",
     "partOfSpeech": "verb",
     "sentences": [
       "Could you please lend me your umbrella? It's starting to rain. 你能把傘借給我嗎？開始下雨了。",
-      "The library allows students to lend up to five books at a time. 圖書館允許學生一次最多借五本書。"
+      "The library lends up to five books to each student at a time. 圖書館一次最多借出五本書給每位學生。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -46140,8 +46227,12 @@
   },
   {
     "word": "lesbian",
-    "meaning": "女同性戀者",
+    "meaning": "（形容詞）女同性戀的；（名詞）女同性戀者",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The organization works to promote the rights of lesbian and gay individuals. 該組織致力於推動女同性戀者和男同性戀者的權利。",
       "Many people attended the parade to celebrate the pride of the lesbian community. 許多人參加了遊行，慶祝女同性戀社群的驕傲。"
@@ -46159,8 +46250,12 @@
   },
   {
     "word": "Lesbian",
-    "meaning": "女同性戀的；女同性戀者的；與女同性戀文化相關的",
+    "meaning": "（形容詞）女同性戀的；（名詞）女同性戀者",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The Lesbian community organized a local film festival. 女同性戀社群舉辦了一場地方電影節。",
       "She studies Lesbian history and literature at university. 她在大學研究女同性戀歷史與文學。"
@@ -46398,8 +46493,13 @@
   },
   {
     "word": "less",
-    "meaning": "較少的",
-    "partOfSpeech": "pronoun",
+    "meaning": "（形容詞）較少的；（副詞）較少地；更不；（代名詞）較少；更少量",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb",
+      "pronoun"
+    ],
     "sentences": [
       "You should spend less time on social media and more on studying. 你應該減少在社交媒體上的時間，多花點時間讀書。",
       "The new model is more efficient and consumes less energy. 新型號效率更高，且消耗更少能源。"
@@ -46556,7 +46656,7 @@
   },
   {
     "word": "lesson",
-    "meaning": "課",
+    "meaning": "課；課程；教訓",
     "partOfSpeech": "noun",
     "sentences": [
       "I have a piano lesson every Thursday afternoon. 我每週四下午有一堂鋼琴課。",
@@ -46820,8 +46920,8 @@
     "meaning": "失望；令人失望的人或事",
     "partOfSpeech": "noun",
     "sentences": [
-      "The letdown. canceled concert was a演唱會取消令人失望。",
-      "Missing letdown. the train was a major沒趕上火車是個很大的打擊。"
+      "The canceled concert was a big letdown. 演唱會取消真是令人失望。",
+      "Missing the train was a major letdown. 沒趕上火車是個很大的打擊。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -47227,7 +47327,7 @@
   },
   {
     "word": "letter",
-    "meaning": "信",
+    "meaning": "信；信件；字母",
     "partOfSpeech": "noun",
     "sentences": [
       "I received a beautiful handwritten letter from my grandmother. 我收到祖母寄來的一封漂亮的親筆信。",
@@ -50133,8 +50233,12 @@
   },
   {
     "word": "level",
-    "meaning": "等級",
+    "meaning": "（名詞）等級；程度；水平；（形容詞）水平的；平坦的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The students are divided into different groups based on their language level. 學生根據他們的語言程度被分成不同的組別。",
       "The water level in the reservoir has dropped significantly. 水庫的水位已顯著下降。"
@@ -52773,8 +52877,12 @@
   },
   {
     "word": "liberal",
-    "meaning": "自由主義",
+    "meaning": "（形容詞）自由主義的、開明的、開放的；慷慨的；（名詞）自由主義者、自由派人士",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "He has very liberal views on various social and political issues. 他對各種社會與政治議題有非常開放的看法。",
       "The university offers a broad liberal arts education for its students. 該大學為學生提供廣泛的通識教育。"
@@ -53964,8 +54072,12 @@
   },
   {
     "word": "license",
-    "meaning": "執照",
+    "meaning": "（名詞）執照、許可證；（動詞）核准、發執照給",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "You must have a valid driver's license to drive a car legally now. 妳現在必須擁有有效的駕駛執照才能合法開車。",
       "The company was granted a formal license to export its products today. 公司今天被授予了出口其產品的正式許可（執照）。"
@@ -53974,13 +54086,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -55273,8 +55385,12 @@
   },
   {
     "word": "lie",
-    "meaning": "說謊",
+    "meaning": "（動詞）說謊；躺；位於；（名詞）謊言",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "It's wrong to lie to your parents about your grades. 為了成績對父母撒謊是不對的。",
       "He decided to lie down on the sofa for a short nap. 他決定躺在沙發上小睡一會兒。"
@@ -56143,7 +56259,7 @@
   },
   {
     "word": "life",
-    "meaning": "生活",
+    "meaning": "生命；生活；一生",
     "partOfSpeech": "noun",
     "sentences": [
       "Traveling to different countries has enriched my life. 去不同的國家旅行豐富了我的生活。",
@@ -56155,13 +56271,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -56663,7 +56779,7 @@
   },
   {
     "word": "lifetime",
-    "meaning": "壽命",
+    "meaning": "一生、壽命",
     "partOfSpeech": "noun",
     "sentences": [
       "Traveling around the world is a dream of a whole lifetime. 環遊世界是一生的夢想。",
@@ -56674,14 +56790,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -56754,8 +56870,12 @@
   },
   {
     "word": "lift",
-    "meaning": "舉起；抬高",
+    "meaning": "（動詞）舉起、抬高；（名詞）搭便車；（英式）電梯；振奮",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Lift the basket by its two handles. 從籃子的兩個提把把它舉起來。",
       "The crane will lift the steel beam onto the roof. 起重機會把鋼梁吊到屋頂上。"
@@ -56765,13 +56885,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -57093,8 +57213,13 @@
   },
   {
     "word": "light",
-    "meaning": "光",
+    "meaning": "（名詞）光；光線；燈；（形容詞）輕的；淺色的；明亮的；（動詞）點燃；照亮",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "Please turn off the lights when you leave the room. 離開房間時請隨手關燈。",
       "The morning light shone through the window and woke me up. 早晨的光線穿過窗戶把我喚醒。"
@@ -58884,8 +59009,12 @@
   },
   {
     "word": "like",
-    "meaning": "喜歡",
-    "partOfSpeech": "preposition",
+    "meaning": "（動詞）喜歡；（介系詞）像；如同",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "preposition"
+    ],
     "sentences": [
       "I really like the taste of fresh strawberries. 我非常喜歡新鮮草莓的味道。",
       "She looks just like her mother when she was young. 她看起來和她母親年輕時一模一樣。"
@@ -58956,8 +59085,12 @@
   },
   {
     "word": "likely",
-    "meaning": "可能",
+    "meaning": "（形容詞）可能的、很有可能的；（副詞）很可能",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "It is likely to rain this afternoon, so take an umbrella. 今天下午很可能會下雨，所以帶把傘。",
       "The study shows that successful people are likely to work hard. 研究顯示，成功人士很可能是因為努力工作。"
@@ -60962,8 +61095,12 @@
   },
   {
     "word": "limit",
-    "meaning": "限制",
+    "meaning": "（名詞）限制、上限、界限；（動詞）限制、限定",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "There is a weight limit for each suitcase on the airplane. 飛機上的每個行李箱都有重量限制。",
       "We should set a limit on the amount of money we spend. 我們應該為我們的花費設定一個限制。"
@@ -62264,8 +62401,13 @@
   },
   {
     "word": "limp",
-    "meaning": "跛行、無力",
+    "meaning": "（動詞）跛行、一拐一拐地走；（形容詞）無力的、軟弱無力的；（名詞）跛行",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "He began to limp after injuring his ankle during the football match. 他在足球比賽中傷了腳踝後開始跛行。",
       "The old flowers looked limp and withered after being without water for days. 缺水幾天後，那些舊花看起來無力（鬆沓）且枯萎了。"
@@ -63443,7 +63585,7 @@
   },
   {
     "word": "line",
-    "meaning": "線",
+    "meaning": "線；隊伍；行；台詞",
     "partOfSpeech": "noun",
     "sentences": [
       "Please stand in a straight line and wait for your turn. 請排成直線並等待輪到你。",
@@ -65419,8 +65561,12 @@
   },
   {
     "word": "link",
-    "meaning": "關聯",
+    "meaning": "（名詞）關聯、連結、聯繫；（動詞）連結、連接、把……聯繫起來",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "There is a direct link between a healthy diet and long life. 健康飲食與長壽之間有著直接的聯繫。",
       "Please click on the link provided to visit our official website. 請點擊提供的連結以造訪我們的官方網站。"
@@ -69189,8 +69335,12 @@
   },
   {
     "word": "liquid",
-    "meaning": "液體",
+    "meaning": "（名詞）液體；（形容詞）液態的、液體的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Water is a clear and odorless liquid that is essential for life. 水是一種清澈無味的液體，對生命至關重要。",
       "The doctor advised him to drink plenty of liquids while he's sick. 醫生建議他生病時多喝液體。"
@@ -70343,8 +70493,12 @@
   },
   {
     "word": "list",
-    "meaning": "清單",
+    "meaning": "（名詞）清單；名單；（動詞）列出；列舉",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I made a shopping list so I wouldn't forget anything. 我列了一張購物清單，以免忘記買東西。",
       "Please check each item on the list carefully. 請仔細檢查清單上的每個項目。"
@@ -74471,8 +74625,12 @@
   },
   {
     "word": "litter",
-    "meaning": "垃圾",
+    "meaning": "（名詞）垃圾、廢棄物；一窩（幼獸）；（動詞）亂丟垃圾",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please don't litter; use the garbage bins provided in the park. 請勿亂丟垃圾；請使用公園提供的垃圾桶。",
       "The mother cat was tenderly caring for her new litter of kittens. 母貓正溫柔地照料著她那一窩剛出生的小貓。"
@@ -74556,11 +74714,16 @@
   },
   {
     "word": "little",
-    "meaning": "小的",
+    "meaning": "（形容詞）小的；年幼的；很少的；（代名詞）幾乎沒有；一點；（副詞）很少；幾乎不",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "pronoun",
+      "adverb"
+    ],
     "sentences": [
-      "A little boy was playing with his toy cars on the floor. 一個小男孩正在地板上玩他的玩具車。",
-      "Could you please give me a little more time to finish? 你能再給我一點時間完成嗎？"
+      "We have little time left, so we need to hurry. 我們剩下的時間很少，得趕快了。",
+      "We still have a little time left, so we can take a short break. 我們還剩一點時間，可以稍微休息一下。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -75288,8 +75451,13 @@
   },
   {
     "word": "live",
-    "meaning": "居住",
+    "meaning": "（動詞）居住；生活（讀作 /lɪv/）；（形容詞）活著的；現場直播的（讀作 /laɪv/）；（副詞）現場直播地（讀作 /laɪv/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "They live in a small town in the south of France. 他們住在法國南部的一個小鎮。",
       "Wild animals should be allowed to live in their natural habitat. 應該允許野生動物生活在它們的自然棲息地。"
@@ -75442,7 +75610,7 @@
   },
   {
     "word": "lively",
-    "meaning": "熱鬧",
+    "meaning": "活潑的、生動的、熱鬧的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The city center was very lively and crowded during the festival. 節日期間，市中心非常熱鬧且擁擠。",
@@ -75925,8 +76093,12 @@
   },
   {
     "word": "living",
-    "meaning": "活著的；有生命的。",
+    "meaning": "（形容詞）活著的、健在的、現存的；（名詞）生計、生活",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Every living creature needs water. 每一種生物都需要水。",
       "She is the family's oldest living member. 她是家族中仍健在的最年長成員。"
@@ -75942,11 +76114,11 @@
   },
   {
     "word": "living room",
-    "meaning": "私人住宅中用於一般社交和休閒活動的房間。",
+    "meaning": "客廳",
     "partOfSpeech": "noun",
     "sentences": [
-      "living room refers to a room for ordinary socializing and relaxation. 私人住宅中用於一般社交和休閒活動的房間。",
-      "The phrase living room denotes a room for ordinary socializing and relaxation. 私人住宅中用於一般社交和休閒活動的房間。"
+      "We watched a movie together in the living room. 我們一起在客廳看電影。",
+      "The sofa in the living room is very comfortable. 客廳裡的沙發非常舒服。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -76643,7 +76815,10 @@
     "word": "load",
     "meaning": "（名詞）所載的貨物、負荷、負擔；（動詞）裝載、載入（資料或程式）",
     "partOfSpeech": "noun",
-    "partsOfSpeech": ["noun", "verb"],
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The truck was carrying a heavy load of bricks. 卡車載著一批很重的磚塊。",
       "It took a few seconds to load the page. 載入這個網頁花了幾秒鐘。"
@@ -76802,7 +76977,7 @@
   },
   {
     "word": "loaf",
-    "meaning": "麵包",
+    "meaning": "一條（麵包）、整條麵包",
     "partOfSpeech": "noun",
     "sentences": [
       "I bought a fresh loaf of whole wheat bread at the bakery. 我在麵包店買了一條新鮮的全麥麵包。",
@@ -77074,8 +77249,12 @@
   },
   {
     "word": "loan",
-    "meaning": "貸款",
+    "meaning": "（名詞）貸款、借出物；（動詞）借出、貸款",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He managed to secure a significant business loan from the bank today. 他今天竟然（能）從銀行獲得了一筆可觀的商業貸款。",
       "I need to apply for a student loan to pay for my university tuition. 我需要申請學生貸款來支付我的大學學費。"
@@ -77085,14 +77264,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -77754,8 +77933,12 @@
   },
   {
     "word": "lobby",
-    "meaning": "大堂",
+    "meaning": "（名詞）大廳、走廊；（動詞）遊說",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please wait in the hotel lobby until the manager is ready. 請在飯店大廳等候，直到經理準備好。",
       "The interest group is planning to lobby the government for changes. 利益團體正計劃遊說政府進行改革。"
@@ -77764,13 +77947,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -78684,8 +78867,12 @@
   },
   {
     "word": "local",
-    "meaning": "當地的",
+    "meaning": "（形容詞）當地的、本地的；（名詞）當地人、本地居民",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "We love to try different kinds of local food when we travel. 我們喜歡在旅行時嘗試各種當地的美食。",
       "The local newspaper reported on the opening of the new library. 當地報紙報導了新圖書館的開幕。"
@@ -78695,13 +78882,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -79505,8 +79692,12 @@
   },
   {
     "word": "lock",
-    "meaning": "鎖",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）鎖上、鎖住；（名詞）鎖、鎖具",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please don't forget to lock the front door when you leave. 離開時請別忘了鎖上大門。",
       "I need to call a locksmith because I've lost my keys to the lock. 我得叫鎖匠來，因為我弄丟了鎖的鑰匙。"
@@ -81027,8 +81218,12 @@
   },
   {
     "word": "lodge",
-    "meaning": "小屋、提出",
+    "meaning": "（名詞）小屋、旅館；（動詞）提出（申訴等）；寄宿",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "We decided to stay in a cozy wooden lodge during our skiing holiday. 我們決定在滑雪假期期間住在一座舒適的木屋旅館裡。",
       "He decided to lodge a formal complaint against the noisy neighbors. 他決定對吵鬧的鄰居提出正式投訴。"
@@ -81664,8 +81859,12 @@
   },
   {
     "word": "log",
-    "meaning": "紀錄",
+    "meaning": "（名詞）原木；紀錄、日誌；（動詞）登入；記錄；砍伐",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The woodcutter used a sharp axe to split the heavy wooden logs. 伐木工用鋒利的斧頭劈開了沉重的木頭原木。",
       "Please log into your account to access the secure information. 請登入您的帳戶以造訪安全資訊。"
@@ -84227,7 +84426,7 @@
   },
   {
     "word": "lollipop",
-    "meaning": "棒糖",
+    "meaning": "棒棒糖",
     "partOfSpeech": "noun",
     "sentences": [
       "The little girl was happily licking a colorful fruit lollipop. 小女孩正開心地舔著一支繽紛的水果棒棒糖。",
@@ -84942,7 +85141,7 @@
   },
   {
     "word": "lonely",
-    "meaning": "孤獨",
+    "meaning": "孤獨的；寂寞的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He felt very lonely after his best friend moved away. 在好友搬走後，他感到非常孤獨。",
@@ -85031,8 +85230,12 @@
   },
   {
     "word": "long",
-    "meaning": "長的",
+    "meaning": "（形容詞）長的；長久的；（副詞）長久地；長期地",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "It was a long and tiring journey across the desert. 那是一段漫長且令人疲憊的沙漠之旅。",
       "She has long dark hair and beautiful brown eyes. 她留著長長的深色頭髮，有一雙漂亮的棕色眼睛。"
@@ -86663,8 +86866,12 @@
   },
   {
     "word": "look",
-    "meaning": "看",
+    "meaning": "（動詞）看；看起來；（名詞）看；外觀；神情",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Look at the beautiful sunset over the horizon! 看那地平線上美麗的日落！",
       "She looks very tired after working all day. 工作了一整天，她看起來很累。"
@@ -86682,10 +86889,10 @@
   },
   {
     "word": "look-see",
-    "meaning": "口語：短暫查看；一瞥。",
+    "meaning": "（口語）短暫查看；一瞥",
     "partOfSpeech": "noun",
     "sentences": [
-      "look-see at the wreck was all the divers had time for. 潛水員們對沉船只能做一次匆匆查看。",
+      "A look-see at the wreck was all the divers had time for. 潛水員們對沉船只能做一次匆匆查看。",
       "A look-see took the inspector only to the first scaffold level. 為了先瞄一眼，稽查員只爬到鷹架第一層。"
     ],
     "difficultyLevel": 2,
@@ -86932,8 +87139,12 @@
   },
   {
     "word": "loop",
-    "meaning": "圈、環、循環",
+    "meaning": "（名詞）圈、環、循環；（動詞）使成環、循環播放",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The hikers followed a loop trail through the woods and back to the start. 登山者沿著一條穿過森林的環形步道回到了起點。",
       "The music player was set to play the same song on a continuous loop. 音樂播放器被設置為循環播放同一首歌。"
@@ -88611,7 +88822,7 @@
   },
   {
     "word": "lord",
-    "meaning": "主",
+    "meaning": "領主、貴族、主人；主（上帝）",
     "partOfSpeech": "noun",
     "sentences": [
       "The noble lord ruled over his vast and prosperous estate. 那位高貴的領主統治著他那遼闊繁榮的莊園。",
@@ -88628,11 +88839,11 @@
   },
   {
     "word": "Lord",
-    "meaning": "英國小貴族的正式頭銜，用於莊園領主或業主。",
+    "meaning": "勳爵（英國貴族頭銜）；主、上帝",
     "partOfSpeech": "noun",
     "sentences": [
-      "Kai mentioned Lord during a family story. 凱在家人聊天中提到了英國小貴族的正式頭銜。",
-      "Nora read about Lord before her trip. 諾拉出發前讀到了英國小貴族的正式頭銜。"
+      "The Lord Mayor attended the opening ceremony of the city festival. 勳爵市長出席了城市節慶的開幕典禮。",
+      "Many people pray to the Lord for peace and strength during hard times. 許多人在艱難時期向上帝祈求平安與力量。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -90235,11 +90446,11 @@
   },
   {
     "word": "lottery",
-    "meaning": "彩票",
+    "meaning": "彩券、樂透；抽籤",
     "partOfSpeech": "noun",
     "sentences": [
-      "The lucky winner of the national lottery won several million dollars. 全國彩票的幸運中獎者贏得了數百萬美元。",
-      "Finding a good apartment in the city center can sometimes be a lottery. 在市中心找個好公寓有時就像碰運氣（彩票）。"
+      "The lucky winner of the national lottery won several million dollars. 全國彩券的幸運中獎者贏得了數百萬美元。",
+      "Finding a good apartment in the city center can sometimes be a lottery. 在市中心找間好公寓有時就像碰運氣一樣。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -90426,8 +90637,12 @@
   },
   {
     "word": "loud",
-    "meaning": "大聲",
-    "partOfSpeech": "adverb",
+    "meaning": "（形容詞）大聲的；響亮的；（副詞）大聲地",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The music was so loud that I couldn't hear you. 音樂聲太大，我聽不見你說話。",
       "He has a very loud voice that can be heard from far away. 他的聲音非常響亮，很遠都能聽到。"
@@ -90849,8 +91064,12 @@
   },
   {
     "word": "lounge",
-    "meaning": "休息室；悠閒的休息。",
+    "meaning": "（名詞）休息室、交誼廳；（動詞）懶散地倚靠、閒蕩",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "We waited in the hotel lounge until our room was ready. 我們在飯店休息室等房間準備好。",
       "The airport lounge has comfortable chairs and free drinks. 機場休息室有舒適的椅子和免費飲料。"
@@ -90860,14 +91079,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -91462,8 +91681,12 @@
   },
   {
     "word": "love",
-    "meaning": "愛",
+    "meaning": "（名詞）愛；愛情；（動詞）愛；熱愛",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I love spending my free time reading books in the park. 我熱愛在公園裡讀書度過我的空閒時間。",
       "They fell in love and decided to get married. 他們相愛並決定結婚。"
@@ -91719,7 +91942,7 @@
   },
   {
     "word": "lovely",
-    "meaning": "迷人的",
+    "meaning": "迷人的；美好的；可愛的",
     "partOfSpeech": "adjective",
     "sentences": [
       "What a lovely day for a walk in the countryside! 真是個適合在鄉間散步的美好日子！",
@@ -91806,7 +92029,7 @@
   },
   {
     "word": "lover",
-    "meaning": "情人",
+    "meaning": "情人、愛人；愛好者",
     "partOfSpeech": "noun",
     "sentences": [
       "She is a true art lover who spends every weekend in galleries. 她是一位真正的藝術愛好者，每個週末都在藝廊度過。",
@@ -92136,8 +92359,12 @@
   },
   {
     "word": "low",
-    "meaning": "低的",
+    "meaning": "（形容詞）低的；小聲的；（副詞）低；低下",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The river level is very low due to the lack of rain. 由於缺雨，河水位非常低。",
       "Please keep your voice low; the baby is sleeping. 請小聲點，寶寶在睡覺。"
@@ -92328,8 +92555,12 @@
   },
   {
     "word": "lower",
-    "meaning": "降低",
+    "meaning": "（動詞）降低、調低、放低；（形容詞）較低的、下方的",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "The government is taking steps to lower the interest rates. 政府正採取措施調低利率。",
       "Please lower your voice; the baby is sleeping peacefully. 請小聲點；寶寶正在安靜地睡覺。"
@@ -93229,7 +93460,7 @@
   },
   {
     "word": "loyal",
-    "meaning": "忠誠",
+    "meaning": "忠誠的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He has been a faithful and loyal employee of the company for years. 他多年來一直是公司一位忠誠（忠誠）可靠的員工。",
@@ -93239,13 +93470,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -100453,8 +100684,12 @@
   },
   {
     "word": "lure",
-    "meaning": "引誘、誘餌",
+    "meaning": "（動詞）引誘、吸引；（名詞）誘餌、吸引力",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The store used a major clearance sale to lure more customers into the shop. 商店利用大清倉特賣來引誘更多顧客進店。",
       "Fishermen use colorful plastic lures to catch fish in the local lake. 漁民利用彩色的塑料誘餌在當地的湖裡釣魚。"
@@ -100464,14 +100699,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -103040,7 +103275,7 @@
   },
   {
     "word": "luxurious",
-    "meaning": "豪華",
+    "meaning": "豪華的、奢華的",
     "partOfSpeech": "adjective",
     "sentences": [
       "We stayed at a very luxurious five-star hotel near the beach tonight. 我們今晚住在海灘附近一家非常豪華（豪華）的五星級飯店。",
@@ -103050,13 +103285,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {

@@ -337,11 +337,15 @@
   },
   {
     "word": "pace",
-    "meaning": "步伐",
+    "meaning": "（名詞）步伐、步調、速度；（動詞）踱步、調整速度",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "The traffic was moving at a snail's pace because of the accident. 由於事故，交通正以蝸牛般（步伐）緩慢的速度移動。",
-      "Technology has managed to change at a very rapid pace lately now. 科技最近現在竟然（能）以非常快的速度（步伐）在變化。"
+      "The traffic was moving at a snail's pace because of the accident. 由於事故，交通正以蝸牛般緩慢的速度移動。",
+      "He paced back and forth in the hallway while waiting for the results. 他在走廊裡來回踱步，等待著結果。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -1662,8 +1666,12 @@
   },
   {
     "word": "pack",
-    "meaning": "盒",
+    "meaning": "（名詞）一包；一盒；背包；（動詞）打包；裝箱；塞滿",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I need to pack my suitcase for my trip to Japan tomorrow. 我需要為明天去日本的旅行整理行李箱。",
       "The hikers each carried a heavy pack on their backs. 登山者每個人背上都背著一個沉重的包。"
@@ -2079,8 +2087,12 @@
   },
   {
     "word": "pad",
-    "meaning": "柔軟的墊子；襯墊。",
+    "meaning": "（名詞）墊子、襯墊；便條本；（動詞）填塞、加襯墊",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She put a pad under the sleeping bag. 她在睡袋下放了一個墊子。",
       "The cyclist wore a pad under the helmet strap. 騎車者在安全帽帶下墊了襯墊。"
@@ -2144,8 +2156,12 @@
   },
   {
     "word": "paddle",
-    "meaning": "槳；用槳划行。",
+    "meaning": "（名詞）槳；（動詞）用槳划行、划船",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She lifted the paddle into the canoe. 她把槳拿進獨木舟。",
       "We used a paddle to cross the quiet lake. 我們用槳划過平靜的湖面。"
@@ -4120,7 +4136,7 @@
   },
   {
     "word": "painful",
-    "meaning": "痛苦",
+    "meaning": "痛苦的、疼痛的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Losing a loved one is an extremely painful and difficult experience. 失去所愛的人是一次極其痛苦且艱難的經歷。",
@@ -4306,8 +4322,12 @@
   },
   {
     "word": "paint",
-    "meaning": "塗料；用顏料或油漆塗上。",
+    "meaning": "（名詞）油漆；顏料；（動詞）油漆；粉刷；畫",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The blue paint dried on the door. 藍色油漆在門上乾了。",
       "We used paint to brighten the kitchen. 我們用油漆讓廚房更明亮。"
@@ -4421,7 +4441,7 @@
   },
   {
     "word": "painter",
-    "meaning": "畫家",
+    "meaning": "畫家；油漆工、粉刷匠",
     "partOfSpeech": "noun",
     "sentences": [
       "She is a very talented landscape painter who travels all over. 她是一位非常有才華、周遊各地的風景畫家。",
@@ -4431,13 +4451,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -4628,7 +4648,7 @@
   },
   {
     "word": "pair",
-    "meaning": "一對",
+    "meaning": "一對；一雙",
     "partOfSpeech": "noun",
     "sentences": [
       "He bought a new pair of leather shoes for the interview. 他為面試買了一雙新的皮鞋。",
@@ -8317,7 +8337,7 @@
   },
   {
     "word": "pale",
-    "meaning": "蒼白",
+    "meaning": "蒼白的；淡色的、淺的",
     "partOfSpeech": "adjective",
     "sentences": [
       "She looked pale and tired after working all night in the office. 辦公室忙了一整晚後，她看起來臉色蒼白且疲憊。",
@@ -8328,13 +8348,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -11951,7 +11971,7 @@
   },
   {
     "word": "palm",
-    "meaning": "棕櫚",
+    "meaning": "棕櫚樹；手掌、掌心",
     "partOfSpeech": "noun",
     "sentences": [
       "The tropical island is famous for its beautiful sandy palm beaches. 這個熱帶島嶼以其美麗的棕櫚沙灘聞名。",
@@ -15082,7 +15102,7 @@
   },
   {
     "word": "pancake",
-    "meaning": "餅子",
+    "meaning": "鬆餅、薄煎餅",
     "partOfSpeech": "noun",
     "sentences": [
       "I usually have fresh pancakes with honey and fruit for breakfast. 我早餐通常吃新鮮的蜂蜜水果鬆餅。",
@@ -16749,11 +16769,11 @@
   },
   {
     "word": "panel",
-    "meaning": "控制板",
+    "meaning": "面板、控制板、鑲板；專家小組、評審團",
     "partOfSpeech": "noun",
     "sentences": [
-      "The researchers conducted a panel discussion on global warming. 研究人員舉行了一場關於全球暖化的專家小組（控制板）討論。",
-      "The solar panel managing to provide enough electricity for house. 太陽能板（控制板）竟然能為房子提供充足的電力。"
+      "The researchers conducted a panel discussion on global warming. 研究人員舉行了一場關於全球暖化的專家小組討論。",
+      "The solar panel provides enough electricity for the whole house. 這塊太陽能板能為整棟房子提供充足的電力。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -17488,8 +17508,12 @@
   },
   {
     "word": "panic",
-    "meaning": "恐慌",
+    "meaning": "（名詞）恐慌、驚慌；（動詞）感到恐慌、使驚慌",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please try to stay calm and do not panic during an emergency. 請試著保持冷靜，緊急情況下不要恐慌。",
       "The news of the sudden crisis caused a sense of panic in the city. 突然危機的消息在城市中引起了一種恐慌感。"
@@ -24822,11 +24846,15 @@
   },
   {
     "word": "parachute",
-    "meaning": "降落傘",
+    "meaning": "（名詞）降落傘；（動詞）跳傘、用降落傘空投",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "She overcame her fear of heights by going on a parachute jump. 她透過跳降落傘（降落傘）克服了恐高症。",
-      "The pilot managed to eject and land safely with his parachute now. 飛行員現在竟然（設法）彈出並靠著降落傘安全降落。"
+      "She overcame her fear of heights by going on a parachute jump. 她透過跳降落傘克服了恐高症。",
+      "The pilot managed to eject and land safely with his parachute. 飛行員設法彈射出去，並靠著降落傘安全降落。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -25199,8 +25227,12 @@
   },
   {
     "word": "parade",
-    "meaning": "遊行",
+    "meaning": "（名詞）遊行、閱兵；（動詞）遊行、列隊行進、炫耀",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The city hosts a colorful lantern parade every year for the festival. 這座城市每年都會為節日舉辦一場繽紛的燈會遊行。",
       "The soldiers were trained to march in perfect sync during the parade. 士兵們接受訓練以便在閱兵期間步調完全一致地行進。"
@@ -25552,11 +25584,11 @@
   },
   {
     "word": "paradise",
-    "meaning": "天堂",
+    "meaning": "天堂、樂園",
     "partOfSpeech": "noun",
     "sentences": [
       "The natural beauty of the island is truly a piece of paradise. 該島的自然美景簡直是人間天堂。",
-      "The quiet and quiet beach was a perfect paradise for relaxation. 那個安靜的沙灘是放鬆身心的完美天堂。"
+      "The quiet beach was a perfect paradise for relaxation. 那片安靜的海灘是放鬆身心的完美天堂。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -27443,8 +27475,13 @@
   },
   {
     "word": "parallel",
-    "meaning": "平行的、相似的",
+    "meaning": "（形容詞）平行的、相似的；（名詞）平行線、相似之處；（動詞）與……平行、比得上",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The two roads run parallel to each other for several miles through the woods. 兩條路並排（平行）穿過森林，延伸了數英里。",
       "The research findings show a striking parallel with earlier studies on the topic. 研究結果與早先關於該主題的研究有著顯著的相似之處。"
@@ -32713,8 +32750,13 @@
   },
   {
     "word": "pardon",
-    "meaning": "赦免",
+    "meaning": "（名詞）原諒；赦免；（動詞）原諒、寬恕；（感嘆詞）請再說一次；抱歉",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb",
+      "interjection"
+    ],
     "sentences": [
       "I beg your pardon? I didn't quite hear what you said earlier. 請再說一遍好嗎？我剛才沒聽太清楚妳說什麼。",
       "The president granted a full pardon to the political prisoner. 總統給予了那名政治犯全面的赦免。"
@@ -33115,11 +33157,11 @@
   },
   {
     "word": "parent(s)",
-    "meaning": "父母；父親或母親。",
+    "meaning": "父母；父親或母親",
     "partOfSpeech": "noun",
     "sentences": [
-      "A parent(s) signature is required on the permission form. 同意書需要父母簽名。",
-      "The school invited each parent(s) to the meeting. 學校邀請每位家長參加會議。"
+      "A parent's signature is required on the permission form. 同意書上需要家長簽名。",
+      "The school invited the parents to the meeting. 學校邀請家長參加會議。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -34684,8 +34726,12 @@
   },
   {
     "word": "park",
-    "meaning": "公園",
+    "meaning": "（名詞）公園；（動詞）停車",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "We spent the afternoon having a picnic in the park. 我們下午在公園裡野餐度過。",
       "Central Park is one of the most famous landmarks in New York. 中央公園是紐約最著名的地標之一。"
@@ -38301,7 +38347,7 @@
   },
   {
     "word": "partial",
-    "meaning": "部分的",
+    "meaning": "部分的、不完整的；偏愛的、偏袒的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The results of the study provided a partial answer to the issue. 研究結果為該問題提供了一個部分（部分的）答案。",
@@ -38726,7 +38772,7 @@
   },
   {
     "word": "particular",
-    "meaning": "特別的",
+    "meaning": "特別的、特定的；講究的、挑剔的",
     "partOfSpeech": "adjective",
     "sentences": [
       "She is very particular about the quality of the tea she drinks. 她對茶的品質非常講究。",
@@ -39199,7 +39245,7 @@
   },
   {
     "word": "partner",
-    "meaning": "夥伴",
+    "meaning": "夥伴、搭檔；伴侶；合夥人",
     "partOfSpeech": "noun",
     "sentences": [
       "Trust and communication are essential for a successful business partner. 信任與溝通對於成功的生意夥伴至關重要。",
@@ -39210,13 +39256,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -39233,7 +39279,7 @@
   },
   {
     "word": "partnership",
-    "meaning": "合夥",
+    "meaning": "合夥關係、夥伴關係",
     "partOfSpeech": "noun",
     "sentences": [
       "Trust and communication are the foundations of a good partnership. 信任與溝通是良好合夥（夥伴）關係的基礎。",
@@ -39243,13 +39289,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -39458,7 +39504,7 @@
   },
   {
     "word": "party",
-    "meaning": "派對",
+    "meaning": "派對；政黨",
     "partOfSpeech": "noun",
     "sentences": [
       "Would you like to come to my birthday party next Friday? 你想來參加我下週五的生日派對嗎？",
@@ -40317,8 +40363,12 @@
   },
   {
     "word": "pass",
-    "meaning": "經過",
+    "meaning": "（動詞）經過；通過；傳遞；（名詞）通行證；及格",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The bus passes by my house every twenty minutes. 公車每二十分鐘經過我家一次。",
       "She worked hard and managed to pass the driving test. 她非常努力，並設法通過了駕駛考試。"
@@ -40396,7 +40446,7 @@
   },
   {
     "word": "passage",
-    "meaning": "頻道",
+    "meaning": "通道、走廊；（文章的）段落、選段；經過、流逝",
     "partOfSpeech": "noun",
     "sentences": [
       "The secret passage leading to the ancient tomb was finally found. 通往古代墳墓的秘密通道最終被找到了。",
@@ -41541,8 +41591,14 @@
   },
   {
     "word": "past",
-    "meaning": "過去的",
+    "meaning": "（形容詞）過去的；（名詞）過去；（介系詞）經過；過了；（副詞）經過",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun",
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "In the past, people used to travel by horse and carriage. 在過去，人們習慣搭乘馬車旅行。",
       "The museum has a fascinating exhibition about the city's past. 這間博物館有一個關於這座城市過去的迷人展覽。"
@@ -41553,13 +41609,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -41605,8 +41661,12 @@
   },
   {
     "word": "paste",
-    "meaning": "貼上",
+    "meaning": "（名詞）漿糊、糊狀物、膏；（動詞）貼上、黏貼",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I used some adhesive paste to fix the broken bits of the vase. 我用一些黏合膏修好了花瓶的碎塊。",
       "You can copy the text and paste it into a new computer document. 你可以複製這段文字並將其貼入一個新的電腦文件。"
@@ -42477,8 +42537,12 @@
   },
   {
     "word": "pat",
-    "meaning": "拍",
+    "meaning": "（動詞）輕拍；（名詞）輕拍",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "She gave her little dog a gentle pat on the head for being good. 她輕輕拍了拍小狗的頭，獎勵牠很乖。",
       "He gave me a friendly pat on the back and congratulated me. 他友好地拍了拍我的背並祝賀我。"
@@ -42818,8 +42882,12 @@
   },
   {
     "word": "patch",
-    "meaning": "補丁、小塊土地",
+    "meaning": "（名詞）補丁；小塊土地、斑塊；（動詞）修補、打補丁",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He had a large leather patch on the elbows of his favorite tweed jacket. 他心愛的斜紋軟呢外套袖口上縫了一大塊皮革補丁。",
       "They grow various vegetables in a small patch of land in their backyard. 他們在後院的一小塊土地上種植各種蔬菜。"
@@ -43221,8 +43289,13 @@
   },
   {
     "word": "patent",
-    "meaning": "專利、顯而易見的",
+    "meaning": "（名詞）專利、專利權；（形容詞）顯而易見的、明顯的；（動詞）取得……的專利",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The company applied for a patent for its new and innovative technology. 公司為其新技術申請了專利。",
       "It was a patent lie, and everyone in the room knew that he was not telling the truth. 這是個顯而易見的謊言，房間裡的每個人都知道他沒說實話。"
@@ -43232,14 +43305,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -44754,8 +44827,12 @@
   },
   {
     "word": "patient",
-    "meaning": "病人",
-    "partOfSpeech": "noun",
+    "meaning": "（形容詞）有耐心的；（名詞）病人、病患",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Please be patient; the manager will be with you in a few minutes. 請耐心等候；經理幾分鐘後就會來。",
       "The kind nurse took great care of all the elderly patients. 那位熱心的護士把老病患照顧得很好。"
@@ -44765,13 +44842,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -45927,8 +46004,12 @@
   },
   {
     "word": "patrol",
-    "meaning": "巡邏、偵察",
+    "meaning": "（動詞）巡邏、巡視；（名詞）巡邏、巡邏隊",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The police continue to patrol the city center to ensure public safety. 警方繼續在市中心巡邏以確保公眾安全。",
       "Armed guards patrol the perimeter of the high-security building at night. 武裝警衛在夜間巡視這座高度安全的建築。"
@@ -46481,7 +46562,7 @@
   },
   {
     "word": "pattern",
-    "meaning": "圖案",
+    "meaning": "圖案、花樣；模式、規律",
     "partOfSpeech": "noun",
     "sentences": [
       "The dress has a beautiful floral pattern that never goes out of style. 這件洋裝有著永不退流行的漂亮花卉圖案。",
@@ -47785,8 +47866,12 @@
   },
   {
     "word": "pause",
-    "meaning": "暫停",
+    "meaning": "（名詞）暫停、停頓；（動詞）暫停、停頓",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The speaker made a brief pause to let the message sink in. 演講者短暫停頓了一下，以便讓聽眾理解訊息。",
       "Please press the pause button if you need to leave the room. 如果妳需要離開房間，請按下暫停鍵。"
@@ -47982,11 +48067,15 @@
   },
   {
     "word": "pave(ment)",
-    "meaning": "鋪路",
+    "meaning": "（動詞）鋪路、鋪設（pave）；（名詞）人行道、路面（pavement）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "They began to pave(ment) the material. 他們開始鋪路這種材料。",
-      "The workers had to pave(ment) before dawn. 工人必須在黎明前鋪路。"
+      "The city plans to pave the narrow dirt road before winter. 市政府計畫在冬天來臨前鋪設這條狹窄的泥土路。",
+      "Children are not allowed to ride fast bicycles on the pavement. 孩子們不准在人行道上快速騎腳踏車。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -48364,8 +48453,8 @@
     "meaning": "爪子",
     "partOfSpeech": "noun",
     "sentences": [
-      "The little cat was happily sharpening its paws on the carpet now. 小貓現在正開心地在地毯上磨爪子（爪子）。",
-      "The huge tiger managing to catch its prey with its sharp paws. 巨虎竟然用牠那鋒利的爪子（爪子）抓住了獵物。"
+      "The little cat was happily sharpening its paws on the carpet. 小貓正開心地在地毯上磨爪子。",
+      "The huge tiger caught its prey with its sharp paws. 那隻巨虎用鋒利的爪子抓住了獵物。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -48882,11 +48971,15 @@
   },
   {
     "word": "pay(ment)",
-    "meaning": "付款",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）付款；支付；（名詞）付款；薪資",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "We found pay(ment) near the riverbank. 我們在河岸附近找到付款。",
-      "She carried pay(ment) into the workshop. 她把付款帶進工作室。"
+      "You can pay for your groceries by credit card or cash. 你可以用信用卡或現金支付日用品費用。",
+      "Please keep the receipt after making your payment. 付款後請保留收據。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -48894,12 +48987,12 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -49356,7 +49449,7 @@
   },
   {
     "word": "peaceful",
-    "meaning": "和平",
+    "meaning": "和平的；平靜的、祥和的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The small village is a very peaceful place to live and work. 那個小村莊是一個非常安靜祥和的居住與工作之地。",
@@ -49915,8 +50008,13 @@
   },
   {
     "word": "peak",
-    "meaning": "頂峰",
+    "meaning": "（名詞）山頂、頂峰；巔峰、尖峰；（形容詞）高峰的、尖峰的；（動詞）達到高峰",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The hikers finally reached the mountain peak after a long climb. 登山者終於在長途攀爬後到達了山頂。",
       "The hotel experienced its peak season during the summer holidays. 飯店在暑假期間迎來了旺季。"
@@ -49926,13 +50024,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -52531,8 +52629,12 @@
   },
   {
     "word": "pedal",
-    "meaning": "踏板、腳蹬",
+    "meaning": "（名詞）踏板、腳踏板；（動詞）踩踏板、騎（腳踏車）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She pressed the brake pedal before turning the corner. 她轉彎前踩下煞車踏板。",
       "The child reached for the piano pedal during the song. 那個孩子在彈奏時踩了鋼琴踏板。"
@@ -53318,8 +53420,12 @@
   },
   {
     "word": "pedestrian",
-    "meaning": "行人、平淡的",
+    "meaning": "（名詞）行人、步行者；（形容詞）平淡的、缺乏創意的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The new bridge is designed for both vehicles and pedestrians to cross safely. 這座新橋被設計為供車輛和行人安全通行。",
       "I found his latest novel to be rather pedestrian and lacking in creativity. 我發現他的最新小說相當平淡，缺乏創意。"
@@ -54897,8 +55003,12 @@
   },
   {
     "word": "peek",
-    "meaning": "偷看、窺視",
+    "meaning": "（動詞）偷看、窺視；（名詞）偷看、瞥見",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "She tried to peek through the window to see who was inside the room. 她試圖透過窗戶偷看屋裡有誰。",
       "The little boy took a quick peek at his birthday gifts hidden in the closet. 小男孩偷偷看了一眼藏在衣櫥裡的生日禮物。"
@@ -54928,8 +55038,12 @@
   },
   {
     "word": "peel",
-    "meaning": "果皮",
+    "meaning": "（動詞）削皮、剝皮、剝落；（名詞）果皮、菜皮",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please peel the potatoes before you start cooking the stew. 煮燉菜前請先削馬鈴薯皮。",
       "The paint on the old wooden fence is starting to peel off. 舊木籬笆上的油漆正開始脫落（剝落）。"
@@ -55101,8 +55215,12 @@
   },
   {
     "word": "peep",
-    "meaning": "窺視",
+    "meaning": "（名詞）窺視、偷看；微弱的叫聲；（動詞）窺視、偷看；露出",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The little girl managed to peep through the keyhole of the door. 小女孩竟然（設法）透過門上的鎖孔窺視（窺視）。",
       "We took a quick peep at the beautiful sunset over the entire ocean. 我們快速地看了一眼（窺視）整個海面上的美麗日落。"
@@ -55166,11 +55284,15 @@
   },
   {
     "word": "peer",
-    "meaning": "同行",
+    "meaning": "（名詞）同輩、同行、同等地位的人；（動詞）凝視、仔細看",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "She is highly respected by all her professional peers at work. 她深受所有同事（同行）的尊敬。",
-      "He decided to peer through the window to see what was happening. 他決定透過窗戶窺視（同行，指凝視）看看發生了什麼事。"
+      "She is highly respected by all her professional peers at work. 她深受職場上所有同事的尊敬。",
+      "He decided to peer through the window to see what was happening. 他決定透過窗戶仔細看看發生了什麼事。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -58802,11 +58924,11 @@
   },
   {
     "word": "penalty",
-    "meaning": "懲罰",
+    "meaning": "懲罰、罰款；（運動的）罰球",
     "partOfSpeech": "noun",
     "sentences": [
-      "He had to pay a heavy financial penalty for speeding on highway. 他因在高速公路上超速而不得不支付一筆鉅額罰款（懲罰）。",
-      "The referee managing to award a penalty to the visiting team today. 裁判今天竟然判給了客隊一次點球（懲罰）。"
+      "He had to pay a heavy financial penalty for speeding on the highway. 他因在高速公路上超速而不得不支付一筆鉅額罰款。",
+      "The referee awarded a penalty to the visiting team near the end of the match. 裁判在比賽接近尾聲時判給客隊一次罰球。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -59284,8 +59406,12 @@
   },
   {
     "word": "pending",
-    "meaning": "待定的、懸而未決的",
+    "meaning": "（形容詞）待定的、懸而未決的；（介系詞）等待、直到……為止",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "preposition"
+    ],
     "sentences": [
       "The project's future is still pending a final decision from the manager. 專案的未來仍有待（待定）經理的最後決定。",
       "A decision on the new policy is currently pending further investigation. 關於新政策的決定目前正懸而未決（待定），有待進一步調查。"
@@ -59295,14 +59421,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -66378,7 +66504,7 @@
   },
   {
     "word": "percent",
-    "meaning": "百分比",
+    "meaning": "百分比、百分之……",
     "partOfSpeech": "noun",
     "sentences": [
       "The economist predicted a ten percent increase in the inflation. 經濟學家預測通膨率會上升百分之（百分比）十。",
@@ -66711,8 +66837,12 @@
   },
   {
     "word": "perch",
-    "meaning": "棲息、棲枝",
+    "meaning": "（名詞）棲木、棲枝、高處；（動詞）棲息、停在、位於（高處）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The bird sat on its high perch and sang a beautiful song this morning. 鳥兒停在高處的棲枝上，今晨唱起了一首優美的歌。",
       "The small mountain cottage is perched on a cliff overlooking the valley. 那座山間小木屋坐落在（棲息在）俯瞰山谷的懸崖上。"
@@ -68125,8 +68255,12 @@
   },
   {
     "word": "perfect",
-    "meaning": "完美的",
+    "meaning": "（形容詞）完美的、極好的（讀作 /ˈpɜːrfɪkt/）；（動詞）使完善、使精通（讀作 /pərˈfɛkt/）",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "It was a perfect sunny day for a picnic in the park. 真是個適合在公園野餐的完美晴天。",
       "She has a perfect command of the English language and literature. 她對英語與文學的掌握非常完美。"
@@ -68287,11 +68421,11 @@
   },
   {
     "word": "perfection",
-    "meaning": "完美。",
+    "meaning": "完美、十全十美",
     "partOfSpeech": "noun",
     "sentences": [
-      "The specimen of perfection was smaller than expected. 資料比預期的小。",
-      "The old market once traded in perfection. 古老市集過去曾交易樣本。"
+      "The chef practiced every day until the sauce reached perfection. 主廚每天練習，直到那道醬汁達到完美的境界。",
+      "You do not need to aim for perfection when learning a new language. 學習一門新語言時，你不必追求十全十美。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -68940,7 +69074,7 @@
   },
   {
     "word": "perform",
-    "meaning": "執行",
+    "meaning": "執行、履行；表演、演出",
     "partOfSpeech": "verb",
     "sentences": [
       "The talented actors will perform a classic play at the theater. 有才華的演員們將在劇院演出一部經典劇作。",
@@ -68969,7 +69103,7 @@
   },
   {
     "word": "performance",
-    "meaning": "表現",
+    "meaning": "表現；表演、演出；業績、效能",
     "partOfSpeech": "noun",
     "sentences": [
       "The leading actress gave a brilliant performance in the new movie. 女主角在新電影中展現了精湛的演出。",
@@ -68979,13 +69113,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -73100,7 +73234,7 @@
   },
   {
     "word": "period",
-    "meaning": "時期",
+    "meaning": "時期、期間；一節課；句號",
     "partOfSpeech": "noun",
     "sentences": [
       "The historical period of the Renaissance was an age of discovery. 文藝復興這一歷史時期是一個探索的時代。",
@@ -77879,7 +78013,7 @@
   },
   {
     "word": "permanent",
-    "meaning": "永恆的",
+    "meaning": "永久的、長期的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The doctor said that the medical condition might be permanent now. 醫生說這種病況現在可能是永久性的（永恆的）。",
@@ -78272,8 +78406,12 @@
   },
   {
     "word": "permit",
-    "meaning": "允許",
+    "meaning": "（動詞）允許、准許（讀作 /pərˈmɪt/）；（名詞）許可證、執照（讀作 /ˈpɜːrmɪt/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The new license will permit you to drive a car legally. 這張新執照將允許妳合法開車。",
       "Please ensure that you have a valid permit before you start work. 請確保您在開始工作前擁有有效的許可證。"
@@ -80849,11 +80987,11 @@
   },
   {
     "word": "persistent",
-    "meaning": "持續的；執著的",
+    "meaning": "持續的、執著的、堅持不懈的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "Her tone sounded persistent during the discussion. 她在討論時的語氣顯得持續不退的。",
-      "The choice seemed persistent to everyone in the room. 那個選擇在場的人都覺得持續不退的。"
+      "The doctor prescribed medicine for her persistent cough. 醫生為她持續不退的咳嗽開了藥。",
+      "He is very persistent and never gives up easily. 他非常堅持不懈，從不輕易放棄。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -81946,7 +82084,7 @@
   },
   {
     "word": "persuasion",
-    "meaning": "勸說",
+    "meaning": "說服、勸說、說服力",
     "partOfSpeech": "noun",
     "sentences": [
       "It took a lot of persuasion to convince him to change his mind. 花了很大的功夫（勸說）才說服他改變主意。",
@@ -83804,7 +83942,7 @@
   },
   {
     "word": "pest",
-    "meaning": "害蟲",
+    "meaning": "害蟲；討厭的人或物",
     "partOfSpeech": "noun",
     "sentences": [
       "The farmer used organic pesticides to control the garden pests. 農夫使用有機殺蟲劑來防治花園害蟲。",
@@ -85160,8 +85298,12 @@
   },
   {
     "word": "petition",
-    "meaning": "請願、請願書",
+    "meaning": "（名詞）請願、請願書；（動詞）請願、向……陳情",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Thousands of people signed a petition demanding better public transportation. 數千人在要求改善公共交通的請願書上簽了名。",
       "The students organized a petition to protest against the increase in tuition fees. 學生們組織了一場請願活動，抗議學費上漲。"
@@ -92610,8 +92752,12 @@
   },
   {
     "word": "phase",
-    "meaning": "階段、時期",
+    "meaning": "（名詞）階段、時期；（動詞）分階段進行、逐步實施或淘汰",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The project is currently in its final phase and is expected to finish soon. 該專案目前處於最後階段，預計很快就會完成。",
       "Most children go through a difficult phase as they enter their teenage years. 大半孩子進入青少年時期都會經歷一段艱難的時期。"
@@ -92621,14 +92767,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -104675,11 +104821,11 @@
   },
   {
     "word": "photograph/photo",
-    "meaning": "照片/照片",
+    "meaning": "照片",
     "partOfSpeech": "noun",
     "sentences": [
-      "A museum displayed photograph/photo beside a glass case. 博物館把照片/照片展示在玻璃櫃旁。",
-      "We found photograph/photo near the riverbank. 我們在河岸附近找到照片/照片。"
+      "She took a beautiful photograph of the sunset. 她拍了一張美麗的日落照片。",
+      "Please show me the photo from your trip. 請給我看你旅行拍的照片。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -104837,11 +104983,11 @@
   },
   {
     "word": "photography",
-    "meaning": "攝影",
+    "meaning": "攝影、攝影術",
     "partOfSpeech": "noun",
     "sentences": [
-      "She has a great passion for wildlife and nature photography now. 她現在對野生動物與自然攝影（攝影）有著極大的熱情。",
-      "Modern digital photography managed to change way we capture memory. 現代數位攝影竟然（能）改變了我們捕捉回憶的方式。"
+      "She has a great passion for wildlife and nature photography. 她對野生動物與自然攝影有著極大的熱情。",
+      "Modern digital photography has changed the way we capture memories. 現代數位攝影改變了我們捕捉回憶的方式。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -111883,7 +112029,7 @@
   },
   {
     "word": "physical",
-    "meaning": "身體的",
+    "meaning": "身體的、體能的；物質的、實體的；物理的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Regular physical exercise is essential for maintaining good health. 定期體能運動（身體的）對於保持健康至關重要。",
@@ -112112,22 +112258,22 @@
     "meaning": "物理學家",
     "partOfSpeech": "noun",
     "sentences": [
-      "Albert Einstein was a world-famous theoretical physicist of time. 阿爾伯特·愛因斯坦是他那個時代世界聞名的理論物理學家。",
-      "The researchers are working with leading physicists on project now. 研究人員現在正與領先的物理學家合作開展專案。"
+      "Albert Einstein was a world-famous theoretical physicist of his time. 阿爾伯特·愛因斯坦是他那個時代世界聞名的理論物理學家。",
+      "The researchers are working with leading physicists on the project. 研究人員正與頂尖的物理學家合作進行這個專案。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -112540,11 +112686,11 @@
   },
   {
     "word": "physics",
-    "meaning": "物理",
+    "meaning": "物理、物理學",
     "partOfSpeech": "noun",
     "sentences": [
-      "She decided to study physics and mathematics at a top university. 她決定在一所頂尖大學攻讀物理（物理）與數學。",
-      "The laws of physics manage to explain how objects move in universe. 物理定律竟然（能）解釋物體在宇宙中是如何運動的。"
+      "She decided to study physics and mathematics at a top university. 她決定在一所頂尖大學攻讀物理與數學。",
+      "The laws of physics explain how objects move in the universe. 物理定律解釋了物體在宇宙中是如何運動的。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -116764,7 +116910,7 @@
   },
   {
     "word": "pick",
-    "meaning": "挑選",
+    "meaning": "挑選；採摘；撿起",
     "partOfSpeech": "verb",
     "sentences": [
       "We went to the orchard to pick fresh apples and peaches. 我們去果園採摘新鮮的蘋果和桃子。",
@@ -117098,11 +117244,11 @@
   },
   {
     "word": "pickle",
-    "meaning": "泡菜",
+    "meaning": "醃菜、酸黃瓜、醃漬物",
     "partOfSpeech": "noun",
     "sentences": [
-      "She kept the delicious homemade pickles in a large glass jar now. 她現在把美味的手作泡菜（泡菜）放在一個大玻璃罐裡。",
-      "I noticed a small slice of pickle in my double cheese hamburger. 我在雙層起司漢堡裡看到了一小片泡菜。"
+      "She kept the delicious homemade pickles in a large glass jar. 她把美味的手作醃菜放在一個大玻璃罐裡。",
+      "I noticed a small slice of pickle in my double cheeseburger. 我在雙層起司漢堡裡看到了一小片酸黃瓜。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -118352,7 +118498,7 @@
   },
   {
     "word": "picture",
-    "meaning": "圖片",
+    "meaning": "圖片；圖畫；照片",
     "partOfSpeech": "noun",
     "sentences": [
       "Could you please take a picture of us in front of the fountain? 你能幫我們在噴泉前拍張照片嗎？",
@@ -121560,8 +121706,12 @@
   },
   {
     "word": "pile",
-    "meaning": "樁",
+    "meaning": "（名詞）堆、疊；（動詞）堆積、堆放",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He piled his books into a disorganized heap on the desk. 他把書在書桌上堆成雜亂無章的一堆。",
       "There was a large pile of colorful autumn leaves in the yard. 院子裡有一大堆繽紛的秋天落葉。"
@@ -122248,7 +122398,7 @@
   },
   {
     "word": "pill",
-    "meaning": "丸",
+    "meaning": "藥丸、藥片",
     "partOfSpeech": "noun",
     "sentences": [
       "The doctor prescribed some white pills to help lower my fever. 醫生開了一些白色藥丸來幫我退燒。",
@@ -122962,8 +123112,13 @@
   },
   {
     "word": "pilot",
-    "meaning": "飛行員；領航員；試播集",
+    "meaning": "（名詞）飛行員、領航員；試播集；（動詞）駕駛（飛機或船）；（形容詞）試行的、示範的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "The pilot announced that the plane would land soon. 飛行員宣布飛機即將降落。",
       "The studio filmed a pilot for the new comedy series. 製片公司為新喜劇影集拍了試播集。"
@@ -123778,8 +123933,12 @@
   },
   {
     "word": "pin",
-    "meaning": "別針",
+    "meaning": "（名詞）別針；大頭針；胸針；（動詞）別上；釘住",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She used a safety pin to fix the broken strap on her dress. 她用安全別針固定住洋裝上斷掉的肩帶。",
       "Please pin the notice on the bulletin board for everyone to see. 請將公告釘在布告欄上讓大家看。"
@@ -124301,8 +124460,12 @@
   },
   {
     "word": "pinch",
-    "meaning": "捏、掐",
+    "meaning": "（動詞）捏、掐、夾痛；（名詞）捏、掐；一撮（少量）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "She gave him a sharp pinch on the arm to wake him up during the lecture. 她在講座中狠狠掐（捏）了一下他的手臂，想把他弄醒。",
       "Add a pinch of salt and a few herbs to the soup for extra flavor. 在湯裡加一撮鹽和一些香草以增加風味。"
@@ -124841,11 +125004,11 @@
   },
   {
     "word": "pineapple",
-    "meaning": "鳳梨。",
+    "meaning": "鳳梨",
     "partOfSpeech": "noun",
     "sentences": [
-      "The family learned about pineapple during the visit. 這家人在參觀時了解了資料。",
-      "A sample of pineapple was kept in a cool cabinet. 一份樣本被存放在陰涼櫃中。"
+      "She sliced a ripe pineapple for the summer fruit salad. 她切了一顆成熟的鳳梨來做夏日的綜合水果沙拉。",
+      "Taiwan is well known for its sweet pineapples and pineapple cakes. 台灣以香甜的鳳梨和鳳梨酥而聞名。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -125638,8 +125801,12 @@
   },
   {
     "word": "pink",
-    "meaning": "粉紅色的",
+    "meaning": "（形容詞）粉紅色的；（名詞）粉紅色",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "She wore a beautiful pink dress to the garden party. 她穿了一件漂亮的粉紅色洋裝去參加遊園會。",
       "The sky turned a lovely shade of pink during the sunset. 日落時分，天空變成了迷人的粉紅色。"
@@ -127162,8 +127329,12 @@
   },
   {
     "word": "pioneer",
-    "meaning": "先驅；開拓者",
+    "meaning": "（名詞）先驅、開拓者；（動詞）開拓、倡導、率先採用",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She was a pioneer in computer science education. 她是電腦科學教育的先驅。",
       "The pioneers built homes near the river. 開拓者在河邊建起家園。"
@@ -127173,14 +127344,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -127392,10 +127563,10 @@
   },
   {
     "word": "pipe",
-    "meaning": "管道",
+    "meaning": "管子；水管；菸斗",
     "partOfSpeech": "noun",
     "sentences": [
-      "The plumber is here to fix the leaking water pipe in the kitchen. 水電工來修理廚房漏水的噴水管了。",
+      "The plumber is here to fix the leaking water pipe in the kitchen. 水電工來修理廚房漏水的水管了。",
       "The old man was sitting on the porch, smoking a pipe. 老人正坐在門廊上抽著菸斗。"
     ],
     "difficultyLevel": 1,
@@ -128534,8 +128705,12 @@
   },
   {
     "word": "pirate",
-    "meaning": "海盜、盜版者",
+    "meaning": "（名詞）海盜；盜版者；（動詞）盜版、非法複製",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The legendary pirate hid his treasure on a small remote island. 傳說中的海盜將寶藏藏在一個偏遠的小島上。",
       "It is illegal to pirate software or movies and distribute them online. 盜版（盜印）軟體或電影並在網上分發是非法的。"
@@ -130152,7 +130327,7 @@
   },
   {
     "word": "pit",
-    "meaning": "坑",
+    "meaning": "坑、洞；果核",
     "partOfSpeech": "noun",
     "sentences": [
       "Be careful not to swallow the cherry pits while eating the fruit. 吃櫻桃時小心別吞下果核（坑）。",
@@ -130340,8 +130515,12 @@
   },
   {
     "word": "pitch",
-    "meaning": "瀝青",
+    "meaning": "（名詞）坡度；音調；球場；投球；推銷說詞；瀝青；（動詞）投球；搭（帳篷）；推銷",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The roof has a very steep pitch to allow the snow to slide off. 屋頂坡度非常陡，以便讓積雪滑落。",
       "The stadium was in darkness after the sudden pitch black power cut. 突然的漆黑斷電後，體育場陷入了黑暗。"
@@ -130381,7 +130560,7 @@
   },
   {
     "word": "pitcher",
-    "meaning": "大水罐、投球手",
+    "meaning": "大水罐、水壺；投手",
     "partOfSpeech": "noun",
     "sentences": [
       "She poured some cold lemonade from the glass pitcher for her guests. 她從玻璃大水罐裡倒了一些冰檸檬水給客人。",
@@ -131705,8 +131884,12 @@
   },
   {
     "word": "pity",
-    "meaning": "遺憾",
+    "meaning": "（名詞）遺憾、可惜的事；憐憫、同情；（動詞）同情、憐憫",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "It's a great pity that the historical landmark was destroyed. 那座歷史地標被摧毀真是太可惜了。",
       "He felt a deep sense of pity for the homeless people in winter. 他對冬天無家可歸的人們感到深深的憐憫。"
@@ -132224,8 +132407,12 @@
   },
   {
     "word": "place",
-    "meaning": "地方",
+    "meaning": "（名詞）地方；位置；（動詞）放置",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "This is a perfect place for a picnic, with a great view of the lake. 這裡是野餐的絕佳地點，可以看到優美的湖景。",
       "Could you please put the books back in their proper place? 你能把書放回原位嗎？"
@@ -133540,8 +133727,12 @@
   },
   {
     "word": "plague",
-    "meaning": "瘟疫、折磨",
+    "meaning": "（名詞）瘟疫、災害；（動詞）困擾、折磨",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The Black Death was a devastating plague that killed millions in the past. 黑死病是一場在過去奪走數百萬人生命的毀滅性瘟疫。",
       "Economic problems continue to plague the region and prevent development. 經濟問題持續困擾（折磨）著該地區，阻礙了發展。"
@@ -133751,8 +133942,13 @@
   },
   {
     "word": "plain",
-    "meaning": "（形容詞）清楚的、明顯的（plain to see），簡明易懂的（plain English），樸素的、無花紋的（a plain shirt），原味的、未加調味的（plain yogurt），相貌平平的；（名詞）平原（a coastal plain）；（副詞，口語）簡直、完全（plain wrong）",
+    "meaning": "（形容詞）清楚的、明顯的（plain to see）；簡明易懂的（plain English）；樸素的、無花紋的（a plain shirt）；原味的、未加調味的（plain yogurt）；相貌平平的；（名詞）平原（a coastal plain）；（副詞，口語）簡直、完全（plain wrong）",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun",
+      "adverb"
+    ],
     "sentences": [
       "I ordered plain yogurt and added some fresh berries. 我點了原味優格，加了一些新鮮莓果。",
       "The river winds across a wide plain before reaching the sea. 這條河蜿蜒流過一片廣闊的平原，最後匯入大海。"
@@ -134192,8 +134388,12 @@
   },
   {
     "word": "plan",
-    "meaning": "計劃",
+    "meaning": "（名詞）計畫；（動詞）計畫；打算",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "We are making a detailed plan for our upcoming trip to Europe. 我們正在為即將到來的歐洲之旅制定詳細計畫。",
       "What are your plans for the weekend? Do you want to go hiking? 你週末有什麼計畫？想去健行嗎？"
@@ -135928,8 +136128,12 @@
   },
   {
     "word": "plant",
-    "meaning": "植物",
+    "meaning": "（名詞）植物；工廠；（動詞）種植",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She waters her indoor plants every morning to keep them healthy. 她每天早上為室內植物澆水以保持它們健康。",
       "The company is building a new manufacturing plant in the suburbs. 該公司正在郊區建造一座新的製造工廠。"
@@ -135940,13 +136144,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -137357,11 +137561,15 @@
   },
   {
     "word": "plastic",
-    "meaning": "塑膠",
+    "meaning": "（名詞）塑膠；（形容詞）塑膠製的、可塑的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
-      "We should all try to reduce our usage of single-use plastic. 我們都應該努力減少一次性塑料的使用。",
-      "The new children's toy is made of durable and safe plastic. 這款新兒童玩具是由耐用且安全的塑料製成的。"
+      "We should all try to reduce our usage of single-use plastic. 我們都應該努力減少一次性塑膠的使用。",
+      "The new children's toy is made of durable and safe plastic. 這款新兒童玩具是由耐用且安全的塑膠製成的。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -138341,7 +138549,7 @@
   },
   {
     "word": "platform",
-    "meaning": "平台",
+    "meaning": "平台；月台",
     "partOfSpeech": "noun",
     "sentences": [
       "Please wait for the train on platform number five. 請在五號月台等候火車。",
@@ -140675,8 +140883,12 @@
   },
   {
     "word": "play",
-    "meaning": "玩",
+    "meaning": "（動詞）玩；彈奏；比賽；扮演；（名詞）戲劇；玩耍",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The children are playing happily with their toys in the living room. 孩子們正在客廳開心地玩玩具。",
       "Would you like to play a game of chess with me? 你想跟我下盤棋嗎？"
@@ -140874,7 +141086,7 @@
   },
   {
     "word": "player",
-    "meaning": "玩家",
+    "meaning": "球員；選手；玩家；播放器",
     "partOfSpeech": "noun",
     "sentences": [
       "He is a talented basketball player on the school team. 他是校隊中一位很有才華的籃球員。",
@@ -141030,7 +141242,7 @@
   },
   {
     "word": "playground",
-    "meaning": "操場",
+    "meaning": "操場；兒童遊樂場",
     "partOfSpeech": "noun",
     "sentences": [
       "The children were playing happily on the school playground. 孩子們正在學校操場上開心地玩耍。",
@@ -141387,8 +141599,8 @@
     "meaning": "劇作家",
     "partOfSpeech": "noun",
     "sentences": [
-      "The playwright helped answer questions after the meeting. 那位劇撰寫在會後協助回答問題。",
-      "A patient playwright explained the work in simple words. 一位有耐心的劇撰寫用簡單的話說明工作。"
+      "The famous playwright attended the opening night of her new drama. 那位著名的劇作家出席了她新劇的首演夜。",
+      "William Shakespeare is widely regarded as the greatest playwright in English literature. 威廉·莎士比亞被公認為英國文學史上最偉大的劇作家。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -141779,8 +141991,12 @@
   },
   {
     "word": "please",
-    "meaning": "請",
-    "partOfSpeech": "verb",
+    "meaning": "（感嘆詞）請；（動詞）取悅；使高興",
+    "partOfSpeech": "exclamation",
+    "partsOfSpeech": [
+      "interjection",
+      "verb"
+    ],
     "sentences": [
       "Could you please open the window? It's getting a bit stuffy in here. 可以請你開個窗嗎？這裡變得有點悶。",
       "She is a very difficult person to please, no matter what you do. 她是一個很難討好的人，無論你做什麼。"
@@ -142705,8 +142921,12 @@
   },
   {
     "word": "pledge",
-    "meaning": "保證、誓言",
+    "meaning": "（動詞）保證、發誓、承諾；（名詞）誓言、保證、承諾",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The billionaire decided to pledge half of his fortune to various charities. 這位億萬富翁決定保證（承諾）將一半財產捐給各種慈善機構。",
       "He made a formal pledge to support the new environmental policy. 他正式宣誓（保證）支持新的環保政策。"
@@ -143584,8 +143804,12 @@
   },
   {
     "word": "plenty",
-    "meaning": "足夠",
+    "meaning": "（代名詞）大量、充足；（名詞）豐富、充足",
     "partOfSpeech": "pronoun",
+    "partsOfSpeech": [
+      "pronoun",
+      "noun"
+    ],
     "sentences": [
       "Don't worry; we have plenty of time to catch the last train. 別擔心；我們有充足的時間趕最後一班火車。",
       "The garden provides plenty of fresh fruit and vegetables in summer. 花園在夏天提供充足的新鮮水果和蔬菜。"
@@ -147009,8 +147233,12 @@
   },
   {
     "word": "plot",
-    "meaning": "陰謀",
+    "meaning": "（名詞）情節；陰謀；小塊土地；（動詞）密謀、策劃；繪製",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The movie has a very complex and exciting plot that everyone loved. 這部電影有著一個每個人都喜愛的、非常複雜刺激的情節（陰謀，指劇情）。",
       "The detective managed to uncover a secret plot to rob the local bank. 偵探竟然揭露了一個搶劫當地銀行的秘密陰謀。"
@@ -147410,8 +147638,12 @@
   },
   {
     "word": "plow",
-    "meaning": "耕犁；犁地",
+    "meaning": "（動詞）犁地、耕作；清除（積雪）；（名詞）犁、耕犁",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "They plow the field each spring before planting corn. 他們每年春天都先把田犁過，再種玉米。",
       "Fresh snow did not stop the truck from trying to plow the road. 新雪並沒有阻止那輛卡車嘗試清出道路。"
@@ -147993,8 +148225,12 @@
   },
   {
     "word": "plug",
-    "meaning": "插頭",
+    "meaning": "（名詞）插頭、塞子；（動詞）插上插頭、塞住；宣傳",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please insert the electric plug into the wall socket carefully. 請將插頭小心地插入牆上的插座。",
       "He decided to plug his new book during the television interview. 他決定在電視採訪中宣傳（插話介紹）他的新書。"
@@ -148483,23 +148719,23 @@
   },
   {
     "word": "plumber",
-    "meaning": "水管工",
+    "meaning": "水管工、水電工",
     "partOfSpeech": "noun",
     "sentences": [
-      "The plumber is here to fix the leaking water pipe in the kitchen. 水電工（水管工）來修理廚房漏水的噴水管了。",
-      "My regular plumber is always busy, so I have to book early today. 我常去的水電工總是很忙，所以我今天必須早點預約。"
+      "The plumber is here to fix the leaking water pipe in the kitchen. 水電工來修理廚房漏水的水管了。",
+      "My regular plumber is always busy, so I have to book early. 我常找的水電工總是很忙，所以我必須早點預約。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -149596,8 +149832,12 @@
   },
   {
     "word": "plunge",
-    "meaning": "驟降、投入",
+    "meaning": "（動詞）驟降、暴跌；跳入、投入；（名詞）驟降；跳入",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Stock prices began to plunge following the news of the financial crisis. 隨著金融危機消息傳出，股價開始驟降。",
       "We decided to take a plunge into the cold water of the mountain lake. 我們決定跳入山湖冰冷的水中（投入/跳入）。"
@@ -149747,8 +149987,12 @@
   },
   {
     "word": "plural",
-    "meaning": "複數的",
+    "meaning": "（形容詞）複數的；（名詞）複數、複數形式",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "In English grammar, the word 'apples' is the plural form of 'apple'. 在英語語法中，「apples」是「apple」的複數形式。",
       "Some nouns have irregular plural forms that must be learned by heart. 有些名詞有不規則的複數形式，必須用心記住。"
@@ -150489,8 +150733,13 @@
   },
   {
     "word": "plus",
-    "meaning": "加",
+    "meaning": "（介系詞）加、加上；（名詞）加號；優點、加分項；（形容詞）正的；略多於",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Two plus two equals four, which is a basic math fact. 二加二等於四，這是一個基本的數學事實。",
       "The hotel has a swimming pool, which is a definite plus. 飯店有一個游泳池，這絕對是一個加分項。"
@@ -150500,13 +150749,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -151411,11 +151660,11 @@
   },
   {
     "word": "pm/p.m",
-    "meaning": "下午/下午。",
+    "meaning": "下午",
     "partOfSpeech": "adverb",
     "sentences": [
-      "The machine moved pm/p.m along the rail. 機器以下午/下午的方式沿著軌道移動。",
-      "The seedlings grew pm/p.m after the rain. 雨後，幼苗以下午/下午的方式生長。"
+      "The meeting starts at 2:00 p.m. today. 會議今天下午兩點開始。",
+      "The store closes at 9 pm every night. 這家店每晚九點關門。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -151423,12 +151672,12 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -156078,8 +156327,8 @@
     "meaning": "詩的、富有詩意的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The note sounded poetic, so the editor rewrote it. 這段文字聽起來很詩的、富有詩意，所以編輯把它改寫了。",
-      "She noticed a poetic tone in the short message. 她注意到短訊裡有一種詩的、富有詩意的語氣。"
+      "The author used poetic language to describe the quiet evening. 作者用富有詩意的語言描繪了寧靜的傍晚。",
+      "Her speech had a poetic quality that deeply moved the audience. 她的演說帶著詩意，深深打動了觀眾。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -157024,8 +157273,12 @@
   },
   {
     "word": "point",
-    "meaning": "觀點",
+    "meaning": "（名詞）點；重點；觀點；分數；（動詞）指；指向",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I see your point, but I still disagree with your conclusion. 我明白你的觀點，但我仍然不同意你的結論。",
       "The teacher used a laser pointer to point at the diagram on the board. 老師用雷射筆指向黑板上的圖表。"
@@ -157430,8 +157683,12 @@
   },
   {
     "word": "poison",
-    "meaning": "毒",
+    "meaning": "（名詞）毒、毒藥、毒物；（動詞）毒害、下毒",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The snake's poison can be fatal if not treated immediately. 蛇的毒液如果不及時處理可能是致命的。",
       "Be careful not to swallow any harmful chemicals; they are poison. 小心別吞下任何有害化學物質；它們是有毒的。"
@@ -157532,11 +157789,11 @@
   },
   {
     "word": "poisonous",
-    "meaning": "有毒",
+    "meaning": "有毒的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "Be careful not to eat wild mushrooms as some can be poisonous now. 小心不要食用野菇，因為現在有些可能是有毒的（有毒）。",
-      "The snake's poison managing to be highly poisonous and fatal today. 蛇的毒液今天竟然（能）是劇毒且致命的。"
+      "Be careful not to eat wild mushrooms as some can be poisonous. 小心不要食用野菇，因為有些可能是有毒的。",
+      "The snake's venom is highly poisonous and can be fatal. 這種蛇的毒液有劇毒，可能致命。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -158515,11 +158772,11 @@
   },
   {
     "word": "pole",
-    "meaning": "極",
+    "meaning": "桿子、柱子；地極、磁極",
     "partOfSpeech": "noun",
     "sentences": [
-      "The flag was waving proudly at the top of the tall white pole. 國旗在高高的白杆頂端自豪地飄揚。",
-      "The North Pole is located in the center of the Arctic Ocean. 北極部位於北冰洋的中心。"
+      "The flag was waving proudly at the top of the tall white pole. 國旗在高高的白桿頂端自豪地飄揚。",
+      "The North Pole is located in the center of the Arctic Ocean. 北極位於北冰洋的中心。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -159055,11 +159312,11 @@
   },
   {
     "word": "policeman/cop",
-    "meaning": "警察/警察",
+    "meaning": "警察（cop 為口語用法）",
     "partOfSpeech": "noun",
     "sentences": [
-      "The discussion covered policeman/cop. 討論涵蓋了警察/警察。",
-      "A museum displayed policeman/cop beside a glass case. 博物館把警察/警察展示在玻璃櫃旁。"
+      "The policeman helped the lost child find her parents. 那位警察幫助迷路的小女孩找到了她的父母。",
+      "The cop directed traffic smoothly after the heavy rain. 大雨過後，那位警察順利地指揮交通。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -159421,8 +159678,12 @@
   },
   {
     "word": "polish",
-    "meaning": "拋光",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）擦亮、拋光、潤飾；（名詞）光澤、亮光劑；指甲油",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He used a soft cloth to polish his leather shoes for the interview. 他用軟布把皮鞋擦亮（拋光）以備面試。",
       "She decided to apply some red nail polish to her fingernails now. 她現在決定在指甲上塗些紅指甲油（拋光，指指甲油）。"
@@ -159609,8 +159870,8 @@
     "meaning": "有禮貌的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The chemical reaction became polite. 化學反應變得有禮貌的。",
-      "The flower had a polite shape. 花朵呈現有禮貌的的形狀。"
+      "It is polite to say thank you when someone helps you. 當別人幫助你時說謝謝是有禮貌的。",
+      "The waiter was very polite and helpful to all the guests. 那位服務生對所有客人都非常有禮貌且樂於助人。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -159991,8 +160252,12 @@
   },
   {
     "word": "poll",
-    "meaning": "輪詢",
+    "meaning": "（名詞）民意調查、投票；（動詞）對……進行民意調查、獲得（選票）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The latest opinion poll shows that the new policy is popular. 最新的民意調查顯示新政策很受歡迎。",
       "Citizens will go to the polls tomorrow to elect a new president. 公民們明天將去投票（民意調查點）選出新總統。"
@@ -160719,8 +160984,8 @@
     "meaning": "污染",
     "partOfSpeech": "verb",
     "sentences": [
-      "The factory was criticized for managed to pollute the river. 該工廠因（竟然）污染了河流而受到批評。",
-      "We must take immediate action to not pollute the environment. 我們必須立即採取行動以不污染環境。"
+      "The factory was criticized for polluting the nearby river. 該工廠因污染附近的河流而受到批評。",
+      "We must take immediate action to stop polluting the environment. 我們必須立即採取行動，停止污染環境。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -173553,7 +173818,7 @@
   },
   {
     "word": "poor",
-    "meaning": "貧窮的",
+    "meaning": "貧窮的；可憐的；差的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Many people in the developing world still live in poor conditions. 許多開發中國家的人民仍生活在貧困的條件下。",
@@ -173704,8 +173969,13 @@
   },
   {
     "word": "pop",
-    "meaning": "流行音樂",
+    "meaning": "（名詞）流行音樂；汽水；砰的聲響；（動詞）爆開、發出砰的聲響；突然出現；（形容詞）流行的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "She loves listening to catchy pop music on the radio. 她喜愛聽收音機裡好聽的流行音樂。",
       "The balloons will pop if you touch them with something sharp. 如果妳用尖銳的東西碰氣球，它們會破掉。"
@@ -174612,11 +174882,11 @@
   },
   {
     "word": "popularity",
-    "meaning": "人氣",
+    "meaning": "受歡迎、普及、人氣",
     "partOfSpeech": "noun",
     "sentences": [
-      "The restaurant's popularity managing to increase in recent weeks. 餐廳的人氣（人氣）最近幾週竟然在增加。",
-      "The singer has achieved immense popularity across the entire globe. 這位歌手在全球範圍內獲得了極高的人氣。"
+      "The restaurant's popularity has increased steadily in recent weeks. 這家餐廳的人氣最近幾週穩定上升。",
+      "The singer has achieved immense popularity across the entire globe. 這位歌手在全球獲得了極高的人氣。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -174954,7 +175224,7 @@
   },
   {
     "word": "porcelain",
-    "meaning": "瓷",
+    "meaning": "瓷器、瓷",
     "partOfSpeech": "noun",
     "sentences": [
       "The museum displayed various ancient and rare Chinese porcelain. 博物館展示了各種古代稀有的中國瓷器。",
@@ -175686,11 +175956,11 @@
   },
   {
     "word": "pork",
-    "meaning": "豬肉。",
+    "meaning": "豬肉",
     "partOfSpeech": "noun",
     "sentences": [
-      "The specimen of pork was smaller than expected. 資料比預期的小。",
-      "The old market once traded in pork. 古老市集過去曾交易樣本。"
+      "We bought some fresh pork at the traditional market this morning. 我們今天早上在傳統市場買了一些新鮮豬肉。",
+      "Braised pork rice is one of the most popular dishes in Taiwan. 滷肉飯是台灣最受歡迎的料理之一。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -176982,11 +177252,11 @@
   },
   {
     "word": "portable",
-    "meaning": "便攜的",
+    "meaning": "便攜的、可攜式的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The new laptop is very slim and portable, making it easy to carry. 這台新筆電非常薄且輕巧（便攜的），方便攜帶。",
-      "Portable electronic devices managed to change our daily lives now. 便攜式電子設備現在竟然改變了我們的日常生活。"
+      "The new laptop is very slim and portable, making it easy to carry. 這台新筆電非常輕薄且便於攜帶。",
+      "Portable electronic devices have greatly changed our daily lives. 可攜式電子設備大幅改變了我們的日常生活。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -177383,25 +177653,25 @@
   },
   {
     "word": "porter",
-    "meaning": "搬運工、守門人。",
+    "meaning": "搬運工、門房、守門人",
     "partOfSpeech": "noun",
     "sentences": [
-      "A small amount of porter changed the mixture. 少量資料改變了混合物。",
-      "The farmer kept porter away from direct sunlight. 農夫把樣本放在避免陽光直射的地方。"
+      "The hotel porter helped us carry our heavy suitcases to the room. 飯店的搬運工幫我們把沉重的行李箱提到房間。",
+      "A friendly porter checked our passes at the main entrance. 一位親切的門房在正門檢查了我們的通行證。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -177502,11 +177772,11 @@
   },
   {
     "word": "portfolio",
-    "meaning": "作品集、投資組合。",
+    "meaning": "作品集；投資組合",
     "partOfSpeech": "noun",
     "sentences": [
-      "The family learned about portfolio during the visit. 這家人在參觀時了解了資料。",
-      "A sample of portfolio was kept in a cool cabinet. 一份樣本被存放在陰涼櫃中。"
+      "She brought her design portfolio to the university interview. 她帶著設計作品集去參加大學面試。",
+      "Diversifying your investment portfolio can help reduce financial risk. 分散投資組合有助於降低財務風險。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -177749,7 +178019,7 @@
   },
   {
     "word": "portion",
-    "meaning": "部分",
+    "meaning": "部分、一份、分量",
     "partOfSpeech": "noun",
     "sentences": [
       "She decided to donate a large portion of her savings to charity. 她決定將大部分（一份額）的積蓄捐給慈善機構。",
@@ -178171,7 +178441,7 @@
   },
   {
     "word": "portray",
-    "meaning": "寫真",
+    "meaning": "描繪、刻畫；詮釋、飾演",
     "partOfSpeech": "verb",
     "sentences": [
       "The movie aims to portray the life of a world-famous scientist now. 這部電影現在旨在描繪（寫真，指描繪）一位世界聞名科學家的一生。",
@@ -178632,8 +178902,12 @@
   },
   {
     "word": "pose",
-    "meaning": "姿勢",
+    "meaning": "（動詞）擺姿勢；造成、構成（威脅／問題）；提出；（名詞）姿勢、姿態",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The children were asked to pose for a family photograph. 孩子們被要求擺好姿勢拍全家福。",
       "Climate change poses a serious threat to the entire world. 氣候變化對全世界構成了嚴重威脅。"
@@ -178770,7 +179044,7 @@
   },
   {
     "word": "position",
-    "meaning": "位置",
+    "meaning": "位置；職位；立場、態度",
     "partOfSpeech": "noun",
     "sentences": [
       "He applied for a management position at a leading tech company. 他申請了一家領先科技公司的管理職位。",
@@ -178781,13 +179055,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -178852,7 +179126,7 @@
   },
   {
     "word": "positive",
-    "meaning": "積極的",
+    "meaning": "積極的、正面的；確定的；（檢驗）陽性的；正的",
     "partOfSpeech": "adjective",
     "sentences": [
       "It's important to maintain a positive attitude in difficult times. 在困難時期保持積極的態度是很重要的。",
@@ -179146,11 +179420,11 @@
   },
   {
     "word": "possess",
-    "meaning": "具有",
+    "meaning": "擁有、持有、具有",
     "partOfSpeech": "verb",
     "sentences": [
-      "He manages to possess a wide range of professional skills and talent. 他竟然擁有（具有）廣泛的專業技能與才華。",
-      "You shouldn't possess any illegal items under any circumstances now. 在任何情況下，妳現在都不應持有（具有）任何非法物品。"
+      "He possesses a wide range of professional skills and talents. 他擁有廣泛的專業技能與才華。",
+      "You should never possess illegal items under any circumstances. 在任何情況下，你都不應持有任何非法物品。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -179247,23 +179521,23 @@
   },
   {
     "word": "possession",
-    "meaning": "擁有",
+    "meaning": "擁有、持有；財物、所有物",
     "partOfSpeech": "noun",
     "sentences": [
-      "Please keep your personal possessions in a safe place at the hotel. 請將您的個人財物（擁有，指財產）放在飯店的安全地方。",
-      "The ancient artifacts managing to be in the possession of the museum. 這些古代文物現在竟然由（能）博物館收藏（持有）。"
+      "Please keep your personal possessions in a safe place at the hotel. 請將您的個人財物放在飯店的安全處。",
+      "The ancient artifacts are now in the possession of the national museum. 這些古代文物目前由國家博物館收藏。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -179577,8 +179851,8 @@
     "meaning": "可能的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The possible detail made the drawing easier to understand. 這個可能的細節讓圖更容易懂。",
-      "She chose a possible example for class. 她選了一個可能的課堂例子。"
+      "Please come as early as possible tomorrow morning. 明天早上請儘可能早點來。",
+      "It is possible that it will rain this afternoon. 今天下午有可能會下雨。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -179641,8 +179915,12 @@
   },
   {
     "word": "post",
-    "meaning": "郵政",
+    "meaning": "（名詞）郵政、郵件；貼文；柱子；職位；（動詞）張貼；發布；郵寄",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I need to go to the post office to send this important package. 我需要去郵局寄這個重要的包裹。",
       "Please post the notice on the bulletin board for everyone to see. 請將公告貼在布告欄上讓大家看。"
@@ -179652,13 +179930,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -179753,8 +180031,8 @@
     "meaning": "郵資",
     "partOfSpeech": "noun",
     "sentences": [
-      "I need to buy some stamps to cover the postage for this parcel now. 我現在需要買些郵票來支付這個包裹的郵資（郵資）。",
-      "How much is the international postage for a letter to United States? 寄往美國的信件國際郵資是多少？"
+      "I need to buy some stamps to cover the postage for this parcel. 我需要買些郵票來支付這個包裹的郵資。",
+      "How much is the international postage for a letter to the United States? 寄往美國的信件國際郵資是多少？"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -184242,22 +184520,26 @@
   },
   {
     "word": "postpone(ment)",
-    "meaning": "延期；延後",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）延期、延後（postpone）；（名詞）延期、延後（postponement）",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The sudden postpone(ment) upset the whole class. 突然的延期讓全班都很錯愕。",
-      "We discussed the postpone(ment) at noon. 我們在中午討論了這次延後。"
+      "They decided to postpone the outdoor concert because of the heavy rain. 他們因為大雨決定將戶外演唱會延期。",
+      "The sudden postponement of the meeting surprised everyone in the office. 會議突然延後讓辦公室裡的每個人都感到驚訝。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -186570,8 +186852,12 @@
   },
   {
     "word": "potential",
-    "meaning": "潛在的",
+    "meaning": "（形容詞）潛在的、可能的；（名詞）潛力、潛能",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The new software has many potential applications in various fields. 這款新軟體在各個領域有許多潛在的（潛在的）應用。",
       "You should try to reach your full potential and achieve your goals. 妳應該努力發揮妳全部的潛力（潛在的）並實現目標。"
@@ -187987,8 +188273,8 @@
     "meaning": "家禽、禽肉",
     "partOfSpeech": "noun",
     "sentences": [
-      "A museum displayed poultry beside a glass case. 博物館把家禽、禽肉展示在玻璃櫃旁。",
-      "We found poultry near the riverbank. 我們在河岸附近找到家禽、禽肉。"
+      "The farmer raises poultry, including chickens and ducks, on his land. 這位農夫在農地上飼養雞、鴨等家禽。",
+      "Make sure to cook poultry thoroughly before serving it. 上桌前請務必將禽肉徹底煮熟。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -188159,11 +188445,15 @@
   },
   {
     "word": "pound",
-    "meaning": "磅",
+    "meaning": "（名詞）磅（重量單位，縮寫 lb）、英鎊（£）、流浪動物收容所（如 dog pound）；（動詞）猛敲、連續重擊（pound on the door）、搗碎（pound spices）、（心臟）怦怦直跳（my heart was pounding）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The baby weighed only seven pounds when he was born. 寶寶出生時體重只有七磅。",
-      "He decided to pound on the door until someone answered. 他決定用力敲門，直到有人應門。"
+      "He pounded on the door until someone answered. 他用力敲門，直到有人應門。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -188816,7 +189106,7 @@
   },
   {
     "word": "power",
-    "meaning": "力量",
+    "meaning": "力量；電力；權力",
     "partOfSpeech": "noun",
     "sentences": [
       "Knowledge is power, so never stop learning. 知識就是力量，所以永遠不要停止學習。",
@@ -189252,7 +189542,7 @@
   },
   {
     "word": "practical",
-    "meaning": "實際的",
+    "meaning": "實際的、實用的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He gave me some very practical advice on how to save money daily. 他給了我一些關於如何日常省錢的非常實用的建議。",
@@ -189379,8 +189669,12 @@
   },
   {
     "word": "practice",
-    "meaning": "實踐",
+    "meaning": "（名詞）練習；實踐；（動詞）練習；實行",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The more you practice, the more fluent your English will become. 你練習得越多，你的英文就會變得越流利。",
       "She goes to the tennis court every evening for practice. 她每天傍晚都去網球場練習。"
@@ -189485,8 +189779,8 @@
     "meaning": "從業者、執業者",
     "partOfSpeech": "noun",
     "sentences": [
-      "The town helped a practitioner. 城鎮幫助了一名從業者、執業者。",
-      "A practitioner joined the meeting. 一名從業者、執業者參加了會議。"
+      "A general practitioner can treat most common illnesses. 一般科執業醫師能治療大多數常見疾病。",
+      "Experienced practitioners shared their advice at the annual workshop. 經驗豐富的從業者在年度工作坊中分享了他們的建議。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -190656,8 +190950,12 @@
   },
   {
     "word": "praise",
-    "meaning": "稱讚",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）稱讚、讚揚；（名詞）稱讚、讚揚",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The teacher praised the student for her hard work and dedication. 老師稱讚了這位學生的努力與奉獻。",
       "He received a lot of praise for his brilliant performance. 他的精彩演出贏得了許多讚揚。"
@@ -197547,8 +197845,8 @@
     "meaning": "精確的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "Please provide a precise description of the person you saw earlier. 請為妳剛才看到的人提供一個精確的（精確的）描述。",
-      "The measurement managing to be very precise due to advanced system. 由於先進的系統，測量結果竟然非常精確。"
+      "Please provide a precise description of the person you saw earlier. 請為你剛才看到的人提供一個精確的描述。",
+      "The measurement is very precise thanks to the advanced system. 由於系統先進，測量結果非常精確。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -204147,11 +204445,11 @@
   },
   {
     "word": "prediction",
-    "meaning": "預言",
+    "meaning": "預測、預言",
     "partOfSpeech": "noun",
     "sentences": [
-      "His prediction about the weather managed to be surprisingly accurate. 他對天氣的預測（預言）竟然出奇地準確。",
-      "The researchers published their predictions for future technological. 研究人員發表了他們對未來技術發展的預測。"
+      "His prediction about the weather turned out to be surprisingly accurate. 他對天氣的預測出奇地準確。",
+      "The researchers published their predictions for future technological developments. 研究人員發表了他們對未來科技發展的預測。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -208437,11 +208735,11 @@
   },
   {
     "word": "pregnancy",
-    "meaning": "懷孕。",
-    "partOfSpeech": "adjective",
+    "meaning": "懷孕、妊娠",
+    "partOfSpeech": "noun",
     "sentences": [
-      "The pregnancy surface dried quickly after washing. 呈現懷孕特徵的表面清洗後很快乾了。",
-      "The patient showed a pregnancy response to the treatment. 病人對治療出現了懷孕反應。"
+      "She took good care of her health throughout her pregnancy. 她在整個懷孕期間都非常注意自己的健康。",
+      "Regular checkups are important for a safe and healthy pregnancy. 定期產檢對於安全健康的懷孕很重要。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -213791,8 +214089,12 @@
   },
   {
     "word": "premier",
-    "meaning": "首要的、總理",
+    "meaning": "（形容詞）首要的、最好的；（名詞）總理、首相",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The hotel is considered one of the premier tourist destinations in the world. 這家飯店被認為是世界上首要的（最好的）旅遊目的地之一。",
       "The Premier of the country addressed the nation on television yesterday. 該國總理昨天在電視上向全國發表了講話。"
@@ -213802,14 +214104,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -214111,8 +214413,12 @@
   },
   {
     "word": "premium",
-    "meaning": "保險費、溢價",
+    "meaning": "（名詞）保險費、溢價、額外費用；（形容詞）優質的、高級的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The monthly insurance premium depends on your age and health condition. 每月的保險費取決於您的年齡和健康狀況。",
       "Customers are often willing to pay a premium for high-quality products. 客戶通常願意為高品質產品支付溢價（額外費用）。"
@@ -214122,14 +214428,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -216658,8 +216964,8 @@
     "meaning": "準備",
     "partOfSpeech": "verb",
     "sentences": [
-      "They prepare the plan before noon. 他們在中午前先這樣處理計畫。",
-      "We decided to prepare the next step early. 我們決定提早先做這一步。"
+      "She is busy preparing dinner for her family. 她正忙著為家人準備晚餐。",
+      "Students need to prepare well for the final exam. 學生需要為期末考做好準備。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -221319,8 +221625,13 @@
   },
   {
     "word": "present",
-    "meaning": "展示",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）禮物；現在（讀作 /ˈprɛzənt/）；（形容詞）出席的；目前的（讀作 /ˈprɛzənt/）；（動詞）呈現；贈送；介紹（讀作 /prɪˈzɛnt/）",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "He received many beautiful presents for his birthday. 他收到了許多精美的生日禮物。",
       "There were more than fifty people present at the meeting. 有五十多人出席了會議。"
@@ -221331,13 +221642,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -221402,25 +221713,25 @@
   },
   {
     "word": "presentation",
-    "meaning": "推介會",
+    "meaning": "簡報、發表、呈現；頒發",
     "partOfSpeech": "noun",
     "sentences": [
-      "The discussion covered presentation. 討論涵蓋了推介會。",
-      "A museum displayed presentation beside a glass case. 博物館把推介會展示在玻璃櫃旁。"
+      "She gave a clear and engaging presentation at the conference. 她在研討會上做了一場清晰又吸引人的簡報。",
+      "The award presentation will take place at the end of the ceremony. 頒獎儀式將在典禮結束時舉行。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -221773,23 +222084,23 @@
   },
   {
     "word": "preservation",
-    "meaning": "儲存",
+    "meaning": "保存、保護、維護",
     "partOfSpeech": "noun",
     "sentences": [
-      "The organization aims to promote environmental preservation lately. 該組織最近旨在推廣環境保護（儲存，指保護）。",
-      "The preservation of ancient historical artifacts manages to be vital. 古代歷史文物的保存（儲存）竟然是至關重要的。"
+      "The organization aims to promote environmental preservation. 該組織旨在推廣環境保護。",
+      "The preservation of ancient historical artifacts is vital for future generations. 保存古代歷史文物對後代至關重要。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -221842,11 +222153,11 @@
   },
   {
     "word": "preserve",
-    "meaning": "儲存",
+    "meaning": "保存、保護、維護",
     "partOfSpeech": "verb",
     "sentences": [
-      "We must take steps to preserve our natural environment for future. 我們必須採取措施為未來保護（儲存）我們的自然環境。",
-      "The museum aims to preserve and display traditional local culture. 博物館旨在保存（儲存）並展示當地傳統文化。"
+      "We must take steps to preserve our natural environment for the future. 我們必須採取措施為未來保護我們的自然環境。",
+      "The museum aims to preserve and display traditional local culture. 博物館旨在保存並展示當地傳統文化。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -222141,7 +222452,7 @@
   },
   {
     "word": "president",
-    "meaning": "總統",
+    "meaning": "總統；社長、會長；校長；總裁",
     "partOfSpeech": "noun",
     "sentences": [
       "The president addressed the entire nation on television last night. 總統昨晚在電視上向全國發表了演講。",
@@ -222874,8 +223185,12 @@
   },
   {
     "word": "press",
-    "meaning": "按",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）按、壓；敦促；（名詞）新聞界、媒體；出版社；印刷機",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please press the red button to start the washing machine. 請按下紅色按鈕啟動洗衣機。",
       "The journalist works for a leading international news press. 這位記者在一家領先的國際新聞通訊社工作。"
@@ -226957,8 +227272,12 @@
   },
   {
     "word": "pretty",
-    "meaning": "漂亮的",
-    "partOfSpeech": "adverb",
+    "meaning": "（形容詞）漂亮的；（副詞）相當；頗",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "She wore a very pretty floral dress to the wedding. 她穿了一件非常漂亮的碎花洋裝去參加婚禮。",
       "The exam was pretty difficult, but I think I passed. 考試挺難的，但我認為我通過了。"
@@ -228020,11 +228339,15 @@
   },
   {
     "word": "preview",
-    "meaning": "預覽、預演",
+    "meaning": "（名詞）預覽、預映、預演；（動詞）預覽、搶先看",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "The website allows users to see a quick preview of the document online. 該網站允許使用者在線快速預覽文件。",
-      "We attended a special preview of the new movie before its official release. 我們在電影正式上映前參加了一場特別的預映（預覽）。"
+      "The website allows users to see a quick preview of the document online. 該網站允許使用者在線上快速預覽文件。",
+      "We attended a special preview of the new movie before its official release. 我們在電影正式上映前參加了一場特別的預映。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -228099,11 +228422,11 @@
   },
   {
     "word": "previous",
-    "meaning": "以前的",
+    "meaning": "以前的、先前的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "She chose a previous fabric for the coat. 她為外套選了以前的布料。",
-      "The previous surface felt smooth to the touch. 這個以前的表面摸起來很平滑。"
+      "I have no previous experience with this type of software. 我之前沒有使用這類軟體的經驗。",
+      "She finished the project faster than the previous team did. 她完成這個專案的速度比先前的團隊更快。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -228728,8 +229051,12 @@
   },
   {
     "word": "prey",
-    "meaning": "獵物、受害者",
+    "meaning": "（名詞）獵物、受害者；（動詞）捕食、侵害、欺詐（常與 on 連用）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The spider waited patiently for its prey to get caught in the web. 蜘蛛耐心地等待獵物落入網中。",
       "The elderly are often the prey of unscrupulous scammers and criminals. 老年人常成為不法詐騙者和罪犯的受害者（獵物）。"
@@ -231390,11 +231717,11 @@
   },
   {
     "word": "prince/princess",
-    "meaning": "王子/公主",
+    "meaning": "王子／公主",
     "partOfSpeech": "noun",
     "sentences": [
-      "She placed the prince/princess beside the window. 她把王子/公主放在窗邊。",
-      "He noticed the prince/princess while cleaning the room. 他打掃房間時注意到王子/公主。"
+      "The prince rode a white horse to the castle. 王子騎著白馬前往城堡。",
+      "The princess wore a sparkling crown at the royal ball. 公主在皇家舞會上戴著閃亮的皇冠。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -231671,8 +231998,12 @@
   },
   {
     "word": "principal",
-    "meaning": "主要的",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）校長；負責人；（形容詞）主要的、首要的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The school principal gave an inspiring speech to the graduates. 校長對畢業生們發表了一場激勵人心的演講。",
       "Our principal concern is the safety and well-being of everyone. 我們首要關心的是每個人的安全與福祉。"
@@ -231961,8 +232292,12 @@
   },
   {
     "word": "print",
-    "meaning": "列印",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）列印、印刷；（名詞）印刷體、正楷；印刷品；指紋",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please write your name in clear capital letters or print. 請用清晰的大寫字母或正楷書寫姓名。",
       "I need to print ten copies of the report for the meeting. 我需要為會議列印十份報告。"
@@ -231972,13 +232307,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -232475,11 +232810,11 @@
   },
   {
     "word": "priority",
-    "meaning": "優先事項",
+    "meaning": "優先事項、優先權",
     "partOfSpeech": "noun",
     "sentences": [
-      "She placed the priority beside the window. 她把優先事項放在窗邊。",
-      "He noticed the priority while cleaning the room. 他打掃房間時注意到優先事項。"
+      "Safety is always our top priority when organizing school trips. 舉辦校外教學時，安全永遠是我們的首要考量。",
+      "You need to set clear priorities so you can finish your work on time. 你需要設定清楚的優先順序，才能準時完成工作。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -233119,8 +233454,8 @@
     "meaning": "隱私",
     "partOfSpeech": "noun",
     "sentences": [
-      "Everyone is entitled to their own individual and personal privacy. 每個人都有權享有自己的個人隱私。",
-      "Please respect my privacy and do not enter my bedroom without ask. 請尊重我的隱私，未經詢問不要進入我的臥室。"
+      "Everyone is entitled to their own personal privacy. 每個人都有權享有自己的個人隱私。",
+      "Please respect my privacy and do not enter my bedroom without asking. 請尊重我的隱私，未經詢問不要進入我的臥室。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -234973,8 +235308,12 @@
   },
   {
     "word": "probe",
-    "meaning": "探測、調查",
+    "meaning": "（動詞）探測、調查、追問；（名詞）調查、探測器",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The scientists sent a space probe to study the atmosphere of the distant planet. 科學家們發射了一個太空探測器來研究遙遠行星的大氣層。",
       "The police launched an inquiry to probe the cause of the mysterious fire. 警方啟動了一項調查以探查（調查）那場神秘火災的原因。"
@@ -236288,8 +236627,12 @@
   },
   {
     "word": "process",
-    "meaning": "流程",
+    "meaning": "（名詞）過程、流程、步驟；（動詞）處理、加工",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Learning a new language is a gradual and rewarding process. 學習一門新語言是一個漸進且值得的過程。",
       "The company is currently in the process of developing a new product. 公司目前正處於開發新產品的過程中。"
@@ -236298,13 +236641,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -239740,8 +240083,12 @@
   },
   {
     "word": "produce",
-    "meaning": "生產",
+    "meaning": "（動詞）生產、製造；產生（讀作 /prəˈduːs/）；（名詞）農產品（讀作 /ˈproʊduːs/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The factory produces thousands of smartphones every single day. 該工廠每天生產數千部智慧型手機。",
       "Organic produce is becoming more popular due to health concerns. 由於健康考量，有機農產品正變得越來越受歡迎。"
@@ -239806,11 +240153,11 @@
   },
   {
     "word": "producer",
-    "meaning": "製片人。",
+    "meaning": "生產者、製造商；製片人",
     "partOfSpeech": "noun",
     "sentences": [
-      "A label identified the container as producer. 標籤確認容器裡的是物件。",
-      "The specialist recognized producer by its shape. 專家根據形狀辨認出現象。"
+      "The country is a major producer of high-quality tea and coffee. 該國是高品質茶葉和咖啡的主要生產國。",
+      "The film producer worked closely with the director throughout the project. 這位電影製片人在整個計畫期間與導演密切合作。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -240012,23 +240359,23 @@
   },
   {
     "word": "productive",
-    "meaning": "富有成效的",
+    "meaning": "富有成效的、高效率的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "We had a very productive meeting and made several key decisions now. 我們開了一個非常有成效的（富有成效的）會議，並現在做出了一些關鍵決定。",
-      "Regular exercise managing to make you feel more energetic and productive. 定期運動竟然（能）讓妳感到更有活力且更有效率。"
+      "We had a very productive meeting and made several key decisions. 我們開了一場非常有成效的會議，並做出了幾項關鍵決定。",
+      "Regular exercise can make you feel more energetic and productive. 定期運動能讓你感到更有活力且更有效率。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -241023,8 +241370,12 @@
   },
   {
     "word": "professional",
-    "meaning": "專業的",
+    "meaning": "（形容詞）專業的、職業的；（名詞）專業人士",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "She always maintains a professional attitude, even when dealing with difficult clients. 即使在面對刁鑽的客戶時，她也始終保持專業的態度。",
       "The report looks very professional with all the charts and data included. 這份報告包含了所有的圖表和數據，看起來非常專業。"
@@ -241033,13 +241384,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -241517,8 +241868,12 @@
   },
   {
     "word": "profit",
-    "meaning": "利潤",
+    "meaning": "（名詞）利潤、收益；（動詞）獲利、得益",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The company reported a significant increase in profit this quarter. 公司報告本季度利潤顯著增加。",
       "The primary goal of any business is to make a reasonable profit. 任何商業的主要目標都是賺取合理的利潤。"
@@ -241527,13 +241882,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -242682,7 +243037,7 @@
   },
   {
     "word": "program",
-    "meaning": "程式",
+    "meaning": "節目；程式；計畫",
     "partOfSpeech": "noun",
     "sentences": [
       "The television program about space exploration was very interesting. 關於太空探索的電視節目非常有趣。",
@@ -242862,8 +243217,12 @@
   },
   {
     "word": "progress",
-    "meaning": "進步",
+    "meaning": "（名詞）進步、進展（讀作 /ˈprɑːɡres/）；（動詞）進步、前進、進展（讀作 /prəˈɡres/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The project is making good progress despite the initial challenges. 儘管最初有挑戰，專案正進展順利。",
       "She is satisfied with the progress she has made in learning English. 她對自己在學習英文方面的進步感到滿意。"
@@ -242873,13 +243232,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -243572,8 +243931,12 @@
   },
   {
     "word": "project",
-    "meaning": "專案",
+    "meaning": "（名詞）專案、計畫；研究報告（讀作 /ˈprɑːdʒekt/）；（動詞）預測、推估；投影、投射（讀作 /prəˈdʒekt/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "We are working together on a new research project about science. 我們正在合作進行一個關於科學的新研究專案。",
       "The government is planning a large infrastructure project for the city. 政府正計劃為該城市進行一項大型基礎建設專案。"
@@ -243584,14 +243947,14 @@
       "juniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -245624,7 +245987,7 @@
   },
   {
     "word": "prominent",
-    "meaning": "著名的",
+    "meaning": "著名的、傑出的；顯著的、顯眼的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He is a prominent figure in the tech industry and often gives keynote speeches. 他是科技界的知名（傑出）人物，經常受邀發表專題演講。",
@@ -245749,8 +246112,12 @@
   },
   {
     "word": "promise",
-    "meaning": "承諾",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）承諾、答應；預示；（名詞）承諾、諾言",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "You should keep your promises if you want people to trust you. 如果妳想讓別人信任妳，就應該守信用。",
       "I promise that I will finish the task before the deadline. 我承諾我會在截止日期前完成任務。"
@@ -246228,7 +246595,7 @@
   },
   {
     "word": "promote",
-    "meaning": "推動",
+    "meaning": "促進、推動、推廣；升遷、晉升",
     "partOfSpeech": "verb",
     "sentences": [
       "The government is taking steps to promote local tourism and culture. 政府正採取措施推廣當地旅遊與文化。",
@@ -246238,13 +246605,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -246285,7 +246652,7 @@
   },
   {
     "word": "promotion",
-    "meaning": "晉升",
+    "meaning": "晉升、升職；促銷、推廣",
     "partOfSpeech": "noun",
     "sentences": [
       "She worked extremely hard and finally got a promotion to senior manager. 她工作非常努力，終於獲得晉升（升職）成為資深經理。",
@@ -246295,13 +246662,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -246417,8 +246784,12 @@
   },
   {
     "word": "prompt",
-    "meaning": "迅速的",
-    "partOfSpeech": "verb",
+    "meaning": "（形容詞）迅速的、及時的；（動詞）促使、引發、提示",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "Thank you for your prompt reply to my urgent email earlier today. 感謝您對我今天早些時候發出的緊急郵件所給予的迅速（及時）回覆。",
       "The unexpected news prompted him to change his travel plans immediately. 這個意外的消息促使他立即改變了旅行計畫。"
@@ -246427,13 +246798,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -248253,8 +248624,8 @@
     "meaning": "推進、驅使",
     "partOfSpeech": "verb",
     "sentences": [
-      "The engine was used to propel the small boat through the narrow canal. 引擎被用來推動（推進）小船通過狹窄的運河。",
-      "Her ambition and hard work helped to propel her to the top of her career. 她的雄心壯志 and 努力工作幫助她攀升到了事業的頂峰（驅使她向上）。"
+      "The engine was used to propel the small boat through the narrow canal. 引擎被用來推進小船通過狹窄的運河。",
+      "Her ambition and hard work helped to propel her to the top of her career. 她的雄心壯志和努力工作幫助她攀升到了事業的頂峰。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -250002,7 +250373,7 @@
   },
   {
     "word": "proposal",
-    "meaning": "提議",
+    "meaning": "提議、提案；求婚",
     "partOfSpeech": "noun",
     "sentences": [
       "The committee is currently reviewing the proposal for the new city park. 委員會目前正在審查新城市公園的提案（建議案）。",
@@ -250012,13 +250383,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -250035,7 +250406,7 @@
   },
   {
     "word": "propose",
-    "meaning": "提出",
+    "meaning": "提出、提議、建議；求婚",
     "partOfSpeech": "verb",
     "sentences": [
       "The manager proposed a new strategy to improve company sales. 經理提出了一項提升公司銷售額的新策略。",
@@ -250046,13 +250417,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -252205,8 +252576,8 @@
     "meaning": "散文、散文體",
     "partOfSpeech": "noun",
     "sentences": [
-      "A museum displayed prose beside a glass case. 博物館把散文、散文體展示在玻璃櫃旁。",
-      "We found prose near the riverbank. 我們在河岸附近找到散文、散文體。"
+      "The author is admired for her clear and graceful prose. 這位作者以清晰優美的散文風格備受讚譽。",
+      "Unlike poetry, prose is written in ordinary sentences and paragraphs. 與詩歌不同，散文是以一般的句子和段落寫成的。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -252332,22 +252703,22 @@
     "meaning": "起訴、控告",
     "partOfSpeech": "verb",
     "sentences": [
-      "The company decided to prosecute the former employee for theft and fraud. 公司決定起訴前雇主偷竊和詐騙罪。",
-      "The government promised to prosecute those responsible for the violence. 政府承諾將控告（起訴）那些對暴力行為負責的人。"
+      "The company decided to prosecute the former employee for theft and fraud. 公司決定起訴該名前員工偷竊和詐騙罪。",
+      "The government promised to prosecute those responsible for the violence. 政府承諾將起訴對暴力行為負責的人。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -256400,8 +256771,12 @@
   },
   {
     "word": "protest",
-    "meaning": "抗議、反對",
+    "meaning": "（名詞）抗議、抗議活動（讀作 /ˈproʊtest/）；（動詞）抗議、反對（讀作 /prəˈtest/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Thousands of people gathered in the city center to protest against the new law. 數千人聚集在市中心，抗議這項新法案。",
       "The peaceful protest was organized to raise awareness about climate change. 這場和平抗議活動旨在提高人們對氣候變遷的意識。"
@@ -262589,11 +262964,11 @@
   },
   {
     "word": "provision",
-    "meaning": "提供、準備",
+    "meaning": "提供、準備；條款；物資",
     "partOfSpeech": "noun",
     "sentences": [
       "The government is responsible for the provision of basic public services. 政府負責提供基本的公共服務。",
-      "We made provision for the journey by packing enough food and water. 我們為旅程做好了準備，帶了充足的食物 and 水。"
+      "We made provision for the journey by packing enough food and water. 我們為旅程做好了準備，帶了充足的食物和水。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -273864,8 +274239,12 @@
   },
   {
     "word": "psychic",
-    "meaning": "靈媒、精神的",
+    "meaning": "（名詞）靈媒、通靈者；（形容詞）通靈的、精神上的、超自然的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The suspicious woman claimed to be a psychic who could see the future. 那個可疑的女人自稱是能預知未來的靈媒（通靈者）。",
       "The story explores the psychic connection between the two main characters. 故事探討了兩位主角之間精神上的（超自然的）聯繫。"
@@ -278968,8 +279347,12 @@
   },
   {
     "word": "public",
-    "meaning": "公共的；公開的；大眾的",
+    "meaning": "（形容詞）公共的；公開的；（名詞）公眾；大眾",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The new public library will open next month. 這座新的公共圖書館將於下個月開幕。",
       "Using public transportation can help reduce pollution. 搭乘大眾運輸有助於減少污染。"
@@ -279193,8 +279576,8 @@
     "meaning": "出版、發行、發布",
     "partOfSpeech": "verb",
     "sentences": [
-      "The workers had to publish before dawn. 工人必須在黎明前出版、發行、發布。",
-      "She tried to publish the old machine. 她試著出版、發行、發布那台老機器。"
+      "The company plans to publish the new history textbook next autumn. 這家公司計畫在明年秋天出版新的歷史教科書。",
+      "The researchers will publish their findings in an international journal. 研究人員將在國際期刊上發表他們的研究成果。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -279222,8 +279605,8 @@
     "meaning": "出版商、發行商",
     "partOfSpeech": "noun",
     "sentences": [
-      "The publisher helped answer questions after the meeting. 那位出版商、發行商在會後協助回答問題。",
-      "A patient publisher explained the work in simple words. 一位有耐心的出版商、發行商用簡單的話說明工作。"
+      "Her first novel was quickly accepted by a major publisher. 她的第一本小說很快就被一家大型出版商接受了。",
+      "The local publisher focuses on children's picture books and textbooks. 這家在地出版商專注於兒童繪本和教科書。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -280562,8 +280945,12 @@
   },
   {
     "word": "puff",
-    "meaning": "一陣（煙或氣）、喘氣",
+    "meaning": "（名詞）一陣（煙、氣）、一口；（動詞）喘氣、噴（煙）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He blew a puff of smoke into the air and sat back in his armchair. 他往空中吹了一口煙（一陣煙），然後坐回扶手椅上。",
       "She was puffing with exhaustion after running up the steep mountain hill. 爬上陡峭的山坡後，她累得直喘氣。"
@@ -283838,8 +284225,12 @@
   },
   {
     "word": "pump",
-    "meaning": "泵浦",
+    "meaning": "（名詞）幫浦、抽水機、打氣筒；（動詞）抽（水）、打氣、注入",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The farmer used an electric pump to draw water from the well. 農夫使用電泵從井裡抽水。",
       "The heart acts as a powerful pump that circulates blood in the body. 心臟就像一個強大的泵，讓血液在體內循環。"
@@ -284137,11 +284528,15 @@
   },
   {
     "word": "punch",
-    "meaning": "沖床",
+    "meaning": "（名詞）一拳、重擊；水果賓治；打孔機；（動詞）用拳重擊；打孔",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "He hit the punching bag hard during his boxing training session. 他在拳擊訓練課上用力擊打沙包。",
-      "The little boy accidentally spilled his fruit punch on the carpet. 小男孩不小心把他的水果沖劑（飲料）濺到了地毯上。"
+      "He threw a fast punch during the boxing match. 他在拳擊比賽中揮出快速的一拳。",
+      "Please punch your ticket before entering the train platform. 進入火車月台前，請先在車票上打孔。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -285263,11 +285658,15 @@
   },
   {
     "word": "punish(ment)",
-    "meaning": "懲罰；處罰",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）懲罰、處罰（punish）；（名詞）懲罰、處罰（punishment）",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The glossary lists punish(ment) as an older form. 詞彙表把這個詞列為較古老的形式。",
-      "The essay compares punish(ment) with forgiveness. 這篇文章比較懲罰與寬恕。"
+      "The teacher had to punish the students who broke the rules. 老師不得不處罰違反規定的學生。",
+      "He received a fair punishment for arriving late three times. 他因遲到三次而受到了公正的處罰。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -286893,8 +287292,12 @@
   },
   {
     "word": "purchase",
-    "meaning": "購買、購買物",
+    "meaning": "（動詞）購買、採購；（名詞）購買、購買的物品",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "They decided to purchase a new family home in the suburbs last month. 他們上個月決定在郊區買（購買）一個新的家。",
       "Please keep your receipt as proof of purchase for the electronic device. 請保留收據，作為電子設備的購買證明。"
@@ -286904,14 +287307,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -287365,11 +287768,11 @@
   },
   {
     "word": "purify",
-    "meaning": "淨化、精鍊",
+    "meaning": "淨化、純化、精鍊",
     "partOfSpeech": "verb",
     "sentences": [
-      "The cook decided to purify the ingredients first. 廚師決定先淨化、精鍊食材。",
-      "Workers will purify the sample before testing. 工作人員會先淨化、精鍊樣本再測試。"
+      "The new filter helps purify tap water for drinking. 這個新濾芯有助於淨化自來水以便飲用。",
+      "Trees naturally purify the air by absorbing carbon dioxide. 樹木能透過吸收二氧化碳來自然淨化空氣。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -287847,8 +288250,12 @@
   },
   {
     "word": "purple",
-    "meaning": "紫色的",
+    "meaning": "（形容詞）紫色的；（名詞）紫色",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "She wore a beautiful purple dress to the grand garden party. 她穿了一件漂亮的紫色洋裝參加盛大的遊園會。",
       "Lavender flowers have a lovely purple color and a relaxing scent. 薰衣草花有著迷人的紫色與讓人放鬆的香味。"

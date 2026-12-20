@@ -1549,8 +1549,12 @@
   },
   {
     "word": "gain",
-    "meaning": "獲得",
+    "meaning": "（動詞）獲得、贏得、增加；（名詞）收益、增加、獲得",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Hard work and dedication will help you gain valuable experience. 努力與奉獻將幫助你獲得寶貴的經驗。",
       "The company managed to gain a larger market share this year. 公司今年設法獲得了更大的市場份額。"
@@ -1560,13 +1564,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -6434,8 +6438,12 @@
   },
   {
     "word": "gamble",
-    "meaning": "賭博",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）賭博、冒險；（名詞）賭博、冒險",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "You should never gamble with money that you cannot afford to lose. 你絕對不應該拿你輸不起的錢去賭博。",
       "Starting a new business is always a bit of a financial gamble. 創立新事業總是一場經濟上的冒險（賭博）。"
@@ -6444,13 +6452,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -6635,7 +6643,7 @@
   },
   {
     "word": "game",
-    "meaning": "遊戲",
+    "meaning": "遊戲；比賽",
     "partOfSpeech": "noun",
     "sentences": [
       "The kids are playing a computer game in the living room. 孩子們正在客廳玩電腦遊戲。",
@@ -9285,7 +9293,7 @@
   },
   {
     "word": "gap",
-    "meaning": "差距",
+    "meaning": "差距、缺口、間隙",
     "partOfSpeech": "noun",
     "sentences": [
       "There is a significant income gap between the rich and the poor. 貧富之間存在著顯著的收入差距。",
@@ -12008,11 +12016,11 @@
   },
   {
     "word": "gasoline/gas",
-    "meaning": "汽油／天然氣",
+    "meaning": "汽油（gas 為美式簡稱）；氣體、瓦斯",
     "partOfSpeech": "noun",
     "sentences": [
-      "The sign says gasoline/gas beside two fuel pumps. 標誌在兩個燃料泵旁寫著汽油或天然氣。",
-      "This label uses gasoline/gas for the two fuel choices. 這個標籤用汽油或天然氣表示兩種燃料選項。"
+      "Gasoline prices have risen sharply over the past few months. 汽油價格在過去幾個月裡大幅上漲。",
+      "We stopped at a station to fill the car up with gas. 我們在加油站停下來幫車子加滿汽油。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -14967,7 +14975,7 @@
   },
   {
     "word": "gate",
-    "meaning": "門",
+    "meaning": "大門；閘門；登機門",
     "partOfSpeech": "noun",
     "sentences": [
       "Please remember to lock the front gate when you leave. 離開時請記得鎖上大門。",
@@ -15238,7 +15246,7 @@
   },
   {
     "word": "gather",
-    "meaning": "收集",
+    "meaning": "收集、蒐集；聚集、集合",
     "partOfSpeech": "verb",
     "sentences": [
       "A large crowd gathered in the square to hear the politician's speech. 一大群人聚集在廣場聽政治家的演講。",
@@ -15638,8 +15646,12 @@
   },
   {
     "word": "gauge",
-    "meaning": "測量；估量；評估",
+    "meaning": "（動詞）測量、估量、評估；（名詞）儀表、量規、標準",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The mechanic used a meter to gauge the tire pressure. 修車工用儀表測量輪胎壓力。",
       "Her quiet smile helped me gauge her mood. 她安靜的微笑讓我能估量她的心情。"
@@ -15649,14 +15661,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -16892,8 +16904,12 @@
   },
   {
     "word": "gaze",
-    "meaning": "目光",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）凝視、注視；（名詞）凝視、目光",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "She stood on the pier and gazed out at the vast ocean at sunset. 她站在碼頭上，日落時分凝視（目光）著廣闊的大海。",
       "He managed to hold her steady gaze for a few intense seconds now. 他現在竟然（能）與她那強烈的目光對視了幾秒鐘。"
@@ -17293,7 +17309,7 @@
   },
   {
     "word": "gear",
-    "meaning": "齒輪",
+    "meaning": "裝備；檔位；齒輪",
     "partOfSpeech": "noun",
     "sentences": [
       "Please remember to pack all your essential camping gear tonight. 請記得今晚帶上妳所有的必備露營裝備（齒輪）。",
@@ -20328,8 +20344,12 @@
   },
   {
     "word": "general",
-    "meaning": "一般的",
+    "meaning": "（形容詞）一般的、普遍的、概括的；（名詞）將軍",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The manager gave a general overview of the new project proposal. 經理對新專案提案做了一個概括性的介紹。",
       "In general, people in Taiwan are very friendly and helpful. 一般來說，台灣人非常友善且熱心。"
@@ -20339,13 +20359,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -23154,7 +23174,7 @@
   },
   {
     "word": "genuine",
-    "meaning": "真的",
+    "meaning": "真正的、真品的；真誠的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The ancient artifacts were found to be genuine and high-quality. 這些古代文物被發現是真品（真的）且高品質的。",
@@ -23164,13 +23184,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -26742,7 +26762,7 @@
   },
   {
     "word": "germ",
-    "meaning": "胚芽",
+    "meaning": "細菌、病菌；胚芽",
     "partOfSpeech": "noun",
     "sentences": [
       "It's important to wash your hands to kill harmful germs and bacteria. 洗手以殺死有害細菌（胚芽，指細菌）是很重要的。",
@@ -28811,8 +28831,12 @@
   },
   {
     "word": "gesture",
-    "meaning": "手勢；姿態；用手勢表示",
-    "partOfSpeech": "n./v.",
+    "meaning": "（名詞）手勢、姿態；（動詞）用手勢表示、比劃",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "A friendly gesture can make a stranger feel welcome. 友善的手勢能讓陌生人感到受歡迎。",
       "He used his hand to gesture toward the empty seat. 他用手勢指向空位。"
@@ -28853,7 +28877,7 @@
   },
   {
     "word": "get",
-    "meaning": "得到",
+    "meaning": "得到；取得；買；到達；變得",
     "partOfSpeech": "verb",
     "sentences": [
       "I need to get some groceries from the supermarket. 我需要去超市買些雜貨。",
@@ -30390,8 +30414,12 @@
   },
   {
     "word": "giant",
-    "meaning": "巨人；巨大的",
-    "partOfSpeech": "n./adj.",
+    "meaning": "（名詞）巨人；（形容詞）巨大的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "A giant stood above the other figures in the tale. 故事中的巨人比其他人物高大。",
       "The giant pumpkin filled half the cart. 巨大的南瓜佔滿了推車的一半。"
@@ -32101,11 +32129,15 @@
   },
   {
     "word": "giggle",
-    "meaning": "咯咯笑",
+    "meaning": "（動詞）咯咯笑；（名詞）咯咯笑聲",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Please giggle it gently. 請輕輕地咯咯笑。",
-      "Please giggle it again. 請再咯咯笑一次。"
+      "The children began to giggle when the clown made a funny face. 小丑做鬼臉時，孩子們開始咯咯笑起來。",
+      "A quiet giggle came from the back row of the classroom. 教室後排傳來一陣輕微的咯咯笑聲。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -34573,7 +34605,7 @@
     "meaning": "長頸鹿",
     "partOfSpeech": "noun",
     "sentences": [
-      "Giraffe reached the high leaves with its long neck. 長頸鹿用長脖子吃到高處的葉子。",
+      "The giraffe reached the high leaves with its long neck. 長頸鹿用長脖子吃到高處的葉子。",
       "Giraffe calves can stand soon after birth. 長頸鹿幼崽出生後不久就能站立。"
     ],
     "difficultyLevel": 2,
@@ -36144,8 +36176,8 @@
   },
   {
     "word": "glacier",
-    "meaning": "冰河；冰川",
-    "partOfSpeech": "n.",
+    "meaning": "冰河、冰川",
+    "partOfSpeech": "noun",
     "sentences": [
       "A glacier moves slowly downhill under its own weight. 冰河在自身重量作用下緩慢向下移動。",
       "The melting glacier fed the river in summer. 融化的冰河在夏季補給了這條河。"
@@ -37210,8 +37242,12 @@
   },
   {
     "word": "glance",
-    "meaning": "瞥一眼；匆匆看",
-    "partOfSpeech": "noun/verb",
+    "meaning": "（名詞）一瞥、匆匆一看；（動詞）瞥一眼、匆匆看",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Glance at the clock before you leave. 離開前瞥一眼時鐘。",
       "One quick glance told me the soup was boiling. 我匆匆一看就知道湯正在沸騰。"
@@ -37220,13 +37256,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -37579,8 +37615,12 @@
   },
   {
     "word": "glare",
-    "meaning": "怒視；刺眼的光",
-    "partOfSpeech": "verb/noun",
+    "meaning": "（動詞）怒視；發出刺眼的光；（名詞）怒視；刺眼的光",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Glare from the wet road made driving difficult. 濕路上的刺眼反光讓駕駛變得困難。",
       "He began to glare when someone cut in line. 有人插隊時，他開始怒視對方。"
@@ -38828,8 +38868,12 @@
   },
   {
     "word": "gleam",
-    "meaning": "閃光；微光；閃爍",
-    "partOfSpeech": "noun/verb",
+    "meaning": "（名詞）微光、閃光；（動詞）閃爍、泛出微光",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Gleam appeared on the wet leaves at sunrise. 日出時，濕葉上出現了閃光。",
       "A silver spoon began to gleam under the lamp. 銀湯匙在燈下開始閃閃發亮。"
@@ -39575,8 +39619,12 @@
   },
   {
     "word": "glide",
-    "meaning": "滑行；滑翔",
-    "partOfSpeech": "verb/noun",
+    "meaning": "（動詞）滑行、滑翔；（名詞）滑行、滑翔",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Glide across the ice with your arms open. 張開雙臂在冰面上滑行。",
       "The swan began to glide over the quiet pond. 天鵝開始在安靜的池塘上滑行。"
@@ -39798,8 +39846,12 @@
   },
   {
     "word": "glimpse",
-    "meaning": "瞥見；一瞥",
-    "partOfSpeech": "noun/verb",
+    "meaning": "（名詞）一瞥、短暫的看見；（動詞）瞥見、匆匆看到",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Glimpse the sea between the buildings on the train. 搭火車時，可以從建築物間瞥見海。",
       "A brief glimpse of the deer delighted the hikers. 短暫瞥見鹿讓健行者很開心。"
@@ -40126,8 +40178,12 @@
   },
   {
     "word": "glitter",
-    "meaning": "閃耀；亮片；光彩",
-    "partOfSpeech": "verb/noun",
+    "meaning": "（動詞）閃耀、閃閃發光；（名詞）閃光、亮粉、光彩",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Glitter from the party decorations covered the table. 派對裝飾的亮粉灑滿了桌子。",
       "City lights glittered across the bay at night. 夜裡，城市燈光在海灣對面閃耀。"
@@ -41782,8 +41838,8 @@
   },
   {
     "word": "glorious",
-    "meaning": "輝煌的；壯麗的；光榮的",
-    "partOfSpeech": "adj.",
+    "meaning": "輝煌的、壯麗的、光榮的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "The mountain view was glorious at sunrise. 日出時的山景壯麗無比。",
       "They enjoyed a glorious meal after the long hike. 長途健行後，他們享用了一頓豐盛的餐點。"
@@ -41825,8 +41881,12 @@
   },
   {
     "word": "glory",
-    "meaning": "榮耀；光榮；因成功而自豪",
-    "partOfSpeech": "n./v.",
+    "meaning": "（名詞）榮耀、光榮；（動詞）因……而自豪、引以為榮",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The athlete returned home covered in glory. 那名運動員滿載榮耀回到家鄉。",
       "She gave glory to the whole team for the win. 她把勝利的榮耀歸給整個團隊。"
@@ -43360,8 +43420,12 @@
   },
   {
     "word": "glow",
-    "meaning": "發光；紅光；容光",
-    "partOfSpeech": "verb/noun",
+    "meaning": "（動詞）發光、泛紅、容光煥發；（名詞）微光、紅光、光彩",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Glow from the fireplace warmed the dark room. 壁爐的紅光溫暖了陰暗的房間。",
       "Her face began to glow after the good news. 聽到好消息後，她的臉開始容光煥發。"
@@ -44030,8 +44094,12 @@
   },
   {
     "word": "glue",
-    "meaning": "膠水；黏合",
-    "partOfSpeech": "noun/verb",
+    "meaning": "（名詞）膠水、黏著劑；（動詞）黏合、膠合",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Glue the torn paper along its clean edge. 沿著乾淨的邊緣把撕破的紙黏起來。",
       "Strong glue held the loose chair joint together. 強力膠把鬆脫的椅子接縫黏牢了。"
@@ -50422,8 +50490,12 @@
   },
   {
     "word": "gold",
-    "meaning": "金；黃金；金色的",
-    "partOfSpeech": "noun/adjective",
+    "meaning": "（名詞）金、黃金；（形容詞）金製的、金色的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "She wore a ring made of pure gold. 她戴著一枚純金戒指。",
       "The ring was made of gold. 那枚戒指是用黃金做的。"
@@ -53761,8 +53833,12 @@
   },
   {
     "word": "goodbye",
-    "meaning": "告別；再見",
-    "partOfSpeech": "noun",
+    "meaning": "（感嘆詞）再見；（名詞）道別；再見",
+    "partOfSpeech": "exclamation",
+    "partsOfSpeech": [
+      "interjection",
+      "noun"
+    ],
     "sentences": [
       "Say goodbye to your friends. 向你的朋友們說再見。",
       "She waved goodbye from the station door. 她在車站門口揮手道別。"
@@ -56454,8 +56530,12 @@
   },
   {
     "word": "gossip",
-    "meaning": "閒話；說閒話",
-    "partOfSpeech": "noun/verb",
+    "meaning": "（名詞）閒話、八卦；（動詞）說閒話、議論他人是非",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Gossip spread quickly through the neighborhood. 閒話很快傳遍了附近街坊。",
       "Please do not gossip about your coworker. 請不要談論同事的是非。"
@@ -56464,13 +56544,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -58886,8 +58966,12 @@
   },
   {
     "word": "grade",
-    "meaning": "成績；等級；分級",
-    "partOfSpeech": "noun/verb",
+    "meaning": "（名詞）年級；成績；等級；（動詞）分級；評分",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She earned a high grade in mathematics. 她在數學科拿到高分。",
       "Workers grade the apples by size. 工人按大小把蘋果分級。"
@@ -59204,8 +59288,13 @@
   },
   {
     "word": "graduate",
-    "meaning": "畢業生；畢業",
-    "partOfSpeech": "noun/verb",
+    "meaning": "（動詞）畢業（讀作 /ˈɡrædʒueɪt/）；（名詞）畢業生（讀作 /ˈɡrædʒuət/）；（形容詞）研究生的、畢業的（讀作 /ˈɡrædʒuət/）",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "My sister will graduate next spring. 我姊姊明年春天會畢業。",
       "The graduate found work at a local bank. 那位畢業生在當地銀行找到工作。"
@@ -62227,8 +62316,12 @@
   },
   {
     "word": "grant",
-    "meaning": "授予；撥款；補助金",
-    "partOfSpeech": "noun/verb",
+    "meaning": "（動詞）授予、批准、給予；（名詞）補助金、撥款",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The charity received a grant for clean water. 那個慈善機構獲得潔淨水計畫補助金。",
       "The mayor will grant the request tomorrow. 市長明天會批准這項請求。"
@@ -62238,14 +62331,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -63833,8 +63926,12 @@
   },
   {
     "word": "grasp",
-    "meaning": "抓牢",
+    "meaning": "（動詞）緊握、抓牢；理解、領會；（名詞）緊握；理解、掌握",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The baby tried to grasp my finger with her tiny hand. 嬰兒試圖用她的小手抓住我的手指。",
       "He had to grasp the rope tightly to avoid falling down the cliff. 他必須緊緊抓住繩子，以免從懸崖上摔下去。"
@@ -64923,8 +65020,12 @@
   },
   {
     "word": "grave",
-    "meaning": "墳墓",
+    "meaning": "（名詞）墳墓；（形容詞）嚴重的、嚴肅的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "They placed flowers on his grave. 他們把花放在他的墳上。",
       "The grave lies beneath an old oak tree. 那座墳位於一棵老橡樹下。"
@@ -65683,11 +65784,11 @@
   },
   {
     "word": "gravity",
-    "meaning": "重力",
+    "meaning": "重力、地心引力；嚴重性、莊重",
     "partOfSpeech": "noun",
     "sentences": [
-      "The idea of gravity feels important. 這個概念讓人覺得很重要。",
-      "People discuss gravity at home. 人們今天談到重力。"
+      "Gravity pulls everything toward the center of the Earth. 重力將所有物體拉向地球中心。",
+      "They did not realize the gravity of the problem until it was too late. 他們直到為時已晚才意識到這個問題的嚴重性。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -65737,11 +65838,15 @@
   },
   {
     "word": "gray",
-    "meaning": "灰色",
-    "partOfSpeech": "noun/adjective",
+    "meaning": "（形容詞）灰色的；（名詞）灰色",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The cat is gray. 這隻貓是灰色的。",
-      "The idea of gray matters today. 人們今天談到灰色。"
+      "Gray is a calm color for a bedroom. 灰色對臥室來說是一種平靜的顏色。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -66000,11 +66105,11 @@
   },
   {
     "word": "graze",
-    "meaning": "放牧",
+    "meaning": "放牧、吃草；擦傷、擦過",
     "partOfSpeech": "verb",
     "sentences": [
-      "Please graze it gently. 請輕輕地放牧。",
-      "Please graze it again. 請再放牧一次。"
+      "The sheep were allowed to graze in the green field all afternoon. 綿羊整個下午都可以在綠色的草地上吃草。",
+      "The bullet grazed his shoulder, leaving a shallow cut. 子彈擦過他的肩膀，留下一道淺淺的傷口。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -66861,11 +66966,16 @@
   },
   {
     "word": "green",
-    "meaning": "綠色的",
+    "meaning": "（形容詞）綠色的、環保的、未成熟的；（名詞）綠色；（動詞）綠化、使更環保",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "She wore a green coat. 她穿了一件綠色外套。",
-      "The leaves turn green in spring. 葉子在春天變綠。"
+      "Green is my favorite color, so I chose a green coat. 我最喜歡綠色，所以選了一件綠色外套。",
+      "We planted trees to green our school grounds. 我們種樹來綠化校園。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -67799,11 +67909,11 @@
   },
   {
     "word": "greet",
-    "meaning": "問候",
+    "meaning": "問候、迎接、打招呼",
     "partOfSpeech": "verb",
     "sentences": [
-      "Please greet it gently. 請輕輕地問候。",
-      "Please greet it again. 請再問候一次。"
+      "She smiled and greeted her guests at the door. 她微笑著在門口迎接客人。",
+      "My dog always greets me happily when I get home. 我回家時，我的狗總是很開心地迎接我。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -67839,11 +67949,11 @@
   },
   {
     "word": "greeting(s)",
-    "meaning": "問候；打招呼（單複數）",
+    "meaning": "問候、招呼、祝賀（複數常用）",
     "partOfSpeech": "noun",
     "sentences": [
-      "At the door, he offered a cheerful greeting(s) to guests. 在門口，他愉快地向客人問候。",
-      "Her holiday card carried warm greeting(s) for every neighbor. 她的節日卡片向每位鄰居送上溫暖問候。"
+      "At the door, he offered a cheerful greeting to the guests. 在門口，他愉快地向客人打招呼。",
+      "Her holiday card carried warm greetings for every neighbor. 她的節日卡片向每位鄰居送上溫暖的問候。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -68866,11 +68976,11 @@
   },
   {
     "word": "grief",
-    "meaning": "悲傷",
+    "meaning": "悲傷、悲痛",
     "partOfSpeech": "noun",
     "sentences": [
-      "The idea of grief feels important. 這個概念讓人覺得很重要。",
-      "People discuss grief at home. 人們今天談到悲傷。"
+      "She was overwhelmed with grief after the loss of her grandfather. 失去祖父後，她沉浸在深深的悲痛之中。",
+      "Time slowly helped ease his grief over the accident. 時間慢慢減輕了他對那場意外的悲傷。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -68963,11 +69073,11 @@
   },
   {
     "word": "grieve",
-    "meaning": "悲傷",
+    "meaning": "悲傷、哀悼；使傷心",
     "partOfSpeech": "verb",
     "sentences": [
-      "Please grieve it gently. 請輕輕地悲傷。",
-      "Please grieve it again. 請再悲傷一次。"
+      "The family continued to grieve for their beloved pet. 全家人仍然為心愛的寵物感到悲傷。",
+      "It grieves me to see so many people struggling in poverty. 看到這麼多人陷入貧困之中，令我感到非常傷心。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -69408,8 +69518,12 @@
   },
   {
     "word": "grill",
-    "meaning": "烤架",
+    "meaning": "（名詞）烤架；燒烤店；（動詞）燒烤、烤；盤問",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Put the vegetables on the grill. 把蔬菜放到烤架上。",
       "We cleaned the grill after the barbecue. 烤肉後，我們清洗了烤架。"
@@ -69843,11 +69957,15 @@
   },
   {
     "word": "grin",
-    "meaning": "露齒笑",
+    "meaning": "（動詞）露齒而笑、咧嘴笑；（名詞）露齒的笑容",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Please grin it gently. 請輕輕地露齒笑。",
-      "Please grin it again. 請再露齒笑一次。"
+      "He began to grin as soon as he saw his birthday gift. 他一看到生日禮物就開始咧嘴笑。",
+      "She greeted everyone with a wide grin on her face. 她滿臉露齒笑地向大家打招呼。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -69886,11 +70004,11 @@
   },
   {
     "word": "grind",
-    "meaning": "磨碎",
+    "meaning": "磨碎、研磨；磨利",
     "partOfSpeech": "verb",
     "sentences": [
-      "Please grind it gently. 請輕輕地磨碎。",
-      "Please grind it again. 請再磨碎一次。"
+      "We usually grind fresh coffee beans every morning. 我們通常每天早上研磨新鮮的咖啡豆。",
+      "Remember to grind the pepper finely before adding it to the soup. 記得先將胡椒磨細，再加入湯裡。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -70140,11 +70258,15 @@
   },
   {
     "word": "grip",
-    "meaning": "緊握",
+    "meaning": "（動詞）緊握、抓住；吸引（注意）；（名詞）緊握；掌控",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Please grip it gently. 請輕輕地緊握。",
-      "Please grip it again. 請再緊握一次。"
+      "She gripped the handrail tightly as the bus stopped suddenly. 公車急煞時，她緊緊抓住扶手。",
+      "He kept a firm grip on the dog's leash during the walk. 散步時，他牢牢握住狗的牽繩。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -71171,11 +71293,15 @@
   },
   {
     "word": "groan",
-    "meaning": "呻吟",
+    "meaning": "（動詞）呻吟、抱怨；（名詞）呻吟聲、抱怨聲",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "He gave a groan. 他發出一聲呻吟。",
-      "Please groan it again. 請再呻吟一次。"
+      "The students groaned when the teacher announced a surprise quiz. 老師宣布突襲小考時，學生們紛紛發出哀號。",
+      "He let out a loud groan as he lifted the heavy box. 他搬起那個重箱子時，發出一聲大大的呻吟。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -73630,11 +73756,15 @@
   },
   {
     "word": "growl",
-    "meaning": "咆哮",
+    "meaning": "（動詞）（動物）低吼、咆哮；（名詞）低吼聲、咆哮聲",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Please growl it gently. 請輕輕地咆哮。",
-      "Please growl it again. 請再咆哮一次。"
+      "The guard dog began to growl when a stranger walked near the gate. 陌生人走近大門時，看門狗開始低吼。",
+      "A deep growl came from the dark corner of the forest. 森林陰暗的角落傳來一聲低沉的咆哮。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -74481,11 +74611,11 @@
   },
   {
     "word": "grumble",
-    "meaning": "抱怨",
+    "meaning": "抱怨、發牢騷、咕噥",
     "partOfSpeech": "verb",
     "sentences": [
-      "Please grumble it gently. 請輕輕地抱怨。",
-      "Please grumble it again. 請再抱怨一次。"
+      "Employees began to grumble about the sudden change in schedule. 員工開始抱怨行程突然變更。",
+      "He always grumbles when he has to wake up early on weekends. 他週末必須早起時總是發牢騷。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -76152,8 +76282,12 @@
   },
   {
     "word": "guarantee",
-    "meaning": "保證；保證書",
-    "partOfSpeech": "noun/verb",
+    "meaning": "（動詞）保證、擔保；（名詞）保證、保證書、保固",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "This watch comes with a two-year guarantee. 這支手錶附有兩年保固。",
       "We guarantee that the work will be finished on time. 我們保證工作會準時完成。"
@@ -76162,13 +76296,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -76268,8 +76402,12 @@
   },
   {
     "word": "guard",
-    "meaning": "守衛；守護",
-    "partOfSpeech": "noun/verb",
+    "meaning": "（名詞）守衛、警衛、防護；（動詞）守護、看守、保衛",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The guard checked our tickets at the entrance. 守衛在入口檢查我們的票。",
       "Two dogs guard the farm at night. 兩隻狗在夜間守護農場。"
@@ -77774,8 +77912,12 @@
   },
   {
     "word": "guess",
-    "meaning": "猜測",
-    "partOfSpeech": "verb/noun",
+    "meaning": "（動詞）猜測；猜想；（名詞）猜測；推測",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Can you guess the answer? 你能猜出答案嗎？",
       "My first guess was wrong. 我第一次的猜測是錯的。"
@@ -78363,8 +78505,12 @@
   },
   {
     "word": "guide",
-    "meaning": "嚮導、導遊；引導、帶領",
-    "partOfSpeech": "noun/verb",
+    "meaning": "（名詞）嚮導、導遊、指南；（動詞）引導、帶領、指導",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Our local guide showed us the oldest part of the city. 當地導遊帶我們參觀這座城市最古老的區域。",
       "This map will guide you to the nearest train station. 這張地圖會引導你前往最近的火車站。"
@@ -78374,13 +78520,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {

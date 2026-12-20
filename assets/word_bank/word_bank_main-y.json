@@ -1035,7 +1035,7 @@
   },
   {
     "word": "yam",
-    "meaning": "薯",
+    "meaning": "山藥；（美）地瓜；番薯",
     "partOfSpeech": "noun",
     "sentences": [
       "Yams are a healthy and delicious type of root vegetable. 山藥是一種健康且美味的根莖類蔬菜。",
@@ -1823,7 +1823,7 @@
   },
   {
     "word": "yard",
-    "meaning": "院子；庭院",
+    "meaning": "院子、庭院；碼（長度單位）",
     "partOfSpeech": "noun",
     "sentences": [
       "A swing stood in the yard behind the house. 房子後面的院子裡有一座鞦韆。",
@@ -2612,11 +2612,15 @@
   },
   {
     "word": "yawn",
-    "meaning": "打哈欠",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）打哈欠；（名詞）哈欠",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He couldn't stop yawning during the long and boring lecture. 在漫長而乏味的講座中，他忍不住一直打哈欠。",
-      "A yawn is often a sign that someone is tired or needs more oxygen. 打哈欠通常是某人疲勞或需要更多氧氣的信號。"
+      "A yawn is often a sign that someone is tired or sleepy. 打哈欠通常是某人疲勞或想睡覺的訊號。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -3095,8 +3099,12 @@
   },
   {
     "word": "yearly",
-    "meaning": "每年",
+    "meaning": "（形容詞）每年的；年度的；（副詞）每年一次地",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The company holds a grand yearly celebration for its staff. 公司每年為員工舉行一次盛大的年度慶祝活動。",
       "The yearly subscription fee for the magazine is fifty dollars. 該雜誌的年度訂閱費是五十美元。"
@@ -3105,13 +3113,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -3540,8 +3548,12 @@
   },
   {
     "word": "yellow",
-    "meaning": "黃色的",
+    "meaning": "（形容詞）黃色的；（名詞）黃色",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Sunflowers are famous for their large and bright yellow petals. 向日葵以其大而鮮艷的黃色花瓣聞名。",
       "The taxi was painted bright yellow so it was easy to spot. 計程車被漆成鮮黃色，所以很容易辨認。"
@@ -4497,8 +4509,8 @@
   },
   {
     "word": "yes/yeah",
-    "meaning": "是/是",
-    "partOfSpeech": "adverb",
+    "meaning": "是、好的、沒錯（yeah 為口語說法）",
+    "partOfSpeech": "exclamation",
     "sentences": [
       "Yes, I would love to go for a movie with you tonight. 是的，我很想今晚和妳一起去看電影。",
       "Yeah, that sounds like a great idea! Let's do it. 沒錯，聽起來是個好主意！我們就這麼辦吧。"
@@ -4598,8 +4610,12 @@
   },
   {
     "word": "yesterday",
-    "meaning": "昨天",
+    "meaning": "（副詞）在昨天、昨天；（名詞）昨天",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "noun"
+    ],
     "sentences": [
       "I visited my grandparents in the countryside yesterday. 我昨天去探望了鄉下的祖父母。",
       "What did you do yesterday afternoon after you finished work? 你昨天下午下班後做了什麼？"
@@ -4760,8 +4776,12 @@
   },
   {
     "word": "yet",
-    "meaning": "還；尚未；（yet to）尚待",
+    "meaning": "（副詞）還、尚未；尚待（yet to）；（連接詞）然而、但是",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "conjunction"
+    ],
     "sentences": [
       "I have not finished my homework yet. 我還沒完成作業。",
       "The best part of the trip is yet to come. 這趟旅行最棒的部分還在後頭。"
@@ -5030,8 +5050,12 @@
   },
   {
     "word": "yield",
-    "meaning": "產量、讓步",
+    "meaning": "（名詞）產量；收益；（動詞）讓步；屈服；產生",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Significant advances in technology have helped to increase crop yields. 科技的重大進步有助於提高農作物產量。",
       "The government decided to yield to the protesters' demands after weeks of negotiation. 經過數週談判後，政府決定對抗議者的要求做出讓步。"
@@ -6099,7 +6123,7 @@
     "partOfSpeech": "noun",
     "sentences": [
       "She carefully separated the egg yolk from the white for the recipe. 她小心地將蛋黃與蛋白分開以備食譜之用。",
-      "The soft-boiled egg had a perfectly runny and rich yellow yolk. 這顆半熟蛋有著完美的、流動且濃鬱的黃色蛋黃。"
+      "The soft-boiled egg had a perfectly runny and rich yellow yolk. 這顆半熟蛋有著完美流動且濃郁的黃色蛋黃。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -6737,7 +6761,7 @@
     "partOfSpeech": "noun",
     "sentences": [
       "The community center offers various activities for local youngsters. 社區中心為當地的青少年提供多樣化的活動。",
-      "Many youngsters nowadays spend too much time on social media. 現今許多青少年在社交媒體上花了太多的時間。"
+      "Many youngsters nowadays spend too much time on social media. 現今許多青少年在社群媒體上花了太多的時間。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [

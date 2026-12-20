@@ -6417,7 +6417,7 @@
   },
   {
     "word": "keen",
-    "meaning": "敏銳的",
+    "meaning": "敏銳的；熱衷的、濃厚的、渴望的",
     "partOfSpeech": "adjective",
     "sentences": [
       "She has a very keen interest in learning foreign languages today. 她對現今學習外語有著非常濃厚的（敏銳的）興趣。",
@@ -6494,7 +6494,7 @@
   },
   {
     "word": "keep",
-    "meaning": "保持",
+    "meaning": "保持；保留；繼續；遵守",
     "partOfSpeech": "verb",
     "sentences": [
       "Please keep the door closed to keep the heat inside the room. 請保持門關閉，以留住室內的暖氣。",
@@ -6525,7 +6525,7 @@
   },
   {
     "word": "keeper",
-    "meaning": "守門員",
+    "meaning": "管理員、飼養員；守門員",
     "partOfSpeech": "noun",
     "sentences": [
       "The zoo keeper takes great care of all the animals. 動物園管理員把所有的動物都照顧得很好。",
@@ -10341,11 +10341,11 @@
   },
   {
     "word": "kettle",
-    "meaning": "壺",
+    "meaning": "水壺、茶壺",
     "partOfSpeech": "noun",
     "sentences": [
-      "The water in the tea kettle managing to boil earlier this morning. 茶壺裡的水今天早上竟然（能）開了。",
-      "Please remember to turn off the electric kettle after use tonight. 請記得今晚用完後關掉電熱水壺。"
+      "The water in the tea kettle began to boil earlier this morning. 茶壺裡的水今天早上開始煮沸了。",
+      "Please remember to turn off the electric kettle after use. 請記得使用後關掉電熱水壺。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -10682,8 +10682,12 @@
   },
   {
     "word": "key",
-    "meaning": "鑰匙",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）鑰匙；關鍵；（形容詞）關鍵的；主要的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "I can't find my car keys anywhere; have you seen them? 我到處找不到我的車鑰匙，你看到了嗎？",
       "Education is the key to a successful future. 教育是通往成功未來的關鍵。"
@@ -12249,8 +12253,12 @@
   },
   {
     "word": "kick",
-    "meaning": "踢",
+    "meaning": "（動詞）踢；（名詞）踢；踢擊",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He kicked the ball hard and it flew over the fence. 他用力踢球，球飛過了圍欄。",
       "Be careful, that horse might kick if you stand behind it. 小心，如果你站在那匹馬後面，它可能會踢人。"
@@ -12427,8 +12435,12 @@
   },
   {
     "word": "kid",
-    "meaning": "孩子",
+    "meaning": "（名詞）孩子；小孩；（動詞）開玩笑",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The kids are playing happily in the backyard. 孩子們正在後院開心地玩耍。",
       "Are you kidding me? That sounds too good to be true! 你在跟我開玩笑嗎？那聽起來好得不像是真的！"
@@ -14151,8 +14163,12 @@
   },
   {
     "word": "kind",
-    "meaning": "種類",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）種類；（形容詞）親切的；和藹的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "What kind of music do you like to listen to? 你喜歡聽哪種音樂？",
       "It was very kind of you to help me with my heavy bags. 你能幫我提重物真是太好了。"
@@ -16612,8 +16628,12 @@
   },
   {
     "word": "kiss",
-    "meaning": "吻",
+    "meaning": "（名詞）吻；（動詞）親吻",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She gave her mother a gentle kiss on the cheek before leaving. 出門前，她在母親臉上輕輕吻了一下。",
       "The couple shared a romantic kiss under the moonlight. 那對情侶在月光下浪漫接吻。"
@@ -19901,11 +19921,11 @@
   },
   {
     "word": "knob",
-    "meaning": "旋鈕",
+    "meaning": "旋鈕；門把",
     "partOfSpeech": "noun",
     "sentences": [
-      "Please turn the knob to the right to open the heavy wooden door. 請向右轉動旋鈕以開啟那扇沉重的木門。",
-      "The volume knob on the radio managing to be broken earlier today. 收音機上的音量旋鈕今天一早竟然（能）壞了。"
+      "Please turn the knob to the right to open the heavy wooden door. 請向右轉動門把以開啟那扇沉重的木門。",
+      "The volume knob on the radio stopped working this morning. 收音機上的音量旋鈕今天早上故障了。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -20086,8 +20106,12 @@
   },
   {
     "word": "knock",
-    "meaning": "敲",
+    "meaning": "（動詞）敲；撞；（名詞）敲門聲；敲擊",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "There was a sudden knock at the front door. 前門突然傳來了敲門聲。",
       "Please knock before you enter the office. 進入辦公室前請先敲門。"
@@ -20098,13 +20122,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -20630,7 +20654,7 @@
   },
   {
     "word": "know",
-    "meaning": "知道",
+    "meaning": "知道；認識；了解",
     "partOfSpeech": "verb",
     "sentences": [
       "Do you know the answer to this difficult math question? 你知道這個數學難題的答案嗎？",

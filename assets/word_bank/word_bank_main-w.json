@@ -1154,11 +1154,11 @@
   },
   {
     "word": "wage(s)",
-    "meaning": "薪資",
+    "meaning": "薪資；工資",
     "partOfSpeech": "noun",
     "sentences": [
-      "Wage(s) are listed on her paycheck every Friday. 她的薪資每週五列在薪資單上。",
-      "Wage(s) negotiations begin after lunch tomorrow. 薪資談判明天午餐後開始。"
+      "Wages are paid every two weeks at this factory. 這家工廠每兩週發放一次薪資。",
+      "She works part-time at a café to earn an hourly wage. 她在咖啡廳打工以賺取時薪。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -1693,11 +1693,11 @@
   },
   {
     "word": "wagon",
-    "meaning": "車皮",
+    "meaning": "四輪馬車；運貨車；手推車",
     "partOfSpeech": "noun",
     "sentences": [
-      "The farmer used a wooden wagon to transport his heavy crops. 農夫用一輛木車（車皮）來運送他沈重的莊稼。",
-      "The children were happily playing in the colorful wooden wagon. 孩子們正在彩色木車裡開心地玩耍。"
+      "The farmer used a wooden wagon to transport his heavy crops. 農夫用一輛木製運貨車來載運沉重的農作物。",
+      "The children were happily playing in the colorful wooden wagon. 孩子們正在色彩繽紛的木製手推車裡開心地玩耍。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -2747,8 +2747,12 @@
   },
   {
     "word": "wait",
-    "meaning": "等待",
+    "meaning": "（動詞）等待、等候；（名詞）等待、等候（時間）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please wait here until the manager is ready to see you. 請在這裡等候，直到經理準備好見您。",
       "I've been waiting for the bus for over twenty minutes. 我等公車等了二十多分鐘了。"
@@ -2758,13 +2762,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -2781,11 +2785,11 @@
   },
   {
     "word": "waiter/waitress",
-    "meaning": "服務生",
+    "meaning": "服務生（男／女服務生）",
     "partOfSpeech": "noun",
     "sentences": [
-      "Waiter/waitress brought water to our table. 服務生把水送到我們桌上。",
-      "Waiter/waitress wrote down the lunch order. 服務生記下午餐點單。"
+      "The waiter brought a glass of water to our table. 男服務生把一杯水送到我們桌上。",
+      "The waitress wrote down our lunch order politely. 女服務生禮貌地記下我們的午餐點單。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -3692,8 +3696,12 @@
   },
   {
     "word": "walk",
-    "meaning": "走",
+    "meaning": "（動詞）走、走路、散步；（名詞）走路、散步、步行",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I usually go for a walk in the park after dinner. 我通常晚餐後去公園散步。",
       "It takes about fifteen minutes to walk from here to the station. 從這裡走路到車站大約需要十五分鐘。"
@@ -5006,7 +5014,7 @@
   },
   {
     "word": "wander",
-    "meaning": "漫步",
+    "meaning": "漫步；徘徊；（心思）走神",
     "partOfSpeech": "verb",
     "sentences": [
       "We spent the afternoon wandering through the narrow city streets. 我們花了一下午在城市狹窄的街道中漫步（徘徊）。",
@@ -5016,13 +5024,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -5648,7 +5656,7 @@
   },
   {
     "word": "want",
-    "meaning": "想",
+    "meaning": "想、想要；需要",
     "partOfSpeech": "verb",
     "sentences": [
       "I want to travel around the world and see different cultures. 我想環遊世界，看看不同的文化。",
@@ -5659,13 +5667,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -7252,8 +7260,12 @@
   },
   {
     "word": "warm",
-    "meaning": "溫暖的",
+    "meaning": "（形容詞）溫暖的；熱情的；（動詞）使變暖、加熱、熱身",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The weather is getting warm as spring approaches. 隨著春天臨近，天氣變得暖和了。",
       "Please wear a warm coat; it's quite chilly outside. 請穿件保暖的大衣，外面挺冷的。"
@@ -7841,8 +7853,12 @@
   },
   {
     "word": "warrant",
-    "meaning": "搜查令、值得",
+    "meaning": "（名詞）搜查令；逮捕令；（動詞）保證；使有必要；值得",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The police obtained a search warrant before entering the suspicious house. 警方在進入那座可疑房屋前獲取了搜查令。",
       "The news of the accident was serious enough to warrant immediate action. 事故的消息非常嚴重，足以保證（值得）立即採取行動。"
@@ -8745,8 +8761,12 @@
   },
   {
     "word": "wash",
-    "meaning": "洗",
+    "meaning": "（動詞）洗；清洗；（名詞）洗滌；待洗衣物",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please remember to wash your hands thoroughly before eating. 吃東西前請記得徹底洗手。",
       "I need to wash my car because it's covered in mud and dust. 我需要洗車，因為車上沾滿了泥土和灰塵。"
@@ -9764,11 +9784,15 @@
   },
   {
     "word": "waste",
-    "meaning": "浪費",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）浪費；虛度；（名詞）浪費；廢棄物",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Don't waste your time worrying about things you can't change. 不要浪費時間擔心那些妳無法改變的事情。",
-      "We should all try to reduce the amount of plastic waste we produce. 我們都應該努力減少我們產生的塑料廢棄物量。"
+      "Don't waste your time worrying about things you can't change. 不要浪費時間擔心那些你無法改變的事情。",
+      "We should all try to reduce the amount of plastic waste we produce. 我們都應該努力減少我們產生的塑膠廢棄物。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -10219,8 +10243,12 @@
   },
   {
     "word": "watch",
-    "meaning": "觀看；注視；留意",
+    "meaning": "（動詞）觀看、注視、留意；（名詞）手錶；監視",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "We watched a movie after dinner. 我們晚餐後看了一部電影。",
       "Please watch your step on the slippery stairs. 樓梯很滑，請留意腳步。"
@@ -10615,8 +10643,12 @@
   },
   {
     "word": "water",
-    "meaning": "水",
+    "meaning": "（名詞）水；（動詞）澆水、灌溉",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "It's important to drink plenty of water every day for your health. 每天喝充足的水對健康很重要。",
       "The cat was happily drinking fresh water from its bowl. 貓正開心地喝著碗裡的清水。"
@@ -12081,8 +12113,12 @@
   },
   {
     "word": "wave",
-    "meaning": "海浪",
+    "meaning": "（名詞）海浪、波浪；揮手；（動詞）揮手、揮舞、波動",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The rhythmic sound of the ocean waves was very relaxing. 海浪有節奏的聲音讓人感到非常放鬆。",
       "She stood on the pier and waved goodbye to her friends. 她站在碼頭上，向朋友們揮手告別。"
@@ -12099,8 +12135,12 @@
   },
   {
     "word": "Wave",
-    "meaning": "海浪；波浪；也可指揮手",
+    "meaning": "（名詞）海浪、波浪；揮手；（動詞）揮手、揮舞、波動",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "A high Wave hit the rocks at dawn. 黎明時，一道高浪拍上岩石。",
       "He gave a Wave to the boat from the shore. 他在岸邊向船隻揮手。"
@@ -12534,8 +12574,12 @@
   },
   {
     "word": "wax",
-    "meaning": "蠟",
+    "meaning": "（名詞）蠟；（動詞）給……上蠟；打蠟",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She used some scented wax to make her own homemade candles. 她用一些香氛蠟做了自己的手作蠟燭。",
       "Please remember to wax the wooden floor regularly to keep it shiny. 請記得定期為木地板打蠟以保持其光澤。"
@@ -12857,7 +12901,7 @@
   },
   {
     "word": "way",
-    "meaning": "方式",
+    "meaning": "方法、方式；道路、路線、方向",
     "partOfSpeech": "noun",
     "sentences": [
       "Could you please tell me the way to the nearest hospital? 你能告訴我最近的醫院怎麼走嗎？",
@@ -13532,7 +13576,7 @@
   },
   {
     "word": "weak",
-    "meaning": "虛弱的",
+    "meaning": "虛弱的；微弱的；薄弱的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He felt weak after recovering from a long and serious illness. 大病初癒後，他感到身體虛弱。",
@@ -13914,7 +13958,7 @@
   },
   {
     "word": "wealthy",
-    "meaning": "富裕",
+    "meaning": "富裕的；富有的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He became a very wealthy businessman after selling his company. 他在賣掉公司後成了一名非常富有的商人。",
@@ -13924,13 +13968,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -14079,7 +14123,7 @@
     "partOfSpeech": "noun",
     "sentences": [
       "The government is taking steps to control the spread of weapons. 政府正採取措施管制武器的擴散。",
-      "Knowledge is the most powerful weapon which you can use to change. 知識是你可以用來改變（世界）最強大的武器。"
+      "Knowledge is the most powerful weapon you can use to change the world. 知識是你可以用來改變世界最強大的武器。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -14239,7 +14283,7 @@
   },
   {
     "word": "wear",
-    "meaning": "穿",
+    "meaning": "穿、戴、穿著、配戴；磨損",
     "partOfSpeech": "verb",
     "sentences": [
       "I need to wear my glasses for reading and driving. 我讀書和開車時需要戴眼鏡。",
@@ -15129,8 +15173,12 @@
   },
   {
     "word": "weave",
-    "meaning": "編織",
+    "meaning": "（動詞）編織；交織；（名詞）織法；編織紋路",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "My grandmother is learning how to weave a traditional silk rug. 我祖母正在學習如何編織一張傳統的絲綢地毯。",
       "The story is a fascinating weave of fact and historical fiction. 這個故事是事實與歷史虛構的迷人交織（編織）。"
@@ -15269,11 +15317,11 @@
   },
   {
     "word": "web",
-    "meaning": "網路",
+    "meaning": "蜘蛛網；網；網路",
     "partOfSpeech": "noun",
     "sentences": [
-      "A large black spider was spinning a web in the corner of room. 一隻黑色大蜘蛛正房間角落結網。",
-      "You can find a lot of useful information on the world wide web. 妳可以在全球資訊網上找到很多有用的資訊。"
+      "A large black spider was spinning a web in the corner of the room. 一隻黑色大蜘蛛正在房間角落結網。",
+      "You can find a lot of useful information on the World Wide Web. 你可以在全球資訊網上找到很多有用的資訊。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -15452,19 +15500,19 @@
     "partOfSpeech": "noun",
     "sentences": [
       "The official website provides all the information you need about the upcoming event. 官方網站提供了您所需的有關即將舉行的活動的所有資訊。",
-      "Most businesses now have a website to promote their products and services online. 大多數企業現在都有網站，以便在網上推廣其產品和服務。"
+      "Most businesses now have a website to promote their products and services online. 大多數企業現在都有網站，以便在網路上推廣其產品和服務。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -15544,8 +15592,8 @@
     "meaning": "結婚",
     "partOfSpeech": "verb",
     "sentences": [
-      "They are planning to wed next summer in a small seaside village. 他們計劃明年夏天在一個海邊小村莊結婚。",
-      "The prince managed to wed the beautiful princess in the end. 王子最終竟然（設法）與美麗的公主成婚了。"
+      "They are planning to wed next summer in a small seaside village. 他們計畫明年夏天在一個海邊小村莊結婚。",
+      "The couple chose to wed in a quiet ceremony surrounded by family. 這對新人選擇在親友環繞的簡樸儀式中結婚。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -15645,7 +15693,7 @@
     "meaning": "婚禮",
     "partOfSpeech": "noun",
     "sentences": [
-      "They are planning a beautiful outdoor wedding for next summer. 他們正計劃明年夏天辦一場漂亮的戶外婚禮。",
+      "They are planning a beautiful outdoor wedding for next summer. 他們正計畫明年夏天舉辦一場漂亮的戶外婚禮。",
       "The wedding ceremony was very moving and attended by many. 婚禮儀式非常感人，有許多人參加。"
     ],
     "difficultyLevel": 3,
@@ -15881,11 +15929,15 @@
   },
   {
     "word": "weed",
-    "meaning": "雜草",
+    "meaning": "（名詞）雜草；（動詞）除草",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "We need to spend the afternoon removing the weeds in garden. 我們需要花一下午除掉花園裡的雜草。",
-      "Some types of weeds can be very difficult to get rid of easily. 某些類型的雜草很難被輕易除掉。"
+      "We need to spend the afternoon removing the weeds in the garden. 我們需要花一個下午除掉花園裡的雜草。",
+      "Some types of weeds can be very difficult to get rid of. 某些類型的雜草很難輕易除掉。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -16127,7 +16179,7 @@
   },
   {
     "word": "weekday",
-    "meaning": "工作日",
+    "meaning": "平日；工作日",
     "partOfSpeech": "noun",
     "sentences": [
       "I usually wake up early on weekdays to go for a run before work. 我平日通常早起，上班前去跑步。",
@@ -16177,11 +16229,15 @@
   },
   {
     "word": "weekly",
-    "meaning": "每週",
+    "meaning": "（形容詞）每週的；（副詞）每週一次地",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
-      "The magazine is published on a weekly basis for its readers. 該雜誌每週定期出版給讀者。",
-      "He goes to the local gym for a workout twice on a weekly basis. 他每週（每週地）去當地的健身房鍛煉兩次。"
+      "We have a weekly meeting every Monday morning to review our progress. 我們每週一早上都有例會來檢討進度。",
+      "The magazine is published weekly and delivered to subscribers. 這本雜誌每週出版一次並寄送給訂戶。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -16769,7 +16825,7 @@
   },
   {
     "word": "weigh",
-    "meaning": "稱重",
+    "meaning": "稱重；重達；權衡",
     "partOfSpeech": "verb",
     "sentences": [
       "How much does this heavy suitcase weigh? Can you help me lift it? 這個沉重的行李箱有多重？你能幫我抬一下嗎？",
@@ -17527,8 +17583,14 @@
   },
   {
     "word": "welcome",
-    "meaning": "歡迎",
+    "meaning": "（動詞）歡迎、迎接；（形容詞）受歡迎的；（名詞）歡迎、迎接；（感嘆詞）歡迎！",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective",
+      "noun",
+      "interjection"
+    ],
     "sentences": [
       "Welcome to our home! Please make yourself comfortable. 歡迎來到我家！請隨便坐，別客氣。",
       "You are more than welcome to join our study group. 非常歡迎你加入我們的學習小組。"
@@ -17739,11 +17801,11 @@
   },
   {
     "word": "welfare",
-    "meaning": "福利、安寧、幸福",
+    "meaning": "福利；安寧；幸福",
     "partOfSpeech": "noun",
     "sentences": [
-      "The government is responsible for the welfare of its citizens, especially the vulnerable. 政府有責任照顧公民的福利，特別是弱勢群體。",
-      "The organization works to improve the health and welfare of children in developing countries. 該組織致力於改善發展中國家兒童的健康與福祉（福利）。"
+      "The government is responsible for the welfare of its citizens, especially the vulnerable. 政府有責任照顧公民的福利，特別是弱勢族群。",
+      "The organization works to improve the health and welfare of children in developing countries. 該組織致力於改善開發中國家兒童的健康與福祉。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -17819,8 +17881,14 @@
   },
   {
     "word": "well",
-    "meaning": "出色地",
+    "meaning": "（副詞）好、出色地、充分地；（形容詞）健康的、良好的；（感嘆詞）嗯、好吧、那麼；（名詞）井、水井",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "adjective",
+      "interjection",
+      "noun"
+    ],
     "sentences": [
       "I hope you are doing well and enjoying your new job. 我希望你過得很好，並且喜歡你的新工作。",
       "The business is running well under the new management. 業務在新管理層的領導下運作良好。"
@@ -17830,13 +17898,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -19197,8 +19265,13 @@
   },
   {
     "word": "west",
-    "meaning": "西方",
+    "meaning": "（名詞）西方、西部；（形容詞）西方的、向西的；（副詞）向西、在西方",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The sun rises in the east and sets in the west. 太陽從東方升起，從西方落下。",
       "Taichung is located in the western part of Taiwan. 台中位於台灣的中部偏西地區。"
@@ -19311,7 +19384,7 @@
   },
   {
     "word": "western",
-    "meaning": "西",
+    "meaning": "西方的；西部的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The city is a fascinating blend of eastern and western cultures. 這座城市是東西方文化的迷人融合。",
@@ -20780,8 +20853,12 @@
   },
   {
     "word": "what",
-    "meaning": "什麼",
+    "meaning": "（代名詞）什麼；……的東西；（形容詞）什麼、哪個",
     "partOfSpeech": "pronoun",
+    "partsOfSpeech": [
+      "pronoun",
+      "adjective"
+    ],
     "sentences": [
       "What is your favorite subject at school? Mine is science. 你在學校最喜歡的科目是什麼？我的是科學。",
       "What time does the next train to Taipei leave? 下一班去台北的火車幾點開？"
@@ -20822,8 +20899,12 @@
   },
   {
     "word": "whatever",
-    "meaning": "任何",
-    "partOfSpeech": "adjective",
+    "meaning": "（代名詞）無論什麼；任何事物；（形容詞）無論什麼樣的；任何的",
+    "partOfSpeech": "pronoun",
+    "partsOfSpeech": [
+      "pronoun",
+      "adjective"
+    ],
     "sentences": [
       "You can choose whatever you like from the menu; it's on me. 你可以從菜單上隨便點妳喜歡的，我請客。",
       "Whatever happens, I will always be there to support you. 無論發生什麼事，我都會一直在妳身邊支持妳。"
@@ -22148,8 +22229,12 @@
   },
   {
     "word": "when",
-    "meaning": "什麼時候",
+    "meaning": "（副詞）什麼時候、何時；（連接詞）當……時",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "conjunction"
+    ],
     "sentences": [
       "When did you start learning how to speak English? 你什麼時候開始學說英文的？",
       "Please let me know when you arrive home safely. 妳平安到家後請告訴我一聲。"
@@ -22354,8 +22439,12 @@
   },
   {
     "word": "where",
-    "meaning": "在哪裡",
-    "partOfSpeech": "conjunction",
+    "meaning": "（副詞）在哪裡、到哪裡；（連接詞）在……的地方",
+    "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "conjunction"
+    ],
     "sentences": [
       "Where are you from? I'm from Taipei, Taiwan. 你從哪裡來？我來自台灣台北。",
       "I don't know where I left my car keys. 我不知道我把車鑰匙放在哪裡了。"
@@ -22809,8 +22898,12 @@
   },
   {
     "word": "wherever",
-    "meaning": "無論在哪裡",
-    "partOfSpeech": "adverb",
+    "meaning": "（連接詞）無論在哪裡；（副詞）究竟在哪裡；無論往哪裡",
+    "partOfSpeech": "conjunction",
+    "partsOfSpeech": [
+      "conjunction",
+      "adverb"
+    ],
     "sentences": [
       "You can park your car wherever you find an empty space. 只要有空位，妳可以把車停在任何地方。",
       "Wherever you go in Taiwan, you can find delicious local food. 無論妳在台灣哪裡，都能找到美味的當地小吃。"
@@ -23175,8 +23268,12 @@
   },
   {
     "word": "which",
-    "meaning": "哪個",
+    "meaning": "（代名詞）哪一個；（關係代名詞）指物；（形容詞）哪一個、哪些",
     "partOfSpeech": "pronoun",
+    "partsOfSpeech": [
+      "pronoun",
+      "adjective"
+    ],
     "sentences": [
       "Which of these two beautiful dresses do you prefer? 這兩件漂亮的洋裝妳比較喜歡哪一件？",
       "The book which I borrowed from the library was very interesting. 我從圖書館借的那本書非常有趣。"
@@ -23685,8 +23782,12 @@
   },
   {
     "word": "while",
-    "meaning": "當……時；在……期間；然而；雖然",
+    "meaning": "（連接詞）當……時、在……期間；然而、雖然；（名詞）一會兒、一段時間",
     "partOfSpeech": "conjunction",
+    "partsOfSpeech": [
+      "conjunction",
+      "noun"
+    ],
     "sentences": [
       "The phone rang while I was taking a shower. 我洗澡時電話響了。",
       "I prefer tea, while my sister prefers coffee. 我比較喜歡茶，而我姊姊比較喜歡咖啡。"
@@ -24221,11 +24322,11 @@
   },
   {
     "word": "whine",
-    "meaning": "哀鳴；發牢騷",
+    "meaning": "哀鳴；發牢騷；抱怨",
     "partOfSpeech": "verb",
     "sentences": [
-      "Whine happened at the community event. 發生了在社區活動中。",
-      "Whine continued during the evening practice. 持續進行在傍晚練習時。"
+      "The puppy began to whine softly at the door because it wanted to go outside. 小狗開始在門口輕聲哀鳴，因為牠想出去。",
+      "Stop whining about the weather and let's make the best of our trip. 別再抱怨天氣了，讓我們好好享受這趟旅程吧。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -24408,11 +24509,15 @@
   },
   {
     "word": "whip",
-    "meaning": "鞭",
+    "meaning": "（名詞）鞭子；（動詞）鞭打；攪打（奶油等）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "The rider used a leather whip to encourage the horse to run. 騎手用皮鞭鼓勵馬兒跑動。",
-      "She learned how to whip fresh cream until it becomes thick. 她學會了如何攪打（鞭打）鮮奶油直到變稠。"
+      "The rider used a leather whip to encourage the horse to run faster. 騎士用皮鞭促使馬兒跑得更快。",
+      "She learned how to whip fresh cream until it becomes thick and fluffy. 她學會了如何攪打鮮奶油直到變得濃稠蓬鬆。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -25686,8 +25791,12 @@
   },
   {
     "word": "whisper",
-    "meaning": "耳語",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）低語；耳語；（名詞）低語聲；耳語",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "She whispered something softly into my ear so no one could hear. 她在我耳邊輕聲說了些什麼，以免別人聽到。",
       "The secret was shared in a quiet whisper during the meeting. 這個秘密在會議期間以小聲的耳語傳達。"
@@ -25696,13 +25805,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -25929,11 +26038,15 @@
   },
   {
     "word": "whistle",
-    "meaning": "哨",
+    "meaning": "（名詞）哨子；口哨；汽笛聲；（動詞）吹口哨；鳴笛",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "The train gave a loud blast of its whistle as it left station. 火車離開車站時發出了響亮的汽笛（哨）聲。",
-      "He whistled a simple melody while he was working in the garden. 他在花園裡忙活時吹著一段簡單的曲子。"
+      "The train gave a loud blast of its whistle as it left the station. 火車離開車站時發出了響亮的汽笛聲。",
+      "He whistled a simple melody while he was working in the garden. 他在花園裡忙碌時吹著一段簡單的曲子。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -26147,8 +26260,12 @@
   },
   {
     "word": "white",
-    "meaning": "白色的",
+    "meaning": "（形容詞）白色的；（名詞）白色；蛋白",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "She wore a stunning white dress to the gala dinner. 她穿了一件亮麗的白洋裝參加正式晚宴。",
       "The ground was covered with a thick layer of white snow. 地面覆蓋著一層厚厚的白雪。"
@@ -27593,7 +27710,7 @@
   },
   {
     "word": "whoever",
-    "meaning": "誰",
+    "meaning": "無論是誰；任何……的人",
     "partOfSpeech": "pronoun",
     "sentences": [
       "Whoever found the lost diamond ring will receive a reward. 無論是誰撿到丟失的鑽石戒指，都將獲得獎勵。",
@@ -27610,8 +27727,12 @@
   },
   {
     "word": "whole",
-    "meaning": "所有的",
+    "meaning": "（形容詞）整個的；全部的；（名詞）整體；全部",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "I spent the whole afternoon reading an interesting novel. 我花了一整下午讀一本有趣的小說。",
       "The whole family gathered together to celebrate the festival. 全家人聚集在一起慶祝節日。"
@@ -27678,25 +27799,29 @@
   },
   {
     "word": "wholesale",
-    "meaning": "批發",
-    "partOfSpeech": "noun",
+    "meaning": "（形容詞）批發的；大規模的；（名詞）批發",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The local store buys its products at wholesale prices from the supplier. 當地商店以批發價從供應商那裡購買產品。",
-      "The company announced a wholesale restructuring of its entire business. 公司宣佈對其整個業務進行大規模（全面）的重組。"
+      "The company announced a wholesale restructuring of its entire business. 公司宣布對整個業務進行全面重組。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -27810,7 +27935,7 @@
   },
   {
     "word": "whom",
-    "meaning": "誰",
+    "meaning": "誰（who 的受格）",
     "partOfSpeech": "pronoun",
     "sentences": [
       "To whom should I address this formal letter of application? 我這封正式的申請信應該寫給誰？",
@@ -27820,13 +27945,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -28314,8 +28439,12 @@
   },
   {
     "word": "whose",
-    "meaning": "誰的；（關係代名詞）表示所屬關係",
+    "meaning": "（代名詞）誰的；（關係代名詞）表示所屬關係；（形容詞）誰的",
     "partOfSpeech": "pronoun",
+    "partsOfSpeech": [
+      "pronoun",
+      "adjective"
+    ],
     "sentences": [
       "Whose is this book? 這本書是誰的？",
       "The student whose grades were highest won an award. 成績最高的那位學生獲得了獎項。"
@@ -29141,8 +29270,12 @@
   },
   {
     "word": "wide",
-    "meaning": "寬的",
+    "meaning": "（形容詞）寬的、寬廣的、廣泛的；（副詞）寬廣地、充分地、大大地",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The river is quite wide at this point, almost half a mile. 河流在這一點相當寬，幾乎有半英里寬。",
       "He opened his eyes wide in surprise when he heard the news. 聽到消息時，他驚訝地睜大了眼睛。"
@@ -29210,11 +29343,11 @@
   },
   {
     "word": "widen",
-    "meaning": "擴大",
+    "meaning": "擴大；拓寬；變寬",
     "partOfSpeech": "verb",
     "sentences": [
       "The government decided to widen the main road to reduce traffic. 政府決定拓寬主幹道以緩解交通。",
-      "The river increases in depth and manages to widen as it flows. 河水在流動過程中深度增加且竟然變寬了。"
+      "The river increases in depth and widens as it flows. 河水在流動過程中深度增加並逐漸變寬。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -29372,11 +29505,11 @@
   },
   {
     "word": "widow/widower",
-    "meaning": "寡婦/鰥夫",
+    "meaning": "寡婦；鰥夫",
     "partOfSpeech": "noun",
     "sentences": [
-      "Widow/widower attended the family support group after a spouse died. 丈夫去世後，這位可憐的寡婦努力工作撫養三個孩子。",
-      "Widow/widower received kind notes from neighbors after the funeral. 那位年邁的鰥夫大部分時間都在從事園藝和讀書。"
+      "After her husband passed away, the young widow worked hard to raise her children. 丈夫去世後，這位年輕的寡婦努力工作撫養孩子。",
+      "The elderly widower received kind notes from his neighbors after the funeral. 葬禮過後，那位年邁的鰥夫收到了鄰居們親切的慰問卡。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -30923,8 +31056,12 @@
   },
   {
     "word": "will",
-    "meaning": "將要",
+    "meaning": "（動詞）將要、會、願意（助動詞）；（名詞）意志、決心；遺囑",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I will help you with your project after I finish my work. 我完成工作後會幫你做專案。",
       "The company will launch its new product next month. 公司將於下個月發佈新產品。"
@@ -30934,13 +31071,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -31818,8 +31955,12 @@
   },
   {
     "word": "win",
-    "meaning": "贏",
+    "meaning": "（動詞）贏、贏得、獲勝；（名詞）勝利、獲勝",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Our team worked hard and managed to win the championship. 我們團隊努力拚搏，並設法贏得了冠軍。",
       "It's not about winning or losing, but how you play the game. 重點不在於輸贏，而在於你如何參與比賽。"
@@ -31977,8 +32118,12 @@
   },
   {
     "word": "wind",
-    "meaning": "風",
+    "meaning": "（名詞）風、氣流（讀作 /wɪnd/）；（動詞）纏繞、上發條、蜿蜒（讀作 /waɪnd/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The strong wind blew my hat off. 強風吹掉了我的帽子。",
       "A gentle wind blew down from the mountains. 一陣微風從山上吹來。"
@@ -33040,7 +33185,7 @@
     "partOfSpeech": "noun",
     "sentences": [
       "A small stone hit the windshield and caused a large crack in the glass. 一塊小石頭撞到了擋風玻璃上，在玻璃上造成了一道大裂縫。",
-      "She spent the morning cleaning the windshield of her car after the storm. 暴風雪過後，她整個早上都在清理汽車的擋風玻璃。"
+      "She spent the morning cleaning the windshield of her car after the storm. 暴風雨過後，她整個早上都在清理汽車的擋風玻璃。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -33617,7 +33762,7 @@
   },
   {
     "word": "wing",
-    "meaning": "翼",
+    "meaning": "翅膀；翼；側翼",
     "partOfSpeech": "noun",
     "sentences": [
       "The eagle soared high above the mountains with its vast wings. 老鷹展翅在高山之上翱翔。",
@@ -33928,8 +34073,12 @@
   },
   {
     "word": "wink",
-    "meaning": "眨眼、示意、閃爍",
+    "meaning": "（名詞）眨眼；示意；（動詞）眨眼；閃爍",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He gave me a quick wink to let me know that he was only joking. 他對我眨了眨眼，讓我知道他只是在開玩笑。",
       "The light from the lighthouse could be seen winking in the distance. 可以看到遠處燈塔的光在閃爍。"
@@ -34965,7 +35114,7 @@
     "meaning": "擦拭",
     "partOfSpeech": "verb",
     "sentences": [
-      "Please remember to wipe your muddy shoes on the rug by door. 請記得在門邊的地毯上擦掉妳鞋上的泥。",
+      "Please remember to wipe your muddy shoes on the rug by the door. 請記得在門邊的地毯上擦掉鞋上的泥巴。",
       "She used a soft cloth to wipe the dust off the wooden table. 她用一塊軟布擦掉了木桌上的灰塵。"
     ],
     "difficultyLevel": 3,
@@ -35063,7 +35212,7 @@
   },
   {
     "word": "wire",
-    "meaning": "金屬絲",
+    "meaning": "金屬絲；鐵絲；電線",
     "partOfSpeech": "noun",
     "sentences": [
       "I used a piece of thin wire to fix the broken fence in the yard. 我用一根細金屬絲修好了院子裡壞掉的圍欄。",
@@ -36045,8 +36194,12 @@
   },
   {
     "word": "wish",
-    "meaning": "希望",
+    "meaning": "（動詞）希望、祝願、但願；（名詞）願望、心願、祝福",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I wish you a very happy birthday and a great year ahead! 我祝你生日快樂，未來的一年順順利利！",
       "I wish I could speak multiple languages fluently. 我希望我能流利地說多種語言。"
@@ -36683,11 +36836,11 @@
   },
   {
     "word": "witch/wizard",
-    "meaning": "女巫或巫師",
+    "meaning": "女巫；巫師",
     "partOfSpeech": "noun",
     "sentences": [
-      "Witch/wizard costume won the school parade prize. 女巫或巫師裝扮贏得校內遊行獎項。",
-      "Witch/wizard appears in many fantasy stories. 女巫或巫師出現在許多奇幻故事中。"
+      "Her witch costume won first prize in the school Halloween parade. 她的女巫裝扮在學校萬聖節遊行中贏得第一名。",
+      "The wise old wizard appears in many classic fantasy stories. 那位聰明的老巫師出現在許多經典奇幻故事中。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -37063,7 +37216,7 @@
   },
   {
     "word": "with",
-    "meaning": "和",
+    "meaning": "和、與；隨著；用、以；帶著、具有",
     "partOfSpeech": "preposition",
     "sentences": [
       "I'm going to the cinema with my best friend tonight. 我今晚要和我最好的朋友去電影院。",
@@ -37590,10 +37743,10 @@
   },
   {
     "word": "within",
-    "meaning": "之內",
+    "meaning": "在……之內；在……範圍內",
     "partOfSpeech": "preposition",
     "sentences": [
-      "The results of the experiment will be available within a week. 實驗結果將在週內公佈。",
+      "The results of the experiment will be available within a week. 實驗結果將在一週內公布。",
       "The hotel is located within walking distance of the city center. 飯店位於市中心步行可達的範圍內。"
     ],
     "difficultyLevel": 3,
@@ -37601,14 +37754,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -38019,8 +38172,12 @@
   },
   {
     "word": "witness",
-    "meaning": "證人、目擊者、見證、目擊",
+    "meaning": "（名詞）證人；目擊者；（動詞）目擊；見證",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The police are looking for witnesses who saw the accident happen. 警察正在尋找目擊事故發生過程的證人（目擊者）。",
       "She was called to witness the signing of the important legal document. 她被召集來見證這份重要法律文件的簽署。"
@@ -39858,7 +40015,7 @@
   },
   {
     "word": "woman",
-    "meaning": "女士",
+    "meaning": "女人、女性、女士",
     "partOfSpeech": "noun",
     "sentences": [
       "She is a very successful woman who leads a large company. 她是一位非常成功的女性，領導著一家大公司。",
@@ -39870,14 +40027,14 @@
       "juniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -40404,8 +40561,12 @@
   },
   {
     "word": "wonder",
-    "meaning": "想知道",
+    "meaning": "（動詞）想知道；感到驚訝；（名詞）奇觀；奇蹟",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I wonder what the future holds for artificial intelligence. 我想知道人工智慧的未來會如何發展。",
       "The Grand Canyon is one of the natural wonders of the world. 大峽谷是世界自然奇觀之一。"
@@ -41006,11 +41167,11 @@
   },
   {
     "word": "wood(s)",
-    "meaning": "木材；樹林",
+    "meaning": "木材；木頭；（常複數）樹林",
     "partOfSpeech": "noun",
     "sentences": [
-      "Wood(s) from the fallen tree dried in the shed. 倒下的樹木材料在棚子裡晾乾。",
-      "Wood(s) behind the school filled with bird calls. 學校後方的樹林充滿鳥叫聲。"
+      "The wood from the fallen tree was stacked to dry in the shed. 倒下的樹木所鋸的木材堆在棚子裡晾乾。",
+      "The woods behind the school are filled with bird calls in the morning. 學校後方的樹林在早晨充滿鳥叫聲。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -43179,7 +43340,7 @@
   },
   {
     "word": "word",
-    "meaning": "單字",
+    "meaning": "單字、字、詞；話語、言語；承諾",
     "partOfSpeech": "noun",
     "sentences": [
       "Could you please tell me the meaning of this English word? 你能告訴我這個英文單字的意思嗎？",
@@ -43699,8 +43860,12 @@
   },
   {
     "word": "work",
-    "meaning": "工作；工作成果；作品",
+    "meaning": "（名詞）工作、工作成果；作品；（動詞）工作；運作、奏效",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Finding work in this town can be difficult. 在這個城鎮找工作可能很困難。",
       "She has a lot of work to finish today. 她今天有很多工作要完成。"
@@ -43895,7 +44060,7 @@
   },
   {
     "word": "worker",
-    "meaning": "勞工",
+    "meaning": "工人、勞工、工作者",
     "partOfSpeech": "noun",
     "sentences": [
       "The factory employs hundreds of skilled and dedicated workers. 該工廠雇用了數百名熟練且盡責的工人。",
@@ -44370,25 +44535,25 @@
   },
   {
     "word": "workshop",
-    "meaning": "工作坊、車間",
+    "meaning": "工作坊；研習會；工作室",
     "partOfSpeech": "noun",
     "sentences": [
-      "The students attended a three-day workshop on modern computer architecture. 學生們參加了為期三天的現代計算機架構工作坊。",
-      "He spends most of his weekends working on his projects in his small workshop. 他週末大部分時間都在他的小工作坊（車間）裡忙他的專案。"
+      "The students attended a three-day workshop on modern computer architecture. 學生們參加了為期三天的現代電腦架構工作坊。",
+      "He spends most of his weekends working on his projects in his small workshop. 他週末大部分時間都在他的小工作室裡忙他的專案。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -45239,8 +45404,12 @@
   },
   {
     "word": "worry",
-    "meaning": "擔心；使煩惱",
+    "meaning": "（動詞）擔心、使煩惱；（名詞）擔心、憂慮、煩惱",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Worry can keep a child awake at night. 擔心會讓孩子夜裡睡不著。",
       "Worry about the test faded after practice. 練習後，對考試的擔心消退了。"
@@ -45311,8 +45480,12 @@
   },
   {
     "word": "worse",
-    "meaning": "更糟",
+    "meaning": "（形容詞）更糟的；更差的；（副詞）更糟地",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The weather is getting worse; we should head back home now. 天氣正變得越來越糟；我們現在應該回家了。",
       "My cold feels much worse today than it did yesterday. 我的感冒今天感覺比昨天嚴重得多。"
@@ -45412,8 +45585,12 @@
   },
   {
     "word": "worship",
-    "meaning": "禮拜、景仰",
+    "meaning": "（名詞）禮拜；崇拜；景仰；（動詞）崇拜；敬拜",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The ancient temple was a place of worship for the local community. 這座古廟是當地社區的禮拜場所。",
       "The young students showed great worship for their talented teacher. 年輕學生對他們才華橫溢的老師表示了極大的崇拜（景仰）。"
@@ -45554,8 +45731,13 @@
   },
   {
     "word": "worst",
-    "meaning": "最糟糕的",
+    "meaning": "（形容詞）最糟的；最壞的；（副詞）最糟地；（名詞）最糟的情況",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb",
+      "noun"
+    ],
     "sentences": [
       "That was the worst movie I have ever seen in my entire life. 那是我看過最糟糕的電影。",
       "We prepared for the worst but hoped for the best outcome. 我們做了最壞的打算，但期待最好的結果。"
@@ -45969,8 +46151,12 @@
   },
   {
     "word": "wound",
-    "meaning": "傷口",
+    "meaning": "（名詞）傷口；創傷；（動詞）使受傷；傷害（讀作 /wuːnd/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The nurse gently cleaned the wound and applied a bandage. 護士輕輕清洗了傷口並敷上了繃帶。",
       "Time is a great healer for both physical and emotional wounds. 時間是治癒身體與情感創傷的良藥。"
@@ -46641,7 +46827,7 @@
   },
   {
     "word": "wrap",
-    "meaning": "裹",
+    "meaning": "包；裹；包裝",
     "partOfSpeech": "verb",
     "sentences": [
       "Please help me wrap the birthday gift in colorful paper. 請幫我用繽紛的紙把生日禮物包（裹）起來。",
@@ -47207,8 +47393,12 @@
   },
   {
     "word": "wreck",
-    "meaning": "殘骸；嚴重毀壞",
+    "meaning": "（名詞）殘骸；失事車輛或船隻；（動詞）嚴重毀壞；破壞",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Wreck divers photographed the sunken boat. 潛水員拍攝了沉船殘骸。",
       "The wreck blocked the road after the storm. 暴風雨後，殘骸堵住了道路。"
@@ -47479,22 +47669,22 @@
     "meaning": "摔角；奮力應付",
     "partOfSpeech": "verb",
     "sentences": [
-      "Wrestle with the problem one step at a time. 一步一步奮力處理這個問題。",
-      "Wrestle practice begins after school today. 今天放學後開始摔角練習。"
+      "She had to wrestle with a difficult math problem for an hour. 她不得不奮力解開這道困難的數學題一整小時。",
+      "The two athletes stepped onto the mat to wrestle for the championship. 兩名運動員踏上墊子，為冠軍頭銜進行摔角比賽。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -47859,8 +48049,12 @@
   },
   {
     "word": "wrinkle",
-    "meaning": "皺紋",
+    "meaning": "（名詞）皺紋；皺摺；（動詞）起皺紋；皺起",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She smiled, and small wrinkles appeared around her beautiful blue eyes. 她微笑時，美麗的藍眼睛周圍出現了細小的皺紋。",
       "He tried to smooth out the wrinkles in his shirt before the formal meeting. 他在正式會議前試圖撫平襯衫上的皺摺。"
@@ -47870,14 +48064,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -48577,8 +48771,12 @@
   },
   {
     "word": "wrong",
-    "meaning": "錯誤的",
+    "meaning": "（形容詞）錯誤的、不對的、有問題的；（副詞）錯誤地、出錯",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "I'm sorry, I think I've made a wrong decision this time. 對不起，我想我這次做了一個錯誤的決定。",
       "There is something wrong with my computer; it won't start. 我的電腦出了點問題，啟動不了。"

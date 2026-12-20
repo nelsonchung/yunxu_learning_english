@@ -1022,8 +1022,12 @@
   },
   {
     "word": "race",
-    "meaning": "比賽；賽跑",
+    "meaning": "（名詞）賽跑；比賽；（動詞）賽跑；急奔",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The race started as soon as the rain stopped. 雨一停，比賽就立刻開始了。",
       "Our class won the race by half a second. 我們班以半秒之差贏了那場賽跑。"
@@ -2124,8 +2128,12 @@
   },
   {
     "word": "rack",
-    "meaning": "架子、折磨",
+    "meaning": "（名詞）架子；置物架；（動詞）折磨；使痛苦",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He hung his wet coat on the rack by the door to dry. 他把濕大衣掛在門邊的架子上晾乾。",
       "The company is being racked by a series of financial scandals and lawsuits. 該公司正遭受（被折磨）一連串金融醜聞和訴訟的困擾。"
@@ -2135,14 +2143,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -2858,10 +2866,10 @@
   },
   {
     "word": "radiate",
-    "meaning": "輻射、散發",
+    "meaning": "輻射；散發",
     "partOfSpeech": "verb",
     "sentences": [
-      "The heat began to radiate from the fireplace and warmed the entire room. 熱氣開始從筆爐中散發出來，溫暖了整個房間。",
+      "The heat began to radiate from the fireplace and warmed the entire room. 熱氣開始從壁爐中散發出來，溫暖了整個房間。",
       "She radiates confidence and enthusiasm whenever she gives a presentation. 每當她做簡報時，都流露（散發）出自信與熱情。"
     ],
     "difficultyLevel": 6,
@@ -5213,7 +5221,7 @@
     "meaning": "小蘿蔔",
     "partOfSpeech": "noun",
     "sentences": [
-      "She added some sliced red radishes to her fresh salad for extra flavor. 她在新鮮沙拉中加了一些紅蘿蔔片，口感更爽脆。",
+      "She added some sliced red radishes to her fresh salad for extra flavor. 她在新鮮沙拉中加了一些紅皮小蘿蔔片，增添風味。",
       "The farmers grow a variety of vegetables, such as carrots and radishes. 農民們種植各種蔬菜，如紅蘿蔔和小蘿蔔。"
     ],
     "difficultyLevel": 6,
@@ -5942,8 +5950,12 @@
   },
   {
     "word": "rage",
-    "meaning": "憤怒、狂怒",
+    "meaning": "（名詞）憤怒；狂怒；（動詞）肆虐；發怒",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He was trembling with rage when he found out that his car had been stolen. 當他發現自己的車被偷時，氣得渾身發抖（狂怒）。",
       "The storm continued to rage throughout the night, causing widespread damage. 風暴在整晚持續肆虐（發威），造成了廣泛的破壞。"
@@ -6662,8 +6674,12 @@
   },
   {
     "word": "raid",
-    "meaning": "突襲、搜查",
+    "meaning": "（名詞）突襲；搜查；（動詞）突襲；搜查",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The police seized a large amount of illegal drugs during the raid last night. 警方在昨晚的突襲搜查中沒收了大量的非法毒品。",
       "The army launched a surprise raid on the enemy's base early this morning. 軍隊今天清晨對敵軍基地發動了突擊（搜查）。"
@@ -6920,24 +6936,24 @@
   },
   {
     "word": "railroad/railway",
-    "meaning": "鐵路",
+    "meaning": "鐵路（美式常用 railroad，英式常用 railway）",
     "partOfSpeech": "noun",
     "sentences": [
-      "The railroad/railway runs behind our school. 那條鐵路從我們學校後面經過。",
-      "A new railroad/railway station opened near the market. 市場附近新開了一座車站。"
+      "The railroad runs behind our school. 那條鐵路從我們學校後面經過。",
+      "A new railway station opened near the market. 市場附近新開了一座火車站。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -7095,8 +7111,12 @@
   },
   {
     "word": "rain",
-    "meaning": "雨；從雲中降落的水滴",
+    "meaning": "（名詞）雨；雨水；（動詞）下雨",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "It started to rain just as we reached the park entrance. 就在我們到達公園門口時，開始下雨了。",
       "The heavy rain caused severe flooding in some low-lying areas. 大雨導致一些低窪地區嚴重淹水。"
@@ -7527,7 +7547,7 @@
     "partOfSpeech": "verb",
     "sentences": [
       "Please raise the window before the rain starts. 下雨前請把窗戶拉起來。",
-      "raise your hand if you know the answer. 如果你知道答案，請舉手。"
+      "Raise your hand if you know the answer. 如果你知道答案，請舉手。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -7535,13 +7555,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -8214,8 +8234,12 @@
   },
   {
     "word": "rally",
-    "meaning": "集會、團結",
+    "meaning": "（名詞）集會；群眾大會；（動詞）團結；集結；重整旗鼓",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Thousands of people gathered at the political rally in the city center yesterday. 數千人昨天聚集在市中心的政治集會上。",
       "The team managed to rally in the second half and win the match. 該隊在下半場成功重整旗鼓並贏得了比賽。"
@@ -10952,8 +10976,12 @@
   },
   {
     "word": "range",
-    "meaning": "範圍",
+    "meaning": "（名詞）範圍、幅度；種類；山脈；（動詞）變化、涵蓋（range from ... to ...）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The shop sells a wide range of organic fruit and vegetables. 這家店銷售各式各樣的有機水果和蔬菜。",
       "The temperatures can range from ten to thirty degrees Celsius. 氣溫可能在攝氏十度到三十度之間變化。"
@@ -11282,8 +11310,12 @@
   },
   {
     "word": "rank",
-    "meaning": "秩",
+    "meaning": "（名詞）等級；階級；軍銜；排名；（動詞）排名；列為；評定",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He holds a high rank in the military and has a lot of experience. 他在軍中擔任高階職務且擁有豐富經驗。",
       "Taipei is ranked as one of the best cities to live in Asia. 台北被評為亞洲最適合居住的城市之一。"
@@ -11890,8 +11922,12 @@
   },
   {
     "word": "rap",
-    "meaning": "饒舌、輕敲",
+    "meaning": "（動詞）唱饒舌；輕敲；（名詞）饒舌音樂；輕敲聲",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He enjoys listening to rap music and wants to become a professional rapper. 他喜歡聽饒舌音樂，並想成為一名專業饒舌歌手。",
       "She rapped on the wooden door several times, but nobody answered her. 她在木門上敲了幾下，但沒人應門。"
@@ -12967,7 +13003,7 @@
   },
   {
     "word": "rare",
-    "meaning": "稀有的",
+    "meaning": "稀有的、罕見的；（肉類）三分熟的、半生的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The bird is a very rare species that is only found on this island. 這種鳥是僅在該島上發現的非常罕見物種。",
@@ -13526,8 +13562,12 @@
   },
   {
     "word": "rash",
-    "meaning": "皮疹、魯莽的",
+    "meaning": "（名詞）皮疹；紅疹；（形容詞）魯莽的；輕率的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The baby developed a red rash on his skin due to an allergic reaction. 寶寶因過敏反應皮膚上長了紅疹。",
       "It would be rash to make a decision before we have all the facts. 在我們掌握所有事實之前做決定是魯莽的。"
@@ -14256,8 +14296,12 @@
   },
   {
     "word": "rate",
-    "meaning": "速度",
+    "meaning": "（名詞）速度；比率；費率；（動詞）評價；評估；評分",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The unemployment rate in the country has decreased this year. 該國的失業率今年有所下降。",
       "At this rate, we will reach our destination in about an hour. 照這個速度，我們大約在一小時後會到達目的地。"
@@ -14444,7 +14488,7 @@
   },
   {
     "word": "rather",
-    "meaning": "相當",
+    "meaning": "相當、頗；寧願（would rather）；相反、更確切地說",
     "partOfSpeech": "adverb",
     "sentences": [
       "The weather today is rather cold, so you should wear a coat. 今天的天氣相當冷，所以妳應該穿件大衣。",
@@ -14642,7 +14686,7 @@
     "meaning": "批准；正式認可",
     "partOfSpeech": "verb",
     "sentences": [
-      "ratify the contract after your lawyer checks it. 等律師看過後再正式批准這份合約。",
+      "Ratify the contract after your lawyer checks it. 等律師看過後再正式批准這份合約。",
       "The senate will ratify the trade deal next week. 參議院將在下週批准這項貿易協議。"
     ],
     "difficultyLevel": 6,
@@ -14848,7 +14892,7 @@
     "meaning": "理性的；合理的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "rational buyers compare prices before they pay. 理性的買家會先比價再付款。",
+      "Rational buyers compare prices before they pay. 理性的買家會先比價再付款。",
       "Her plan sounded rational after we saw the budget. 我們看過預算後，她的計畫聽起來很合理。"
     ],
     "difficultyLevel": 5,
@@ -15347,8 +15391,12 @@
   },
   {
     "word": "rattle",
-    "meaning": "嘎嘎聲、驚惶失措",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）發出嘎嘎聲；使驚惶失措；（名詞）嘎嘎聲；搖鈴",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The old car began to rattle as it drove down the bumpy country road. 舊車在崎嶇的山路上行駛時開始發出嘎嘎聲。",
       "Don't let the criticism rattle you; stay focused on your own work and goals. 不要讓批評使你驚惶失措；專注於自己的工作和目標。"
@@ -16749,7 +16797,7 @@
   },
   {
     "word": "raw",
-    "meaning": "生的",
+    "meaning": "生的；未加工的；原始的",
     "partOfSpeech": "adjective",
     "sentences": [
       "I prefer to eat my vegetables raw in a fresh garden salad. 我比較喜歡在新鮮的花園沙拉裡生吃蔬菜。",
@@ -16759,13 +16807,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -16881,7 +16929,7 @@
   },
   {
     "word": "ray",
-    "meaning": "射線",
+    "meaning": "光線；射線；一線（希望）",
     "partOfSpeech": "noun",
     "sentences": [
       "The morning sun cast a bright ray of light into the dark room. 清晨的陽光射進黑暗房間，形成一道明亮的光束。",
@@ -17735,8 +17783,12 @@
   },
   {
     "word": "reach",
-    "meaning": "抵達",
+    "meaning": "（動詞）抵達；伸手觸及；（名詞）範圍；臂展",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "We finally reached the mountain peak after a long climb. 經過長途攀爬，我們終於到達了山頂。",
       "Please place the medicine out of the reach of children. 請將藥物放在兒童拿不到的地方。"
@@ -18275,7 +18327,7 @@
   },
   {
     "word": "read",
-    "meaning": "讀",
+    "meaning": "閱讀（原形讀作 /riːd/；過去式與過去分詞讀作 /rɛd/）",
     "partOfSpeech": "verb",
     "sentences": [
       "I'm currently reading an interesting novel about space travel. 我目前正在讀一本關於太空旅行的有趣小說。",
@@ -18287,13 +18339,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -19600,7 +19652,7 @@
   },
   {
     "word": "realize",
-    "meaning": "意識到",
+    "meaning": "意識到、了解；實現（夢想／目標）",
     "partOfSpeech": "verb",
     "sentences": [
       "I didn't realize how late it was until I looked at my watch. 直到看了手錶，我才意識到已經這麼晚了。",
@@ -20871,8 +20923,13 @@
   },
   {
     "word": "rear",
-    "meaning": "後部、養育",
+    "meaning": "（名詞）後部；後方；（動詞）養育；飼養；（形容詞）後面的；後部的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "The car was damaged at the rear when another vehicle hit it from behind. 汽車後部被另一輛從後面撞上的車撞壞了。",
       "She spent many years rearing her four children in a small wooden cottage. 她花了很多年在一座小木屋裡撫養（養育）她的四個孩子。"
@@ -21427,8 +21484,12 @@
   },
   {
     "word": "reason",
-    "meaning": "理由；原因；推論",
+    "meaning": "（名詞）理由；原因；（動詞）推論；說理",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Her reason for leaving early was simple: she needed to catch the last train. 她提早離開的理由很簡單：她得趕最後一班火車。",
       "The detective tried to reason from the footprints before making a conclusion. 偵探試著根據腳印來推論，再下結論。"
@@ -23355,8 +23416,12 @@
   },
   {
     "word": "rebel",
-    "meaning": "反叛者、造反者、反抗",
+    "meaning": "（名詞）反叛者；造反者（讀作 /ˈrɛbəl/）；（動詞）反抗；造反（讀作 /rɪˈbɛl/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The young man decided to rebel against his parents' strict rules. 這個年輕人決定反抗父母嚴格的規定。",
       "The rebel group seized control of the radio station early this morning. 反叛組織在今天清晨奪取了廣播電台的控制權。"
@@ -25353,8 +25418,12 @@
   },
   {
     "word": "recall",
-    "meaning": "回想起、召回、回憶",
+    "meaning": "（動詞）回想起；召回；回憶；（名詞）回憶；召回（令）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I'm sorry, I cannot recall your name at the moment, but your face is familiar. 抱歉，我現在想不起你的名字，但你的臉看起來很眼熟。",
       "The car manufacturer decided to recall thousands of vehicles due to a safety issue. 汽車製造商因安全問題決定召回數千輛汽車。"
@@ -26370,7 +26439,7 @@
   },
   {
     "word": "receiver",
-    "meaning": "接收者",
+    "meaning": "接收者；接收器；（電話）聽筒",
     "partOfSpeech": "noun",
     "sentences": [
       "He picked up the telephone receiver and answered the call. 他拿起電話聽筒並接聽了電話。",
@@ -26784,23 +26853,23 @@
   },
   {
     "word": "reception",
-    "meaning": "接待、歡迎、接收信號、招待會",
+    "meaning": "接待；歡迎；招待會；訊號接收",
     "partOfSpeech": "noun",
     "sentences": [
-      "The wedding reception was held in a beautiful ballroom at a luxury hotel. 婚禮招待會是在一家豪華酒店美麗的宴會廳舉行的。",
+      "The wedding reception was held in a beautiful ballroom at a luxury hotel. 婚禮招待會是在一家豪華飯店美麗的宴會廳舉行的。",
       "I'm sorry, I can't hear you clearly because the phone reception here is very poor. 抱歉，我聽不清楚你的聲音，因為這裡的手機訊號很差。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -29017,7 +29086,7 @@
   },
   {
     "word": "recognize",
-    "meaning": "認出",
+    "meaning": "認出；辨識；認可；肯定",
     "partOfSpeech": "verb",
     "sentences": [
       "I didn't recognize my old friend because he had grown a beard. 我沒認出老朋友，因為他留了鬍子。",
@@ -29027,13 +29096,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -32021,8 +32090,12 @@
   },
   {
     "word": "record",
-    "meaning": "記錄",
+    "meaning": "（名詞）紀錄、記錄；唱片；履歷（讀作 /ˈrekərd/）；（動詞）記錄；錄音、錄影（讀作 /rɪˈkɔːrd/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The athlete broke the world record in the hundred-meter race. 該運動員打破了百米賽跑的世界紀錄。",
       "Please keep a record of all your travel expenses for the trip. 請記錄旅行中所有的差旅花費。"
@@ -32032,13 +32105,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -33163,8 +33236,12 @@
   },
   {
     "word": "recruit",
-    "meaning": "招募、徵募",
+    "meaning": "（動詞）招募；徵募；（名詞）新兵；新成員",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The company is looking to recruit several new software engineers next month. 公司正尋求在下個月招募幾名新的軟體工程師。",
       "The army sent a team to small villages to recruit new soldiers for the service. 軍隊派了一個小組到各村莊徵募（招募）新兵。"
@@ -33174,14 +33251,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -34979,29 +35056,33 @@
   },
   {
     "word": "recycle",
-    "meaning": "回收利用、循環使用",
+    "meaning": "回收利用；循環使用",
     "partOfSpeech": "verb",
     "sentences": [
-      "We should all make an effort to recycle paper, plastic, and glass bottles. 我們都應該努力回收紙類、塑料和玻璃瓶。",
+      "We should all make an effort to recycle paper, plastic, and glass bottles. 我們都應該努力回收紙類、塑膠和玻璃瓶。",
       "The company uses recycled materials to make their environmentally friendly products. 該公司使用回收材料來製造環保產品。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
     "word": "red",
-    "meaning": "紅色的",
+    "meaning": "（形容詞）紅色的；（名詞）紅色",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "She wore a stunning red dress to the gala dinner. 她穿了一件亮麗的紅洋裝參加正式晚宴。",
       "The red light means you must stop your car immediately. 紅燈表示你必須立即停車。"
@@ -35019,8 +35100,12 @@
   },
   {
     "word": "Red",
-    "meaning": "紅色的；紅",
+    "meaning": "（形容詞）紅色的；（名詞）紅色",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "She wore a red coat that brightened the whole gray street. 她穿著一件紅外套，讓整條灰色街道都亮了起來。",
       "The artist used red to signal danger and urgency in the poster. 這位藝術家在海報裡用紅色來表現危險與緊迫感。"
@@ -38956,7 +39041,7 @@
     "meaning": "減少",
     "partOfSpeech": "verb",
     "sentences": [
-      "We should all try to reduce our usage of single-use plastic. 我們都應該努力減少一次性塑料的使用。",
+      "We should all try to reduce our usage of single-use plastic. 我們都應該努力減少一次性塑膠的使用。",
       "The new system will help to reduce the overall operational costs. 新系統將有助於降低整體的營運成本。"
     ],
     "difficultyLevel": 3,
@@ -41145,25 +41230,29 @@
   },
   {
     "word": "refine(ment)",
-    "meaning": "精修；改進",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）精煉；改進；使精緻；（名詞）改進；精煉；精緻",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The manager wrote refine(ment) next to the rough layout. 經理在粗略版面旁寫下要再精修的意思。",
-      "We kept one box for refine(ment) on the checklist. 我們在清單上留了一格給後續改進。"
+      "The team worked hard to refine the design before launching the product. 團隊在推出產品前努力改進設計。",
+      "His latest work shows a high degree of artistic refinement. 他最新的作品展現出高度的藝術精緻度。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -42521,8 +42610,12 @@
   },
   {
     "word": "reform",
-    "meaning": "改革、改良、改進",
+    "meaning": "（名詞）改革；改良；改進；（動詞）改革；改良；改進",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The government is planning to implement major reforms in the healthcare system. 政府計畫在醫療保健系統中實施重大改革。",
       "He promised to reform the company's management structure to improve efficiency. 他承諾要改革（改進）公司的管理結構以提高效率。"
@@ -42531,13 +42624,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -43451,11 +43544,15 @@
   },
   {
     "word": "refresh(ment)",
-    "meaning": "提神；更新",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）使提神；更新；恢復精神；（名詞）提神；恢復精神；點心飲料",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "A cold shower can bring refresh(ment) after a humid run. 悶熱跑步後，沖冷水澡能帶來提神感。",
-      "Fresh paint gave the hall some refresh(ment) before guests arrived. 客人到來前，新油漆讓大廳多了一點煥新感。"
+      "A cold shower can help refresh you after a humid run. 悶熱的跑步過後，沖冷水澡能讓你提振精神。",
+      "A short walk in the park brought welcome refreshment after hours of studying. 讀了好幾個小時的書後，在公園散步一下讓人神清氣爽。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -43593,11 +43690,11 @@
   },
   {
     "word": "refreshment(s)",
-    "meaning": "點心；飲料",
+    "meaning": "點心；飲料；茶點",
     "partOfSpeech": "noun",
     "sentences": [
-      "Light refreshment(s) were set out near the back door. 後門附近擺了些簡單點心和飲料。",
-      "We grabbed light refreshment(s) after the game. 比賽後，我們拿了些簡單點心和飲料。"
+      "Light refreshments were set out near the back door. 後門附近擺了些簡單點心和飲料。",
+      "We grabbed light refreshments after the game. 比賽後，我們拿了些簡單點心和飲料。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -43687,11 +43784,11 @@
   },
   {
     "word": "refrigerator/fridge",
-    "meaning": "冰箱",
+    "meaning": "冰箱（fridge 為口語簡稱）",
     "partOfSpeech": "noun",
     "sentences": [
-      "The checklist says refrigerator/fridge stays closed overnight. 清單上寫著冰箱整晚都要保持關閉。",
-      "We circled refrigerator/fridge on the apartment inventory. 我們在公寓設備清單上圈了冰箱那一項。"
+      "Please put the fresh milk back in the refrigerator. 請把鮮奶放回冰箱裡。",
+      "There is some cold juice in the fridge if you are thirsty. 如果你口渴，冰箱裡有一些冰果汁。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -43978,8 +44075,12 @@
   },
   {
     "word": "refund",
-    "meaning": "退款",
+    "meaning": "（名詞）退款；（動詞）退還；退款",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "If you are not satisfied with the product, you can return it for a full refund. 如果你對產品不滿意，可以退貨並獲得全額退款。",
       "The airline agreed to refund the ticket price because the flight was cancelled. 由於航班取消，航空公司同意退還機票費用。"
@@ -43988,13 +44089,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -44115,8 +44216,12 @@
   },
   {
     "word": "refuse",
-    "meaning": "拒絕",
+    "meaning": "（動詞）拒絕、回絕（讀作 /rɪˈfjuːz/）；（名詞）垃圾、廢棄物（讀作 /ˈrefjuːs/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I had to refuse his invitation because I was already busy. 我不得不拒絕他的邀請，因為我已經很忙了。",
       "She refused to comment on the controversial news report. 她拒絕就那篇有爭議的新聞報導發表評論。"
@@ -44584,8 +44689,12 @@
   },
   {
     "word": "regard",
-    "meaning": "看待；關心；尊重；考慮",
+    "meaning": "（動詞）看待、認為；關心；（名詞）尊重、敬意；問候（常用複數 regards）；方面",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I regard her as one of the most reliable teammates. 我把她視為最可靠的隊友之一。",
       "They regard the safety rule as non-negotiable. 他們把安全規定視為不可妥協的原則。"
@@ -45491,20 +45600,20 @@
     "meaning": "區域性的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The company is planning to expand its regional distribution network. 公司正計劃擴展其區域性分銷網絡。",
+      "The company is planning to expand its regional distribution network. 公司正計畫擴展其區域性配銷網路。",
       "Regional differences in culture and food are very fascinating. 地區間文化與飲食的差異非常吸引人。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -45614,11 +45723,15 @@
   },
   {
     "word": "register",
-    "meaning": "註冊、登記、紀錄",
+    "meaning": "（動詞）註冊；登記；記錄；（名詞）登記簿；名冊；收銀機",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "New students must register for their classes before the end of the week. 新生必須在本週末前註冊課程。",
-      "You can register your new laptop online to activate the warranty. 你可以在網上登記你的新筆電，以啟用保固。"
+      "You can register your new laptop online to activate the warranty. 你可以在線上登記你的新筆電，以啟用保固。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -45794,7 +45907,7 @@
     "meaning": "註冊、登記、掛號",
     "partOfSpeech": "noun",
     "sentences": [
-      "Please complete the registration form and hand it in at the front desk. 請填寫註冊表並將其交給前台。",
+      "Please complete the registration form and hand it in at the front desk. 請填寫註冊表並交給櫃檯。",
       "The registration fee for the marathon includes a T-shirt and a medal. 馬拉松的報名（註冊）費包括一件 T 恤和一枚獎牌。"
     ],
     "difficultyLevel": 4,
@@ -46525,8 +46638,12 @@
   },
   {
     "word": "regret",
-    "meaning": "後悔",
+    "meaning": "（動詞）後悔；遺憾；（名詞）後悔；遺憾；懊悔",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I deeply regret making that rude comment during the meeting. 我深切後悔在會議期間發表了那番粗魯的評論。",
       "She expressed her regret for not attending her friend's wedding. 她對沒能參加朋友的婚禮表達了遺憾。"
@@ -46535,13 +46652,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -46831,7 +46948,7 @@
   },
   {
     "word": "regular",
-    "meaning": "常規的",
+    "meaning": "規律的、定期的；常規的、一般的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Regular exercise and a balanced diet are key to good health. 定期運動與均衡飲食是健康的關鍵。",
@@ -46842,13 +46959,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -46970,10 +47087,10 @@
   },
   {
     "word": "regulate",
-    "meaning": "調節、管制、調整",
+    "meaning": "調節；管制；調整",
     "partOfSpeech": "verb",
     "sentences": [
-      "The new law aims to regulate the use of social media among teenagers. 這項新法案旨在管制青少年對社交媒體的使用。",
+      "The new law aims to regulate the use of social media among teenagers. 這項新法案旨在管制青少年對社群媒體的使用。",
       "You can use the thermostat to regulate the temperature in the room. 你可以使用恆溫器來調節房間內的溫度。"
     ],
     "difficultyLevel": 4,
@@ -47637,7 +47754,7 @@
     "meaning": "排練；預演",
     "partOfSpeech": "verb",
     "sentences": [
-      "rehearse the song once more before dinner. 晚餐前再把這首歌排練一次。",
+      "Rehearse the song once more before dinner. 晚餐前再把這首歌排練一次。",
       "The children will rehearse on the stage after school. 孩子們放學後會在舞台上排練。"
     ],
     "difficultyLevel": 6,
@@ -48187,8 +48304,12 @@
   },
   {
     "word": "reign",
-    "meaning": "統治、君主任期",
+    "meaning": "（名詞）統治；君主任期；（動詞）統治；當政",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The country experienced major social changes during the Queen's long reign. 在女王長期的統治期間，該國經歷了重大的社會變革。",
       "The empire reached its peak of power during the reign of the wise king. 該帝國在英明國王統治時期達到了權力的巔峰。"
@@ -51277,10 +51398,10 @@
   },
   {
     "word": "reject",
-    "meaning": "拒絕；駁回",
+    "meaning": "拒絕；駁回；淘汰",
     "partOfSpeech": "verb",
     "sentences": [
-      "reject the cracked eggs before you pack the box. 裝箱前先把裂掉的蛋挑掉。",
+      "Reject the cracked eggs before you pack the box. 裝箱前先把裂掉的蛋挑掉。",
       "The editor may reject that draft on the first page alone. 編輯光看第一頁就可能駁回那份稿子。"
     ],
     "difficultyLevel": 2,
@@ -51289,14 +51410,14 @@
       "juniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -52159,7 +52280,7 @@
   },
   {
     "word": "relate",
-    "meaning": "涉及",
+    "meaning": "關聯、聯繫；涉及；體會、產生共鳴（relate to）",
     "partOfSpeech": "verb",
     "sentences": [
       "The study aims to relate environmental factors to human health. 該研究旨在將環境因素與人類健康聯繫起來。",
@@ -52368,8 +52489,12 @@
   },
   {
     "word": "relative",
-    "meaning": "相對的",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）親戚；親屬；（形容詞）相對的；相關的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Most of my relatives live in the countryside and visit us once a year. 我的大多數親戚住在鄉下，每年來探望我們一次。",
       "The value of the currency is relative to the economic situation. 貨幣的價值相對於經濟狀況而定。"
@@ -52667,8 +52792,12 @@
   },
   {
     "word": "relay",
-    "meaning": "接力；中繼；轉播",
+    "meaning": "（名詞）接力；中繼設備；轉播；（動詞）轉達；轉播；接力傳送",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The relay passed smoothly from one runner to the next. 接力賽的棒子順利傳到下一位跑者手中。",
       "The station used a relay to send the signal farther. 這個電台用中繼設備把訊號傳得更遠。"
@@ -52758,8 +52887,12 @@
   },
   {
     "word": "release",
-    "meaning": "釋放；發行；發布",
+    "meaning": "（名詞）釋放；發行；發布；（動詞）釋放；發行；發布；鬆開",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The release of the update fixed several bugs. 這次更新的發布修正了好幾個錯誤。",
       "Fans waited all night for the album release. 粉絲整晚都在等這張專輯發行。"
@@ -53252,7 +53385,7 @@
   },
   {
     "word": "reliant",
-    "meaning": "依賴的、可靠的",
+    "meaning": "依賴的；依靠的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The small island is heavily reliant on tourism for its local economy. 這個小島的當地經濟嚴重依賴旅遊業。",
@@ -53410,7 +53543,7 @@
   },
   {
     "word": "relief",
-    "meaning": "寬慰",
+    "meaning": "寬慰；解脫；緩解；救援；救濟",
     "partOfSpeech": "noun",
     "sentences": [
       "The news of the success was a huge relief to everyone involved. 成功的消息對所有參與者來說都是個巨大的解脫。",
@@ -53466,7 +53599,7 @@
     "meaning": "緩解；減輕；解除",
     "partOfSpeech": "verb",
     "sentences": [
-      "relieve the dog while I grab the food bags. 我去拿飼料袋時，你先替我接手照顧那隻狗。",
+      "Deep breathing can help relieve stress before an exam. 考試前深呼吸有助於緩解壓力。",
       "A cold towel can relieve the headache for a while. 冷毛巾可以暫時減輕頭痛。"
     ],
     "difficultyLevel": 4,
@@ -53651,7 +53784,7 @@
     "meaning": "宗教；信仰體系",
     "partOfSpeech": "noun",
     "sentences": [
-      "religion shaped the festival in that mountain town. 宗教塑造了那座山城的節慶。",
+      "Religion shaped the festival in that mountain town. 宗教塑造了那座山城的節慶。",
       "They talked about religion quietly over tea. 他們邊喝茶邊安靜地談論信仰。"
     ],
     "difficultyLevel": 2,
@@ -54564,20 +54697,20 @@
     "meaning": "依靠；信賴",
     "partOfSpeech": "verb",
     "sentences": [
-      "rely on the map if your phone dies. 如果手機沒電了，就靠地圖吧。",
+      "Rely on the map if your phone dies. 如果手機沒電了，就靠地圖吧。",
       "Small shops rely on weekend customers to stay open. 小店得靠週末客人才能維持營業。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -54660,7 +54793,7 @@
   },
   {
     "word": "remain",
-    "meaning": "保持",
+    "meaning": "保持；依然；剩下；停留",
     "partOfSpeech": "verb",
     "sentences": [
       "It is important to remain calm and focused during an emergency. 在緊急情況下保持冷靜與專注是很重要的。",
@@ -55056,8 +55189,12 @@
   },
   {
     "word": "remark",
-    "meaning": "評論、談論、備註",
+    "meaning": "（名詞）評論；談論；備註；（動詞）評論；談到；注意到",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The teacher's encouraging remarks on my essay gave me a lot of confidence. 老師對我文章的鼓勵性評論給了我很大的信心。",
       "He remarked that the weather was unusually warm for this time of year. 他談到（評論說）今年這個時節的天氣異常溫暖。"
@@ -55539,10 +55676,14 @@
   },
   {
     "word": "remedy",
-    "meaning": "補救辦法；療法",
+    "meaning": "（名詞）補救辦法；療法；藥物；（動詞）補救；糾正；治療",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "remedy for the cough was honey and hot water. 緩解咳嗽的辦法是蜂蜜加熱水。",
+      "The remedy for the cough was honey and hot water. 緩解咳嗽的辦法是蜂蜜加熱水。",
       "The mechanic found a cheap remedy for the loose door. 技師找到一個便宜的方法來補救鬆動的門。"
     ],
     "difficultyLevel": 4,
@@ -56015,10 +56156,10 @@
   },
   {
     "word": "reminder",
-    "meaning": "提醒物、提示",
+    "meaning": "提醒物；提示",
     "partOfSpeech": "noun",
     "sentences": [
-      "Please set a reminder on your phone for the meeting tomorrow morning. 請在手機上設置一個提醒，提示明天早上的會議。",
+      "Please set a reminder on your phone for the meeting tomorrow morning. 請在手機上設定一個提醒，提示明天早上的會議。",
       "The old photograph served as a moving reminder of their happy childhood. 那張舊照片是對他們快樂童年的一個動人回憶（提醒物）。"
     ],
     "difficultyLevel": 5,
@@ -56026,14 +56167,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -57224,7 +57365,7 @@
   },
   {
     "word": "remote",
-    "meaning": "偏僻的",
+    "meaning": "偏僻的；遙遠的；遠端的；微小的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The small village is located in a remote mountain area. 那個小村莊位於偏遠的山區。",
@@ -59136,10 +59277,10 @@
   },
   {
     "word": "renowned",
-    "meaning": "著名的、有聲望的",
+    "meaning": "著名的；有聲望的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "He is a renowned expert in the field of modern computer architecture. 他是現代計算機架構領域知名的（有聲望的）專家。",
+      "He is a renowned expert in the field of modern computer architecture. 他是現代電腦架構領域知名的（有聲望的）專家。",
       "The city is renowned for its beautiful historic temples and vibrant culture. 這座城市以其美麗的古寺和充滿活力的文化而著名。"
     ],
     "difficultyLevel": 6,
@@ -59230,8 +59371,12 @@
   },
   {
     "word": "rent",
-    "meaning": "租",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）租、租用；出租；（名詞）租金、房租",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "They are planning to rent a small apartment in the city center. 他們計劃在市中心租一間小公寓。",
       "How much is the monthly rent for this beautiful office space? 這間漂亮辦公室的月租是多少？"
@@ -59241,13 +59386,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -59288,8 +59433,12 @@
   },
   {
     "word": "rental",
-    "meaning": "租賃、租金",
+    "meaning": "（名詞）租賃；租金；（形容詞）租賃的；出租的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "We decided to look for a car rental agency near the airport for our road trip. 我們決定在機場附近找一家租車公司來進行自駕遊。",
       "The monthly rental for the small apartment in the city center is quite high. 市中心這間小公寓的月租金相當高。"
@@ -59299,14 +59448,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -60490,8 +60639,12 @@
   },
   {
     "word": "repair",
-    "meaning": "維修",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）修理、維修；（名詞）修理、維修",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The mechanic managed to repair the broken car engine in an hour. 技師在一個小時內修好了壞掉的汽車引擎。",
       "The old bridge is currently closed for necessary repairs. 那座舊橋目前因必要維修而關閉。"
@@ -62471,23 +62624,27 @@
   },
   {
     "word": "replace(ment)",
-    "meaning": "替換；取代",
+    "meaning": "（動詞）替換；取代；（名詞）替換；替代品",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Please review replace(ment) before the quiz. 小考前請先複習替換這個詞。",
-      "The teacher wrote replace(ment) on the board with three examples. 老師把這個詞寫在黑板上，還附了三個例句。"
+      "We need to replace the old batteries in the remote control. 我們需要更換遙控器裡的舊電池。",
+      "The company is looking for a suitable replacement for the retiring manager. 公司正在為即將退休的經理尋找合適的接任人選。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -63191,8 +63348,12 @@
   },
   {
     "word": "reply",
-    "meaning": "回覆",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）回覆、回答；（名詞）回覆、回答",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I'm sorry for the delay in my reply to your important email. 很抱歉遲回了您重要的郵件。",
       "Please give me a clear reply by tomorrow afternoon at the latest. 請最遲在明天下午前給我一個明確的回覆。"
@@ -63383,8 +63544,12 @@
   },
   {
     "word": "report",
-    "meaning": "報告",
+    "meaning": "（名詞）報告；報導；（動詞）報告；報導",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The journalist submitted a detailed report on the event. 記者提交了一份關於該事件的詳細報告。",
       "The company is expected to report a large profit this year. 預計公司今年將報告巨額利潤。"
@@ -63395,13 +63560,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -64302,8 +64467,12 @@
   },
   {
     "word": "representative",
-    "meaning": "代表",
+    "meaning": "（形容詞）有代表性的；典型的；（名詞）代表；代理人",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The company sent a representative to negotiate the new contract. 公司派了一名代表去洽談新合約。",
       "The sample should be representative of the entire population. 樣本應具備整個人群的代表性。"
@@ -64312,13 +64481,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -66976,8 +67145,12 @@
   },
   {
     "word": "request",
-    "meaning": "要求",
+    "meaning": "（名詞）要求；請求；（動詞）要求；請求",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The customer made a request for a refund due to the defect. 顧客因瑕疵提出了退款要求。",
       "I requested a meeting with the manager to discuss the issue. 我請求與經理開會討論該問題。"
@@ -66986,13 +67159,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -67096,11 +67269,15 @@
   },
   {
     "word": "require(ment)",
-    "meaning": "要求；必要條件",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）要求、需要（require）；（名詞）要求、必要條件（requirement）",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "On the worksheet, require(ment) sat above the list of needed papers. 練習單上，這個詞寫在所需文件清單上方。",
-      "She checked each require(ment) before mailing the form. 她寄出表格前核對了每一項必要條件。"
+      "This course requires students to read two novels. 這門課要求學生閱讀兩本小說。",
+      "She checked each requirement before mailing the form. 她寄出表格前核對了每一項必要條件。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -68448,8 +68625,12 @@
   },
   {
     "word": "rescue",
-    "meaning": "救援、營救",
+    "meaning": "（名詞）救援；營救；（動詞）救援；營救",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The brave firefighters came to the rescue of the family trapped in the fire. 勇敢的消防員前來營救（救援）被困在火災中的那家人。",
       "The helicopter was used to rescue the mountain climbers during the storm. 直升機被用來在風暴中營救登山者。"
@@ -68513,8 +68694,12 @@
   },
   {
     "word": "research",
-    "meaning": "研究、調查",
+    "meaning": "（名詞）研究；調查；（動詞）研究；調查",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Medical researchers are working hard to find a cure for the disease. 醫學研究人員正努力尋找治療這種疾病的方法。",
       "I need to do some more research before I decide which laptop to buy. 在決定買哪台筆電之前，我需要做更多的研究（調查）。"
@@ -69072,11 +69257,15 @@
   },
   {
     "word": "resent(ment)",
-    "meaning": "怨恨；不滿",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）怨恨；反感；（名詞）怨恨；不滿",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "In his journal, resent(ment) followed a page about unpaid wages. 他的日記裡，這個詞後面接著一整頁關於欠薪的不滿。",
-      "She circled resent(ment) after the family argument at dinner. 晚餐時吵架後，她把代表怨恨的那個詞圈了起來。"
+      "She began to resent the unfair treatment at work. 她開始對工作上不公平的對待感到怨恨。",
+      "Holding onto resentment for years can harm your mental health. 多年懷抱怨恨會傷害你的心理健康。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -69358,8 +69547,12 @@
   },
   {
     "word": "reserve",
-    "meaning": "預訂",
+    "meaning": "（名詞）保護區；儲備；保留；（動詞）預訂；保留；預約",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I'd like to reserve a table for two for dinner tonight, please. 我想預訂今晚兩人的晚餐桌位。",
       "The national park is a nature reserve for various exotic birds. 國家公園是多種稀有鳥類的自然保護區（預留地）。"
@@ -70045,8 +70238,12 @@
   },
   {
     "word": "resident",
-    "meaning": "居民、定居者",
+    "meaning": "（名詞）居民；定居者；住院醫師；（形容詞）居住的；常駐的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Local residents are concerned about the impact of the new project on the environment. 當地居民擔心新專案對環境的影響。",
       "She is a senior resident at the hospital and specializes in heart surgery. 她是醫院的高級住院醫師，專攻心臟外科。"
@@ -70056,14 +70253,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -72238,8 +72435,12 @@
   },
   {
     "word": "resort",
-    "meaning": "渡假勝地、訴諸",
+    "meaning": "（名詞）度假勝地；手段；（動詞）訴諸；求助於",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "We spent our summer vacation at a beautiful seaside resort in southern France. 我們在法國南部一個美麗的海濱渡假勝地度過了暑假。",
       "The government decided to resort to military action after failed negotiations. 政府在談判失敗後決定訴諸武力（軍事行動）。"
@@ -72356,7 +72557,7 @@
     "meaning": "資源",
     "partOfSpeech": "noun",
     "sentences": [
-      "The internet is a vast resource of information on various topics. 互聯網是關於各種主題的龐大資訊資源。",
+      "The internet is a vast resource of information on various topics. 網際網路是關於各種主題的龐大資訊資源。",
       "Solar and wind power are important sources of renewable resources. 太陽能與風能是可再生資源的重要來源。"
     ],
     "difficultyLevel": 3,
@@ -72550,8 +72751,12 @@
   },
   {
     "word": "respect",
-    "meaning": "尊重",
+    "meaning": "（名詞）尊重、尊敬；方面；（動詞）尊重、尊敬",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "It's important to treat everyone with respect and dignity. 尊重並有尊嚴地對待每個人是很重要的。",
       "He is highly respected for his dedication to his profession. 他因其對專業的奉獻而深受尊敬。"
@@ -73266,7 +73471,7 @@
   },
   {
     "word": "response",
-    "meaning": "回覆",
+    "meaning": "回覆；回應；反應",
     "partOfSpeech": "noun",
     "sentences": [
       "We are waiting for a formal response to our new proposal. 我們正等待對我們新提案的正式回覆。",
@@ -73611,8 +73816,12 @@
   },
   {
     "word": "rest",
-    "meaning": "休息",
+    "meaning": "（名詞）休息；其餘；（動詞）休息",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "You look very tired; you should take a short rest. 你看起來很累，應該短暫休息一下。",
       "The rest of the students will arrive later this afternoon. 其餘的學生將在今天下午晚些時候到達。"
@@ -74992,7 +75201,7 @@
     "meaning": "限制",
     "partOfSpeech": "verb",
     "sentences": [
-      "The government decided to restrict the usage of single-use plastic. 政府決定限制一次性塑料的使用。",
+      "The government decided to restrict the usage of single-use plastic. 政府決定限制一次性塑膠的使用。",
       "Parking is restricted to residents only in this particular area. 這一帶僅限居民停車（受限）。"
     ],
     "difficultyLevel": 3,
@@ -75241,11 +75450,11 @@
   },
   {
     "word": "restroom",
-    "meaning": "廁所",
+    "meaning": "洗手間、廁所（美式，尤指公共場所）；休息室（舊用法，現已少見）",
     "partOfSpeech": "noun",
     "sentences": [
-      "Excuse me, where is the nearest public restroom located? 抱歉，請問最近的公廁在哪裡？",
-      "She is cleaning the restroom with some strong disinfectant. 她正在用一些強效消毒劑清潔廁所。"
+      "Excuse me, where is the nearest restroom? 不好意思，請問最近的洗手間在哪裡？",
+      "In 1910, the factory opened a restroom where workers could nap on sofas. 1910 年，這家工廠設了一間休息室，工人可以在沙發上小睡。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -75649,8 +75858,12 @@
   },
   {
     "word": "result",
-    "meaning": "結果",
+    "meaning": "（名詞）結果、成果；（動詞）導致（result in）；起因於（result from）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The final result of the experiment was quite surprising to everyone. 實驗的最終結果讓每個人都感到非常驚訝。",
       "His success is the result of years of hard work and dedication. 他的成功是多年努力與奉獻的結果。"
@@ -75864,8 +76077,12 @@
   },
   {
     "word": "resume",
-    "meaning": "履歷、重新開始",
+    "meaning": "（動詞）重新開始；恢復（讀作 /rɪˈzum/）；（名詞）履歷表（讀作 /ˈrɛzəˌmeɪ/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please send your updated resume to the human resources department by Friday. 請在週五前將更新後的履歷寄給人事部門。",
       "The match will resume after the rain stops and the ground is dry. 雨停且場地乾燥後，比賽將重新開始。"
@@ -75875,14 +76092,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -76754,8 +76971,12 @@
   },
   {
     "word": "retail",
-    "meaning": "零售、零賣",
+    "meaning": "（名詞）零售；（形容詞）零售的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The company is planning to expand its retail business by opening new stores. 公司計畫透過開設新店來擴大其零售業務。",
       "The suggested retail price of the new smartphone is about five hundred dollars. 這款新智慧型手機的建議零售價約為五百美元。"
@@ -76765,14 +76986,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -79117,23 +79338,27 @@
   },
   {
     "word": "retire(ment)",
-    "meaning": "退休；退休生活",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）退休；退出；（名詞）退休；退休生活",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Our benefits leaflet puts retire(ment) next to savings and insurance. 我們的福利手冊把退休安排放在儲蓄和保險那一欄。",
-      "At dinner, retire(ment) became the topic after his last workday was set. 他的最後工作日確定後，晚餐桌上就開始談退休這件事。"
+      "My uncle plans to retire next year and travel around Taiwan. 我叔叔計畫明年退休並環島旅行。",
+      "They are saving money for a comfortable retirement by the sea. 他們正在存錢，以便在海邊過舒適的退休生活。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -79375,8 +79600,12 @@
   },
   {
     "word": "retort",
-    "meaning": "反駁、回嘴",
+    "meaning": "（動詞）反駁；回嘴；（名詞）反駁；回嘴",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "She gave a sharp retort when he questioned her professional ability. 當他質疑她的專業能力時，她給予了尖銳的反駁（回嘴）。",
       "He was ready with a witty retort when he was asked the difficult question. 面對困難的問題時，他準備好了一個機智的反駁。"
@@ -80192,8 +80421,12 @@
   },
   {
     "word": "retreat",
-    "meaning": "撤退、退避、靜修處",
+    "meaning": "（名詞）撤退；退避；靜修處；（動詞）撤退；後退",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The army was forced to retreat after losing several important battles. 軍隊在輸掉幾場重要戰鬥後被迫撤退。",
       "We spent a relaxing weekend at a beautiful mountain retreat. 我們在一個美麗的山間靜修處（避暑地）度過了一個輕鬆的週末。"
@@ -82566,8 +82799,12 @@
   },
   {
     "word": "return",
-    "meaning": "返回",
+    "meaning": "（動詞）返回、回來；歸還；退貨；（名詞）返回、回歸；回報；退貨",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "What time did you return home from the party last night? 你昨晚幾點從聚會回家？",
       "Please return the library books before the due date. 請在截止日期前歸還圖書館的書。"
@@ -84607,8 +84844,13 @@
   },
   {
     "word": "reverse",
-    "meaning": "相反、逆轉",
+    "meaning": "（動詞）逆轉；倒轉；倒車；（形容詞）相反的；反向的；（名詞）相反；倒檔；背面",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "He decided to reverse his original decision after receiving new information. 在收到新資訊後，他決定逆轉（改變）原來的決定。",
       "Please make sure you check behind the car before putting it into reverse. 在倒車（進入倒檔）之前，請務必檢查車後的情況。"
@@ -85289,8 +85531,12 @@
   },
   {
     "word": "review",
-    "meaning": "審查",
+    "meaning": "（名詞）評論、影評；審查、檢討；複習；（動詞）複習；審查、檢視；撰寫評論",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I need to review my notes before the final history exam. 我需要在期末歷史考試前複習筆記。",
       "The movie received excellent reviews from critics and audiences alike. 這部電影收到了影評人與觀眾的一致好評。"
@@ -86398,8 +86644,12 @@
   },
   {
     "word": "revolt",
-    "meaning": "反抗、起義",
+    "meaning": "（名詞）反抗；起義；叛亂；（動詞）反抗；造反；使厭惡",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The people decided to start a revolt against the military government. 人民決定發起反抗軍政府的起義。",
       "The sight of the spoiled food made her revolt with deep disgust. 看到變質食物的樣子讓她感到極度厭惡。"
@@ -87017,8 +87267,12 @@
   },
   {
     "word": "reward",
-    "meaning": "獎賞、報酬、回報",
+    "meaning": "（名詞）獎賞；報酬；回報；（動詞）獎賞；酬謝；回報",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The company offers a generous reward for anyone who provides information about the theft. 公司為任何提供有關盜竊案資訊的人提供優厚的獎金（報酬）。",
       "She felt that the satisfaction of helping others was its own reward. 她覺得幫助別人的成就感本身就是一種回報。"
@@ -87027,13 +87281,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -93662,8 +93916,12 @@
   },
   {
     "word": "rhyme",
-    "meaning": "押韻、同韻詞",
+    "meaning": "（名詞）押韻；同韻詞；韻文；（動詞）押韻",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Many nursery rhymes are used to help children learn new words and sounds. 許多童謠被用來幫助孩子學習新的單字和發音。",
       "Can you think of a word that rhymes with 'orange'? No, it's famous for having no rhyme. 你能想到一個與「orange」押韻的單字嗎？不，它以沒有押韻詞而聞名。"
@@ -95614,7 +95872,7 @@
   },
   {
     "word": "rice",
-    "meaning": "白飯",
+    "meaning": "米；稻米；白飯",
     "partOfSpeech": "noun",
     "sentences": [
       "Rice is the staple food for billions of people in Asia. 稻米是亞洲數十億人的主食。",
@@ -95681,11 +95939,11 @@
   },
   {
     "word": "rich",
-    "meaning": "富有的",
+    "meaning": "富有的；豐富的；肥沃的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He became very rich after selling his successful tech company. 他在賣掉成功的科技公司後變得非常富有。",
-      "The soil in this area is very rich and fertile for farming. 這個地區的土壤非常肥沃，適合營種。"
+      "The soil in this area is very rich and fertile for farming. 這個地區的土壤非常肥沃，適合耕種。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -95693,13 +95951,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -96494,10 +96752,14 @@
   },
   {
     "word": "rid",
-    "meaning": "擺脫了…的",
+    "meaning": "（形容詞）擺脫了…的；除去的；（動詞）清除；使擺脫",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
-      "rid of the smell, the room finally felt clean. 擺脫臭味後，房間終於感覺乾淨了。",
+      "We opened the windows to rid the room of the bad smell. 我們打開窗戶以清除房間裡的異味。",
       "She was glad to be rid of the broken chair. 她很高興終於擺脫那張壞椅子。"
     ],
     "difficultyLevel": 3,
@@ -96696,8 +96958,12 @@
   },
   {
     "word": "ride",
-    "meaning": "騎",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）騎；搭乘；（名詞）騎行；搭乘",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He is learning how to ride a horse this summer at his uncle's farm. 他今年夏天在叔叔的農場學習如何騎馬。",
       "Would you like to go for a bicycle ride along the river bank? 你想沿著河岸騎自行車兜風嗎？"
@@ -97510,8 +97776,12 @@
   },
   {
     "word": "rifle",
-    "meaning": "步槍、翻找",
+    "meaning": "（名詞）步槍；（動詞）翻找；洗劫",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The hunter carried a powerful rifle and moved slowly through the woods. 獵人提著一支威力強大的步槍，在森林中緩慢移動。",
       "The thief began to rifle through the drawers, looking for valuable items. 小偷開始在抽屜裡翻找，尋找貴重物品。"
@@ -97895,8 +98165,13 @@
   },
   {
     "word": "right",
-    "meaning": "正確的",
-    "partOfSpeech": "adverb",
+    "meaning": "（形容詞）正確的；右邊的；（副詞）向右；正好；（名詞）右邊；權利",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb",
+      "noun"
+    ],
     "sentences": [
       "Please check if your answers are right before submitting the test. 提交考試前請檢查你的答案是否正確。",
       "You were right about the weather; it started to rain just as you said! 你對天氣的預測是對的；正如你所說，真的開始下雨了！"
@@ -99365,8 +99640,12 @@
   },
   {
     "word": "ring",
-    "meaning": "戒指",
+    "meaning": "（名詞）戒指；鈴聲；環；（動詞）響；按鈴；打電話",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She wore a beautiful diamond ring on her wedding finger. 她在手指上戴了一枚漂亮的鑽石戒指。",
       "I heard the phone ring several times, but nobody answered it. 我聽到電話響了好幾聲，但沒人接。"
@@ -100242,8 +100521,12 @@
   },
   {
     "word": "riot",
-    "meaning": "騷亂、暴動",
+    "meaning": "（名詞）騷亂；暴動；（動詞）參加暴動；鬧事",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The police were called to control the violent riot in the city center. 警察被召集來控制市中心發生的暴力騷亂（暴動）。",
       "The garden was a riot of colors in the spring, with flowers blooming everywhere. 春天時，花園裡百花齊放，色彩斑斕（豐富多彩）。"
@@ -100399,8 +100682,12 @@
   },
   {
     "word": "rip",
-    "meaning": "撕裂、裂縫",
+    "meaning": "（動詞）撕裂；扯破；（名詞）裂縫；撕口",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Be careful not to rip the delicate fabric of your new dress. 小心不要撕裂你新洋裝精緻的布料。",
       "There was a small rip in his favorite jeans, so he decided to mend them. 他心愛的牛仔褲上有一個小裂縫，所以他決定縫好它。"
@@ -100505,7 +100792,7 @@
   },
   {
     "word": "ripe",
-    "meaning": "成熟",
+    "meaning": "成熟的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The mangoes are now ripe, sweet, and ready to be eaten. 芒果現在熟了，又甜又可以吃了。",
@@ -100515,13 +100802,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -100829,8 +101116,12 @@
   },
   {
     "word": "ripple",
-    "meaning": "漣漪、波動",
+    "meaning": "（名詞）漣漪；波動；（動詞）起漣漪；泛起波紋",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The little boy threw a small pebble into the pond and watched the ripples. 小男孩往池塘裡扔了塊小石子，看著泛起的漣漪。",
       "The news of the scandal caused a ripple of concern throughout the city. 醜聞的消息在全市引起了一陣擔憂的波動（漣漪）。"
@@ -101070,8 +101361,12 @@
   },
   {
     "word": "rise",
-    "meaning": "上升",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）上升；升起；上漲；（名詞）上升；上漲",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The sun rises in the east and sets in the west. 太陽從東方升起，從西方落下。",
       "The cost of living continues to rise every year in this city. 這座城市的生活成本每年都在持續上漲。"
@@ -101215,8 +101510,12 @@
   },
   {
     "word": "risk",
-    "meaning": "風險",
+    "meaning": "（名詞）風險；危險；（動詞）冒…的風險",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Investing in the stock market involves a certain level of risk. 投資股市涉及一定程度的風險。",
       "We shouldn't take any unnecessary risks during the mission. 我們在任務期間不應冒任何不必要的風險。"
@@ -101937,8 +102236,13 @@
   },
   {
     "word": "rival",
-    "meaning": "競爭對手、匹敵",
+    "meaning": "（名詞）競爭對手；敵手；（動詞）匹敵；競爭；（形容詞）競爭的；對立的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "The two companies have been fierce rivals in the international market for years. 兩家公司多年來一直是國際市場上的激烈競爭對手。",
       "The beauty of the mountain scenery rivals that of any place in the world. 這裡的山景之美可以媲美（與...相匹敵）世界上任何地方。"
@@ -101948,14 +102252,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -103311,8 +103615,12 @@
   },
   {
     "word": "roar",
-    "meaning": "吼",
+    "meaning": "（名詞）吼叫聲；轟鳴聲；（動詞）吼叫；咆哮；轟鳴",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The lion gave a powerful roar that echoed through the savannah. 獅子發出一聲強而有力的吼叫，在熱帶草原上迴盪。",
       "We could hear the constant roar of the ocean waves at night. 我們晚上能聽到持續不斷的大海波濤聲。"
@@ -103364,8 +103672,13 @@
   },
   {
     "word": "roast",
-    "meaning": "烤",
-    "partOfSpeech": "adjective",
+    "meaning": "（動詞）烤；烘烤；烘焙；（形容詞）烤的；烘烤的；（名詞）烤肉",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "My mother is preparing a delicious roasted chicken for dinner. 我媽媽正為晚餐準備美味的烤雞。",
       "The restaurant is famous for its slow-roasted beef steaks. 這家餐廳以其慢火烘烤的牛排聞名。"
@@ -103429,7 +103742,7 @@
   },
   {
     "word": "rob",
-    "meaning": "搶",
+    "meaning": "搶劫；奪走",
     "partOfSpeech": "verb",
     "sentences": [
       "Two armed men managed to rob the local bank yesterday morning. 兩名持械男子昨天早上竟然搶劫了當地銀行。",
@@ -104383,8 +104696,12 @@
   },
   {
     "word": "rock",
-    "meaning": "岩石；搖動",
+    "meaning": "（名詞）岩石；搖滾樂；（動詞）搖動；搖晃",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "A rock blocked the narrow path. 一塊岩石擋住了狹窄的路。",
       "The cradle will rock if you push it gently. 只要輕輕一推，搖籃就會搖晃。"
@@ -104606,8 +104923,12 @@
   },
   {
     "word": "rocket",
-    "meaning": "火箭",
+    "meaning": "（名詞）火箭；（動詞）飛速上升；激增；猛衝",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The rocket successfully reached the outer layers of the atmosphere. 火箭成功抵達了地球大氣層的外層。",
       "The discovery of fire managed to rocket human civilization forward. 火的發現竟然推動了人類文明飛速前進。"
@@ -105103,11 +105424,11 @@
   },
   {
     "word": "Rod",
-    "meaning": "羅德；男名；也可指桿子",
+    "meaning": "羅德（男子名）",
     "partOfSpeech": "noun",
     "sentences": [
       "Rod checked the fence before sunset. 羅德在日落前檢查了圍欄。",
-      "He carried a metal rod in one hand. 他一手拿著一根金屬桿。"
+      "Everyone in the workshop knew Rod as a skilled carpenter. 工坊裡的每個人都知道羅德是一位手藝精湛的木匠。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -106657,8 +106978,12 @@
   },
   {
     "word": "roll",
-    "meaning": "卷",
+    "meaning": "（動詞）滾動；捲；（名詞）捲；麵包捲；名冊",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The ball rolled across the floor and under the sofa. 球滾過地板，掉進了沙發底下。",
       "She bought a fresh roll of bread from the local bakery. 她在當地麵包店買了一條新鮮的麵包卷。"
@@ -107251,8 +107576,12 @@
   },
   {
     "word": "Romance",
-    "meaning": "羅曼語族；羅曼語",
+    "meaning": "（名詞）羅曼語族；羅曼語；（形容詞）羅曼語族的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Spanish is a Romance language. 西班牙語屬於羅曼語族。",
       "The course surveys every major Romance in Europe. 那門課概覽了歐洲主要的羅曼語。"
@@ -107755,7 +108084,7 @@
     "partOfSpeech": "adjective",
     "sentences": [
       "The couple had a romantic dinner by the light of a single candle. 這對情侶在微弱的燭光下享用了一頓浪漫晚餐。",
-      "Paris is widely considered one of the most romantic cities in world. 巴黎被廣泛認為是世界上最浪漫的城市之一。"
+      "Paris is widely considered one of the most romantic cities in the world. 巴黎被廣泛認為是世界上最浪漫的城市之一。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -109232,11 +109561,11 @@
   },
   {
     "word": "room",
-    "meaning": "房間",
+    "meaning": "房間；空間",
     "partOfSpeech": "noun",
     "sentences": [
       "There are four large rooms in our new apartment. 我們的新公寓裡有四間大房間。",
-      "Is there enough room in the car for all of our suitcases? 車裡有足夠空間防我們所有的行李箱嗎？"
+      "Is there enough room in the car for all of our suitcases? 車裡有足夠空間放我們所有的行李箱嗎？"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -113103,7 +113432,7 @@
   },
   {
     "word": "rotten",
-    "meaning": "爛",
+    "meaning": "腐爛的；發臭的；糟糕的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The smell of rotten eggs managed to fill the entire hallway. 臭雞蛋的味道竟然充滿了整個走廊。",
@@ -113615,7 +113944,7 @@
   },
   {
     "word": "rough",
-    "meaning": "粗糙的",
+    "meaning": "粗糙的；粗略的；風浪大的；艱難的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The sea was very rough today, so the boat trip was canceled. 海面今天浪很大（粗糙），所以乘船旅行取消了。",
@@ -113625,13 +113954,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -113966,23 +114295,23 @@
   },
   {
     "word": "roughly",
-    "meaning": "大致",
+    "meaning": "大致；大約；粗暴地",
     "partOfSpeech": "adverb",
     "sentences": [
       "There were roughly five hundred participants in the conference. 這次會議大約有五百名參與者。",
-      "Roughly speaking, the project should be finished within a week. 大致來說，專案應在週內完成。"
+      "Roughly speaking, the project should be finished within a week. 大致來說，專案應在一週內完成。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -114341,8 +114670,14 @@
   },
   {
     "word": "round",
-    "meaning": "圓形的",
+    "meaning": "（形容詞）圓形的；（名詞）回合；一輪；（介系詞）圍繞；在……周圍；（副詞）圍繞；到處",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun",
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "The children sat in a round circle and listened to the story. 孩子們坐成圓圈聽故事。",
       "The moon is not always perfectly round; its shape changes over time. 月亮並不總是完美圓形的，它的形狀會隨時間變化。"
@@ -115271,8 +115606,12 @@
   },
   {
     "word": "routine",
-    "meaning": "常規",
+    "meaning": "（名詞）常規；例行公事；（形容詞）例行的；日常的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Regular exercise should be part of your daily routine for health. 定期運動應成為妳日常健康生活的一部分。",
       "She is bored with the repetitive routine of her office job. 她對自己辦公室工作那重複性的常規感到厭煩。"
@@ -115281,13 +115620,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -115538,8 +115877,12 @@
   },
   {
     "word": "row",
-    "meaning": "排",
+    "meaning": "（名詞）排；列；（動詞）划（船）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "We sat in the front row to see the performance clearly. 我們坐在第一排以便看清表演。",
       "They decided to row the boat across the calm lake at sunset. 他們決定在日落時划船橫跨平靜的湖泊。"
@@ -116431,7 +116774,7 @@
   },
   {
     "word": "rub",
-    "meaning": "擦",
+    "meaning": "揉、擦；塗抹",
     "partOfSpeech": "verb",
     "sentences": [
       "She rubbed her eyes because she was feeling very tired. 她揉了揉眼睛，因為她感到非常疲倦。",
@@ -116485,7 +116828,7 @@
   },
   {
     "word": "rubber",
-    "meaning": "橡皮",
+    "meaning": "橡膠；橡皮擦（英式）",
     "partOfSpeech": "noun",
     "sentences": [
       "She used a small piece of rubber to erase the mistake in her drawing. 她用一塊小橡皮擦修正了畫作中的錯誤。",
@@ -119404,8 +119747,12 @@
   },
   {
     "word": "ruin",
-    "meaning": "毀掉、毀壞、廢墟",
+    "meaning": "（動詞）毀掉；毀壞；（名詞）廢墟；毀滅",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The heavy rain ruined our plans for a picnic in the park yesterday. 昨天的暴雨毀掉了我們去公園野餐的計畫。",
       "An ancient castle ruin stands on top of the hill, overlooking the valley. 一座古堡廢墟屹立在山頂上，俯瞰著山谷。"
@@ -119646,8 +119993,12 @@
   },
   {
     "word": "rule",
-    "meaning": "規則",
+    "meaning": "（名詞）規則；規定；（動詞）統治；裁定",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Every student should follow the school rules and regulations. 每個學生都應該遵守校規校紀。",
       "As a general rule, you should arrive ten minutes early for a meeting. 作為一般規則，你應該在會議前十分鐘到達。"
@@ -119659,14 +120010,14 @@
       "elementary",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -119710,7 +120061,7 @@
   },
   {
     "word": "ruler",
-    "meaning": "統治者",
+    "meaning": "尺；直尺；統治者",
     "partOfSpeech": "noun",
     "sentences": [
       "I used a wooden ruler to measure the length of the table. 我用一把木尺來測量桌子的長度。",
@@ -120374,23 +120725,23 @@
   },
   {
     "word": "rumor",
-    "meaning": "謠言",
+    "meaning": "謠言；傳聞",
     "partOfSpeech": "noun",
     "sentences": [
-      "I heard a rumor that the manager is planning to resign soon. 我聽說一個傳聞，說經理計劃很快辭職。",
+      "I heard a rumor that the manager is planning to resign soon. 我聽說一個傳聞，說經理計畫很快辭職。",
       "Rumors are often not true, so you shouldn't believe everything. 傳言往往不是真的，所以妳不應該全信。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -120589,7 +120940,10 @@
     "word": "run",
     "meaning": "（動詞）跑步、經營或管理（店家、公司）、運轉或執行（機器、程式）、行駛（公車、列車）、流動、延伸、持續、參選；（名詞）一次跑步、一連串（事件）、連續演出的期間、（棒球）一分",
     "partOfSpeech": "verb",
-    "partsOfSpeech": ["verb", "noun"],
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "She runs a café and goes for a run before work every day. 她經營一家咖啡店，每天上班前都會去跑步。",
       "This machine can run for eight hours on a single charge. 這台機器充一次電就能運轉八小時。"
@@ -121633,8 +121987,12 @@
   },
   {
     "word": "rush",
-    "meaning": "匆忙",
+    "meaning": "（名詞）匆忙；趕時間；尖峰時段；（動詞）急忙；衝；趕緊",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The morning rush hour traffic in Taipei can be very stressful. 台北早晨尖峰時段的交通可能會非常令人焦慮。",
       "We had to rush to the station to catch the last train home. 我們不得不趕往車站以搭上最後一班回家的火車。"
@@ -122223,8 +122581,12 @@
   },
   {
     "word": "rust",
-    "meaning": "鏽",
+    "meaning": "（名詞）鐵鏽；鏽；（動詞）生鏽",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The old metal gate was covered with a thick layer of red rust. 舊金屬門上覆蓋著一層厚厚的紅鏽。",
       "Moisture and air manage to cause iron to rust quickly over time. 水分與空氣竟然（會）導致鐵隨著時間迅速生鏽。"

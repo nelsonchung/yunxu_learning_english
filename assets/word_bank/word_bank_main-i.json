@@ -4187,8 +4187,12 @@
   },
   {
     "word": "ideal",
-    "meaning": "理想的",
+    "meaning": "（形容詞）理想的、完美的；（名詞）理想、典範",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The sunny weather was ideal for a picnic in the park. 晴朗的天氣非常適合在公園野餐。",
       "Her ideal partner would be someone kind and intelligent. 她理想的伴侶會是一個善良且聰明的人。"
@@ -4563,7 +4567,7 @@
   },
   {
     "word": "identification",
-    "meaning": "鑑別",
+    "meaning": "身分證明；辨識、鑑定",
     "partOfSpeech": "noun",
     "sentences": [
       "Please show your identification at the international entrance. 請在國際入口處出示您的身分證明（鑑別）。",
@@ -7148,7 +7152,7 @@
   },
   {
     "word": "if",
-    "meaning": "如果",
+    "meaning": "如果；是否",
     "partOfSpeech": "conjunction",
     "sentences": [
       "If it rains tomorrow, we will stay at home. 如果明天下雨，我們就待在家裡。",
@@ -7777,11 +7781,11 @@
   },
   {
     "word": "ignorant",
-    "meaning": "無知",
+    "meaning": "無知的、不了解的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "It's surprising how ignorant he managing to be about the world. 他對世界的無知程度之大（無知的），令人驚訝。",
-      "You shouldn't be ignorant; try to learn as much as you can now. 妳不應該無知；現在試著盡可能多學一點。"
+      "It's surprising how ignorant he is about the world around him. 他對周遭世界的無知令人驚訝。",
+      "You shouldn't be ignorant of the basic safety rules. 你不應該對基本的安全規則一無所知。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -11483,7 +11487,7 @@
   },
   {
     "word": "image",
-    "meaning": "影像",
+    "meaning": "影像、圖像；形象",
     "partOfSpeech": "noun",
     "sentences": [
       "The company is working hard to improve its brand image. 公司正努力提升其品牌形象。",
@@ -11494,13 +11498,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -12858,7 +12862,7 @@
   },
   {
     "word": "imitate",
-    "meaning": "模擬",
+    "meaning": "模仿、仿效、模擬",
     "partOfSpeech": "verb",
     "sentences": [
       "The little boy likes to imitate his father's walk and speech. 那個小男孩喜歡模仿（模擬）他父親的走路與說話方式。",
@@ -15732,11 +15736,15 @@
   },
   {
     "word": "impact",
-    "meaning": "影響",
+    "meaning": "（名詞）影響、衝擊（讀作 /ˈɪmpækt/）；（動詞）影響、衝擊（讀作 /ɪmˈpækt/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Environmental pollution has a devastating impact on our world. 環境污染對我們的世界產生了毀滅性的影響。",
-      "The new policy managing to have a significant impact on economy. 新政策竟然對經濟產生了顯著影響。"
+      "The new policy will significantly impact the local economy. 新政策將會顯著影響當地經濟。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -20271,21 +20279,21 @@
     "partOfSpeech": "verb",
     "sentences": [
       "The government plans to implement the new environmental policy early next year. 政府計畫在明年初實施新的環保政策。",
-      "We need more funding and resources to implement the project effectively. 我們需要更多資金 and 資源來有效執行該專案。"
+      "We need more funding and resources to implement the project effectively. 我們需要更多資金與資源來有效執行該專案。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -20812,11 +20820,11 @@
   },
   {
     "word": "imply",
-    "meaning": "意味著",
+    "meaning": "暗示、意味著",
     "partOfSpeech": "verb",
     "sentences": [
-      "His rude behavior managed to imply that he didn't respect us. 他粗魯的行為竟然意味著（暗示）他不尊重我們。",
-      "The results of the study managing to imply a clear connection now. 研究結果現在竟然（能）暗示了一種明確的聯繫。"
+      "His rude behavior implied that he did not respect us. 他粗魯的行為暗示他不尊重我們。",
+      "The results of the study imply a clear connection between diet and health. 研究結果意味著飲食與健康之間有明確的關聯。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -21191,8 +21199,12 @@
   },
   {
     "word": "import",
-    "meaning": "進口商品；進口；從外國輸入的貨物",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）進口、輸入（讀作 /ɪmˈpɔːrt/）；（名詞）進口商品、進口貨物（讀作 /ˈɪmpɔːrt/）",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The shop sells coffee as its main import. 那家店把咖啡當作主要進口商品販售。",
       "A new import arrived at the harbor this morning. 一批新的進口貨物今天早上抵達港口。"
@@ -21201,13 +21213,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -22949,7 +22961,7 @@
   },
   {
     "word": "impressive",
-    "meaning": "感人的",
+    "meaning": "令人印象深刻的；令人讚嘆的、了不起的",
     "partOfSpeech": "adjective",
     "sentences": [
       "She gave a very impressive presentation at the conference. 她在會議上做了一場令人印象深刻的簡報。",
@@ -22960,13 +22972,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -23199,11 +23211,15 @@
   },
   {
     "word": "imprison(ment)",
-    "meaning": "監禁；監禁行為或狀態",
-    "partOfSpeech": "verb, noun",
+    "meaning": "（動詞）監禁、關押（imprison）；（名詞）監禁、徒刑（imprisonment）",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The warning said that theft could lead to imprison(ment). 警告寫著，竊盜可能導致監禁。",
-      "Long imprison(ment) separated him from his family. 長期監禁使他與家人分離。"
+      "The court decided to imprison the thief for two years. 法院決定將那名竊盜犯監禁兩年。",
+      "He faced a long term of imprisonment after the trial. 審判後他面臨長期的徒刑。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -23712,8 +23728,12 @@
   },
   {
     "word": "improve(ment)",
-    "meaning": "改善；改進；使變得更好",
-    "partOfSpeech": "verb, noun",
+    "meaning": "（動詞）改善、改進、進步（improve）；（名詞）改善、改進、進步（improvement）",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Daily practice brings improve(ment) in her speaking. 每日練習讓她的口說有所改善。",
       "The coach praised every small improve(ment) in the team. 教練稱讚團隊每一點小小的進步。"
@@ -24784,8 +24804,12 @@
   },
   {
     "word": "in",
-    "meaning": "在",
+    "meaning": "（介系詞）在……裡面；在……期間；（副詞）在裡面；進入",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "My keys are in my bag; I'll get them for you. 我的鑰匙在包包裡，我這就拿給妳。",
       "He lives in a small apartment in the city center. 他住在市中心的一間小公寓裡。"
@@ -29672,8 +29696,12 @@
   },
   {
     "word": "incline",
-    "meaning": "傾斜、傾向",
+    "meaning": "（動詞）傾斜、傾向（讀作 /ɪnˈklaɪn/）；（名詞）斜坡、坡道（讀作 /ˈɪnklaɪn/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The path began to incline steeply as we approached the mountain top. 當我們接近山頂時，路徑開始陡峭地傾斜。",
       "His kind words inclined her to agree with his unusual proposal. 他親切的話語使她傾向於同意他那不同尋常的提案。"
@@ -29898,7 +29926,7 @@
   },
   {
     "word": "inclusive",
-    "meaning": "包容的",
+    "meaning": "包容的；包含（在內）的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The price of the flight is inclusive of all taxes and baggage fees. 機票價格已包含所有的稅費和行李費。",
@@ -29909,14 +29937,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -33902,8 +33930,12 @@
   },
   {
     "word": "increase",
-    "meaning": "增加",
+    "meaning": "（動詞）增加、增長（讀作 /ɪnˈkriːs/）；（名詞）增加、增長、成長（讀作 /ˈɪnkriːs/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The number of students in our school has increased this year. 我們學校的學生人數今年增加了。",
       "There has been a significant increase in the price of gold. 金價有了顯著的上漲。"
@@ -34042,7 +34074,7 @@
   },
   {
     "word": "incredible",
-    "meaning": "極佳的",
+    "meaning": "難以置信的、不可思議的；極佳的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The sunset was so beautiful that it was a truly incredible view. 日落如此美麗，簡直是一幕真正精彩（極佳的）的景象。",
@@ -39050,11 +39082,11 @@
   },
   {
     "word": "indicate",
-    "meaning": "表明",
+    "meaning": "顯示；表示；註明",
     "partOfSpeech": "verb",
     "sentences": [
-      "The latest data indicate that the economy is recovering. 最新數據顯示經濟正在復甦。",
-      "Please indicate your preference on the application form. 請在申請表上標明您的偏好。"
+      "The survey results indicate that most students prefer to study at home. 調查結果顯示，多數學生比較喜歡在家讀書。",
+      "Please indicate your preferred time on the form. 請在表單上註明你希望的時間。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -39068,7 +39100,7 @@
   },
   {
     "word": "indication",
-    "meaning": "指示",
+    "meaning": "跡象、顯示、指示",
     "partOfSpeech": "noun",
     "sentences": [
       "The latest data provide a clear indication of economic recovery. 最新數據提供了經濟復甦的明確指示（跡象）。",
@@ -39824,7 +39856,7 @@
   },
   {
     "word": "indigenous",
-    "meaning": "土著的、本地的",
+    "meaning": "原住民的；本土的、原生的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The museum has a large collection of art from indigenous cultures around the world. 這家博物館收藏了大量來自世界各地土著（原住民）文化的藝術品。",
@@ -42040,8 +42072,12 @@
   },
   {
     "word": "individual",
-    "meaning": "個人",
+    "meaning": "（形容詞）個人的、個別的、單獨的；（名詞）個人、個體",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Each individual student in the class has unique talents. 班上的每一位學生都擁有獨特的才華。",
       "The company provides customized services for individuals. 公司為個人提供量身打造的服務。"
@@ -42052,14 +42088,14 @@
       "juniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -43007,7 +43043,7 @@
   },
   {
     "word": "indoors",
-    "meaning": "室內",
+    "meaning": "在室內",
     "partOfSpeech": "adverb",
     "sentences": [
       "It's raining outside, so the children decided to play indoors. 外面在下雨，所以孩子們決定在室內玩耍。",
@@ -51123,7 +51159,7 @@
   },
   {
     "word": "inferior",
-    "meaning": "下",
+    "meaning": "較差的、劣等的、地位較低的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The quality of the new model was found to be inferior to the old. 新型號的品質被發現不如（劣於）舊款。",
@@ -53130,8 +53166,8 @@
     "meaning": "通貨膨脹",
     "partOfSpeech": "noun",
     "sentences": [
-      "The economist predicted a significant drop in the inflation rate. 經濟學家預測通膨（通貨膨脹）率將大幅下降。",
-      "High rates of inflation managing to affect the local economy now. 高通膨率現在竟然（能）影響到了當地經濟。"
+      "The economist predicted a significant drop in the inflation rate. 經濟學家預測通貨膨脹率將大幅下降。",
+      "Rising inflation has increased the cost of groceries and housing. 通貨膨脹加劇使食品雜貨和居住成本上升。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -53653,8 +53689,12 @@
   },
   {
     "word": "influence",
-    "meaning": "影響",
+    "meaning": "（名詞）影響、影響力；（動詞）影響、作用於",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Her parents have had a great influence on her life choices. 她的父母對她的人生選擇產生了極大的影響。",
       "The social media influencer shared her travel experiences. 社交媒體影響者分享了她的旅行經歷。"
@@ -53664,13 +53704,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -53743,11 +53783,11 @@
   },
   {
     "word": "influential",
-    "meaning": "有影響",
+    "meaning": "有影響力的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "She is a highly influential leader in the global tech industry. 她是全球科技產業中一位極具影響力（有影響）的領導者。",
-      "The book manages to be highly influential in the field of science. 這本書在科學領域竟然（能）具有極大的影響力。"
+      "She is a highly influential leader in the global tech industry. 她是全球科技產業中一位極具影響力的領導者。",
+      "That book became very influential in the field of science. 那本書在科學領域變得極具影響力。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -58324,7 +58364,7 @@
   },
   {
     "word": "ingredient",
-    "meaning": "成分",
+    "meaning": "食材、原料；成分、要素",
     "partOfSpeech": "noun",
     "sentences": [
       "Garlic is a key ingredient in many delicious Italian dishes now. 大蒜現在是許多美味義大利菜的主要食材（成分）。",
@@ -60570,8 +60610,12 @@
   },
   {
     "word": "initial",
-    "meaning": "最初的",
+    "meaning": "（形容詞）最初的、初期的；（名詞）字首、姓名首字母",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The project required a significant amount of initial investment. 該專案需要大量的初期（最初的）投資。",
       "Our initial reaction to the news was a sense of shock and doubt. 我們對該消息的最初反應是震驚與懷疑。"
@@ -60580,13 +60624,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -60730,7 +60774,7 @@
   },
   {
     "word": "initiative",
-    "meaning": "主動權、主動性",
+    "meaning": "主動性、主動權；倡議、新方案",
     "partOfSpeech": "noun",
     "sentences": [
       "She showed a lot of initiative by organizing the community festival. 她透過組織社區節慶展現了極大的主動性（首創精神）。",
@@ -61184,11 +61228,11 @@
   },
   {
     "word": "injure",
-    "meaning": "損傷",
+    "meaning": "使受傷、傷害、損害",
     "partOfSpeech": "verb",
     "sentences": [
-      "He managed to injure his leg while playing basketball yesterday. 他昨天打籃球時竟然弄傷了（損傷）腿。",
-      "Be careful not to injure yourself when using these sharp tools. 使用這些鋒利工具時小心別傷到（損傷）自己。"
+      "He injured his leg while playing basketball yesterday. 他昨天打籃球時弄傷了腿。",
+      "Be careful not to injure yourself when using these sharp tools. 使用這些鋒利工具時小心別傷到自己。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -61336,7 +61380,7 @@
   },
   {
     "word": "injustice",
-    "meaning": "不公平、非義",
+    "meaning": "不公平、不公正、不義",
     "partOfSpeech": "noun",
     "sentences": [
       "The organization works to fight against social injustice and poverty. 該組織致力於打擊社會不公（不公平）和貧困。",
@@ -62121,8 +62165,12 @@
   },
   {
     "word": "inland",
-    "meaning": "內地的、內陸的",
+    "meaning": "（形容詞）內陸的；（副詞）向內陸、在內陸",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The small village is located fifty miles inland from the beautiful coast. 那座小村莊位於距離美麗海岸五十英里的內陸。",
       "The expedition set out to explore the mysterious inland areas of the continent. 探險隊出發去探索這片大陸神秘的內地區域。"
@@ -62487,7 +62535,7 @@
   },
   {
     "word": "inn",
-    "meaning": "客棧",
+    "meaning": "小旅館、客棧",
     "partOfSpeech": "noun",
     "sentences": [
       "We stayed at a cozy little mountain inn during our vacation. 度假期間我們住在一間溫馨的山間小旅館。",
@@ -62497,13 +62545,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -62690,7 +62738,7 @@
   },
   {
     "word": "inner",
-    "meaning": "內",
+    "meaning": "內部的、內心的",
     "partOfSpeech": "adjective",
     "sentences": [
       "She decided to listen to her inner voice and follow her heart. 她決定傾聽內心的聲音，隨心而行。",
@@ -62700,13 +62748,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -62944,7 +62992,7 @@
   },
   {
     "word": "inning",
-    "meaning": "一局、執政期",
+    "meaning": "（棒球等）局、一局",
     "partOfSpeech": "noun",
     "sentences": [
       "The home team managed to score three runs in the final inning of the match. 主隊在比賽最後一局中設法拿下了三分。",
@@ -63069,7 +63117,7 @@
   },
   {
     "word": "innocent",
-    "meaning": "清白的",
+    "meaning": "清白的、無辜的；天真的、純真的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He was found to be completely innocent of all the accusations. 他被發現與所有指控完全無關（清白）。",
@@ -65831,23 +65879,27 @@
   },
   {
     "word": "input",
-    "meaning": "輸入",
+    "meaning": "（名詞）輸入；投入；意見；（動詞）輸入",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "The system requires some user input to process the data results. 該系統需要一些使用者輸入（資訊）來處理數據結果。",
-      "Everyone is encouraged to provide their personal input on project. 鼓勵每個人對這個專案提供個人意見（輸入）。"
+      "Everyone is encouraged to share their input on the project. 鼓勵每個人對這個專案提供意見。",
+      "Please input your password carefully to log in to the system. 請仔細輸入密碼以登入系統。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -67032,22 +67084,22 @@
     "meaning": "瘋狂的、荒唐的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "You must be insane to go out in this terrible weather without a coat. 這種鬼天氣不穿外套出門，你一定是瘋了。",
-      "The project required an insane amount of work and dedication to complete. 這個專案需要瘋狂的工作量 and 奉獻精神才能完成。"
+      "You must be insane to go out in this terrible weather without a coat. 這種惡劣天氣不穿外套出門，你一定是瘋了。",
+      "The project required an insane amount of work and dedication to complete. 這個專案需要極為龐大的工作量和奉獻精神才能完成。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -69277,8 +69329,13 @@
   },
   {
     "word": "inside",
-    "meaning": "裡面",
+    "meaning": "（介系詞）在……裡面；（副詞）在裡面；向內；（名詞）內部；裡面",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adverb",
+      "noun"
+    ],
     "sentences": [
       "Please wait inside the office until the manager is ready. 請在辦公室內等候，直到經理準備好。",
       "The cat is sleeping inside a cardboard box. 貓正睡在一個紙箱裡。"
@@ -69289,13 +69346,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -71210,20 +71267,20 @@
     "meaning": "靈感",
     "partOfSpeech": "noun",
     "sentences": [
-      "Nature managed to be a constant source of inspiration for her. 大自然竟然（能）一直是她持續的靈感來源。",
-      "His success managed to be an inspiration to all of his workers. 他的成功竟然（能）成為他所有員工的靈感。"
+      "Nature has always been a constant source of inspiration for her. 大自然一直是她源源不絕的靈感來源。",
+      "His success became an inspiration to all of his coworkers. 他的成功激勵了所有同事。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -71339,11 +71396,11 @@
   },
   {
     "word": "inspire",
-    "meaning": "啟發",
+    "meaning": "激勵、鼓舞、啟發",
     "partOfSpeech": "verb",
     "sentences": [
-      "The sunset was so beautiful that it managed to inspire the poet. 日落如此美麗，竟然（能）啟發了那位詩人。",
-      "She aims to inspire young people to pursue their own goals now. 她現在旨在激勵（啟發）年輕人追求他們自己的目標。"
+      "The beautiful sunset inspired the poet to write a new poem. 美麗的日落啟發那位詩人寫了一首新詩。",
+      "She aims to inspire young people to pursue their own goals. 她致力於激勵年輕人追求自己的目標。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -71683,10 +71740,10 @@
   },
   {
     "word": "installation",
-    "meaning": "安裝、裝置",
+    "meaning": "安裝；裝置",
     "partOfSpeech": "noun",
     "sentences": [
-      "The installation of the new software took about thirty minutes to complete. 新軟體的安裝了大約花了 30 分鐘完成。",
+      "The installation of the new software took about thirty minutes to complete. 新軟體的安裝大約花了三十分鐘完成。",
       "The art installation in the city center features several large sculptures. 市中心的藝術裝置包含了幾座大型雕塑。"
     ],
     "difficultyLevel": 5,
@@ -71780,8 +71837,12 @@
   },
   {
     "word": "instant",
-    "meaning": "立即的",
+    "meaning": "（形容詞）立即的、即時的、即溶的；（名詞）瞬間、片刻",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The new mobile application provides instant language translation. 這款新行動應用程式提供即時語言翻譯。",
       "She made a cup of instant coffee before heading to work. 她在上班前泡了一杯即時咖啡。"
@@ -71993,7 +72054,7 @@
   },
   {
     "word": "instead",
-    "meaning": "反而",
+    "meaning": "反而；替代、改為（常與 of 連用表「而不是」）",
     "partOfSpeech": "adverb",
     "sentences": [
       "I decided to walk to work instead of taking the crowded bus. 我決定走路去上班，而不是搭擁擠的公車。",
@@ -72266,8 +72327,8 @@
     "meaning": "本能",
     "partOfSpeech": "noun",
     "sentences": [
-      "The mother bird's protective instinct manages to be very strong. 母鳥的保護本能（天性）竟然非常強烈。",
-      "He decided to follow his gut instinct and accept the job offer. 他決定聽從直覺（本能）並接受這份工作。"
+      "The mother bird's protective instinct is very strong. 母鳥的保護本能非常強烈。",
+      "He decided to follow his gut instinct and accept the job offer. 他決定聽從直覺，接受這份工作機會。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -72428,8 +72489,12 @@
   },
   {
     "word": "institute",
-    "meaning": "機構、學院",
+    "meaning": "（名詞）機構、學院、研究所；（動詞）建立、制定、實行",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He works as a researcher at a major scientific institute in the city center. 他在市中心的一家主要科學研究機構擔任研究員。",
       "The government decided to institute new laws to protect the environment. 政府決定制定新法律來保護環境。"
@@ -72766,7 +72831,7 @@
   },
   {
     "word": "instruct",
-    "meaning": "指示",
+    "meaning": "指示、指導、教導",
     "partOfSpeech": "verb",
     "sentences": [
       "The manager decided to instruct the team on the new procedure. 經理決定就新流程對團隊進行指導（指示）。",
@@ -72776,13 +72841,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -72859,7 +72924,7 @@
   },
   {
     "word": "instruction",
-    "meaning": "操作說明",
+    "meaning": "操作說明、指示（常用複數）；教學、指導",
     "partOfSpeech": "noun",
     "sentences": [
       "Please read the instructions carefully before you start. 開始前請仔細閱讀說明。",
@@ -72870,13 +72935,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -72944,23 +73009,23 @@
   },
   {
     "word": "instructor",
-    "meaning": "講師",
+    "meaning": "講師、教練、指導員",
     "partOfSpeech": "noun",
     "sentences": [
-      "He works as a successful yoga instructor at a local community. 他在當地社區擔任成功的瑜伽教練（講師）。",
-      "The flight instructor managed to navigate through the heavy storm. 飛行教練竟然駕駛飛機穿過了強大暴風雨。"
+      "He works as a yoga instructor at a local community center. 他在當地社區中心擔任瑜伽教練。",
+      "The flight instructor calmly guided the student through the landing. 飛行教練冷靜地指導學員完成降落。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -72995,7 +73060,7 @@
   },
   {
     "word": "instrument",
-    "meaning": "樂器",
+    "meaning": "樂器；儀器、工具",
     "partOfSpeech": "noun",
     "sentences": [
       "She is a very talented musician who plays several instruments. 她是一位非常有才華的音樂家，會演奏好幾種樂器。",
@@ -73852,8 +73917,12 @@
   },
   {
     "word": "insult",
-    "meaning": "侮辱",
+    "meaning": "（名詞）侮辱、辱罵（讀作 /ˈɪnsʌlt/）；（動詞）侮辱、辱罵（讀作 /ɪnˈsʌlt/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She felt a sense of deep insult after his rude behavior today. 聽到他今天粗魯的行為後，她感到受到了深深的侮辱。",
       "Don't try to insult people; try to stay polite and professional. 不要試圖侮辱人；試著保持禮貌且專業。"
@@ -75305,7 +75374,7 @@
   },
   {
     "word": "integrity",
-    "meaning": "誠實、正直",
+    "meaning": "誠實、正直；完整、完整性",
     "partOfSpeech": "noun",
     "sentences": [
       "He is a man of great integrity who always keeps his word and does the right thing. 他是一個非常正直（誠實）的人，總是守信並做正確的事。",
@@ -75583,8 +75652,12 @@
   },
   {
     "word": "intellectual",
-    "meaning": "知識分子",
+    "meaning": "（形容詞）智力的、知識的、需動腦的；（名詞）知識分子",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "She took a deep interest in intellectual property law at college. 她在大學對知識（知識分子）產權法產生了濃厚興趣。",
       "The university aims to promote intellectual growth and research. 該大學旨在推廣知識（知識分子）成長與研究。"
@@ -75746,7 +75819,7 @@
   },
   {
     "word": "intelligence",
-    "meaning": "智力",
+    "meaning": "智力、智慧；情報",
     "partOfSpeech": "noun",
     "sentences": [
       "Artificial intelligence is a rapidly evolving field with potential. 人工智慧（智力）是一個具有潛力且發展迅速的領域。",
@@ -76223,23 +76296,23 @@
   },
   {
     "word": "intend",
-    "meaning": "打算",
+    "meaning": "打算、意圖",
     "partOfSpeech": "verb",
     "sentences": [
-      "I didn't intend to hurt your feelings; I'm truly sorry for that. 我不是故意（打算）要傷妳的感情；我真的很抱歉。",
-      "The company manages to intend to launch its new products soon. 公司竟然打算近期推出其新產品。"
+      "I didn't intend to hurt your feelings; I'm truly sorry. 我不是故意要傷你的感情，真的很抱歉。",
+      "The company intends to launch its new products next month. 公司打算下個月推出新產品。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -76553,7 +76626,7 @@
   },
   {
     "word": "intense",
-    "meaning": "激烈的",
+    "meaning": "強烈的、劇烈的、激烈的、密集的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The researchers are conducting an intense study on human health. 研究人員正進行一項關於人類健康的密集（激烈的）研究。",
@@ -76706,8 +76779,8 @@
     "meaning": "強度",
     "partOfSpeech": "noun",
     "sentences": [
-      "The researchers are measuring the intensity of the light signals. 研究人員正測量光信號的強度。",
-      "The intensity of the storm managed to increase significantly tonight. 暴風雨的強度今晚竟然顯著增加了。"
+      "The researchers are measuring the intensity of the light signals. 研究人員正在測量光訊號的強度。",
+      "The intensity of the storm increased significantly tonight. 暴風雨的強度今晚顯著增加了。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -76767,8 +76840,12 @@
   },
   {
     "word": "intent",
-    "meaning": "意圖、目的",
+    "meaning": "（名詞）意圖、目的；（形容詞）專注的、熱衷的、一心一意的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "It was not my intent to offend anyone with my comments at the party. 我並非有意（意圖）在派對上的言論中冒犯任何人。",
       "She was so intent on her work that she didn't hear me enter the room. 她如此專心於工作，以至於沒聽到我進屋。"
@@ -77059,7 +77136,7 @@
   },
   {
     "word": "interact",
-    "meaning": "相互影響",
+    "meaning": "互動、交流；相互影響",
     "partOfSpeech": "verb",
     "sentences": [
       "The system allows users to interact with each other in real time. 該系統允許使用者彼此即時互動（相互影響）。",
@@ -77076,7 +77153,7 @@
   },
   {
     "word": "interaction",
-    "meaning": "交互作用",
+    "meaning": "互動、交流；交互作用",
     "partOfSpeech": "noun",
     "sentences": [
       "Social interaction is essential for human health and well-being. 社交互動（交互作用）對於人類健康與福祉至關重要。",
@@ -81935,8 +82012,12 @@
   },
   {
     "word": "interest",
-    "meaning": "興趣",
+    "meaning": "（名詞）興趣；利益；利息；（動詞）使感興趣",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She has a great interest in learning foreign languages. 她對學習外語有很大的興趣。",
       "The history of ancient Egypt has always sparked my interest. 古埃及歷史一直能激發我的興趣。"
@@ -82319,23 +82400,23 @@
   },
   {
     "word": "interfere",
-    "meaning": "干涉；干擾",
+    "meaning": "干涉、干擾",
     "partOfSpeech": "verb",
     "sentences": [
-      "Don't interfere in other people's personal business and affairs. 不要干涉別人的私事。",
-      "The loud noise from the street managed to interfere with my work. 街道上的噪音干擾了我的工作。"
+      "Don't interfere in other people's personal business. 不要干涉別人的私事。",
+      "The loud noise from the street interfered with my work. 街道上的噪音干擾了我的工作。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -84032,8 +84113,12 @@
   },
   {
     "word": "interior",
-    "meaning": "內部的、室內的",
+    "meaning": "（形容詞）內部的、室內的；（名詞）內部、內陸",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The interior design of the apartment is very modern and stylish. 公寓的室內設計非常現代且時尚。",
       "The expedition set out to explore the mysterious interior of the continent. 探險隊出發去探索這片大陸神秘的內地。"
@@ -86592,11 +86677,11 @@
   },
   {
     "word": "intermediate",
-    "meaning": "中間的",
+    "meaning": "中間的、中級的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The course is specifically designed for intermediate English learner. 該課程是專門為中級（中間的）英文學習者設計的。",
-      "She is currently at an intermediate level in her piano studies now. 她目前的鋼琴學習正處於中級水平。"
+      "The course is specifically designed for intermediate English learners. 該課程是專門為中級英文學習者設計的。",
+      "She is currently at an intermediate level in her piano studies. 她目前的鋼琴學習正處於中級程度。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -90651,11 +90736,11 @@
   },
   {
     "word": "interpret",
-    "meaning": "解釋",
+    "meaning": "解釋、詮釋；口譯",
     "partOfSpeech": "verb",
     "sentences": [
-      "Can you help me interpret the meaning of this complex English poem? 你能幫我解釋這首複雜英文詩的含義嗎？",
-      "The computer program managing to interpret the data automatically. 電腦程式竟然（能）自動解釋數據。"
+      "Can you help me interpret the meaning of this English poem? 你能幫我解釋這首英文詩的含義嗎？",
+      "The software can interpret the data automatically. 這套軟體可以自動解讀這些數據。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -92336,11 +92421,11 @@
   },
   {
     "word": "interrupt",
-    "meaning": "打斷",
+    "meaning": "打斷、中斷",
     "partOfSpeech": "verb",
     "sentences": [
       "It's considered very rude to interrupt someone while they are speaking. 在別人講話時打斷對方被認為是非常粗魯的。",
-      "The heavy rain managed to interrupt the outdoor music festival. 大雨竟然打斷了這場戶外音樂節。"
+      "The heavy rain interrupted the outdoor music festival. 大雨中斷了這場戶外音樂節。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -96082,8 +96167,12 @@
   },
   {
     "word": "interview",
-    "meaning": "面試",
+    "meaning": "（名詞）面試；採訪；（動詞）面試；採訪",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He has a job interview at a big tech company tomorrow. 他明天在一家大型科技公司有工作面試。",
       "The journalist conducted an interview with the famous author. 記者對那位著名寫作人進行了採訪。"
@@ -96094,13 +96183,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -97790,7 +97879,7 @@
     "meaning": "語調、聲調",
     "partOfSpeech": "noun",
     "sentences": [
-      "Learning the correct intonation is essential for master English speaking. 學習正確的語調對於掌握英語口語至關重要。",
+      "Learning the correct intonation is essential for mastering spoken English. 學習正確的語調對於掌握英語口說至關重要。",
       "The teacher corrected the student's intonation during the oral presentation. 老師在口頭報告期間糾正了學生的語調。"
     ],
     "difficultyLevel": 6,
@@ -102488,8 +102577,12 @@
   },
   {
     "word": "intrigue",
-    "meaning": "引起興趣、陰謀",
+    "meaning": "（動詞）引起……的興趣、激起好奇心；（名詞）陰謀、密謀",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The mysterious ancient ruins have always intrigued archaeologists. 神秘的古代遺址一直吸引著（引起興趣）考古學家。",
       "The story is filled with political intrigue and unexpected plot twists. 這個故事充滿了政治陰謀和出人意料的情節轉折。"
@@ -105523,11 +105616,11 @@
   },
   {
     "word": "invade",
-    "meaning": "入侵",
+    "meaning": "入侵、侵犯",
     "partOfSpeech": "verb",
     "sentences": [
-      "The army managed to invade the territory after a long conflict now. 軍隊在長期衝突後現在竟然（能）入侵了領地。",
-      "Don't try to invade other people's privacy; it is considered rude. 不要試圖侵犯（入侵）他人的隱私；這被認為是不禮貌的。"
+      "The army invaded the neighboring territory after a long conflict. 軍隊在長期衝突後入侵了鄰近領土。",
+      "Don't try to invade other people's privacy; it is considered rude. 不要試圖侵犯他人的隱私，這被認為是不禮貌的。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -106111,23 +106204,23 @@
   },
   {
     "word": "invasion",
-    "meaning": "入侵",
+    "meaning": "入侵、侵襲",
     "partOfSpeech": "noun",
     "sentences": [
-      "The discovery of fire managed to stop the invasion of predators. 火的發現竟然（能）阻止了捕食者的入侵。",
-      "The company is facing a sudden invasion of new global competitors. 公司正面臨新全球競爭對手的突然入侵（湧入）。"
+      "The discovery of fire helped early humans prevent attacks and invasions by predators. 火的發現幫助早期人類防範掠食者的侵襲。",
+      "The company is facing a sudden invasion of new global competitors. 公司正面臨全球新競爭對手的突然湧入。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -107205,8 +107298,12 @@
   },
   {
     "word": "invertebrate",
-    "meaning": "無脊椎的；無脊椎動物",
+    "meaning": "（名詞）無脊椎動物；（形容詞）無脊椎的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The class learned how an invertebrate moves without a backbone. 這堂課學到無脊椎動物如何在沒有脊骨的情況下移動。",
       "A worm is a simple invertebrate. 蟲是一種簡單的無脊椎動物。"
@@ -107431,22 +107528,26 @@
   },
   {
     "word": "invest(ment)",
-    "meaning": "投資；投資行為",
+    "meaning": "（動詞）投資（invest）；（名詞）投資、投資額（investment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The form invest(ment) describes putting money into a plan. 許多家庭會投資金錢以應付未來需要。",
-      "People use invest(ment) when discussing future financial growth. 她打算明智地投資一部分存款。"
+      "Many families invest money to prepare for future needs. 許多家庭會投資金錢以應付未來需要。",
+      "The new factory is a major investment in the local economy. 這座新工廠是對當地經濟的一項重大投資。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -108676,7 +108777,7 @@
   },
   {
     "word": "invitation",
-    "meaning": "邀請函",
+    "meaning": "邀請、邀請函",
     "partOfSpeech": "noun",
     "sentences": [
       "Thank you for the invitation to your birthday party next Friday. 謝謝妳邀請我參加下週五的生日派對。",
@@ -109495,22 +109596,26 @@
   },
   {
     "word": "involve(ment)",
-    "meaning": "涉及；參與",
+    "meaning": "（動詞）涉及、包含、使參與（involve）；（名詞）參與、牽連（involvement）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The form involve(ment) describes taking part in something. 好的計畫會讓每位家人都參與其中。",
-      "People use involve(ment) when discussing active participation. 這份工作可能涉及週末出差。"
+      "This job may involve working on weekends and traveling abroad. 這份工作可能涉及週末加班與出國出差。",
+      "His active involvement in the community project inspired many neighbors. 他積極參與社區計畫激勵了許多鄰居。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -111194,11 +111299,11 @@
   },
   {
     "word": "Ioni",
-    "meaning": "伊奧尼，名字；人名",
+    "meaning": "伊奧尼（人名）",
     "partOfSpeech": "noun",
     "sentences": [
-      "Ioni was written on the invitation card. 請柬上寫著伊奧尼這個名字。",
-      "The lesson met a student named Ioni. 班上遇到一位名叫伊奧尼的學生。"
+      "Ioni was written on the invitation card. 邀請卡上寫著伊奧尼這個名字。",
+      "The class met a new student named Ioni. 班上遇到一位名叫伊奧尼的新同學。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -111749,8 +111854,12 @@
   },
   {
     "word": "Iowan",
-    "meaning": "愛荷華州人；愛荷華州的",
+    "meaning": "（名詞）愛荷華州人；（形容詞）愛荷華州的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The Iowan waved to the visitors from the porch. 那位愛荷華州居民在門廊上向訪客揮手。",
       "His family has lived in the state long enough to be called Iowan. 他的家族在那個州住得夠久，因此可算是愛荷華州人。"
@@ -112311,8 +112420,12 @@
   },
   {
     "word": "Iraqi",
-    "meaning": "伊拉克人；伊拉克的",
+    "meaning": "（名詞）伊拉克人；（形容詞）伊拉克的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "An Iraqi engineer helped design the bridge. 一位伊拉克工程師協助設計那座橋。",
       "The Iraqi delegation arrived in the morning. 伊拉克代表團早上抵達。"
@@ -114152,8 +114265,12 @@
   },
   {
     "word": "Irish",
-    "meaning": "愛爾蘭的；愛爾蘭人的",
+    "meaning": "（形容詞）愛爾蘭的；愛爾蘭人的；（名詞）愛爾蘭人；愛爾蘭語",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Irish music filled the hall during the festival. 節慶期間，愛爾蘭音樂充滿了整個大廳。",
       "They enjoyed an Irish meal with stew and bread. 他們享用了一頓有燉菜和麵包的愛爾蘭餐。"
@@ -114499,11 +114616,11 @@
   },
   {
     "word": "Irma",
-    "meaning": "Irma，女性名字",
+    "meaning": "艾瑪（女子名）",
     "partOfSpeech": "noun",
     "sentences": [
-      "Irma wrote her name at the top of the page. 這個名字把自己的名字寫在頁面頂端。",
-      "My aunt Irma visited us last summer. 我的姨媽這個名字去年夏天來看我們。"
+      "Irma wrote her name at the top of the page. 艾瑪把自己的名字寫在頁面頂端。",
+      "My aunt Irma visited us last summer. 我的阿姨艾瑪去年夏天來看我們。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -114568,8 +114685,12 @@
   },
   {
     "word": "iron",
-    "meaning": "鐵",
+    "meaning": "（名詞）鐵；熨斗；（動詞）熨、燙（衣物）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The old gate was made of strong and heavy wrought iron. 那扇舊門是由結實笨重的鍛鐵製成的。",
       "She used an electric iron to smooth the wrinkles on her shirt. 她用電熨斗燙平襯衫上的皺褶。"
@@ -120552,7 +120673,7 @@
   },
   {
     "word": "irritate",
-    "meaning": "使惱怒、發炎",
+    "meaning": "使惱怒、惹怒；刺激（皮膚、眼睛等）",
     "partOfSpeech": "verb",
     "sentences": [
       "The loud music from the neighbor's party began to irritate him. 鄰居派對上震耳欲聾的音樂開始讓他感到惱怒。",
@@ -120922,11 +121043,11 @@
   },
   {
     "word": "Irvin",
-    "meaning": "男性名字；姓氏",
-    "partOfSpeech": "proper noun",
+    "meaning": "歐文（男子名或姓氏）",
+    "partOfSpeech": "noun",
     "sentences": [
-      "Irvin arrived early for the interview. 男性名字很早就來面試了。",
-      "My neighbor's last name is Irvin. 我鄰居的姓氏是男性名字。"
+      "Irvin arrived early for the interview. 歐文很早就來面試了。",
+      "My neighbor's last name is Irvin. 我鄰居的姓氏是歐文。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -120941,11 +121062,11 @@
   },
   {
     "word": "Irving",
-    "meaning": "男性名字；姓氏",
-    "partOfSpeech": "proper noun",
+    "meaning": "爾文、歐文（男子名或姓氏）",
+    "partOfSpeech": "noun",
     "sentences": [
-      "Irving wrote a note to his mentor. 男性名字給老師寫了一張便條。",
-      "The family met Mr; Irving at the station. 這家人在車站遇見了男性名字先生。"
+      "Irving wrote a note to his mentor. 爾文給導師寫了一張便條。",
+      "The family met Mr. Irving at the station. 這家人在車站遇見了爾文先生。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -121029,11 +121150,11 @@
   },
   {
     "word": "Irwin",
-    "meaning": "男性名字；姓氏",
-    "partOfSpeech": "proper noun",
+    "meaning": "歐文（男子名或姓氏）",
+    "partOfSpeech": "noun",
     "sentences": [
-      "Irwin packed his bag before the trip. 男性名字在旅行前收好了行李。",
-      "The letter was addressed to Mr; Irwin. 這封信是寄給男性名字先生的。"
+      "Irwin packed his bag before the trip. 歐文在旅行前收好了行李。",
+      "The letter was addressed to Mr. Irwin. 這封信是寄給歐文先生的。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -121067,11 +121188,11 @@
   },
   {
     "word": "Isaac",
-    "meaning": "男性名字",
-    "partOfSpeech": "proper noun",
+    "meaning": "艾薩克、以撒（男子名）",
+    "partOfSpeech": "noun",
     "sentences": [
-      "Isaac waved from across the street. 男性名字從街對面揮手。",
-      "The mentor called Isaac to the front. 老師叫男性名字到前面來。"
+      "Isaac waved from across the street. 艾薩克從街對面揮手。",
+      "The mentor called Isaac to the front. 導師叫艾薩克到前面來。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -121086,11 +121207,11 @@
   },
   {
     "word": "Isabel",
-    "meaning": "女性名字",
-    "partOfSpeech": "proper noun",
+    "meaning": "伊莎貝爾（女子名）",
+    "partOfSpeech": "noun",
     "sentences": [
-      "Isabel left a message on the desk. 女性名字在桌上留了訊息。",
-      "We met Isabel after the concert. 音樂會後我們見到了女性名字。"
+      "Isabel left a message on the desk. 伊莎貝爾在桌上留了訊息。",
+      "We met Isabel after the concert. 音樂會後我們見到了伊莎貝爾。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -121139,11 +121260,11 @@
   },
   {
     "word": "Isabella",
-    "meaning": "女性名字",
-    "partOfSpeech": "proper noun",
+    "meaning": "伊莎貝拉（女子名）",
+    "partOfSpeech": "noun",
     "sentences": [
-      "Isabella smiled at the camera. 女性名字對著鏡頭微笑。",
-      "Our guide said Isabella would join us later. 我們的導遊說女性名字稍後會加入。"
+      "Isabella smiled at the camera. 伊莎貝拉對著鏡頭微笑。",
+      "Our guide said Isabella would join us later. 我們的導遊說伊莎貝拉稍後會加入。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -121158,11 +121279,11 @@
   },
   {
     "word": "Isabelle",
-    "meaning": "女性名字",
-    "partOfSpeech": "proper noun",
+    "meaning": "伊莎貝爾（女子名）",
+    "partOfSpeech": "noun",
     "sentences": [
-      "Isabelle brought snacks for the lesson. 女性名字為全班帶來了點心。",
-      "The email from Isabelle arrived late. 女性名字寄來的電子郵件晚了才到。"
+      "Isabelle brought snacks for the lesson. 伊莎貝爾為這堂課帶來了點心。",
+      "The email from Isabelle arrived late. 伊莎貝爾寄來的電子郵件晚了才到。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -127848,11 +127969,11 @@
   },
   {
     "word": "isolate",
-    "meaning": "隔離",
+    "meaning": "隔離、孤立",
     "partOfSpeech": "verb",
     "sentences": [
-      "The doctor decided to isolate the patient to prevent the spread now. 醫生決定現在隔離病人以防止傳播。",
-      "The small village managing to be isolated from the rest of world. 那個小村莊竟然（能）與世隔絕（隔離）了。"
+      "The doctor decided to isolate the patient to prevent the virus from spreading. 醫生決定隔離病人以防止病毒傳播。",
+      "The small village is isolated from the rest of the world by high mountains. 那座小村莊被高山阻隔，與世隔絕。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -131738,8 +131859,8 @@
   },
   {
     "word": "Israel",
-    "meaning": "以色列；中東國家以色列",
-    "partOfSpeech": "proper noun",
+    "meaning": "以色列",
+    "partOfSpeech": "noun",
     "sentences": [
       "Israel borders several other countries in the Middle East. 以色列與中東多個國家接壤。",
       "Many travelers visit Israel to see its historic sites. 很多旅客會到以色列參觀歷史遺跡。"
@@ -131755,8 +131876,12 @@
   },
   {
     "word": "Israeli",
-    "meaning": "以色列人；以色列的，來自以色列的",
+    "meaning": "（名詞）以色列人；（形容詞）以色列的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "An Israeli shared her view at the meeting. 一位以色列人在會議上分享了她的看法。",
       "The Israeli team arrived early for the event. 那支以色列隊伍很早就抵達了活動現場。"
@@ -132025,8 +132150,12 @@
   },
   {
     "word": "issue",
-    "meaning": "問題；議題",
+    "meaning": "（名詞）議題、問題；（刊物）期；（動詞）發行、發布、核發",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The broken lock became an issue for the tenant. 損壞的門鎖成了房客的問題。",
       "We discussed the issue calmly over dinner. 我們晚餐時平靜地討論那個議題。"
@@ -132035,13 +132164,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -132350,8 +132479,12 @@
   },
   {
     "word": "Istrian",
-    "meaning": "伊斯特里亞的；伊斯特里亞居民",
+    "meaning": "（形容詞）伊斯特里亞的；（名詞）伊斯特里亞居民",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "She studied Istrian history at the university. 她在大學研究伊斯特里亞歷史。",
       "The market sold Istrian olive oil and cheese. 那個市集販售伊斯特里亞橄欖油和起司。"
@@ -132506,8 +132639,8 @@
     "meaning": "它；它的；它本身",
     "partOfSpeech": "pronoun",
     "sentences": [
-      "English uses it (its, itself) for a thing. 英語用它來指稱事物。",
-      "When a child points, it (its, itself) can replace a noun. 孩子指向物品時，它可以取代名詞。"
+      "It is a wonderful day to take a walk in the park. 今天是在公園散步的美好一天。",
+      "The cat licked its paws and curled itself into a ball. 貓舔了舔牠的爪子，把身體蜷縮成一團。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -132515,12 +132648,12 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -132537,11 +132670,11 @@
   },
   {
     "word": "Ita",
-    "meaning": "女性名字伊塔；亦可作專名使用",
-    "partOfSpeech": "proper noun",
+    "meaning": "伊塔（女子名）",
+    "partOfSpeech": "noun",
     "sentences": [
       "Ita smiled when her name was called. 當有人叫到伊塔的名字時，她笑了。",
-      "Ita is a short and distinctive name. 女性名字伊塔是一個簡短而有辨識度的名字。"
+      "Ita is a short and distinctive name. 伊塔是一個簡短而有辨識度的名字。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -133275,8 +133408,12 @@
   },
   {
     "word": "itch",
-    "meaning": "癢、渴望",
+    "meaning": "（動詞）發癢；渴望；（名詞）發癢、癢處；渴望",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The mosquito bite on my arm began to itch and became very red. 我手臂上的蚊子叮咬處開始發癢，變得很紅。",
       "She had a sudden itch to travel around the world after graduating. 大學畢業後，她突然有一種渴望（心癢難耐）想去環遊世界。"
@@ -133286,14 +133423,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -133497,7 +133634,7 @@
   },
   {
     "word": "item",
-    "meaning": "物品",
+    "meaning": "物品；項目",
     "partOfSpeech": "noun",
     "sentences": [
       "Please check each item on the list carefully. 請檢查清單上的每個項目。",

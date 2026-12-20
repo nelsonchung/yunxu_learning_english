@@ -2684,7 +2684,7 @@
   },
   {
     "word": "tackle",
-    "meaning": "應對、處理",
+    "meaning": "應對、處理；擒抱、攔截",
     "partOfSpeech": "verb",
     "sentences": [
       "The government is introducing new measures to tackle environmental pollution. 政府正在推出新措施以應對（處理）環境污染。",
@@ -2982,21 +2982,21 @@
     "meaning": "戰術；為達成目標而採取的具體策略",
     "partOfSpeech": "noun",
     "sentences": [
-      "The coach changed the team's tactic(s) before the final. 教練在決賽前改變了球隊的戰術。",
-      "The campaign used several tactic(s) to reach younger voters. 那場競選採用幾種策略來接觸年輕選民。"
+      "The coach changed the team's tactics before the final. 教練在決賽前改變了球隊的戰術。",
+      "The campaign used several tactics to reach younger voters. 那場競選採用幾種策略來接觸年輕選民。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -4009,8 +4009,12 @@
   },
   {
     "word": "tag",
-    "meaning": "標籤；標記",
+    "meaning": "（名詞）標籤、標記、吊牌；（動詞）加標籤、標記",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Tag numbers matched the bags on the airport cart. 標籤號碼與機場推車上的行李相符。",
       "Tag design makes the clothing size easy to read. 標籤設計讓衣服尺寸容易辨讀。"
@@ -5029,23 +5033,27 @@
   },
   {
     "word": "tailor",
-    "meaning": "裁縫",
+    "meaning": "（名詞）裁縫、裁縫師；（動詞）量身訂做、調整以適應",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The skilled tailor made a beautiful custom suit for his client. 技術精湛的裁縫師為客戶製作了一套漂亮的訂製西裝。",
-      "We need to tailor our marketing strategy to suit local tastes. 我們需要量身打造（裁縫）我們的行銷策略以符合當地口味。"
+      "We need to tailor our marketing strategy to suit local tastes. 我們需要調整行銷策略，以符合當地口味。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -5926,7 +5934,7 @@
   },
   {
     "word": "take",
-    "meaning": "拿",
+    "meaning": "拿；帶走；搭乘；花費（時間）",
     "partOfSpeech": "verb",
     "sentences": [
       "Take the blue folder to the office before lunch. 午餐前把藍色資料夾拿到辦公室。",
@@ -6755,7 +6763,7 @@
   },
   {
     "word": "talent",
-    "meaning": "天賦",
+    "meaning": "天賦、才能；人才",
     "partOfSpeech": "noun",
     "sentences": [
       "She has a remarkable natural talent for playing the piano and violin. 她有一種非凡的彈鋼琴與拉小提琴的天賦。",
@@ -6765,13 +6773,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -7184,8 +7192,12 @@
   },
   {
     "word": "talk",
-    "meaning": "說話；交談；討論",
+    "meaning": "（動詞）說話；交談；討論；（名詞）談話；演講",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "We need to talk about the new project. 我們需要討論新專案。",
       "She likes to talk to her friends after school. 她喜歡放學後和朋友聊天。"
@@ -7196,13 +7208,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -7383,8 +7395,8 @@
     "meaning": "高的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "Tall markings were visible under the lens. 鏡下可見高的標記。",
-      "Tall features appeared on the specimen. 標本上出現了高的特徵。"
+      "My brother is very tall and plays basketball well. 我哥哥很高，籃球打得很好。",
+      "There are many tall buildings in the city center. 市中心有很多高樓大廈。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -9177,11 +9189,15 @@
   },
   {
     "word": "tame",
-    "meaning": "馴服",
+    "meaning": "（形容詞）馴服的、溫順的；（動詞）馴服、制伏",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
-      "Tame markings were visible under the lens. 鏡下可見馴服的標記。",
-      "Tame features appeared on the specimen. 標本上出現了馴服的特徵。"
+      "The wild horse became tame after months of gentle training. 這匹野馬經過數月的溫和訓練後變得溫順。",
+      "It took the trainer a long time to tame the young lion. 馴獸師花了很長時間才馴服這隻小獅子。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -9830,8 +9846,13 @@
   },
   {
     "word": "tan",
-    "meaning": "曬黑、棕褐色",
+    "meaning": "（動詞）曬黑、把（獸皮）鞣製成革；（名詞）棕褐色、日曬後的古銅色皮膚；（形容詞）棕褐色的、茶褐色的",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "She decided to lie on the beach and tan herself during her holiday. 她決定在假期裡躺在海灘上曬黑（曬太陽）。",
       "He has a beautiful golden tan after spending two weeks in southern France. 在法國南部待了兩週後，他曬出了一身漂亮的金色棕褐色。"
@@ -10766,8 +10787,12 @@
   },
   {
     "word": "tangle",
-    "meaning": "纏結、混亂",
+    "meaning": "（動詞）纏結、打結、使糾纏；（名詞）纏結、混亂",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Tangle the loose cables behind the desk if you pile them carelessly. 不慎堆放鬆散的纜線，就會使它們纏結在書桌後方。",
       "Tangle the thread around the spindle before the machine starts. 機器啟動前，先讓線纏繞在紡錘上。"
@@ -10777,14 +10802,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -12574,8 +12599,12 @@
   },
   {
     "word": "tap",
-    "meaning": "輕敲",
+    "meaning": "（動詞）輕敲、輕拍、開發利用；（名詞）輕敲、水龍頭",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He gave a gentle tap on the door before entering the manager's office. 他在進入經理辦公室前輕輕敲了敲門。",
       "Please remember to turn off the water tap tightly after use. 請記得在使用後將水龍頭關緊。"
@@ -12584,13 +12613,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -12775,7 +12804,7 @@
   },
   {
     "word": "tape",
-    "meaning": "磁帶",
+    "meaning": "膠帶；磁帶；錄音帶",
     "partOfSpeech": "noun",
     "sentences": [
       "I used some adhesive tape to fix the broken box. 我用一些膠帶修好了那個壞掉的盒子。",
@@ -12787,13 +12816,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -15018,8 +15047,12 @@
   },
   {
     "word": "target",
-    "meaning": "目標",
+    "meaning": "（名詞）目標、靶子；（動詞）以……為目標、瞄準",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The company reached its sales target for the first quarter. 公司達成了第一季度的銷售目標。",
       "The archer carefully aimed his arrow at the center of the target. 弓箭手小心地將箭對準目標的中心。"
@@ -15029,13 +15062,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -18204,8 +18237,12 @@
   },
   {
     "word": "taste",
-    "meaning": "味道；味覺；品味",
+    "meaning": "（名詞）味道；味覺；品味；（動詞）品嚐；嘗起來",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The soup has a rich taste. 那碗湯味道濃郁。",
       "She has excellent taste in music. 她的音樂品味很好。"
@@ -18427,7 +18464,7 @@
   },
   {
     "word": "tasty",
-    "meaning": "可口",
+    "meaning": "可口的、美味的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The restaurant is famous for its tasty and authentic traditional dishes. 這家餐廳以其美味地道的傳統菜餚聞名。",
@@ -21087,8 +21124,12 @@
   },
   {
     "word": "tax",
-    "meaning": "稅",
+    "meaning": "（名詞）稅、稅金；（動詞）課稅、對……徵稅",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The price does not include tax. 這個價格不含稅。",
       "Everyone must file their tax forms by the deadline. 每個人都必須在期限前申報稅務表格。"
@@ -21479,11 +21520,11 @@
   },
   {
     "word": "taxicab/taxi/cab",
-    "meaning": "出租車；計程車",
+    "meaning": "計程車",
     "partOfSpeech": "noun",
     "sentences": [
-      "A taxicab/taxi/cab took us from the station to the hotel. 一輛計程車載我們從車站到旅館。",
-      "The airport sign explains where to find a taxicab/taxi/cab. 機場標誌說明了在哪裡可以找到計程車。"
+      "A taxi took us from the station to the hotel. 一輛計程車載我們從車站到旅館。",
+      "The airport sign explains where to find a cab. 機場標誌說明了在哪裡可以找到計程車。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -23327,8 +23368,12 @@
   },
   {
     "word": "tear",
-    "meaning": "裂口；眼淚",
+    "meaning": "（名詞）眼淚（讀作 /tɪr/）；裂口、撕痕（讀作 /ter/）；（動詞）撕破、撕裂、扯開（讀作 /ter/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "There is a tear in my shirt. 我的襯衫上有一道裂口。",
       "A tear rolled down her cheek. 一滴眼淚滑下她的臉頰。"
@@ -23682,7 +23727,7 @@
   },
   {
     "word": "tease",
-    "meaning": "逗",
+    "meaning": "逗、戲弄、取笑",
     "partOfSpeech": "verb",
     "sentences": [
       "Don't tease your younger brother; it's not a very nice thing to do. 不要逗（戲弄）妳弟弟；那不是件好事。",
@@ -25625,7 +25670,7 @@
   },
   {
     "word": "teenage",
-    "meaning": "十幾歲的",
+    "meaning": "十幾歲的、青少年的",
     "partOfSpeech": "adjective",
     "sentences": [
       "She is currently going through her teenage years and exploring her identity. 她目前正處於青少年時期，並在探索自己的認同。",
@@ -25645,8 +25690,8 @@
     "meaning": "青少年",
     "partOfSpeech": "noun",
     "sentences": [
-      "Teenager's bicycle was parked beside the gym. 青少年的自行車停在體育館旁。",
-      "Teenager volunteers taught younger children to swim. 青少年志工教年幼的孩子游泳。"
+      "The teenager's bicycle was parked beside the gym. 那位青少年的自行車停在體育館旁。",
+      "Teenage volunteers taught younger children to swim. 青少年志工教年幼的孩子游泳。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -28712,8 +28757,8 @@
     "meaning": "電話；電話機",
     "partOfSpeech": "noun",
     "sentences": [
-      "The telephone/phone rang while I was cooking. 我做飯時電話響了。",
-      "She left her telephone/phone beside the bed. 她把電話放在床邊。"
+      "The phone rang while I was cooking. 我做飯時電話響了。",
+      "She left her telephone beside the bed. 她把電話放在床邊。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -29709,8 +29754,8 @@
     "meaning": "電視；電視機",
     "partOfSpeech": "noun",
     "sentences": [
-      "The television/TV showed a live football match. 電視正在播放足球比賽直播。",
-      "We moved the television/TV away from the sunny window. 我們把電視移離有陽光的窗戶。"
+      "The TV showed a live football match. 電視正在播放足球比賽直播。",
+      "We moved the television away from the sunny window. 我們把電視移離有陽光的窗戶。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -33241,7 +33286,7 @@
   },
   {
     "word": "tend",
-    "meaning": "趨向",
+    "meaning": "趨向、往往；照料、照顧",
     "partOfSpeech": "verb",
     "sentences": [
       "Tend the garden every weekend to keep it healthy. 每個週末照料花園，讓植物維持健康。",
@@ -33294,7 +33339,7 @@
   },
   {
     "word": "tendency",
-    "meaning": "趨勢",
+    "meaning": "趨勢；傾向",
     "partOfSpeech": "noun",
     "sentences": [
       "She has a tendency to worry too much. 她有過度擔心的傾向。",
@@ -35173,8 +35218,12 @@
   },
   {
     "word": "tense",
-    "meaning": "緊張的；繃緊的",
+    "meaning": "（形容詞）緊張的、繃緊的；（名詞）（文法）時態",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The atmosphere became tense when the results were announced. 宣布結果時，氣氛變得緊張。",
       "His shoulders were tense after hours at the desk. 他坐在書桌前數小時後，肩膀變得繃緊。"
@@ -38504,8 +38553,12 @@
   },
   {
     "word": "terminal",
-    "meaning": "終端；航廈",
+    "meaning": "（名詞）航廈、終端機、終點站；（形容詞）末期的、晚期的、終點的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Terminal gates opened before the morning flight. 航廈登機門在早班機起飛前開放。",
       "Terminal screen displayed the command output. 終端機螢幕顯示了指令輸出。"
@@ -40277,7 +40330,7 @@
   },
   {
     "word": "terrific",
-    "meaning": "了不起",
+    "meaning": "了不起的、極好的",
     "partOfSpeech": "adjective",
     "sentences": [
       "We had a terrific time at the concert last night; it was amazing! 我們昨晚在音樂會上玩得很開心；簡直太棒了！",
@@ -40669,8 +40722,12 @@
   },
   {
     "word": "terrorist",
-    "meaning": "恐怖分子",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）恐怖分子；（形容詞）恐怖分子的、恐怖主義的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Police arrested a suspected terrorist. 警方逮捕了一名恐怖分子嫌疑人。",
       "The terrorist attack shocked the country. 恐怖攻擊震驚全國。"
@@ -41606,8 +41663,12 @@
   },
   {
     "word": "test",
-    "meaning": "測試；檢驗",
+    "meaning": "（名詞）測驗；考試；測試；（動詞）測試；檢驗",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Test results showed that the bridge could bear the load. 測試結果顯示這座橋能承受負載。",
       "Test score improved after three weeks of practice. 練習三週後，測驗分數提高了。"
@@ -42398,13 +42459,13 @@
       "general"
     ]
   },
-    {
-      "word": "testimony",
-      "meaning": "證詞；證言",
+  {
+    "word": "testimony",
+    "meaning": "證詞；證言",
     "partOfSpeech": "noun",
     "sentences": [
-        "Her testimony helped explain what happened that night. 她的證詞有助於釐清那晚發生的事。",
-        "The witness gave testimony during the trial. 證人在審判期間作證。"
+      "Her testimony helped explain what happened that night. 她的證詞有助於釐清那晚發生的事。",
+      "The witness gave testimony during the trial. 證人在審判期間作證。"
     ],
     "audienceTags": [
       "general"
@@ -48269,8 +48330,12 @@
   },
   {
     "word": "text",
-    "meaning": "文字；書面內容",
+    "meaning": "（名詞）文字、書面內容、課文、簡訊；（動詞）傳簡訊給",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The text explains how the machine works. 這段文字解釋機器如何運作。",
       "She highlighted the key sentence in the text. 她在文字中標出關鍵句。"
@@ -48348,25 +48413,29 @@
   },
   {
     "word": "textile",
-    "meaning": "紡織品、織物",
+    "meaning": "（名詞）紡織品、織物；（形容詞）紡織的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
-      "Textile drew attention during the lecture. 課堂講解中，紡織品、織物引起了注意。",
-      "Textile belongs to this group in the guide. 指南將紡織品、織物歸入這個類群。"
+      "The country is famous for its high-quality silk and cotton textiles. 該國以其高品質的絲綢與棉織品聞名。",
+      "She studied textile design at college and now works in fashion. 她在大學主修織品設計，現在從事時尚產業。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -48572,11 +48641,11 @@
   },
   {
     "word": "texture",
-    "meaning": "質地、口感",
+    "meaning": "質地、口感、紋理",
     "partOfSpeech": "noun",
     "sentences": [
-      "Texture appears on the museum label. 博物館標籤上列有質地、口感。",
-      "Texture was visible under the microscope. 顯微鏡下可以看見質地、口感。"
+      "The soup has a smooth and creamy texture that everyone loves. 這道湯有著大家都喜歡的滑順濃郁口感。",
+      "She touched the silk scarf and admired its soft texture. 她摸了摸這條絲巾，讚賞它柔軟的質地。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -50942,13 +51011,13 @@
       "collegeSignals"
     ]
   },
-    {
-      "word": "thanksgiving",
-      "meaning": "感謝；感恩；（Thanksgiving）感恩節",
+  {
+    "word": "thanksgiving",
+    "meaning": "感謝；感恩；（Thanksgiving）感恩節",
     "partOfSpeech": "noun",
     "sentences": [
-        "The family gathered for Thanksgiving dinner. 全家人聚在一起吃感恩節晚餐。",
-        "She offered thanksgiving for the safe return of her friend. 她為朋友平安歸來表達感謝。"
+      "The family gathered for Thanksgiving dinner. 全家人聚在一起吃感恩節晚餐。",
+      "She offered thanksgiving for the safe return of her friend. 她為朋友平安歸來表達感謝。"
     ],
     "audienceTags": [
       "general"
@@ -51175,8 +51244,12 @@
   },
   {
     "word": "that",
-    "meaning": "（連接詞）引導子句；常不直接翻譯",
+    "meaning": "（連接詞）引導子句（常不直接翻譯）；（代名詞）那；那個",
     "partOfSpeech": "conjunction",
+    "partsOfSpeech": [
+      "conjunction",
+      "pronoun"
+    ],
     "sentences": [
       "I believe that she is telling the truth. 我相信她說的是實話。",
       "He said that the train was late. 他說火車誤點了。"
@@ -53312,7 +53385,7 @@
     "partOfSpeech": "noun",
     "sentences": [
       "The police are investigating the theft of several rare historical artifacts. 警方正在調查幾件稀有歷史文物的盜竊案。",
-      "Identify theft is a growing concern in the modern digital age. 身分盜竊在現代數位時代是一個日益嚴重的問題。"
+      "Identity theft is a growing concern in the modern digital age. 身分盜竊在現代數位時代是一個日益嚴重的問題。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -55598,13 +55671,13 @@
       "collegeSignals"
     ]
   },
-    {
-      "word": "theologian",
-      "meaning": "神學家",
+  {
+    "word": "theologian",
+    "meaning": "神學家",
     "partOfSpeech": "noun",
     "sentences": [
-        "The theologian wrote a book about faith. 那位神學家寫了一本關於信仰的書。",
-        "A theologian spoke to the students about religious history. 一位神學家向學生談論宗教史。"
+      "The theologian wrote a book about faith. 那位神學家寫了一本關於信仰的書。",
+      "A theologian spoke to the students about religious history. 一位神學家向學生談論宗教史。"
     ],
     "schoolLevels": [
       "college"
@@ -64105,8 +64178,8 @@
     "meaning": "大腿",
     "partOfSpeech": "noun",
     "sentences": [
-      "Thigh was visible under the microscope. 顯微鏡下可以看見大腿。",
-      "Thigh was recorded in the survey notes. 調查筆記中記錄了大腿。"
+      "The runner pulled a muscle in his right thigh during the race. 這名跑者在比賽中拉傷了右大腿的肌肉。",
+      "We ordered grilled chicken thighs with roasted vegetables for dinner. 我們晚餐點了烤雞腿排配烤蔬菜。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -64601,11 +64674,11 @@
   },
   {
     "word": "thin",
-    "meaning": "薄的",
+    "meaning": "薄的；瘦的；細的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "Thin markings stood out on the specimen. 標本上的標記呈現薄的特徵。",
-      "Thin leaves covered the stem. 呈薄的特徵的葉片覆蓋著莖。"
+      "The ice on the lake is too thin to walk on. 湖面上的冰太薄，不能走在上面。",
+      "She is tall and thin, with long brown hair. 她又高又瘦，留著棕色長髮。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -64957,7 +65030,7 @@
   },
   {
     "word": "think",
-    "meaning": "思考",
+    "meaning": "認為；思考；想",
     "partOfSpeech": "verb",
     "sentences": [
       "I think that we should start the project as soon as possible. 我認為我們應該儘快開始這個專案。",
@@ -64969,13 +65042,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -66898,10 +66971,10 @@
   },
   {
     "word": "thirst",
-    "meaning": "口渴",
+    "meaning": "口渴；渴望",
     "partOfSpeech": "noun",
     "sentences": [
-      "The long hike in the hot sun managed to create an intense thirst. 在烈日下的長途健行竟然讓人感到極度口渴。",
+      "The long hike in the hot sun gave him an intense thirst. 在烈日下長途健行讓他感到極度口渴。",
       "His thirst for knowledge led him to pursue a PhD at a top university. 他對知識的渴望促使他在一所頂尖大學攻讀博士學位。"
     ],
     "difficultyLevel": 3,
@@ -70259,11 +70332,15 @@
   },
   {
     "word": "thousand",
-    "meaning": "千；一千個",
+    "meaning": "（名詞）千；（形容詞）一千的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Thousand-dollar bills are difficult to spend in small shops. 千美元鈔票很難在小商店使用。",
-      "Thousand people filled the stadium for the final. 一千人擠滿了體育場觀看決賽。"
+      "A thousand people filled the stadium for the final. 一千人擠滿了體育場觀看決賽。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -70908,8 +70985,12 @@
   },
   {
     "word": "thread",
-    "meaning": "線",
+    "meaning": "（名詞）線、絲線、脈絡；（動詞）穿線於、穿過",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She used a fine silk thread to sew the loose button on her shirt. 她用一根細絲線縫好了襯衫上鬆掉的扣子。",
       "I lost the thread of the conversation because I was distracted. 我因為分心而跟不上（丟失了線索）談話的內容。"
@@ -71291,11 +71372,11 @@
   },
   {
     "word": "threaten",
-    "meaning": "威脅",
+    "meaning": "威脅、預示（壞事）",
     "partOfSpeech": "verb",
     "sentences": [
-      "The dark clouds managing to threaten a sudden and heavy rainstorm. 烏雲竟然威脅著一場突如其來的暴雨。",
-      "The factory's closure managed to threaten the local economy. 工廠的倒閉竟然威脅到了當地經濟。"
+      "The dark clouds threatened a sudden and heavy rainstorm. 烏雲預示著一場突如其來的暴雨即將來臨。",
+      "The factory's closure threatens the local economy. 工廠的倒閉威脅到了當地經濟。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -72009,13 +72090,13 @@
       "collegeSignals"
     ]
   },
-    {
-      "word": "thrice",
-      "meaning": "三次；三倍（較正式或文學用語）",
-      "partOfSpeech": "adverb",
+  {
+    "word": "thrice",
+    "meaning": "三次；三倍（較正式或文學用語）",
+    "partOfSpeech": "adverb",
     "sentences": [
-        "She knocked thrice before opening the door. 她敲了三下才開門。",
-        "The warning was repeated thrice in the announcement. 公告中把這項警告重複了三次。"
+      "She knocked thrice before opening the door. 她敲了三下才開門。",
+      "The warning was repeated thrice in the announcement. 公告中把這項警告重複了三次。"
     ],
     "schoolLevels": [
       "college"
@@ -72179,8 +72260,12 @@
   },
   {
     "word": "thrill",
-    "meaning": "激動、興奮",
+    "meaning": "（名詞）興奮、激動、刺激；（動詞）使興奮、使激動",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "They felt a great thrill of excitement as the plane took off. 飛機起飛時，他們感到一陣強烈的興奮（激動）。",
       "It was a thrill to meet the world-famous author in person. 能親自見到那位世界聞名的作家真是讓人興奮。"
@@ -72624,7 +72709,7 @@
   },
   {
     "word": "throat",
-    "meaning": "喉",
+    "meaning": "喉嚨",
     "partOfSpeech": "noun",
     "sentences": [
       "I have a sore throat and a slight fever today. 我今天喉嚨痛且有點發燒。",
@@ -73613,7 +73698,7 @@
   },
   {
     "word": "through",
-    "meaning": "透過",
+    "meaning": "穿過；通過；透過",
     "partOfSpeech": "preposition",
     "sentences": [
       "They walked through the forest to reach the small village. 他們穿過森林到達那個小村莊。",
@@ -73767,8 +73852,12 @@
   },
   {
     "word": "throughout",
-    "meaning": "在整個期間；遍及各處",
+    "meaning": "（介係詞）遍及、在整個……期間；（副詞）自始至終、到處",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "It rained throughout the night. 雨下了一整晚。",
       "Small shops are found throughout the town. 鎮上到處都有小商店。"
@@ -74100,8 +74189,12 @@
   },
   {
     "word": "thrust",
-    "meaning": "猛推、要旨",
+    "meaning": "（動詞）猛推、猛插、塞；（名詞）猛推、要旨、主旨",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He thrust the heavy door open and walked quickly into the room. 他猛地推開沈重的門，快步走進房間。",
       "The main thrust of her argument was that we need more education. 她論點的要旨（重點）是我們需要更多的教育。"
@@ -74701,8 +74794,8 @@
     "meaning": "大拇指",
     "partOfSpeech": "noun",
     "sentences": [
-      "Thumb presses the small button on the remote. 大拇指按下遙控器上的小按鈕。",
-      "Thumb joint swelled after the fall. 跌倒後，大拇指關節腫了起來。"
+      "He pressed the small button on the remote with his thumb. 他用大拇指按下遙控器上的小按鈕。",
+      "His thumb joint swelled up after the fall. 跌倒後，他的大拇指關節腫了起來。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -75078,8 +75171,12 @@
   },
   {
     "word": "thunder",
-    "meaning": "雷聲；打雷",
+    "meaning": "（名詞）雷、雷聲；（動詞）打雷、轟鳴",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The thunder woke me up at midnight. 半夜的雷聲把我吵醒了。",
       "Dark clouds gathered before the thunder began. 打雷前，烏雲聚了起來。"
@@ -79719,8 +79816,12 @@
   },
   {
     "word": "tick",
-    "meaning": "勾號、滴答聲",
+    "meaning": "（名詞）勾號、滴答聲；（動詞）打勾、發出滴答聲",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please put a tick next to the correct answer on the worksheet. 請在工作表上的正確答案旁邊打勾。",
       "The loud tick of the clock was the only sound in the quiet room. 鬧鐘響亮的滴答聲是安靜房間裡唯一的聲音。"
@@ -80610,11 +80711,11 @@
   },
   {
     "word": "tide",
-    "meaning": "潮",
+    "meaning": "潮、潮汐、潮流",
     "partOfSpeech": "noun",
     "sentences": [
-      "We took a pleasant walk along the beach at low tide this morning. 我們今天早上在退潮時沿著海灘進行了一次愉快的散步。",
-      "The rising tide managed to wash away the children's sandcastles. 上漲的潮水竟然沖走了孩子們的沙堡。"
+      "We took a pleasant walk along the beach at low tide this morning. 我們今天早上在退潮時沿著海灘愉快地散步。",
+      "The rising tide washed away the children's sandcastles. 上漲的潮水沖走了孩子們的沙堡。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -80934,25 +81035,25 @@
       "collegeSignals"
     ]
   },
-    {
-      "word": "tidily",
-      "meaning": "整齊地；整潔地",
+  {
+    "word": "tidily",
+    "meaning": "整齊地；整潔地",
     "partOfSpeech": "adverb",
     "sentences": [
-        "He folded his clothes tidily and put them in a drawer. 他把衣服摺整齊，放進抽屜裡。",
-        "The books were arranged tidily on the shelf. 書本整整齊齊地排在架上。"
+      "He folded his clothes tidily and put them in a drawer. 他把衣服摺整齊，放進抽屜裡。",
+      "The books were arranged tidily on the shelf. 書本整整齊齊地排在架上。"
     ],
     "audienceTags": [
       "general"
     ]
   },
-    {
-      "word": "tidiness",
-      "meaning": "整潔；整齊",
+  {
+    "word": "tidiness",
+    "meaning": "整潔；整齊",
     "partOfSpeech": "noun",
     "sentences": [
-        "The tidiness of her desk made it easy to find things. 她的書桌很整齊，所以找東西很方便。",
-        "His tidiness impressed everyone in the shared office. 他整潔有條理的習慣令共用辦公室的每個人印象深刻。"
+      "The tidiness of her desk made it easy to find things. 她的書桌很整齊，所以找東西很方便。",
+      "His tidiness impressed everyone in the shared office. 他整潔有條理的習慣令共用辦公室的每個人印象深刻。"
     ],
     "schoolLevels": [
       "college"
@@ -81102,8 +81203,12 @@
   },
   {
     "word": "tie",
-    "meaning": "領帶",
+    "meaning": "（名詞）領帶；平手；（動詞）綁；繫；打平",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He wore a clean white shirt and a blue tie for the interview. 他穿了一件乾淨的白襯衫並繫上藍領帶去面試。",
       "The game ended in a tie, so they had to play overtime. 比賽以平局告終，所以他們必須進行延長賽。"
@@ -81664,11 +81769,11 @@
   },
   {
     "word": "tiger",
-    "meaning": "虎（Panthera tigris），貓科大型食肉哺乳動物，原產於亞洲",
+    "meaning": "老虎",
     "partOfSpeech": "noun",
     "sentences": [
-      "Tiger grew beside the stream during the field survey. 田野調查時，溪邊發現了虎（Panthera tigris），貓科大型食肉哺乳動物，原產於亞洲。",
-      "Tiger showed clear features in the dawn photographs. 黎明拍攝的照片清楚呈現了虎（Panthera tigris），貓科大型食肉哺乳動物，原產於亞洲的特徵。"
+      "We saw a big tiger sleeping at the zoo yesterday. 我們昨天在動物園看到一隻大老虎在睡覺。",
+      "The tiger is the largest member of the cat family. 老虎是貓科動物中體型最大的成員。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -81977,8 +82082,12 @@
   },
   {
     "word": "tight",
-    "meaning": "緊的",
+    "meaning": "（形容詞）緊的、緊繃的、緊湊的；（副詞）緊緊地、牢固地",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "These new shoes are a bit too tight; I need a larger size. 這些新鞋有點太緊了；我需要大一號的。",
       "Please make sure that you keep a tight grip on the handrail. 請確保妳緊緊握住扶手。"
@@ -82653,11 +82762,15 @@
   },
   {
     "word": "tile",
-    "meaning": "形狀規則的黏土或其他材料板，用於覆蓋或裝飾表面，如屋頂瓦、琉璃瓦、爐瓦、地毯瓦等",
+    "meaning": "（名詞）磁磚、瓦片；（動詞）鋪磁磚、覆蓋瓦片",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "Tile rested on the workbench during the demonstration. 示範期間，工作臺上放著形狀規則的黏土或其他材料板，用於覆蓋或裝飾表面，如屋頂瓦、琉璃瓦、爐瓦、地毯瓦等。",
-      "Tile was recorded beside the other specimens. 研究人員把形狀規則的黏土或其他材料板，用於覆蓋或裝飾表面，如屋頂瓦、琉璃瓦、爐瓦、地毯瓦等和其他標本一起記錄下來。"
+      "We chose white ceramic tiles for the bathroom floor. 我們為浴室地板選了白色的磁磚。",
+      "The heavy storm blew several tiles off the old roof. 強烈的風暴吹掉了舊屋頂上的幾片瓦片。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -82972,8 +83085,14 @@
   },
   {
     "word": "till",
-    "meaning": "直到；收銀機；耕作",
+    "meaning": "（介係詞）直到……為止；（連接詞）直到；（名詞）收銀機；（動詞）耕作",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "conjunction",
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "We waited till the rain stopped. 我們等到雨停才離開。",
       "The cashier put the receipt in the till. 收銀員把收據放進收銀機。"
@@ -83346,11 +83465,15 @@
   },
   {
     "word": "tilt",
-    "meaning": "（及物）傾斜或傾斜（某物）；傾斜",
+    "meaning": "（動詞）傾斜、使傾斜；（名詞）傾斜、傾角",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Tilt the sample before the next test. 下一項測試前，先對樣本進行（及物）傾斜或傾斜（某物）；傾斜的處理。",
-      "Tilt the mixture slowly under controlled heat. 在受控加熱下，慢慢對混合物進行（及物）傾斜或傾斜（某物）；傾斜的處理。"
+      "Please tilt the mirror slightly so I can see better. 請把鏡子稍微傾斜一點，這樣我比較看得清楚。",
+      "The old painting hung at a slight tilt on the wall. 那幅舊畫在牆上稍微歪斜著掛著。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -84324,7 +84447,7 @@
   },
   {
     "word": "time",
-    "meaning": "時間",
+    "meaning": "時間；次數",
     "partOfSpeech": "noun",
     "sentences": [
       "What time is it now? It's half past seven. 現在幾點了？七點半。",
@@ -85453,11 +85576,11 @@
   },
   {
     "word": "tin",
-    "meaning": "（不可數）一種具有延展性、延展性、耐腐蝕的金屬元素，原子序為 50，符號為 Sn",
+    "meaning": "錫；馬口鐵罐、罐頭",
     "partOfSpeech": "noun",
     "sentences": [
-      "Tin rested on the workbench during the demonstration. 示範期間，工作臺上放著（不可數）一種具有延展性、延展性、耐腐蝕的金屬元素，原子序為 50，符號為 Sn。",
-      "Tin was recorded beside the other specimens. 研究人員把（不可數）一種具有延展性、延展性、耐腐蝕的金屬元素，原子序為 50，符號為 Sn和其他標本一起記錄下來。"
+      "Many food cans are coated with a thin layer of tin to prevent rust. 許多食品罐頭會鍍上一層薄錫以防止生鏽。",
+      "She kept her favorite cookies in a small metal tin. 她把自己最喜歡的餅乾裝在一個小鐵罐裡。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -87901,11 +88024,11 @@
   },
   {
     "word": "tip",
-    "meaning": "某物的極端，尤其是尖的；例如鉛筆的尖頭",
+    "meaning": "尖端；小費；秘訣；提示",
     "partOfSpeech": "noun",
     "sentences": [
-      "Tip rested on the workbench during the demonstration. 示範期間，工作臺上放著某物的極端，尤其是尖的；例如鉛筆的尖頭。",
-      "Tip was recorded beside the other specimens. 研究人員把某物的極端，尤其是尖的；例如鉛筆的尖頭和其他標本一起記錄下來。"
+      "The tip of my pencil broke while I was writing. 我寫字的時候鉛筆筆尖斷了。",
+      "Don't forget to leave a tip for the waiter. 別忘了留小費給服務生。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -88496,8 +88619,12 @@
   },
   {
     "word": "tiptoe",
-    "meaning": "踮著腳走",
+    "meaning": "（動詞）踮著腳走；（名詞）腳尖",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "She began to tiptoe across the room, trying not to wake the sleeping baby. 她開始踮著腳穿過房間，免得吵醒熟睡的寶寶。",
       "He stood on tiptoe to see over the crowd and watch the colorful parade. 他踮起腳尖，想越過人群看那場色彩繽紛的遊行。"
@@ -88779,8 +88906,12 @@
   },
   {
     "word": "tire",
-    "meaning": "使疲倦；變累；輪胎",
+    "meaning": "（動詞）使疲倦、變累；（名詞）輪胎",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Long meetings tire me quickly. 漫長的會議很快就讓我累了。",
       "Check the tire before we drive home. 開車回家前，先檢查輪胎。"
@@ -89505,11 +89636,11 @@
   },
   {
     "word": "tissue",
-    "meaning": "衛生紙；生物組織",
+    "meaning": "面紙、衛生紙；（生物）組織",
     "partOfSpeech": "noun",
     "sentences": [
-      "The lab placed tissue in a sealed sample tray. 實驗室把這種材料放進密封的樣品盤。",
-      "The technician used tissue to test the new instrument. 技術員用這種材料測試新儀器。"
+      "Could you pass me a tissue? I think I am going to sneeze. 可以遞給我一張面紙嗎？我覺得我要打噴嚏了。",
+      "Scientists examined the muscle tissue under a microscope. 科學家在顯微鏡下檢視肌肉組織。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -92454,8 +92585,12 @@
   },
   {
     "word": "toast",
-    "meaning": "吐司；烤麵包；乾杯祝酒",
+    "meaning": "（名詞）吐司、烤麵包、祝酒；（動詞）烤（麵包）、舉杯祝酒",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I had toast and eggs for breakfast. 我早餐吃了吐司和蛋。",
       "He raised his glass for a toast. 他舉杯祝酒。"
@@ -93472,8 +93607,12 @@
   },
   {
     "word": "today",
-    "meaning": "今天",
+    "meaning": "（副詞）今天；（名詞）今天",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "noun"
+    ],
     "sentences": [
       "What is the date today? It's Tuesday, March 3rd. 今天日期是幾號？三月三日週二。",
       "I have a lot of work to finish today, so I'm very busy. 我今天有很多工作要完成，所以我非常忙。"
@@ -93728,11 +93867,11 @@
   },
   {
     "word": "toe",
-    "meaning": "腳趾；腳的趾端",
+    "meaning": "腳趾",
     "partOfSpeech": "noun",
     "sentences": [
-      "Toe hurt after the runner kicked the stone. 跑者踢到石頭後，腳趾開始疼痛。",
-      "Toe curled inside the warm wool sock. 腳趾蜷縮在溫暖的羊毛襪裡。"
+      "Her toe hurt after she kicked the stone. 踢到石頭後，她的腳趾開始疼痛。",
+      "His toes curled inside the warm wool socks. 他的腳趾蜷縮在溫暖的羊毛襪裡。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -95670,13 +95809,13 @@
       "collegeSignals"
     ]
   },
-    {
-      "word": "tollbooth",
-      "meaning": "收費亭；收費站的亭子",
+  {
+    "word": "tollbooth",
+    "meaning": "收費亭；收費站的亭子",
     "partOfSpeech": "noun",
     "sentences": [
-        "The driver stopped at the tollbooth to pay. 司機在收費亭前停車繳費。",
-        "A new tollbooth opened on the highway last month. 高速公路上個月啟用了一座新的收費亭。"
+      "The driver stopped at the tollbooth to pay. 司機在收費亭前停車繳費。",
+      "A new tollbooth opened on the highway last month. 高速公路上個月啟用了一座新的收費亭。"
     ],
     "schoolLevels": [
       "college"
@@ -96557,8 +96696,8 @@
     "meaning": "番茄",
     "partOfSpeech": "noun",
     "sentences": [
-      "Tomato ripened on the sunny kitchen windowsill. 番茄在陽光充足的廚房窗台上成熟了。",
-      "Tomato gave the stew a bright color and mild acidity. 番茄讓燉菜呈現鮮明色澤與溫和酸味。"
+      "The tomato ripened on the sunny kitchen windowsill. 這顆番茄在陽光充足的廚房窗台上成熟了。",
+      "Tomatoes gave the stew a bright color and mild acidity. 番茄讓燉菜呈現鮮明色澤與溫和酸味。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -96576,8 +96715,8 @@
     "meaning": "墳墓；墓塚",
     "partOfSpeech": "noun",
     "sentences": [
-      "Tomb was carved into the limestone hillside for the royal family. 墳墓被鑿在石灰岩山坡中，供王室家族使用。",
-      "Tomb remained sealed until archaeologists documented the entrance. 墳墓一直封閉，直到考古學家記錄入口為止。"
+      "The tomb was carved into the limestone hillside for the royal family. 這座墳墓被鑿在石灰岩山坡中，供王室家族使用。",
+      "The tomb remained sealed until archaeologists documented the entrance. 這座墳墓一直封閉著，直到考古學家記錄入口為止。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -97373,8 +97512,12 @@
   },
   {
     "word": "tomorrow",
-    "meaning": "明天",
+    "meaning": "（副詞）明天；（名詞）明天",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "noun"
+    ],
     "sentences": [
       "I have an important meeting with the manager tomorrow morning. 我明天早上要和經理開一個重要的會議。",
       "Tomorrow is a public holiday, so all the banks will be closed. 明天是公眾假期，所以所有銀行都會關門。"
@@ -97385,13 +97528,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -97549,8 +97692,8 @@
     "meaning": "噸；重量單位",
     "partOfSpeech": "noun",
     "sentences": [
-      "Ton was the unit used to record the gravel shipment. 噸是記錄碎石貨運量所使用的單位。",
-      "Ton was used on the shipping form to record the cargo weight. 運輸表格用噸記錄貨物重量。"
+      "The truck was carrying more than ten tons of gravel to the site. 這輛卡車運載了超過十噸的碎石前往工地。",
+      "Cargo weight is usually recorded in tons on the shipping form. 運輸表格上通常以噸來記錄貨物重量。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -98517,8 +98660,12 @@
   },
   {
     "word": "tonight",
-    "meaning": "今晚",
+    "meaning": "（副詞）今晚；（名詞）今晚",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "noun"
+    ],
     "sentences": [
       "Would you like to go out for dinner with us tonight? 你今晚想和我們一起出去吃晚餐嗎？",
       "The stars are shining brightly in the clear night sky tonight. 今晚星星在晴朗的夜空中閃爍。"
@@ -100116,11 +100263,11 @@
   },
   {
     "word": "tooth",
-    "meaning": "齒；牙齒",
+    "meaning": "牙齒",
     "partOfSpeech": "noun",
     "sentences": [
-      "The tooth was placed near the garden. 齒；牙齒被放在花園附近。",
-      "A tooth appeared beside the ship deck. 一個齒；牙齒出現在船甲板旁。"
+      "Remember to brush your teeth after every meal. 記得每餐飯後要刷牙。",
+      "The little boy lost his first baby tooth yesterday. 小男孩昨天掉了他的第一顆乳牙。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -100743,8 +100890,12 @@
   },
   {
     "word": "top",
-    "meaning": "頂部",
+    "meaning": "（名詞）頂部；頂端；（形容詞）最高的；頂尖的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The hikers finally reached the top of the high mountain. 登山者終於到達了高山頂端。",
       "Please write your name at the top of the application form. 請在申請表頂端寫下你的姓名。"
@@ -103417,8 +103568,12 @@
   },
   {
     "word": "torment",
-    "meaning": "折磨、痛苦",
+    "meaning": "（名詞）折磨、痛苦（讀作 /ˈtɔːrment/）；（動詞）折磨、使痛苦（讀作 /tɔːrˈment/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The memory of the tragic incident continued to torment him for years. 那起慘烈事件的回憶在多年後依然折磨著他。",
       "Waiting for the results of the medical test was a week of pure torment. 等待醫療測試結果對他來說是痛苦（折磨）的一週。"
@@ -105723,8 +105878,12 @@
   },
   {
     "word": "torture",
-    "meaning": "酷刑",
+    "meaning": "（名詞）酷刑、折磨；（動詞）施以酷刑、折磨",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The prisoner said he had been subjected to torture. 那名囚犯說自己曾遭受酷刑。",
       "Waiting for the exam results felt like torture. 等待考試結果的過程簡直像折磨。"
@@ -106750,8 +106909,12 @@
   },
   {
     "word": "total",
-    "meaning": "全部的",
+    "meaning": "（形容詞）全部的；總計的；（名詞）總數；總計",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The total cost of the trip was more than we had expected. 這次旅行的總花費比我們預想的要多。",
       "What is the total number of students in your school? 你們學校總共有多少學生？"
@@ -107758,8 +107921,12 @@
   },
   {
     "word": "touch",
-    "meaning": "（動）碰觸；使人感動；（名）觸碰；觸覺；keep in touch 保持聯絡；a touch of 一點點、少許",
+    "meaning": "（動詞）碰觸；使人感動；（名詞）觸碰；觸覺；keep in touch 保持聯絡；a touch of 一點點、少許",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please do not touch the wet paint. 請不要碰未乾的油漆。",
       "I will keep in touch after I move. 我搬家後還會保持聯絡。"
@@ -108137,7 +108304,7 @@
   },
   {
     "word": "tough",
-    "meaning": "艱難的",
+    "meaning": "艱難的、強硬的、堅韌的",
     "partOfSpeech": "adjective",
     "sentences": [
       "It was a tough decision to make, but I think it was necessary. 那是一個艱難的決定，但我認為是必要的。",
@@ -108373,8 +108540,12 @@
   },
   {
     "word": "tour",
-    "meaning": "旅遊；參觀行程",
+    "meaning": "（名詞）旅遊、導覽、巡迴演出；（動詞）遊覽、巡迴、參觀",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "We joined a city tour in the morning. 我們早上參加了城市導覽。",
       "The band will start its tour next month. 那個樂團下個月開始巡迴演出。"
@@ -108384,14 +108555,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -108468,7 +108639,7 @@
   },
   {
     "word": "tourism",
-    "meaning": "旅遊",
+    "meaning": "旅遊業、觀光業",
     "partOfSpeech": "noun",
     "sentences": [
       "The local economy depends heavily on international tourism. 當地經濟嚴重依賴國際旅遊業。",
@@ -108485,11 +108656,11 @@
   },
   {
     "word": "tourist",
-    "meaning": "遊客",
+    "meaning": "遊客、觀光客",
     "partOfSpeech": "noun",
     "sentences": [
-      "Tourist asked the vendor for directions to the old lighthouse. 遊客向攤販詢問前往舊燈塔的方向。",
-      "Tourist photographed the painted doors before the rain began. 遊客在下雨前拍下了彩繪門。"
+      "A tourist asked the vendor for directions to the old lighthouse. 一名遊客向攤販詢問前往舊燈塔的方向。",
+      "The tourist photographed the painted doors before the rain began. 這名遊客在下雨前拍下了彩繪門。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -109100,11 +109271,15 @@
   },
   {
     "word": "tow",
-    "meaning": "拖帶；拖曳",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）拖、拖曳、牽引；（名詞）拖帶、拖曳",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Tow brought the disabled truck safely to the repair shop. 拖車把故障卡車安全帶到修理廠。",
-      "Tow was needed after the boat's engine stopped near the harbor. 船隻引擎在港口附近停止後，需要拖曳服務。"
+      "A tow truck pulled the disabled car safely to the repair shop. 一輛拖吊車把故障的車安全拖到修理廠。",
+      "The boat needed a tow after its engine stopped near the harbor. 船隻的引擎在港口附近熄火後需要拖曳。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -109195,8 +109370,8 @@
     "meaning": "朝向；對於",
     "partOfSpeech": "preposition",
     "sentences": [
-      "The phrase toward/towards the harbor appears on the sign. 標誌上出現朝向港口的片語。",
-      "The regional sign alternates between toward/towards the coast. 地區標誌交替使用朝向海岸的兩種拼法。"
+      "She walked slowly toward the harbor as the sun began to set. 當太陽開始下山時，她慢慢朝著港口走去。",
+      "The hikers headed towards the coast before the storm arrived. 登山客在暴風雨來臨前朝海岸前進。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -110503,7 +110678,7 @@
   },
   {
     "word": "toxic",
-    "meaning": "有毒的、中毒的",
+    "meaning": "有毒的、有害的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The chemical spill contaminated the river with toxic substances. 化學物質外洩使河流受到了有毒物質的污染。",
@@ -111786,7 +111961,7 @@
     "partOfSpeech": "noun",
     "sentences": [
       "Toy cars rolled under the sofa when the child kicked them. 玩具車被孩子踢到沙發底下滾了進去。",
-      "Toy kept the puppy busy during the long train ride. 玩具讓小狗在漫長的火車旅程中保持忙碌。"
+      "The toy kept the puppy busy during the long train ride. 這個玩具讓小狗在漫長的火車旅程中保持忙碌。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -112470,11 +112645,15 @@
   },
   {
     "word": "trace",
-    "meaning": "痕跡；微量；追蹤線索",
+    "meaning": "（名詞）痕跡、微量、線索；（動詞）追蹤、追溯、描繪",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "Trace of blue paint remained on the broken window frame. 破裂的窗框上仍留有藍色油漆的痕跡。",
-      "Trace led the ranger from the muddy path to the hidden nest. 這條線索讓護林員從泥濘小路找到隱藏的鳥巢。"
+      "A trace of blue paint remained on the broken window frame. 破裂的窗框上仍留有一點藍色油漆的痕跡。",
+      "The ranger traced the muddy tracks back to the hidden nest. 護林員循著泥濘的足跡找到了隱藏的鳥巢。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -114164,8 +114343,12 @@
   },
   {
     "word": "track",
-    "meaning": "軌道；小路；追蹤",
+    "meaning": "（名詞）軌道、跑道、小路、蹤跡；（動詞）追蹤、記錄",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The runners waited on the track. 跑者們在跑道上等候。",
       "This app can track your daily steps. 這個應用程式可以記錄你的每日步數。"
@@ -114973,8 +115156,12 @@
   },
   {
     "word": "trade",
-    "meaning": "貿易；交易；行業",
+    "meaning": "（名詞）貿易、交易、行業、手藝；（動詞）交易、買賣、交換",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The two countries increased trade last year. 這兩個國家去年增加了貿易往來。",
       "She learned the baking trade from her father. 她向父親學會了烘焙這門手藝。"
@@ -115035,25 +115222,25 @@
   },
   {
     "word": "trademark",
-    "meaning": "商標、特徵",
+    "meaning": "商標；顯著特徵",
     "partOfSpeech": "noun",
     "sentences": [
-      "Trademark has a note in the archive. 檔案中有一則關於商標、特徵的記錄。",
-      "Trademark appeared in the field sample. 田野樣本中出現了商標、特徵。"
+      "The company registered its new logo as an official trademark. 該公司將新標誌註冊為正式商標。",
+      "A warm smile is her trademark whenever she greets customers. 每次招呼顧客時，溫暖的微笑就是她的招牌特徵。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -115076,8 +115263,8 @@
     "meaning": "交易者；商人",
     "partOfSpeech": "noun",
     "sentences": [
-      "Trader belongs to this group in the guide. 指南將交易者；商人歸入這個類群。",
-      "Trader was listed beside related specimens. 相關標本旁列出了交易者；商人。"
+      "Local traders sold fresh spices and silk in the busy market. 當地商人在熱鬧的市集裡販售新鮮香料與絲綢。",
+      "She works as a stock trader at an international bank. 她在一家國際銀行擔任股票交易員。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -116761,8 +116948,12 @@
   },
   {
     "word": "trail",
-    "meaning": "蹤跡",
+    "meaning": "（名詞）步道、小徑、蹤跡、一串；（動詞）尾隨、追蹤、拖在後面",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The hikers followed the narrow mountain trail to the peak. 登山者順著狹窄的山路（蹤跡）登頂。",
       "The little puppy left a trail of muddy footprints on the floor. 小狗在地板上留下一串泥濘的腳印。"
@@ -116946,8 +117137,12 @@
   },
   {
     "word": "train",
-    "meaning": "火車",
+    "meaning": "（名詞）火車；（動詞）訓練",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "What time does the next train to Taipei leave the station? 下一班去台北的火車幾點開？",
       "Traveling by train is a great way to see the beautiful countryside. 搭火車旅行是觀賞美麗鄉村風景的好方法。"
@@ -116958,13 +117153,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -117293,8 +117488,8 @@
     "meaning": "特質、特性",
     "partOfSpeech": "noun",
     "sentences": [
-      "Trait drew attention during the lecture. 課堂講解中，特質、特性引起了注意。",
-      "Trait belongs to this group in the guide. 指南將特質、特性歸入這個類群。"
+      "Honesty is the most important trait I look for in a friend. 誠實是我在朋友身上最看重的特質。",
+      "Eye color is an inherited trait passed down from parents. 眼睛顏色是從父母遺傳下來的特徵。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -119727,7 +119922,7 @@
   },
   {
     "word": "transcript",
-    "meaning": "成績單、抄本",
+    "meaning": "成績單、逐字稿、抄本",
     "partOfSpeech": "noun",
     "sentences": [
       "Please submit your university transcript along with your job application. 請在求職申請中一併附上大學成績單。",
@@ -120241,8 +120436,12 @@
   },
   {
     "word": "transfer",
-    "meaning": "轉移、調動、轉帳、轉乘",
+    "meaning": "（名詞）轉移、調動、轉帳、轉乘（讀作 /ˈtrænsfɝː/）；（動詞）轉移、調動、轉帳、轉乘（讀作 /trænsˈfɝː/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He requested a transfer to the company's New York office to be closer to his family. 他請求調動到公司的紐約辦公室，以便離家人近一點。",
       "You can easily transfer money between your savings and checking accounts online. 您可以輕鬆地在網上將資金在儲蓄帳戶和支票帳戶之間進行轉帳。"
@@ -120251,13 +120450,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -121749,7 +121948,7 @@
     "meaning": "過渡、轉變",
     "partOfSpeech": "noun",
     "sentences": [
-      "The country is making a slow transition from a planned economy to a market economy. 該國正緩慢地從計畫經濟向市場經濟轉渡（轉變）。",
+      "The country is making a slow transition from a planned economy to a market economy. 該國正緩慢地從計畫經濟過渡到市場經濟。",
       "The transition to the new software system was smoother than we had expected. 向新軟體系統的過渡比我們預期的要順利。"
     ],
     "difficultyLevel": 5,
@@ -122791,10 +122990,10 @@
   },
   {
     "word": "transmission",
-    "meaning": "傳輸、傳染",
+    "meaning": "傳輸；傳播；傳染",
     "partOfSpeech": "noun",
     "sentences": [
-      "The transmission of the virus can be prevented by frequent hand washing. 病毒的傳播（傳染）可以通過勤洗手來預防。",
+      "The transmission of the virus can be prevented by frequent hand washing. 病毒的傳播（傳染）可以透過勤洗手來預防。",
       "The live transmission of the concert was watched by millions of people. 數百萬人觀看了這場音樂會的現場直播（播送）。"
     ],
     "difficultyLevel": 5,
@@ -124118,8 +124317,12 @@
   },
   {
     "word": "transplant",
-    "meaning": "移植、移種",
+    "meaning": "（動詞）移植、移種（讀作 /trænsˈplænt/）；（名詞）移植、移植器官（讀作 /ˈtrænsplænt/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The patient needed a heart transplant following the serious illness. 那名病患重病後需要接受心臟移植。",
       "We decided to transplant the small apple tree to a sunny spot in the garden. 我們決定把那棵小蘋果樹移種到花園裡陽光充足的地方。"
@@ -124356,11 +124559,15 @@
   },
   {
     "word": "transport",
-    "meaning": "從一個地方攜帶或承載到另一個地方；去除；傳達",
+    "meaning": "（動詞）運輸、運送（讀作 /trænsˈpɔːrt/）；（名詞）運輸、交通工具（讀作 /ˈtrænspɔːrt/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Transport the sample before the next test. 下一項測試前，先對樣本進行從一個地方攜帶或承載到另一個地方；去除；傳達的處理。",
-      "Transport the mixture slowly under controlled heat. 在受控加熱下，慢慢對混合物進行從一個地方攜帶或承載到另一個地方；去除；傳達的處理。"
+      "Trucks transport fresh vegetables from the farm to the city market. 卡車將新鮮蔬菜從農場運送到城市市場。",
+      "Public transport in this city is clean, affordable, and reliable. 這座城市的大眾運輸工具既乾淨、實惠又可靠。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -126272,8 +126479,12 @@
   },
   {
     "word": "trap",
-    "meaning": "陷阱；困住",
+    "meaning": "（名詞）陷阱、圈套；（動詞）困住、誘捕",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The mouse trap was under the sink. 捕鼠器放在水槽下面。",
       "Snow can trap cars on mountain roads. 大雪可能把車困在山路上。"
@@ -127030,8 +127241,12 @@
   },
   {
     "word": "trash",
-    "meaning": "垃圾；丟棄",
+    "meaning": "（名詞）垃圾、廢物；（動詞）丟棄、破壞",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please take out the trash tonight. 今晚請把垃圾拿出去。",
       "Do not throw trash on the street. 不要把垃圾丟在街上。"
@@ -127591,8 +127806,12 @@
   },
   {
     "word": "travel",
-    "meaning": "旅行；移動",
+    "meaning": "（動詞）旅行、移動；（名詞）旅行、旅遊",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "We travel to Tainan every summer. 我們每年夏天去台南旅行。",
       "News can travel quickly online. 消息可以在網路上快速傳開。"
@@ -127602,14 +127821,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -127686,7 +127905,7 @@
   },
   {
     "word": "traveler",
-    "meaning": "遊客",
+    "meaning": "旅客；旅人；遊客",
     "partOfSpeech": "noun",
     "sentences": [
       "The weary traveler was delighted to find a cozy little inn. 疲憊的旅人很高興找到一家溫馨的小旅館。",
@@ -127696,13 +127915,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -128737,8 +128956,12 @@
   },
   {
     "word": "treasure",
-    "meaning": "寶藏；珍惜",
+    "meaning": "（名詞）寶藏、珍寶；（動詞）珍惜、珍視",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The children searched for treasure in the yard. 孩子們在院子裡尋找寶藏。",
       "I treasure the time with my family. 我珍惜和家人在一起的時間。"
@@ -128908,11 +129131,15 @@
   },
   {
     "word": "treat(ment)",
-    "meaning": "治療；處置",
+    "meaning": "（動詞）對待；治療；招待；（名詞）治療；款待",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The farmer will treat(ment) the field after lunch.. 農夫午餐後會對田地進行這個動作。",
-      "The doctor may treat(ment) the tissue carefully.. 醫生可能會小心地對組織做這個動作。"
+      "The doctor treated her injury carefully. 醫生小心地治療她的傷口。",
+      "She received good treatment at the local hospital. 她在當地醫院獲得了良好的治療。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -129954,8 +130181,12 @@
   },
   {
     "word": "trek",
-    "meaning": "徒步旅行、艱苦跋涉",
+    "meaning": "（名詞）徒步旅行、艱苦跋涉；（動詞）長途跋涉、健行",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "They went on a two-week trek through the mountains during their holiday. 他們在假期中展開了為期兩週的山區健行。",
       "The hikers prepared for a long and difficult trek across the desert. 登山客為穿越沙漠的漫長艱辛跋涉做足準備。"
@@ -130479,7 +130710,7 @@
   },
   {
     "word": "tremendous",
-    "meaning": "巨大的",
+    "meaning": "巨大的；極好的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The new project required a tremendous amount of time and effort to complete. 新專案需要花費大量的（巨大的）時間和精力才能完成。",
@@ -130489,13 +130720,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -133003,8 +133234,8 @@
     "meaning": "三角形",
     "partOfSpeech": "noun",
     "sentences": [
-      "Triangle has three sides and three angles. 三角形有三條邊和三個角。",
-      "Triangle pieces formed a colorful pattern on the quilt. 三角形布片在被子上組成彩色圖案。"
+      "A triangle has three sides and three angles. 三角形有三條邊和三個角。",
+      "The teacher asked us to draw a red triangle on the board. 老師要我們在黑板上畫一個紅色的三角形。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -133836,8 +134067,8 @@
     "meaning": "部落的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "A tribal form can be recognized by its shape.. 這種特徵的形態可由外形辨認。",
-      "The tribal surface felt rough.. 這種特徵的表面摸起來很粗糙。"
+      "The museum displays traditional tribal art from around the world. 這座博物館展出世界各地的傳統部落藝術。",
+      "Tribal leaders gathered to discuss the future of the village. 部落領袖齊聚一堂，討論村莊的未來。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -133985,8 +134216,8 @@
     "meaning": "部落；族群",
     "partOfSpeech": "noun",
     "sentences": [
-      "Tribe traditions guided the community through the dry season. 部落傳統引導族群度過乾季。",
-      "Tribe elders welcomed the visitors at sunset. 部落長老在日落時歡迎訪客。"
+      "The tribe's traditions guided the community through the dry season. 部落的傳統引導這個族群度過乾季。",
+      "A local tribe welcomed the visitors with music and dancing at sunset. 當地的一個部落在日落時以音樂和舞蹈歡迎訪客。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -134839,7 +135070,7 @@
   },
   {
     "word": "tribute",
-    "meaning": "悼念、致敬",
+    "meaning": "致敬；敬意；悼念",
     "partOfSpeech": "noun",
     "sentences": [
       "The monument was erected as a tribute to the local heroes of the war. 這座紀念碑的建立是為了向當地的戰爭英雄致敬（悼念）。",
@@ -137732,8 +137963,12 @@
   },
   {
     "word": "trick",
-    "meaning": "把戲；詭計；訣竅",
+    "meaning": "（名詞）把戲、詭計、訣竅；（動詞）欺騙、愚弄",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He showed us a simple card trick. 他表演了一個簡單的紙牌把戲給我們看。",
       "The trick is to cook the onions slowly. 訣竅是慢慢把洋蔥煮熟。"
@@ -140088,11 +140323,11 @@
   },
   {
     "word": "trifle",
-    "meaning": "小事；少量",
+    "meaning": "小事；瑣事；少量",
     "partOfSpeech": "noun",
     "sentences": [
-      "Trifle, not a major error, delayed the repair. 小事而非重大錯誤，延誤了修理。",
-      "Trifle, even a small amount of salt, changed the soup’s flavor. 即使只是一點鹽，也改變了湯的味道。"
+      "Don't get upset over such a trifle when there are bigger problems to solve. 當有更大的問題要解決時，別為了這種小事生氣。",
+      "Adding just a trifle of salt brought out the flavor of the soup. 只加一點點鹽就帶出了湯的風味。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -140701,11 +140936,15 @@
   },
   {
     "word": "trigger",
-    "meaning": "引發；觸發",
+    "meaning": "（動詞）引發、觸發；（名詞）扳機、誘因",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Trigger the sample before the final measurement. 在最後測量前，請引發這份樣本。",
-      "Trigger the material gently during the demonstration. 示範時請輕柔地引發這項材料。"
+      "Loud noises can easily trigger the car alarm at night. 巨響在夜間很容易觸發汽車警報器。",
+      "Stress is a common trigger for headaches. 壓力是常見的頭痛誘因。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -142826,7 +143065,7 @@
   },
   {
     "word": "trillion",
-    "meaning": "兆、萬億",
+    "meaning": "兆",
     "partOfSpeech": "noun",
     "sentences": [
       "The country's national debt has reached several trillion dollars this year. 這個國家的國債今年已達數兆美元。",
@@ -143205,8 +143444,13 @@
   },
   {
     "word": "trim",
-    "meaning": "修剪；削減",
+    "meaning": "（動詞）修剪、削減；（名詞）修剪、飾邊；（形容詞）整潔的、苗條的",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Trim the hedge before it blocks the window. 在樹籬遮住窗戶前修剪它。",
       "Trim the budget by removing unnecessary travel costs. 刪除不必要的差旅費以削減預算。"
@@ -143216,14 +143460,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -145880,8 +146124,12 @@
   },
   {
     "word": "trip",
-    "meaning": "旅行",
+    "meaning": "（名詞）旅行；旅程；（動詞）絆倒",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "We are planning a trip to Japan for our summer vacation. 我們正在計劃去日本度暑假。",
       "How was your business trip to London last week? 你上週去倫敦的出差怎麼樣？"
@@ -145892,13 +146140,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -146908,25 +147156,29 @@
   },
   {
     "word": "triple",
-    "meaning": "由三個相關元素組成，通常匹配",
+    "meaning": "（形容詞）三倍的、三重的；（動詞）增至三倍",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
-      "Triple leaves covered the branch. 枝條上長滿了具有由三個相關元素組成，通常匹配特徵的葉子。",
-      "Triple walls made the room feel unusual. 具有由三個相關元素組成，通常匹配特徵的牆面讓房間顯得不尋常。"
+      "He ordered a triple scoop of chocolate ice cream for dessert. 他點了三球巧克力冰淇淋當甜點。",
+      "The company plans to triple its production over the next two years. 這家公司計畫在未來兩年內將產量增至三倍。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -151233,8 +151485,12 @@
   },
   {
     "word": "triumph",
-    "meaning": "勝利",
+    "meaning": "（名詞）勝利、巨大成功；（動詞）獲勝、戰勝",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Winning the gold medal at the Olympics was the greatest triumph of her career. 在奧運會上獲得金牌是她職業生涯中最大的勝利（成就）。",
       "The team celebrated their hard-won triumph with a parade through the city. 球隊在全市舉行遊行，慶祝他們艱苦得來的勝利。"
@@ -154238,13 +154494,13 @@
       "collegeSignals"
     ]
   },
-    {
-      "word": "trombone",
-      "meaning": "長號；伸縮喇叭",
+  {
+    "word": "trombone",
+    "meaning": "長號；伸縮喇叭",
     "partOfSpeech": "noun",
     "sentences": [
-        "She plays the trombone in the school band. 她在學校樂隊裡吹長號。",
-        "The trombone gave the song a deep, warm sound. 長號讓這首歌增添了低沉溫暖的聲音。"
+      "She plays the trombone in the school band. 她在學校樂隊裡吹長號。",
+      "The trombone gave the song a deep, warm sound. 長號讓這首歌增添了低沉溫暖的聲音。"
     ],
     "schoolLevels": [
       "college"
@@ -154570,23 +154826,23 @@
   },
   {
     "word": "troop",
-    "meaning": "部隊",
+    "meaning": "部隊；一群",
     "partOfSpeech": "noun",
     "sentences": [
-      "Troop moved toward the border before dawn. 部隊在黎明前向邊境移動。",
-      "Troop protected the bridge during the evacuation. 部隊在撤離期間守護橋梁。"
+      "The troops moved quietly toward the border before dawn. 部隊在黎明前靜靜地向邊境移動。",
+      "Soldiers from the troop protected the bridge during the evacuation. 該部隊的士兵在撤離期間守護著橋梁。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -155909,8 +156165,8 @@
     "meaning": "熱帶；回歸線",
     "partOfSpeech": "noun",
     "sentences": [
-      "Tropic marks a line where the sun reaches its farthest latitude. 回歸線標示太陽到達最遠緯度的界線。",
-      "Tropic regions receive intense sunlight each year. 熱帶地區每年接收強烈的陽光。"
+      "The Tropic of Cancer passes through central Taiwan. 北回歸線穿過台灣中部。",
+      "Many colorful birds live in the tropics all year round. 許多色彩繽紛的鳥類終年棲息在熱帶地區。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -155925,7 +156181,7 @@
   },
   {
     "word": "tropical",
-    "meaning": "熱帶",
+    "meaning": "熱帶的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Taiwan is a beautiful tropical island with many mountains. 台灣是一個擁有很多山脈的美麗熱帶島嶼。",
@@ -156725,8 +156981,12 @@
   },
   {
     "word": "trouble",
-    "meaning": "麻煩",
+    "meaning": "（名詞）麻煩；困難；（動詞）麻煩；困擾",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I'm sorry, I didn't mean to cause any trouble for you. 對不起，我不是故意要給你製造麻煩的。",
       "We had some trouble finding the hotel in the dark. 我們在黑暗中找飯店遇到了一些困難。"
@@ -156737,13 +156997,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -159043,7 +159303,7 @@
   },
   {
     "word": "trumpet",
-    "meaning": "喇叭",
+    "meaning": "小號；喇叭",
     "partOfSpeech": "noun",
     "sentences": [
       "My brother plays the trumpet in the school's award-winning band. 我哥哥在學校獲獎的樂團裡吹小號（喇叭）。",
@@ -159627,7 +159887,7 @@
   },
   {
     "word": "trunk",
-    "meaning": "樹幹",
+    "meaning": "樹幹；象鼻；後車廂",
     "partOfSpeech": "noun",
     "sentences": [
       "The elephant used its long trunk to spray water on its back. 大象用長鼻子往背上噴水。",
@@ -160001,8 +160261,12 @@
   },
   {
     "word": "trust",
-    "meaning": "信任；相信",
+    "meaning": "（動詞）信任、相信；（名詞）信任、信賴",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I trust my sister with my keys. 我放心把鑰匙交給姐姐。",
       "You can trust this chair to hold you. 你可以相信這張椅子撐得住你。"
@@ -160011,13 +160275,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -160106,25 +160370,25 @@
   },
   {
     "word": "trustee",
-    "meaning": "受託人、董事",
+    "meaning": "受託人；董事",
     "partOfSpeech": "noun",
     "sentences": [
-      "Trustee manages the fund for the beneficiaries. 受託人為受益人管理基金。",
-      "Trustee approved the board’s annual report. 董事核准了董事會的年度報告。"
+      "The trustee manages the fund carefully for the beneficiaries. 受託人為受益人謹慎管理這筆基金。",
+      "Each trustee approved the board's annual financial report. 每位董事都核准了董事會的年度財務報告。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -160547,7 +160811,7 @@
   },
   {
     "word": "truthful",
-    "meaning": "真實",
+    "meaning": "真實的；誠實的",
     "partOfSpeech": "adjective",
     "sentences": [
       "It's important to be truthful and honest in all your dealings. 在所有的交往中保持真實與誠實是很重要的。",
@@ -160828,8 +161092,12 @@
   },
   {
     "word": "try",
-    "meaning": "嘗試",
+    "meaning": "（動詞）嘗試；試用；（名詞）嘗試",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "You should try your best to achieve your goals and dreams. 你應該盡力去實現你的目標和夢想。",
       "Let's try that new Italian restaurant this weekend. 我們週末去試試那家新開的義大利餐廳吧。"
@@ -162159,13 +162427,13 @@
       "collegeSignals"
     ]
   },
-    {
-      "word": "tsunami",
-      "meaning": "海嘯",
+  {
+    "word": "tsunami",
+    "meaning": "海嘯",
     "partOfSpeech": "noun",
     "sentences": [
-        "The tsunami damaged several coastal villages. 海嘯破壞了幾座沿海村莊。",
-        "Residents moved to higher ground after the tsunami warning. 海嘯警報發布後，居民移往較高的地方。"
+      "The tsunami damaged several coastal villages. 海嘯破壞了幾座沿海村莊。",
+      "Residents moved to higher ground after the tsunami warning. 海嘯警報發布後，居民移往較高的地方。"
     ],
     "audienceTags": [
       "general"
@@ -162398,11 +162666,11 @@
   },
   {
     "word": "tub",
-    "meaning": "浴缸",
+    "meaning": "浴缸；盆子",
     "partOfSpeech": "noun",
     "sentences": [
       "I love to soak in a warm bubble bath in the tub after work. 工作後我喜愛在浴缸裡泡一個溫暖的泡泡浴。",
-      "The mother gave her baby a bath in a small plastic tub. 母親在一個小塑料盆（缸）裡幫寶寶洗澡。"
+      "The mother gave her baby a bath in a small plastic tub. 母親在一個小塑膠盆裡幫寶寶洗澡。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -166166,11 +166434,15 @@
   },
   {
     "word": "tug",
-    "meaning": "拉扯；牽引力",
+    "meaning": "（名詞）拉扯、拖力；（動詞）用力拉、拖拉",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "Tug on the rope loosened the stuck boat. 拉扯繩子的動作讓卡住的船鬆開了。",
-      "Tug from the winch pulled the crate across the floor. 絞盤的牽引力把木箱拉過地板。"
+      "A quick tug on the rope loosened the stuck boat. 用力一拉繩子就讓卡住的船鬆開了。",
+      "The child began to tug at his mother's sleeve for attention. 孩子開始拉扯媽媽的袖子以吸引她的注意。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -167120,23 +167392,23 @@
   },
   {
     "word": "tumble",
-    "meaning": "翻滾；跌倒滾落",
+    "meaning": "翻滾；跌落；暴跌",
     "partOfSpeech": "verb",
     "sentences": [
-      "Tumble down the grassy slope only if the path is clear. 只有在小徑暢通時，才沿著草坡翻滾而下。",
-      "Tumble when the loose stone gives way beneath your foot. 腳下鬆石滑動時，你會跌倒滾落。"
+      "The children laughed as they began to tumble down the grassy hill. 孩子們笑著從草坡上翻滾下來。",
+      "She tripped over a loose stone and almost tumbled down the stairs. 她被一塊鬆動的石頭絆倒，差點從樓梯上跌落。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -168197,11 +168469,15 @@
   },
   {
     "word": "tune",
-    "meaning": "曲調；旋律",
+    "meaning": "（名詞）曲調、旋律；（動詞）調音、調整",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "Tune stayed in her head throughout the train ride. 那段曲調在整趟火車旅程中縈繞她的腦海。",
-      "Tune rose from the street musician’s small guitar. 曲調從街頭藝人的小吉他傳來。"
+      "The catchy tune stayed in her head throughout the train ride. 那段朗朗上口的曲調在整趟火車旅程中縈繞她的腦海。",
+      "He spent ten minutes learning how to tune his new guitar. 他花了十分鐘學習如何替他的新吉他調音。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -172448,8 +172724,12 @@
   },
   {
     "word": "turn",
-    "meaning": "轉動",
+    "meaning": "（動詞）轉動；轉彎；變成；（名詞）輪次；轉彎",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Turn left at the next intersection to reach the train station. 在下一個路口左轉即可到達火車站。",
       "It's your turn to wash the dishes tonight. 今晚輪到你洗碗了。"
@@ -174135,7 +174415,7 @@
   },
   {
     "word": "turtle",
-    "meaning": "龜",
+    "meaning": "烏龜；海龜",
     "partOfSpeech": "noun",
     "sentences": [
       "A turtle slowly crossed the road near the pond. 一隻烏龜在池塘旁慢慢穿過馬路。",
@@ -174630,13 +174910,13 @@
       "collegeSignals"
     ]
   },
-    {
-      "word": "tusk",
-      "meaning": "（象、海象等的）長牙",
+  {
+    "word": "tusk",
+    "meaning": "（象、海象等的）長牙",
     "partOfSpeech": "noun",
     "sentences": [
-        "The elephant had a broken tusk. 那頭大象有一根斷裂的長牙。",
-        "The walrus used its tusks to pull itself onto the ice. 海象用長牙把自己拉到冰面上。"
+      "The elephant had a broken tusk. 那頭大象有一根斷裂的長牙。",
+      "The walrus used its tusks to pull itself onto the ice. 海象用長牙把自己拉到冰面上。"
     ],
     "schoolLevels": [
       "college"
@@ -175235,8 +175515,12 @@
   },
   {
     "word": "tutor",
-    "meaning": "導師",
+    "meaning": "（名詞）家教、導師；（動詞）輔導、教導",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She hired a private tutor to help her with her math homework. 她雇了一位私人導師來幫她做數學功課。",
       "The university tutor provided professional guidance to the students. 大學導師為學生們提供了專業的指導。"
@@ -177436,8 +177720,8 @@
     "meaning": "細枝；小枝條",
     "partOfSpeech": "noun",
     "sentences": [
-      "Twig broke under the fox's paw in the quiet forest. 細枝在安靜森林裡被狐狸的爪子踩斷。",
-      "Twig held the nest together above the path. 小枝條在小徑上方支撐著鳥巢。"
+      "A dry twig snapped under the fox's paw in the quiet forest. 一根乾枯的細枝在安靜的森林裡被狐狸的爪子踩斷。",
+      "The bird collected several twigs to build a nest in the tree. 那隻鳥收集了幾根小枝條在樹上築巢。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -177600,7 +177884,7 @@
   },
   {
     "word": "twilight",
-    "meaning": "微光、衰退期",
+    "meaning": "黃昏；暮色；微光；衰退期",
     "partOfSpeech": "noun",
     "sentences": [
       "The sky was filled with a beautiful orange glow during the twilight hour. 黃昏時分，天空染上一片美麗的橘色光芒。",
@@ -177763,8 +178047,12 @@
   },
   {
     "word": "twin",
-    "meaning": "雙胞胎之一",
+    "meaning": "（名詞）雙胞胎之一；（形容詞）雙胞胎的、成對的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "She has a twin who looks just like her. 她有一位和她長得一模一樣的雙胞胎手足。",
       "One twin likes swimming, and the other prefers cycling. 雙胞胎中的一人喜歡游泳，另一人較喜歡騎自行車。"
@@ -177773,13 +178061,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -178081,8 +178369,12 @@
   },
   {
     "word": "twinkle",
-    "meaning": "閃爍、閃亮",
+    "meaning": "（動詞）閃爍、閃亮；（名詞）閃爍、微光",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The bright stars began to twinkle in the clear night sky yesterday. 昨晚，明亮的星星開始在清澈夜空中閃爍。",
       "There was a mischievous twinkle in her eyes as she told the joke. 她說笑話時，眼裡閃著調皮的光。"
@@ -178517,8 +178809,12 @@
   },
   {
     "word": "twist",
-    "meaning": "扭轉；轉折",
+    "meaning": "（名詞）扭轉、轉折；（動詞）扭轉、扭傷",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The story has an unexpected twist at the end. 故事結尾出現意想不到的轉折。",
       "Give the lid a gentle twist to open the jar. 輕輕轉動蓋子，把罐子打開。"
@@ -180790,8 +181086,12 @@
   },
   {
     "word": "type",
-    "meaning": "類型",
+    "meaning": "（名詞）類型；種類；（動詞）打字",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "What type of music do you like to listen to? 你喜歡聽哪一類型的音樂？",
       "Can you type quickly? We need to finish this report by Friday. 你打字快嗎？我們需要在週五前完成這份報告。"

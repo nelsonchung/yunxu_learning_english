@@ -434,8 +434,12 @@
   },
   {
     "word": "face",
-    "meaning": "臉",
+    "meaning": "（名詞）臉；表面；（動詞）面對；面向",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He had a big smile on his face when he heard the news. 聽到消息時，他臉上帶著燦爛的笑容。",
       "The house faces the ocean and has a wonderful view. 這間房子面向大海，風景優美。"
@@ -1994,7 +1998,7 @@
   },
   {
     "word": "fade",
-    "meaning": "褪色",
+    "meaning": "褪色；逐漸消失、變弱",
     "partOfSpeech": "verb",
     "sentences": [
       "The color of the curtains has faded due to the strong sunlight. 窗簾的顏色因為強烈陽光而褪色了。",
@@ -2582,7 +2586,7 @@
   },
   {
     "word": "fail",
-    "meaning": "失敗",
+    "meaning": "失敗；未通過；不及格",
     "partOfSpeech": "verb",
     "sentences": [
       "He failed the driving test because he was too nervous. 他因為太緊張而沒通過駕駛考試。",
@@ -2794,8 +2798,12 @@
   },
   {
     "word": "faint",
-    "meaning": "頭暈的",
+    "meaning": "（形容詞）頭暈的；微弱的、模糊的；（動詞）暈倒、昏倒",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "She felt very faint after standing in the hot sun for an hour. 在烈日下站了一個小時後，她感到一陣眩暈。",
       "I could hear the faint sound of music coming from far away. 我能聽到遠處傳來微弱的音樂聲。"
@@ -2994,8 +3002,12 @@
   },
   {
     "word": "fair",
-    "meaning": "公平的",
+    "meaning": "（形容詞）公平的、公正的；晴朗的；白皙的、淺色的；（名詞）市集、展覽會、博覽會",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Everyone should have a fair chance to succeed in society. 每個人都應該在社會中享有公平的成功機會。",
       "The weather forecast for the weekend is mostly fair and sunny. 週末的天氣預報大多為晴朗。"
@@ -3180,7 +3192,7 @@
   },
   {
     "word": "fairly",
-    "meaning": "相當",
+    "meaning": "相當、頗；公平地",
     "partOfSpeech": "adverb",
     "sentences": [
       "The test was fairly difficult, but I think I managed to pass. 考試相當難，但我認為我設法通過了。",
@@ -3406,7 +3418,7 @@
   },
   {
     "word": "faith",
-    "meaning": "信仰",
+    "meaning": "信仰；信心、信任",
     "partOfSpeech": "noun",
     "sentences": [
       "It is my firm faith that education is the key to a better life. 我堅信教育是通向更美好生活的關鍵。",
@@ -3447,7 +3459,7 @@
   },
   {
     "word": "faithful",
-    "meaning": "忠實",
+    "meaning": "忠實的、忠誠的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He has been a faithful and loyal employee of the company for years. 他多年來一直是公司一位忠誠可靠（忠實）的員工。",
@@ -3457,13 +3469,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -3576,8 +3588,13 @@
   },
   {
     "word": "fake",
-    "meaning": "偽造的",
+    "meaning": "（形容詞）偽造的、假的；（名詞）假貨、贗品；（動詞）偽造、假裝",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Be careful not to be fooled by fake news on social media. 小心別被社交媒體上的虛假新聞愚弄了。",
       "He was caught trying to sell fake designer handbags at the market. 他在市場賣仿冒的名牌手提包時被抓住了。"
@@ -4025,8 +4042,12 @@
   },
   {
     "word": "fall",
-    "meaning": "落下",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）落下；掉落；摔倒；（名詞）秋天；落下；下降",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The leaves turn yellow and fall from the trees in autumn. 秋天葉子變黃並從樹上落下。",
       "Be careful not to fall on the slippery floor. 小心別在濕滑的地板上摔倒。"
@@ -4380,7 +4401,7 @@
   },
   {
     "word": "false",
-    "meaning": "錯誤的",
+    "meaning": "錯誤的；假的、虛假的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He was accused of providing false information to the police. 他被指控向警方提供虛假資訊。",
@@ -4391,13 +4412,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -5208,7 +5229,7 @@
   },
   {
     "word": "fan",
-    "meaning": "扇子",
+    "meaning": "扇子；電風扇；迷；粉絲",
     "partOfSpeech": "noun",
     "sentences": [
       "He is a huge fan of rock music and has hundreds of CDs. 他是搖滾樂的忠實粉絲，收藏了數百張 CD。",
@@ -5467,8 +5488,12 @@
   },
   {
     "word": "fancy",
-    "meaning": "想要",
+    "meaning": "（形容詞）精緻的、花俏的、高級的；（動詞）想要、喜歡、想像",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "They went to a fancy Italian restaurant to celebrate the anniversary. 他們去了一家高級義大利餐廳慶祝週年。",
       "Do you fancy going for a movie tonight? I'm feeling a bit bored. 你今晚想去看電影嗎？我感到有點無聊。"
@@ -6374,8 +6399,12 @@
   },
   {
     "word": "far",
-    "meaning": "遠的",
-    "partOfSpeech": "adverb",
+    "meaning": "（形容詞）遠的；遙遠的；（副詞）遠；遠地",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "How far is it from your house to the train station? 從你家到火車站有多遠？",
       "The stars are very far away from the Earth. 星星距離地球非常遙遠。"
@@ -7719,8 +7748,12 @@
   },
   {
     "word": "farther",
-    "meaning": "更遠",
+    "meaning": "（副詞）更遠地；（形容詞）更遠的",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "adjective"
+    ],
     "sentences": [
       "The station was much farther than we had initially expected. 車站比我們最初預想的要遠得多。",
       "He took a few steps farther into the dark and quiet forest. 他向黑暗寂靜的森林又走了幾步。"
@@ -8431,7 +8464,7 @@
   },
   {
     "word": "fashionable",
-    "meaning": "時髦",
+    "meaning": "時髦的、流行的",
     "partOfSpeech": "adjective",
     "sentences": [
       "She always wears the latest fashionable clothes and accessories. 她總是穿著最新的時髦服裝和飾品。",
@@ -8628,8 +8661,12 @@
   },
   {
     "word": "fast",
-    "meaning": "快速地",
-    "partOfSpeech": "adverb",
+    "meaning": "（形容詞）快的；迅速的；（副詞）快；迅速地",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "He is a very fast runner and won the gold medal. 他是一位跑得很快的選手，並贏得了金牌。",
       "Please slow down; you are driving too fast. 請減速，你開得太快了。"
@@ -8671,7 +8708,7 @@
   },
   {
     "word": "fasten",
-    "meaning": "系",
+    "meaning": "繫緊、扣住、固定",
     "partOfSpeech": "verb",
     "sentences": [
       "Please remember to fasten your seatbelt before the airplane takes off. 飛機起飛前請記得繫好（系）安全帶。",
@@ -8967,8 +9004,12 @@
   },
   {
     "word": "fat",
-    "meaning": "胖的",
-    "partOfSpeech": "noun",
+    "meaning": "（形容詞）胖的；肥的；（名詞）脂肪；肥肉",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "You should avoid eating too much fat and sugar. 你應該避免攝入過多的脂肪和糖。",
       "The cat has grown quite fat because it eats too much. 那隻貓因為吃太多而長得很胖。"
@@ -10107,7 +10148,7 @@
   },
   {
     "word": "faucet",
-    "meaning": "龍頭",
+    "meaning": "水龍頭",
     "partOfSpeech": "noun",
     "sentences": [
       "Please remember to turn off the water faucet after use. 請記得在使用後關掉水龍頭。",
@@ -10208,7 +10249,7 @@
   },
   {
     "word": "fault",
-    "meaning": "過錯",
+    "meaning": "過錯、責任；故障、缺陷",
     "partOfSpeech": "noun",
     "sentences": [
       "I'm sorry, it was my fault that we missed the train. 對不起，是我的錯讓我們沒趕上火車。",
@@ -10814,8 +10855,12 @@
   },
   {
     "word": "favor",
-    "meaning": "青睞",
+    "meaning": "（名詞）幫忙、恩惠；青睞、贊同；（動詞）支持、贊成、偏好、偏袒",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Could you please do me a favor and help me with this heavy box? 你能幫我一個忙，幫我搬一下這個沉重的箱子嗎？",
       "The manager seems to look upon the new proposal with favor. 經理似乎對這項新提案表示贊許。"
@@ -10825,13 +10870,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -10965,8 +11010,12 @@
   },
   {
     "word": "favorite",
-    "meaning": "最喜歡的",
+    "meaning": "（形容詞）最喜歡的、特別受歡迎的；（名詞）最喜歡的人或事物、寵兒",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "What is your favorite movie of all time? Mine is 'Inception'. 你有史以來最喜歡的電影是什麼？我的是《全面啟動》。",
       "Blue has always been my favorite color since I was a child. 自從我小時候，藍色一直是我最喜歡的顏色。"
@@ -11187,8 +11236,12 @@
   },
   {
     "word": "fax",
-    "meaning": "傳真",
+    "meaning": "（名詞）傳真、傳真機；（動詞）以傳真發送",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Could you please send me the important document via fax by noon? 能請您在中午前透過傳真把這份重要文件寄給我嗎？",
       "The office has a digital fax machine for sending and receiving data. 辦公室有一台用於發送與接收數據的數位傳真機。"
@@ -11197,13 +11250,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -11340,8 +11393,12 @@
   },
   {
     "word": "fear",
-    "meaning": "害怕",
+    "meaning": "（名詞）害怕、恐懼；（動詞）害怕、恐懼、擔心",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She overcame her fear of heights by going skydiving. 她透過跳傘克服了恐高症。",
       "The sudden loud noise filled everyone in the room with fear. 突然的巨響讓房間裡的每個人都充滿了恐懼。"
@@ -11418,7 +11475,7 @@
   },
   {
     "word": "fearful",
-    "meaning": "可怕",
+    "meaning": "害怕的、擔心的；可怕的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The child was fearful of the dark and wanted a night light. 孩子害怕黑暗，想要一個夜燈。",
@@ -12286,8 +12343,12 @@
   },
   {
     "word": "feature",
-    "meaning": "特徵",
+    "meaning": "（名詞）特徵、特色、功能；五官；（動詞）以……為特色、由……主演、特別報導",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "One unique feature of this smartphone is its exceptional camera quality. 這款智慧型手機的一個獨特特徵是其卓越的相機品質。",
       "The new software includes several exciting features for creative users. 這款新軟體為創意用戶包含了幾個令人興奮的功能。"
@@ -14456,8 +14517,12 @@
   },
   {
     "word": "fellow",
-    "meaning": "同胞",
+    "meaning": "（名詞）同伴、傢伙；同胞；研究員；（形容詞）同伴的、同事的、同類的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "He is a dedicated researcher who is highly respected by his fellows. 他是一位深受同行尊敬的盡責研究員。",
       "We should show compassion and kindness towards our fellow human beings. 我們應該對我們的同胞展現同情心與仁慈。"
@@ -15028,8 +15093,12 @@
   },
   {
     "word": "female",
-    "meaning": "女性",
+    "meaning": "（形容詞）女性的、雌性的；（名詞）女性、雌性動物",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The company is committed to promoting more female leaders to top positions. 公司致力於提拔更多女性領導者擔任高層職位。",
       "The lioness is the primary hunter in the female lion pride. 母獅是母獅群中的主要獵手。"
@@ -15039,13 +15108,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -18139,7 +18208,7 @@
   },
   {
     "word": "fertile",
-    "meaning": "沃",
+    "meaning": "肥沃的、富饒的、多產的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The soil in this area is very rich and fertile for farming crops. 這個地區的土壤非常肥沃（沃），適合耕種作物。",
@@ -20007,7 +20076,7 @@
   },
   {
     "word": "few",
-    "meaning": "很少",
+    "meaning": "很少的；幾乎沒有的；幾個（a few）",
     "partOfSpeech": "adjective",
     "sentences": [
       "There are only a few cookies left in the box. 盒子裡只剩下幾塊餅乾了。",
@@ -20206,11 +20275,11 @@
   },
   {
     "word": "fiancé/fiance",
-    "meaning": "未婚夫；未婚妻",
+    "meaning": "未婚夫（fiancé 與 fiance 為有無重音符之常見拼法）",
     "partOfSpeech": "noun",
     "sentences": [
-      "The form says fiancé/fiance beside the partner's name. 表格在伴侶姓名旁標示未婚夫或未婚妻。",
-      "Her fiancé/fiance chose the wedding flowers. 她的未婚夫或未婚妻挑選了婚禮花朵。"
+      "She introduced her fiancé to her parents at the family dinner. 她在家庭聚餐上將她的未婚夫介紹給父母。",
+      "Her fiance chose the flowers and music for the wedding ceremony. 她的未婚夫為婚禮挑選了鮮花與音樂。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -20332,7 +20401,7 @@
   },
   {
     "word": "fiber",
-    "meaning": "纖維、性格",
+    "meaning": "纖維；本質、品格",
     "partOfSpeech": "noun",
     "sentences": [
       "Eating plenty of fruit and vegetables provides your body with essential fiber. 食用大量水果和蔬菜可以為身體提供必需的纖維。",
@@ -22127,7 +22196,7 @@
   },
   {
     "word": "fiction",
-    "meaning": "小說",
+    "meaning": "小說；虛構",
     "partOfSpeech": "noun",
     "sentences": [
       "I really enjoy reading science fiction novels about space travel. 我非常喜歡讀關於太空旅行的科幻小說。",
@@ -22137,13 +22206,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -23042,7 +23111,7 @@
   },
   {
     "word": "field",
-    "meaning": "場地",
+    "meaning": "田野、原野；場地、球場；領域、範圍",
     "partOfSpeech": "noun",
     "sentences": [
       "She is a leading expert in the field of renewable energy technology. 她是可再生能源技術領域的領先專家。",
@@ -23420,7 +23489,7 @@
   },
   {
     "word": "fierce",
-    "meaning": "兇猛的",
+    "meaning": "兇猛的；激烈的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The two rival teams are currently in a fierce competition for win. 這兩支敵對球隊目前正為了勝利進行著激烈的（兇猛的）競爭。",
@@ -23860,8 +23929,12 @@
   },
   {
     "word": "fight",
-    "meaning": "打架；戰鬥；努力爭取",
+    "meaning": "（動詞）打架；戰鬥；努力爭取；（名詞）打架；戰鬥；比賽",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Neighbors fight over parking spaces sometimes. 鄰居有時會為停車位爭吵。",
       "She will fight for a fair chance. 她會努力爭取公平的機會。"
@@ -23891,11 +23964,11 @@
   },
   {
     "word": "fighter",
-    "meaning": "戰鬥機",
+    "meaning": "戰士、鬥士；戰鬥機",
     "partOfSpeech": "noun",
     "sentences": [
-      "The brave firefighter rescued the family from the burning building. 勇敢的消防員從燃燒的建築中救出了那家人。",
-      "He is a true fighter who never gives up on his goals and dreams. 他是一位真正的戰士，從不放棄自己的目標與夢想。"
+      "Two jet fighters flew across the sky during the air show. 兩架噴射戰鬥機在航空展期間飛過天空。",
+      "He is a true fighter who never gives up on his goals and dreams. 他是一位真正的鬥士，從不放棄自己的目標與夢想。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -24196,11 +24269,15 @@
   },
   {
     "word": "figure",
-    "meaning": "數位",
+    "meaning": "（名詞）數字、數據；身材、體態；人影；人物；圖表、插圖；幾何圖形。（動詞）認為、推測（I figure…）；計算、估算；在…中占重要地位（figure prominently in）。（片語動詞）figure out 弄懂、想出、算出。",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "The latest sales figures show a significant increase in profit. 最新的銷售數字顯示利潤顯著增加。",
-      "She has a slim and athletic figure because she exercises regularly. 她身材苗條且健美，因為她定期運動。"
+      "Can you figure out why the sales figures dropped in June? 你能找出六月銷售數字下滑的原因嗎？",
+      "I figure we can catch the last train if we leave now. 我想我們現在出發的話，還趕得上末班車。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -24853,7 +24930,7 @@
   },
   {
     "word": "file",
-    "meaning": "文件",
+    "meaning": "檔案；文件；資料夾",
     "partOfSpeech": "noun",
     "sentences": [
       "Please save the file on your computer and send it to me. 請將檔案存在你的電腦上並傳送給我。",
@@ -24865,13 +24942,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -25440,7 +25517,7 @@
   },
   {
     "word": "fill",
-    "meaning": "充滿",
+    "meaning": "充滿；裝滿；填寫",
     "partOfSpeech": "verb",
     "sentences": [
       "Please fill the glass with water for our guest. 請幫客人把杯子倒滿水。",
@@ -26023,8 +26100,12 @@
   },
   {
     "word": "filter",
-    "meaning": "過濾、過濾器",
+    "meaning": "（動詞）過濾、滲入；（名詞）過濾器、濾網",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The water needs to be filtered to remove impurities before it is safe to drink. 水需要過濾以去除雜質，然後才能安全飲用。",
       "Sunlight filtered through the thick leaves of the trees in the forest. 陽光透過樹林茂密的葉子過濾（滲）了下來。"
@@ -26505,8 +26586,12 @@
   },
   {
     "word": "final",
-    "meaning": "最終的",
+    "meaning": "（形容詞）最終的、最後的、期末的；（名詞）決賽、期末考",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The final decision on the project will be made at tomorrow's meeting. 專案的最終決定將在明天的會議上做出。",
       "I'm currently studying hard for my final English exam next week. 我目前正為下週的期末英文考試努力唸書。"
@@ -26517,14 +26602,14 @@
       "juniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -26614,8 +26699,12 @@
   },
   {
     "word": "finance",
-    "meaning": "金融",
+    "meaning": "（名詞）金融、財務、資金；（動詞）資助、提供資金",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The government is taking steps to stimulate international finance. 政府正採取措施刺激國際金融。",
       "Starting your own business requires a significant amount of finance. 創業需要大量的資金（金融）。"
@@ -26624,13 +26713,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -26779,7 +26868,7 @@
   },
   {
     "word": "find",
-    "meaning": "尋找",
+    "meaning": "找到；發現",
     "partOfSpeech": "verb",
     "sentences": [
       "I can't find my keys anywhere; have you seen them? 我到處找不到我的鑰匙，你看到了嗎？",
@@ -26885,8 +26974,12 @@
   },
   {
     "word": "fine",
-    "meaning": "美好的",
+    "meaning": "（形容詞）好的；美好的；晴朗的；（名詞）罰款",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The weather is fine today, so let's go for a picnic. 今天天氣很好，我們去野餐吧。",
       "He had to pay a heavy fine for speeding on the highway. 他因為在高速公路上超速而不得不支付一筆鉅額罰款。"
@@ -27727,7 +27820,7 @@
   },
   {
     "word": "finish",
-    "meaning": "結束",
+    "meaning": "完成；結束",
     "partOfSpeech": "verb",
     "sentences": [
       "I need to finish my homework before I can watch TV. 我需要先做完功課才能看電視。",
@@ -27739,13 +27832,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -28177,8 +28270,12 @@
   },
   {
     "word": "fire",
-    "meaning": "火",
+    "meaning": "（名詞）火；火災；（動詞）解僱；開槍",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Don't play with matches; you might start a fire. 不要玩火柴，你可能會引起火災。",
       "The building was destroyed by a massive fire last night. 那棟建築昨晚被一場大火摧毀了。"
@@ -29088,7 +29185,7 @@
   },
   {
     "word": "firework",
-    "meaning": "焰火",
+    "meaning": "煙火、焰火",
     "partOfSpeech": "noun",
     "sentences": [
       "The sky was lit up by a spectacular firework display at midnight. 午夜時分，壯觀的煙火表演點亮了天空。",
@@ -29396,8 +29493,13 @@
   },
   {
     "word": "first",
-    "meaning": "第一的",
-    "partOfSpeech": "noun",
+    "meaning": "（形容詞）第一的；最初的；（副詞）首先；第一次；（名詞）第一名；起初",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb",
+      "noun"
+    ],
     "sentences": [
       "January is the first month of the year. 一月是一年中的第一個月。",
       "First, you need to preheat the oven to 180 degrees. 首先，你需要將烤箱預熱到 180 度。"
@@ -29642,8 +29744,12 @@
   },
   {
     "word": "fish",
-    "meaning": "魚",
+    "meaning": "（名詞）魚；魚肉；（動詞）釣魚；捕魚",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "My father likes to go fishing at the lake on weekends. 我父親喜歡在週末去湖邊釣魚。",
       "Salmon is a very healthy kind of fish to eat. 鮭魚是一種非常健康的食用魚類。"
@@ -31155,8 +31261,13 @@
   },
   {
     "word": "fit",
-    "meaning": "合身",
+    "meaning": "（動詞）合身、適合、安裝；（形容詞）健康的、強健的、適合的；（名詞）合身、適合；發作",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "These new shoes don't fit me properly; they are a bit too tight. 這些新鞋不太合腳；有點太緊了。",
       "Regular exercise and a balanced diet are essential to stay fit. 定期運動與均衡飲食對於保持健康體態至關重要。"
@@ -33123,8 +33234,12 @@
   },
   {
     "word": "flake",
-    "meaning": "薄片、剝落",
+    "meaning": "（名詞）薄片、雪片；（動詞）剝落、成片脫落",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Soft white flakes of snow began to fall gently from the dark sky. 潔白的雪片開始從漆黑的天空中緩緩飄落。",
       "The old paint has begun to flake off the wooden bench in the garden. 木凳上的舊漆已經開始剝落了。"
@@ -34297,8 +34412,12 @@
   },
   {
     "word": "flash",
-    "meaning": "閃光",
+    "meaning": "（名詞）閃光、閃光燈；一瞬間；（動詞）閃光、閃爍、閃現",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "A sudden flash of lightning lit up the dark and stormy sky. 突然的一道閃電點亮了黑暗暴風雨的天空。",
       "Please don't use the camera flash inside the art gallery. 在美術館內請勿使用相機閃光燈。"
@@ -34571,8 +34690,12 @@
   },
   {
     "word": "flat",
-    "meaning": "平坦的",
+    "meaning": "（形容詞）平坦的、平的；（輪胎）漏氣的；（飲料）沒氣的；（名詞）（英式）公寓；平面",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "They live in a beautiful modern flat in the city center. 他們住在市中心的一間漂亮現代公寓裡。",
       "The earth was once believed to be flat by many ancient civilizations. 地球曾被許多古代文明認為是平的。"
@@ -36742,7 +36865,7 @@
   },
   {
     "word": "flesh",
-    "meaning": "肉",
+    "meaning": "肉、果肉、肌膚",
     "partOfSpeech": "noun",
     "sentences": [
       "The mango had sweet and juicy orange flesh that I truly loved. 芒果有著我真心喜愛的甜美多汁的橘色果肉。",
@@ -39177,8 +39300,12 @@
   },
   {
     "word": "flock",
-    "meaning": "群",
+    "meaning": "（名詞）群、鳥群、羊群；（動詞）聚集、湧向",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "A large flock of wild geese was flying south for the winter. 一大群大雁正向南飛去度冬。",
       "The shepherd spent the whole afternoon tending his flock of sheep. 牧羊人花了一整下午照看他的羊群。"
@@ -39482,8 +39609,12 @@
   },
   {
     "word": "flood",
-    "meaning": "洪水",
+    "meaning": "（名詞）洪水、水災；（動詞）淹沒、氾濫、湧入",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The heavy rain caused severe flooding in the low-lying areas. 大雨導致低窪地區嚴重淹水。",
       "The news of the discovery managed to flood the entire media. 發現的消息竟然充斥（淹沒）了整個媒體。"
@@ -42236,8 +42367,12 @@
   },
   {
     "word": "fluid",
-    "meaning": "液體、不定的",
+    "meaning": "（名詞）液體、流體；（形容詞）流動的、不穩定的、流暢的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The doctor advised the patient to drink plenty of fluids to stay hydrated. 醫生建議病人多喝液體（流體）以保持水分。",
       "The political situation in the region remains fluid and unpredictable. 該地區的政治局勢仍然不穩定（不定的）且難以預測。"
@@ -42747,11 +42882,11 @@
   },
   {
     "word": "flunk",
-    "meaning": "不及格、掛科",
+    "meaning": "不及格、被當",
     "partOfSpeech": "verb",
     "sentences": [
       "He was worried that he would flunk the difficult mathematics exam. 他擔心自己會在那場很難的數學考試中不及格。",
-      "If you don't study hard, you might flunk the entire course this semester. 如果你不努力學習，這學期你可能會掛科（整門課不及格）。"
+      "If you don't study hard, you might flunk the entire course this semester. 如果你不努力學習，這學期你可能會被當掉整門課。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -43825,7 +43960,7 @@
   },
   {
     "word": "flush",
-    "meaning": "沖水",
+    "meaning": "沖水、沖洗；臉紅",
     "partOfSpeech": "verb",
     "sentences": [
       "Please remember to flush the toilet after you finish using it. 使用完後請記得沖（沖水）廁所。",
@@ -44699,8 +44834,12 @@
   },
   {
     "word": "fly",
-    "meaning": "飛",
+    "meaning": "（動詞）飛；飛行；搭飛機；（名詞）蒼蠅",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Birds can fly high into the sky with their wings. 鳥類可以用翅膀在高空中飛翔。",
       "It takes about thirteen hours to fly from Taipei to London. 從台北飛往倫敦大約需要 13 小時。"
@@ -45186,7 +45325,7 @@
   },
   {
     "word": "foam",
-    "meaning": "泡棉",
+    "meaning": "泡沫；泡棉",
     "partOfSpeech": "noun",
     "sentences": [
       "The new couch is made of high-quality and soft memory foam now. 這張新沙發現在是由高品質且柔軟的記憶泡棉製成的。",
@@ -45818,6 +45957,10 @@
     "word": "fog",
     "meaning": "（名詞）霧；（動詞）起霧、使蒙上水氣",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The airport was shut down for several hours due to a heavy fog. 由於大霧，機場被迫關閉了幾個小時。",
       "My glasses fogged up when I walked into the warm room. 我一走進溫暖的房間，眼鏡就起霧了。"
@@ -47000,8 +47143,12 @@
   },
   {
     "word": "folk",
-    "meaning": "民間",
+    "meaning": "（名詞）人們、百姓；家屬（常用 folks）；（形容詞）民俗的、民間的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "My grandparents enjoy listening to traditional folk music from their youth. 我的祖父母喜歡聽他們年輕時的傳統民俗音樂。",
       "Ordinary folks in the village are very friendly and welcoming. 村裡的普通百姓非常友善且熱情。"
@@ -47496,8 +47643,13 @@
   },
   {
     "word": "following",
-    "meaning": "下列的",
+    "meaning": "（形容詞）下列的、接著的；（名詞）下列事物、以下內容；（介系詞）在……之後",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun",
+      "preposition"
+    ],
     "sentences": [
       "Please answer the following questions based on the passage. 請根據這段文字回答下列問題。",
       "The following is a brief summary of the project's key achievements. 以下是該專案主要成就的簡短摘要。"
@@ -47507,13 +47659,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -47626,7 +47778,7 @@
   },
   {
     "word": "fond",
-    "meaning": "喜歡",
+    "meaning": "喜愛的、深情的",
     "partOfSpeech": "adjective",
     "sentences": [
       "I have very fond memories of my happy childhood in the countryside. 我對在鄉下度過的快樂童年有著非常美好的回憶。",
@@ -48157,8 +48309,12 @@
   },
   {
     "word": "fool",
-    "meaning": "傻子",
+    "meaning": "（名詞）傻瓜；愚人；（動詞）愚弄；欺騙",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He felt like a fool after making such a silly mistake. 犯了這麼愚蠢的錯誤後，他覺得自己像個傻瓜。",
       "Don't let them fool you with their clever words. 不要讓他們用花言巧語愚弄你。"
@@ -50050,25 +50206,25 @@
   },
   {
     "word": "forbid",
-    "meaning": "禁止；不准",
+    "meaning": "禁止、不准",
     "partOfSpeech": "verb",
     "sentences": [
-      "They chose to forbid before the danger grew. 他們選擇禁止；不准，以免情況惡化。",
-      "Please forbid before the situation becomes worse. 請禁止；不准，以免情況變得更糟。"
+      "School rules strictly forbid students from using phones during class. 校規嚴格禁止學生在上課期間使用手機。",
+      "Her parents forbade her to go out alone late at night. 她的父母不准她深夜獨自外出。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -50277,11 +50433,15 @@
   },
   {
     "word": "force",
-    "meaning": "力量",
+    "meaning": "（名詞）力、力量、力道；武力、暴力（by force 靠武力）；影響力、推動力；部隊、警力。（動詞）強迫、迫使（force someone to do something 迫使某人做某事）；用力打開（force a door open 強行把門打開）。（片語）be forced to 被迫做某事；in force（法律等）生效中。",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "The sudden explosion was of such force that it broke all the windows. 突然的爆炸力道之大，震碎了所有的窗戶。",
-      "The government was forced to take action to address the economic crisis. 政府被迫採取行動來應對經濟危機。"
+      "The force of the waves knocked me off my feet. 海浪的力道把我沖倒了。",
+      "Heavy rain forced us to turn back. 大雨迫使我們折返。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -51351,8 +51511,12 @@
   },
   {
     "word": "forecast",
-    "meaning": "預報",
+    "meaning": "（名詞）預報、預測；（動詞）預報、預測",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The weather forecast for the upcoming weekend is mostly sunny. 週末的天氣預報大多為晴朗。",
       "The economist provided a detailed forecast of the global economy. 經濟學家對全球經濟做了一個詳細的預測（預報）。"
@@ -57321,7 +57485,7 @@
   },
   {
     "word": "fork",
-    "meaning": "叉",
+    "meaning": "叉子；分叉口",
     "partOfSpeech": "noun",
     "sentences": [
       "I prefer to eat my steak with a knife and fork. 我喜歡用刀叉吃牛排。",
@@ -57604,8 +57768,12 @@
   },
   {
     "word": "form",
-    "meaning": "形式",
+    "meaning": "（名詞）形式、形狀；表格、表單；（動詞）形成、構成、組成",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please fill out this application form and submit it by Friday. 請填寫這份申請表並在週五前提交。",
       "Water can exist in three different forms: solid, liquid, and gas. 水可以以三種不同形式存在：固態、液態和氣態。"
@@ -58005,8 +58173,12 @@
   },
   {
     "word": "format",
-    "meaning": "格式、形式",
+    "meaning": "（名詞）格式、形式；（動詞）格式化、編排格式",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please make sure you submit your assignment in the correct file format. 請確保以正確的文件格式提交作業。",
       "The new television show has a very interesting and unique format. 這個新電視節目有一種非常有趣且獨特的形式（格式）。"
@@ -58036,7 +58208,7 @@
   },
   {
     "word": "formation",
-    "meaning": "形成",
+    "meaning": "形成、組成；隊形",
     "partOfSpeech": "noun",
     "sentences": [
       "The researchers are studying the complex formation of new stars. 研究人員正研究新恆星的複雜形成。",
@@ -58211,8 +58383,12 @@
   },
   {
     "word": "former",
-    "meaning": "以前的",
+    "meaning": "（形容詞）以前的、前任的、從前的；（名詞）前者（常用 the former）",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The former president announced his retirement from public life. 前任總統宣佈退出公眾生活。",
       "My former classmate is now a very successful entrepreneur. 我以前的同學現在是一位非常成功的企業家。"
@@ -59508,7 +59684,7 @@
   },
   {
     "word": "fort",
-    "meaning": "堡",
+    "meaning": "堡壘、要塞",
     "partOfSpeech": "noun",
     "sentences": [
       "The ancient stone fort managed to stand for over five centuries now. 那座古代石堡現今竟然已屹立了超過五個世紀。",
@@ -60177,7 +60353,7 @@
   },
   {
     "word": "fortunate",
-    "meaning": "幸運",
+    "meaning": "幸運的",
     "partOfSpeech": "adjective",
     "sentences": [
       "I was very fortunate to meet such a supportive and kind manager. 我非常幸運（幸運的）能遇到這樣一位支持我且熱心的經理。",
@@ -60187,13 +60363,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -60222,7 +60398,7 @@
   },
   {
     "word": "fortune",
-    "meaning": "財富",
+    "meaning": "財富；運氣、命運",
     "partOfSpeech": "noun",
     "sentences": [
       "He built a huge fortune by starting his own tech company. 他透過創立自己的科技公司積累了一大筆財富。",
@@ -60232,13 +60408,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -60382,8 +60558,13 @@
   },
   {
     "word": "forward",
-    "meaning": "向前",
-    "partOfSpeech": "adjective",
+    "meaning": "（副詞）向前、往前；（形容詞）向前的、前方的、進步的；（動詞）轉寄、轉交、發送",
+    "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "I'm looking forward to meeting you in person at the conference. 我期待在會議上與您親自見面。",
       "He took a step forward to get a better look at the painting. 他向前走了一步以便更清楚地看到畫作。"
@@ -60393,13 +60574,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -61395,8 +61576,13 @@
   },
   {
     "word": "foul",
-    "meaning": "惡劣的、犯規",
+    "meaning": "（形容詞）惡劣的、污穢的、犯規的；（名詞）犯規；（動詞）犯規、弄髒",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The game was cancelled due to the foul weather and heavy rain. 比賽因惡劣的天氣和大雨而取消。",
       "He was penalized for a foul during the final minutes of the match. 他因在比賽最後幾分鐘犯規而受到處罰。"
@@ -61570,29 +61756,29 @@
   },
   {
     "word": "found",
-    "meaning": "成立",
+    "meaning": "成立、創立、建立（亦為 find「找到」的過去式與過去分詞）",
     "partOfSpeech": "verb",
     "sentences": [
       "The company was founded in 1995 by a group of young engineers. 這家公司於 1995 年由一群年輕工程師創立。",
-      "They finally found the lost keys under the sofa in the living room. 他們最終在客廳沙發下找到了丟失的鑰匙。"
+      "She helped found a local charity to support families in need. 她協助創立了一個在地慈善機構以幫助有需要的家庭。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
     "word": "foundation",
-    "meaning": "基礎",
+    "meaning": "基礎、地基；基金會",
     "partOfSpeech": "noun",
     "sentences": [
       "Education is the most powerful foundation for a successful future. 教育是成功未來最強大的基礎。",
@@ -63462,8 +63648,12 @@
   },
   {
     "word": "fracture",
-    "meaning": "骨折、裂縫",
+    "meaning": "（名詞）骨折、裂縫；（動詞）使骨折、破裂",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The X-ray showed a small fracture in his arm following the accident. X 光片顯示他在事故後手臂有一處微小的骨折。",
       "The earthquake caused several major fractures in the ground across the city. 地震導致市內地面出現了幾處重大裂縫。"
@@ -63939,8 +64129,12 @@
   },
   {
     "word": "frame",
-    "meaning": "框架",
+    "meaning": "（名詞）框架、畫框；（動詞）裝框；制定；陷害",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "There was a beautiful painting in a heavy gold frame on the wall. 牆上掛著一幅鑲在沉重金框（框架）裡的漂亮畫作。",
       "He used a wooden frame to support the new structure of the house. 他用一個木框架來支撐房子的新結構。"
@@ -64370,7 +64564,7 @@
   },
   {
     "word": "frank",
-    "meaning": "坦白",
+    "meaning": "坦白的、坦率的",
     "partOfSpeech": "adjective",
     "sentences": [
       "To be frank, I don't really like the taste of this new dish. 坦白說，我不太喜歡這道新菜的味道。",
@@ -65447,8 +65641,12 @@
   },
   {
     "word": "freak",
-    "meaning": "怪胎、反常的事物",
+    "meaning": "（名詞）怪胎、狂熱者、反常事物；（形容詞）反常的、罕見的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "He is a fitness freak and spends at least two hours at the gym every day. 他是個健身狂（怪胎），每天至少在健身房待兩小時。",
       "A freak snowstorm hit the city in the middle of the summer last year. 去年盛夏時節，一場反常的（畸形的）暴風雪襲擊了這座城市。"
@@ -65754,7 +65952,7 @@
   },
   {
     "word": "free",
-    "meaning": "自由的",
+    "meaning": "自由的；免費的；空閒的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Please feel free to ask me if you have any questions. 如果你有任何問題，請隨時問我。",
@@ -66450,7 +66648,7 @@
   },
   {
     "word": "freeze",
-    "meaning": "凍結",
+    "meaning": "結冰、凍結、冷凍",
     "partOfSpeech": "verb",
     "sentences": [
       "The water in the small lake manages to freeze every winter. 小湖裡的水每年冬天都會結冰。",
@@ -66467,7 +66665,7 @@
   },
   {
     "word": "freezer",
-    "meaning": "冰箱",
+    "meaning": "冷凍庫、冷凍室",
     "partOfSpeech": "noun",
     "sentences": [
       "Our new refrigerator has a very large and efficient freezer. 我們的新冰箱有一個非常大且高效的冷凍室。",
@@ -66945,7 +67143,7 @@
   },
   {
     "word": "frequent",
-    "meaning": "常",
+    "meaning": "頻繁的、經常的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He is a frequent visitor to the local library and art gallery. 他是當地圖書館與藝廊的常客。",
@@ -70404,8 +70602,12 @@
   },
   {
     "word": "front",
-    "meaning": "正面",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）前面；正面；（形容詞）前面的；正面的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Please meet me in front of the cinema at 7:00 p.m. 請晚上七點在電影院門口等我。",
       "He sat in the front row to see the performance clearly. 他坐在第一排以便看清表演。"
@@ -70994,8 +71196,12 @@
   },
   {
     "word": "frost",
-    "meaning": "霜；結霜",
+    "meaning": "（名詞）霜、嚴寒；（動詞）結霜",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Frost covered the roof before the sun rose. 太陽升起前，霜覆蓋了屋頂。",
       "The gardener protected the seedlings from frost. 園丁保護幼苗免受霜害。"
@@ -71503,8 +71709,12 @@
   },
   {
     "word": "frown",
-    "meaning": "皺眉",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）皺眉；（名詞）皺眉",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The manager gave a deep frown after hearing the news of crisis. 聽到危機的消息後，經理深深地皺了皺眉。",
       "You shouldn't frown so much; try to stay positive and smile more. 妳不應該總是皺著眉（皺眉）；試著保持積極並多笑笑。"
@@ -71513,13 +71723,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -72725,7 +72935,7 @@
   },
   {
     "word": "frustrate",
-    "meaning": "阻撓",
+    "meaning": "使挫折、使沮喪；阻撓",
     "partOfSpeech": "verb",
     "sentences": [
       "It's difficult to frustrate his determination to succeed today. 今天很難挫敗（阻撓）他取得成功的決心。",
@@ -72953,7 +73163,7 @@
   },
   {
     "word": "fry",
-    "meaning": "炒",
+    "meaning": "煎、油炸、炒",
     "partOfSpeech": "verb",
     "sentences": [
       "I'm going to fry some eggs and bacon for breakfast this morning. 我打算今天早上煎一些雞蛋和培根當早餐。",
@@ -73355,8 +73565,12 @@
   },
   {
     "word": "fuel",
-    "meaning": "燃料",
+    "meaning": "（名詞）燃料；（動詞）給……加油；助長、激起",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Modern airplanes use a specialized type of efficient jet fuel. 現代飛機使用一種專門的高效噴氣燃料。",
       "The government is taking steps to reduce our fossil fuel usage. 政府正採取措施減少我們對化石燃料的使用。"
@@ -73807,22 +74021,26 @@
   },
   {
     "word": "fulfill(ment)",
-    "meaning": "履行；實現目標或承諾",
-    "partOfSpeech": "verb/noun",
+    "meaning": "（動詞）履行、實現、滿足（fulfill）；（名詞）實現、滿足感、履行（fulfillment）",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The guide uses fulfill(ment) for carrying out a promise. 這份指南用這個詞表示履行承諾。",
-      "Daily practice can bring fulfill(ment) of a goal. 每日練習可以實現一個目標。"
+      "She worked hard to fulfill her childhood dream of becoming a doctor. 她努力實現她從小想當醫生的夢想。",
+      "Helping others brings her a deep sense of personal fulfillment. 幫助別人帶給她深深的個人滿足感。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -74175,7 +74393,7 @@
   },
   {
     "word": "full",
-    "meaning": "滿的",
+    "meaning": "滿的；充滿的；吃飽的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The room was full of people waiting for the announcement. 房間裡擠滿了等待消息的人。",
@@ -75384,8 +75602,12 @@
   },
   {
     "word": "function",
-    "meaning": "功能",
+    "meaning": "（名詞）功能、作用；函數；（動詞）運作、發揮功能、正常運轉",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "One important function of the liver is to remove toxins from the body. 肝臟的一個重要功能是清除體內的毒素。",
       "The main function of this software is to manage your daily schedule. 這款軟體的主要功能是管理你的日常行程。"
@@ -75555,8 +75777,12 @@
   },
   {
     "word": "fund",
-    "meaning": "基金",
+    "meaning": "（名詞）基金、資金；（動詞）資助、為……提供資金",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The organization aims to raise funds for cancer research. 該組織旨在為癌症研究籌集資金。",
       "The government established a new scholarship fund for students. 政府為學生設立了一項新的獎學金基金。"
@@ -76692,7 +76918,7 @@
   },
   {
     "word": "fur",
-    "meaning": "皮草",
+    "meaning": "毛皮、皮草、動物軟毛",
     "partOfSpeech": "noun",
     "sentences": [
       "The little kitten has very soft and fluffy white fur all over. 小貓全身覆蓋著非常柔軟蓬鬆的白毛。",
@@ -77333,7 +77559,7 @@
   },
   {
     "word": "furious",
-    "meaning": "狂怒",
+    "meaning": "狂怒的、盛怒的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The manager was absolutely furious with him for being late again. 經理因為他又遲到而對他大發雷霆（狂怒）。",
@@ -77343,13 +77569,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -77950,8 +78176,13 @@
   },
   {
     "word": "further",
-    "meaning": "更遠",
+    "meaning": "（副詞）更遠地、進一步地；（形容詞）更遠的、進一步的、更多的；（動詞）促進、增進、推動",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "Please contact me if you need any further information or help. 如果您需要進一步的資訊或幫助，請與我聯繫。",
       "The study aims to further our understanding of human brain functions. 該研究旨在增進我們對人類大腦功能的了解。"
@@ -78018,7 +78249,7 @@
   },
   {
     "word": "furthermore",
-    "meaning": "另外",
+    "meaning": "此外、而且、另外",
     "partOfSpeech": "adverb",
     "sentences": [
       "He is very hardworking; furthermore, he has many years experience. 他非常努力；另外（此外），他還有多年的經驗。",
@@ -78414,8 +78645,12 @@
   },
   {
     "word": "fuse",
-    "meaning": "保險絲、融合",
+    "meaning": "（名詞）保險絲、導火線；（動詞）融合、結合、熔化",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The lights went out because a fuse had blown in the electrical box. 燈滅了，因為電箱裡的保險絲燒斷了。",
       "The project aims to fuse traditional craftsmanship with modern design. 該專案旨在將傳統工藝與現代設計相融合。"
@@ -78425,14 +78660,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {

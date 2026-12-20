@@ -21,8 +21,8 @@
     "meaning": "英文字母表的第二十二個字母；小寫 v",
     "partOfSpeech": "noun",
     "sentences": [
-      "V has a sharp point in this printed font. 在這種印刷字體中，這個小寫字母有尖尖的底部。",
-      "V is one of the first letters the child practices. 這個小寫字母是孩子最早練習的字母之一。"
+      "The letter v has a sharp point in this printed font. 在這種印刷字體中，這個小寫字母有尖尖的底部。",
+      "The letter v is one of the first letters the child practices. 這個小寫字母是孩子最早練習的字母之一。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -106,25 +106,25 @@
     "meaning": "空缺；空房；空虛感",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vacancy opened on the team after the senior engineer left. 資深工程師離職後，團隊出現一個職缺。",
-      "Vacancy at the hotel was limited during the holiday weekend. 假日期間飯店的空房很少。"
+      "A vacancy opened on the team after the senior engineer left. 資深工程師離職後，團隊出現一個職缺。",
+      "Vacancies at the hotel were limited during the holiday weekend. 假日期間飯店的空房很少。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
     "word": "vacant",
-    "meaning": "空缺",
+    "meaning": "空著的；空缺的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The old office building has been standing vacant for years. 那棟舊辦公大樓已經空置（空缺）多年了。",
@@ -134,13 +134,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -591,10 +591,10 @@
   },
   {
     "word": "vaccine",
-    "meaning": "疫苗；用來誘發免疫保護的製劑",
+    "meaning": "疫苗",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vaccine protects many children from serious infections. 疫苗能保護許多兒童免受嚴重感染。",
+      "The vaccine protects many children from serious infections. 這支疫苗能保護許多兒童免受嚴重感染。",
       "Vaccine appointments filled quickly at the local clinic. 當地診所的疫苗預約很快就額滿。"
     ],
     "difficultyLevel": 6,
@@ -1488,8 +1488,12 @@
   },
   {
     "word": "vacuum",
-    "meaning": "真空、吸塵",
+    "meaning": "（名詞）真空、吸塵器；（動詞）用吸塵器打掃",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Sound cannot travel through a vacuum because there are no air molecules. 聲音不能在真空中傳播。",
       "She decided to vacuum the entire house before the guests arrived. 她決定在客人到達之前用吸塵器打掃（吸塵）整個房子。"
@@ -1499,14 +1503,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -2047,7 +2051,7 @@
   },
   {
     "word": "vage",
-    "meaning": "模糊的；不明確的",
+    "meaning": "模糊的、不明確的（標準拼法為 vague，此為詞庫原拼字誤植）",
     "partOfSpeech": "adjective",
     "sentences": [
       "The note was vage, so I could not tell what he meant. 那張字條很模糊，所以我看不出他真正的意思。",
@@ -2999,8 +3003,12 @@
   },
   {
     "word": "vagrant",
-    "meaning": "流浪者；無固定住所而四處漂泊的人；也可指遊走的。",
+    "meaning": "（名詞）流浪者、無業遊民；（形容詞）流浪的、遊走的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The novel follows a vagrant who drifts from town to town. 那部小說描寫一名在各城鎮之間流浪的人。",
       "A vagrant slept near the station until the shelter opened. 一名流浪者在車站附近睡到收容所開門。"
@@ -3168,7 +3176,7 @@
   },
   {
     "word": "vagueness",
-    "meaning": "模糊；含糊；不明確。",
+    "meaning": "模糊、含糊、不明確",
     "partOfSpeech": "noun",
     "sentences": [
       "The vagueness of the instructions confused everyone. 說明的含糊不清讓每個人都很困惑。",
@@ -3441,7 +3449,7 @@
   },
   {
     "word": "vainly",
-    "meaning": "徒勞地；白費力地；自負地。",
+    "meaning": "徒勞地、白費力地；自負地",
     "partOfSpeech": "adverb",
     "sentences": [
       "They searched vainly for the lost passport. 他們徒勞地尋找那本遺失的護照。",
@@ -5352,7 +5360,7 @@
   },
   {
     "word": "valley",
-    "meaning": "谷",
+    "meaning": "山谷；溪谷",
     "partOfSpeech": "noun",
     "sentences": [
       "The small village is nestled in a beautiful and green valley. 那個小村莊坐落在一個美麗翠綠的山谷中。",
@@ -6055,8 +6063,12 @@
   },
   {
     "word": "value",
-    "meaning": "價值",
+    "meaning": "（名詞）價值；（動詞）重視、估價",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The value of gold has increased significantly over the years. 金子的價值這些年來顯著增加。",
       "It's important to understand the value of hard work and dedication. 了解努力與奉獻的價值是很重要的。"
@@ -6887,7 +6899,7 @@
   },
   {
     "word": "van",
-    "meaning": "貨車",
+    "meaning": "廂型車；貨車",
     "partOfSpeech": "noun",
     "sentences": [
       "The delivery van arrived early this morning with our new sofa. 送貨貨車今天一早載著我們的新沙發到了。",
@@ -6897,13 +6909,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -6911,8 +6923,8 @@
     "meaning": "范（人名或姓氏）",
     "partOfSpeech": "noun",
     "sentences": [
-      "Van appeared in a museum display. 范（人名或姓氏）在櫃台前自我介紹。",
-      "Van drew attention during the lecture. 老師把范（人名或姓氏）寫在點名單上。"
+      "Van introduced himself at the front desk. 范在櫃台前自我介紹。",
+      "The teacher wrote Van on the attendance sheet. 老師把范寫在點名單上。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -7117,8 +7129,8 @@
     "meaning": "范斯",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vance appeared in a museum display. 范斯簽了訪客簿後安靜離開。",
-      "Vance drew attention during the lecture. 那個故事把范斯塑造成一位謹慎的規劃者。"
+      "Vance signed the guest book and left quietly. 范斯簽了訪客簿後安靜離開。",
+      "The story described Vance as a careful planner. 那個故事把范斯塑造成一位謹慎的規劃者。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -7469,11 +7481,11 @@
   },
   {
     "word": "Vanessa",
-    "meaning": "凡妮莎",
+    "meaning": "凡妮莎（女子名）；紅蛺蝶屬",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vanessa appeared in a museum display. 紅蛺蝶常被歸在凡妮莎這個蝶屬。",
-      "Vanessa drew attention during the lecture. 凡妮莎也是英文裡常見的女性名字。"
+      "The painted lady butterfly belongs to the genus Vanessa. 紅蛺蝶屬於紅蛺蝶屬。",
+      "Vanessa is a common female given name in English. 凡妮莎是英文裡常見的女性名字。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -7637,11 +7649,15 @@
   },
   {
     "word": "vanilla",
-    "meaning": "香草、平凡的",
+    "meaning": "（名詞）香草；（形容詞）香草味的、平凡的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
-      "Vanilla flavored the cake batter. 她在蛋糕麵糊中加入幾滴新鮮香草精。",
-      "Vanilla made the plain apartment design feel dull. 她覺得那間公寓的樸素設計有點太平淡。"
+      "She added a few drops of vanilla to the cake batter. 她在蛋糕麵糊中加入幾滴香草精。",
+      "He prefers vanilla ice cream over chocolate. 相較於巧克力，他更喜歡香草冰淇淋。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -7708,11 +7724,11 @@
   },
   {
     "word": "vanille",
-    "meaning": "香草；香草的外來拼法",
+    "meaning": "香草（vanilla 的外來拼法）",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vanille was measured in the chemical sample. 菜單在冰淇淋口味上用了香草這個拼法。",
-      "Vanille appeared in the laboratory mixture. 她買了香草糖漿加進早上的咖啡裡。"
+      "The menu used the spelling vanille for the ice cream flavor. 菜單在冰淇淋口味上用了法式香草的外來拼法。",
+      "She bought vanille syrup to add to her morning coffee. 她買了香草糖漿加進早上的咖啡裡。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -8039,11 +8055,11 @@
   },
   {
     "word": "vanity",
-    "meaning": "虛榮、梳妝台",
+    "meaning": "虛榮；梳妝台",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vanity drove him to brag about every achievement. 他不斷吹噓成就，顯示出極大的虛榮心。",
-      "Vanity held her lotion and hairbrush. 她坐在木製梳妝台前，塗抹保濕乳液。"
+      "His vanity drove him to brag about every achievement. 他的虛榮心驅使他吹噓每一項成就。",
+      "The wooden vanity held her lotion and hairbrush. 這張木製梳妝台上放著她的乳液和梳子。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -8507,11 +8523,11 @@
   },
   {
     "word": "vapor",
-    "meaning": "水氣、蒸汽",
+    "meaning": "水氣；蒸汽",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vapor rose from the kettle on the stove. 熱水壺裡的水蒸氣開始升起。",
-      "Vapor formed as the morning fog warmed. 晨光讓濃霧變成淡淡的水氣。"
+      "Water vapor rose from the kettle on the stove. 水氣從爐子上的熱水壺升起。",
+      "The warm air turned the morning fog into light vapor. 溫暖的空氣使晨霧化為淡淡的水氣。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -9207,11 +9223,11 @@
   },
   {
     "word": "vara",
-    "meaning": "瓦拉，一種長度單位",
+    "meaning": "瓦拉（舊時長度單位）",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vara appeared in a museum display. 在一些地方，瓦拉仍被用作長度單位。",
-      "Vara drew attention during the lecture. 舊地圖上把街道長度標成瓦拉。"
+      "In some regions, the vara is still used as a unit of length. 在一些地方，瓦拉仍被用作長度單位。",
+      "The old map measured the street length in varas. 舊地圖上以瓦拉標示街道長度。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -9549,8 +9565,12 @@
   },
   {
     "word": "variable",
-    "meaning": "變數、易變的",
+    "meaning": "（名詞）變數；（形容詞）易變的、可變的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The results of the experiment depend on several different variables. 實驗結果取決於幾個不同的變數。",
       "The weather in the mountains is very variable and can change quickly. 山區的天氣非常多變（易變的）。"
@@ -10418,7 +10438,7 @@
   },
   {
     "word": "variety",
-    "meaning": "種類",
+    "meaning": "多樣性；種類",
     "partOfSpeech": "noun",
     "sentences": [
       "The store offers a wide variety of fresh fruit and vegetables. 這家店提供多樣化（種類繁多）的新鮮水果和蔬菜。",
@@ -11154,7 +11174,7 @@
   },
   {
     "word": "varnishing",
-    "meaning": "塗清漆；上光漆的動作。",
+    "meaning": "塗清漆、上光漆的動作",
     "partOfSpeech": "noun",
     "sentences": [
       "The varnishing of the table took most of the afternoon. 那張桌子的上漆工作花了大半個下午。",
@@ -11571,7 +11591,7 @@
   },
   {
     "word": "vascular",
-    "meaning": "血管的；與血液、淋巴或植物輸導系統有關的。",
+    "meaning": "血管的；維管的；與血液、淋巴或植物輸導系統有關的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The vascular tissue carries water and nutrients through the plant. 維管組織把水分和養分輸送到植物各處。",
@@ -11886,7 +11906,7 @@
   },
   {
     "word": "vaseful",
-    "meaning": "一花瓶所能裝的量。",
+    "meaning": "一花瓶所能裝的量",
     "partOfSpeech": "noun",
     "sentences": [
       "She placed a vaseful of lilies on the table. 她在桌上放了一花瓶百合。",
@@ -15464,8 +15484,12 @@
   },
   {
     "word": "vegetarian",
-    "meaning": "素食者、素食者的",
+    "meaning": "（名詞）素食者；（形容詞）素食的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "She became a vegetarian because she wanted to improve her health and protect animals. 她成為一名素食者，因為她想改善健康並保護動物。",
       "This restaurant offers a wide variety of delicious vegetarian dishes. 這家餐廳提供各式各樣美味的素食菜餚。"
@@ -16602,8 +16626,8 @@
     "meaning": "布滿可見靜脈或類似脈線的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "Veiny leaf looked older than the others. 那片脈紋明顯的葉子看起來比其他葉子更老。",
-      "Veiny, he chose a piece of marble for the table. 他挑了一塊帶脈紋的大理石做桌面。"
+      "The veiny leaf looked older than the others. 那片脈紋明顯的葉子看起來比其他葉子更老。",
+      "He chose a piece of veiny marble for the table. 他挑了一塊帶脈紋的大理石做桌面。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -17015,7 +17039,7 @@
   },
   {
     "word": "veldt",
-    "meaning": "南部非洲的開闊草原。",
+    "meaning": "南部非洲的開闊草原",
     "partOfSpeech": "noun",
     "sentences": [
       "The cattle grazed quietly on the veldt. 牛群安靜地在草原上吃草。",
@@ -17428,7 +17452,7 @@
   },
   {
     "word": "vellum",
-    "meaning": "羊皮紙；用小羊、小山羊或小牛皮製成的書寫材料。",
+    "meaning": "羊皮紙；用小羊、小山羊或小牛皮製成的書寫材料",
     "partOfSpeech": "noun",
     "sentences": [
       "The ancient charter was written on vellum. 那份古老憲章是寫在羊皮紙上的。",
@@ -17463,7 +17487,7 @@
   },
   {
     "word": "velo",
-    "meaning": "自行車；腳踏車。",
+    "meaning": "自行車、腳踏車",
     "partOfSpeech": "noun",
     "sentences": [
       "He rode a velo through the narrow streets. 他騎著腳踏車穿過狹窄街道。",
@@ -17572,8 +17596,8 @@
     "meaning": "早期腳踏車；人力驅動的兩輪車",
     "partOfSpeech": "noun",
     "sentences": [
-      "Velocipede was evident when the museum displayed an old velocipede with wooden wheels. 博物館展示了一輛木輪的早期腳踏車。",
-      "Velocipede was evident when children stared at the strange velocipede in the parade. 孩子們盯著遊行中那輛奇特的早期腳踏車。"
+      "The museum displayed an old velocipede with wooden wheels. 博物館展示了一輛木輪的早期腳踏車。",
+      "Children stared at the strange velocipede in the parade. 孩子們盯著遊行中那輛奇特的早期腳踏車。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -17844,11 +17868,15 @@
   },
   {
     "word": "velvet",
-    "meaning": "絲絨、柔軟的",
+    "meaning": "（名詞）絲絨、天鵝絨；（形容詞）絲絨製的、光滑柔軟的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
-      "Velvet covered the luxury sofa in a rich red fabric. 豪華沙發覆著質地豐厚的紅色絲絨。",
-      "Velvet made the cat's coat feel smooth to the touch. 那隻貓的毛像絲絨一樣光滑柔軟。"
+      "The luxury sofa was covered in soft red velvet. 這張豪華沙發覆著柔軟的紅色絲絨。",
+      "She wore a dark green velvet dress to the winter party. 她穿了一件深綠色的絲絨洋裝參加冬季派對。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -19674,8 +19702,12 @@
   },
   {
     "word": "Venetian",
-    "meaning": "威尼斯的；威尼斯人的",
-    "partOfSpeech": "noun",
+    "meaning": "（形容詞）威尼斯的；（名詞）威尼斯人",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The Venetian guide showed us the narrow canal streets. 那位威尼斯導遊帶我們看狹窄的運河街道。",
       "She bought a Venetian mask for the festival. 她為節慶買了一個威尼斯面具。"
@@ -19727,11 +19759,15 @@
   },
   {
     "word": "venezolano",
-    "meaning": "委內瑞拉的；委內瑞拉人（西班牙文）",
-    "partOfSpeech": "noun",
+    "meaning": "（形容詞）委內瑞拉的（西班牙文）；（名詞）委內瑞拉人（西班牙文）",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
-      "Venezolano was used by the guidebook to label the Spanish adjective. 那本指南用這個術語來標示這個西班牙文形容詞。",
-      "Venezolano was wrote by the He beside the country name in his notes. 他在筆記裡把這個術語寫在國名旁邊。"
+      "The guidebook used the Spanish adjective venezolano to label the regional style. 那本指南用委內瑞拉的西班牙文形容詞來標示這個地區風格。",
+      "He wrote venezolano beside the country name in his notes. 他在筆記裡把這個委內瑞拉的西班牙文詞寫在國名旁邊。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -19745,8 +19781,12 @@
   },
   {
     "word": "Venezuelan",
-    "meaning": "委內瑞拉的；委內瑞拉人",
-    "partOfSpeech": "noun",
+    "meaning": "（形容詞）委內瑞拉的；（名詞）委內瑞拉人",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The Venezuelan student explained the tradition to the class. 那位委內瑞拉學生向全班解釋了這個傳統。",
       "We watched a Venezuelan film about family life. 我們看了一部描寫家庭生活的委內瑞拉電影。"
@@ -20163,11 +20203,11 @@
   },
   {
     "word": "Venkata",
-    "meaning": "南印度常見男性名字",
+    "meaning": "文卡塔（南印度常見男性名字）",
     "partOfSpeech": "noun",
     "sentences": [
-      "Venkata is a common South Indian given name. 是一個常見的南印度名字。",
-      "Venkata was evident when the speaker introduced himself as Venkata at the ceremony. 那位演講者在典禮上自我介紹為這個名字。"
+      "Venkata is a common South Indian given name. 文卡塔是一個常見的南印度名字。",
+      "The speaker introduced himself as Venkata at the ceremony. 那位演講者在典禮上自我介紹為文卡塔。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -22320,8 +22360,12 @@
   },
   {
     "word": "venture",
-    "meaning": "冒險、企業",
+    "meaning": "（名詞）冒險、風險企業；（動詞）冒險、敢於",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Starting a new business is a risky venture that requires careful planning. 創業是一項需要周密計畫的風險投資（企業/冒險）。",
       "They decided to venture into the dark forest despite the warnings. 他們不顧警告，決定去漆黑的森林裡冒險。"
@@ -22331,14 +22375,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -27850,7 +27894,7 @@
   },
   {
     "word": "verse",
-    "meaning": "詩",
+    "meaning": "詩句；詩歌；（歌曲的）主歌、節",
     "partOfSpeech": "noun",
     "sentences": [
       "The poem is written in beautiful and hauntingly poetic verse. 這首詩是用美妙且令人難忘的詩句（詩）寫成的。",
@@ -28245,7 +28289,7 @@
     "partOfSpeech": "adjective",
     "sentences": [
       "Versicolored wings flashed in the sunlight. 那對多色的翅膀在陽光下閃動。",
-      "Versicolored tissue showed the same pattern again. 孩子們喜歡禮盒上那條多色的緞帶。"
+      "Children liked the versicolored ribbon on the gift box. 孩子們喜歡禮盒上那條多色的緞帶。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -28611,8 +28655,8 @@
     "meaning": "書本左頁；背面",
     "partOfSpeech": "noun",
     "sentences": [
-      "Verso appeared in a museum display. 那幅插圖印在該頁的背面。",
-      "Verso drew attention during the lecture. 她在左頁的邊緣寫下筆記。"
+      "The illustration was printed on the verso of the page. 那幅插圖印在該頁的背面。",
+      "She wrote notes in the margin of the verso. 她在左頁的邊緣寫下筆記。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -28758,11 +28802,11 @@
   },
   {
     "word": "vertebral",
-    "meaning": "椎骨的；脊椎的",
+    "meaning": "椎骨的、脊椎的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "Vertebral pain made it hard to turn his neck. 醫生仔細檢查了脊椎的排列。",
-      "Vertebral injury can cause serious pain. 脊椎受傷可能會引起嚴重疼痛。"
+      "The doctor carefully checked the vertebral alignment. 醫生仔細檢查了脊椎的排列。",
+      "A vertebral injury can cause serious pain. 脊椎受傷可能會引起嚴重疼痛。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -28880,11 +28924,15 @@
   },
   {
     "word": "vertebrate",
-    "meaning": "脊椎動物；有脊椎的",
+    "meaning": "（名詞）脊椎動物；（形容詞）脊椎動物的、有脊椎的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
-      "Vertebrate appeared in a museum display. 鳥類也是脊椎動物，即使牠們很輕。",
-      "Vertebrate drew attention during the lecture. 博物館展覽比較了脊椎動物和無脊椎動物的身體。"
+      "Birds are vertebrates, even though they are very light. 鳥類也是脊椎動物，即使牠們很輕。",
+      "The museum exhibit compares vertebrate and invertebrate bodies. 博物館展覽比較了脊椎動物和無脊椎動物的身體。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -29218,10 +29266,10 @@
   },
   {
     "word": "vertical",
-    "meaning": "垂直的、豎的",
+    "meaning": "垂直的；直立的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The screen is currently set to vertical mode for reading long documents. 螢幕目前設置為垂直模式以閱讀長文件。",
+      "The screen is currently set to vertical mode for reading long documents. 螢幕目前設定為垂直模式以閱讀長文件。",
       "The cliff is almost vertical, making it a major challenge for climbers. 懸崖幾乎是垂直的，對登山者來說是一個重大挑戰。"
     ],
     "difficultyLevel": 5,
@@ -29257,8 +29305,8 @@
     "meaning": "垂直或直立的狀態",
     "partOfSpeech": "noun",
     "sentences": [
-      "Verticality appeared in a museum display. 那道懸崖的垂直度讓攀登變得危險。",
-      "Verticality drew attention during the lecture. 設計師檢查了每一根柱子的垂直程度。"
+      "The verticality of the cliff made the climb dangerous. 那道懸崖的垂直度讓攀登變得危險。",
+      "The designer checked the verticality of every column. 設計師檢查了每一根柱子的垂直程度。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -29303,11 +29351,11 @@
   },
   {
     "word": "vertices",
-    "meaning": "頂點；交點（頂點的複數）",
+    "meaning": "頂點、交點（vertex 的複數）",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vertices appeared in a museum display. 這個三角形有三個頂點。",
-      "Vertices drew attention during the lecture. 她用筆標出了多邊形的頂點。"
+      "A triangle has three vertices. 這個三角形有三個頂點。",
+      "She marked the vertices of the polygon with a pen. 她用筆標出了多邊形的頂點。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -30872,8 +30920,8 @@
     "meaning": "傍晚；晚禱儀式",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vesper began when the church bells rang. 晚禱在教堂鐘聲響起時開始。",
-      "Vesper light spread over the valley. 遠足者看著山谷上方的暮光。"
+      "Vespers began when the church bells rang. 晚禱在教堂鐘聲響起時開始。",
+      "Hikers watched the vesper light over the valley. 健行者看著山谷上方的暮光。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -32534,8 +32582,12 @@
   },
   {
     "word": "veteran",
-    "meaning": "老兵、老手",
+    "meaning": "（名詞）老兵、老手；（形容詞）經驗豐富的、資深的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "He is a veteran of the second world war and often tells stories of the past. 他是一位二戰老兵，經常講述過去的故事。",
       "She is a veteran journalist who has covered several international conflicts. 她是一位經驗豐富的（老手）記者，曾報導過幾次國際衝突。"
@@ -32607,8 +32659,8 @@
     "meaning": "獸醫",
     "partOfSpeech": "noun",
     "sentences": [
-      "Veterinarian examined the dog’s injured paw. 獸醫檢查了狗受傷的腳掌。",
-      "Veterinarian advised the farmer to isolate the sick calf. 獸醫建議農夫隔離生病的小牛。"
+      "The veterinarian examined the dog’s injured paw. 獸醫檢查了狗受傷的腳掌。",
+      "The veterinarian advised the farmer to isolate the sick calf. 獸醫建議農夫隔離生病的小牛。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -32626,8 +32678,8 @@
     "meaning": "獸醫",
     "partOfSpeech": "noun",
     "sentences": [
-      "Veterinarian/vet treated the cat before the clinic closed. 獸醫在診所關門前治療了那隻貓。",
-      "Veterinarian/vet explained how to clean the rabbit’s wound. 獸醫說明了清潔兔子傷口的方法。"
+      "The veterinarian carefully examined the injured cat before the clinic closed. 獸醫在診所關門前仔細檢查了那隻受傷的貓。",
+      "The vet explained how to clean the rabbit's wound at home. 獸醫說明了如何在家清潔兔子的傷口。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -32806,8 +32858,12 @@
   },
   {
     "word": "veto",
-    "meaning": "否決",
+    "meaning": "（動詞）否決；（名詞）否決權、否決",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Veto the bill before it reaches the final vote. 在法案進入最終表決前否決它。",
       "Veto the purchase if the safety inspection fails. 如果安全檢查不合格，就否決這項採購。"
@@ -32817,14 +32873,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -33364,25 +33420,25 @@
   },
   {
     "word": "via",
-    "meaning": "經由、通過",
+    "meaning": "經由；透過",
     "partOfSpeech": "preposition",
     "sentences": [
-      "I'll send you the documents via email as soon as I finish the report. 我一寫完報告就會通過（經由）電子郵件把文件寄給你。",
-      "We traveled from London to Paris via the high-speed train under the sea. 我們搭乘海底高鐵從倫敦經由巴黎。"
+      "I'll send you the documents via email as soon as I finish the report. 我一寫完報告就會透過電子郵件把文件寄給你。",
+      "We traveled from London to Paris via the tunnel under the sea. 我們經由海底隧道從倫敦前往巴黎。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -33399,7 +33455,7 @@
   },
   {
     "word": "viable",
-    "meaning": "可行的、能養活的",
+    "meaning": "可行的；能獨立生存的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The committee decided that the original proposal was not economically viable. 委員會判定原始提案在經濟上是不可行的。",
@@ -33421,8 +33477,8 @@
     "meaning": "高架橋；跨越山谷承載道路或鐵路的橋",
     "partOfSpeech": "noun",
     "sentences": [
-      "Viaduct carried the railway across the valley. 高架橋讓鐵路跨越山谷。",
-      "Viaduct arches cast long shadows at sunset. 高架橋的拱門在日落時投下長長的影子。"
+      "The viaduct carried the railway across the valley. 高架橋讓鐵路跨越山谷。",
+      "The viaduct arches cast long shadows at sunset. 高架橋的拱門在日落時投下長長的影子。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -33507,8 +33563,8 @@
     "meaning": "小瓶；通常由玻璃製成的小容器",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vial held the clear liquid for the lab test. 小玻璃瓶裝著實驗室測試用的透明液體。",
-      "Vial broke when it fell from the tray. 小瓶從托盤掉下時破裂了。"
+      "The vial held the clear liquid for the lab test. 小玻璃瓶裝著實驗室測試用的透明液體。",
+      "The vial broke when it fell from the tray. 小瓶從托盤掉下時破裂了。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -34003,8 +34059,8 @@
     "meaning": "震動；顫動",
     "partOfSpeech": "verb",
     "sentences": [
-      "Vibrate the phone twice for the silent alert. 讓手機震動兩次作為靜音提醒。",
-      "Vibrate the string and watch the bridge move. 撥動琴弦，看著琴橋移動。"
+      "My phone started to vibrate inside my pocket during the meeting. 開會時我的手機開始在口袋裡震動。",
+      "The guitar strings vibrate quickly when you pluck them. 當你撥動吉他弦時，琴弦會快速震動。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -34053,11 +34109,11 @@
   },
   {
     "word": "vibrating",
-    "meaning": "振動的；快速來回移動的",
+    "meaning": "振動的、快速來回移動的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "Vibrating phone slid across the desk. 那支震動中的手機滑過桌面。",
-      "Vibrating, we could hear the engine from the hallway. 我們在走廊就能聽到震動中的引擎聲。"
+      "The vibrating phone slid across the desk. 那支震動中的手機滑過桌面。",
+      "We could hear the vibrating engine from the hallway. 我們在走廊就能聽到震動中的引擎聲。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -34091,8 +34147,8 @@
     "meaning": "振動；震動",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vibration was evident when the machine was designed to reduce noise and vibration while operating. 這台機器運轉時能降低噪音與振動。",
-      "Vibration was evident when she felt a strange vibration in her eyes and decided to see a doctor. 她感到眼睛裡有奇怪的震動，於是決定就醫。"
+      "The machine was designed to reduce noise and vibration while operating. 這台機器運轉時能降低噪音與振動。",
+      "She felt a strong vibration when the train passed right below the bridge. 火車從橋下經過時，她感覺到強烈的震動。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -34309,8 +34365,8 @@
     "meaning": "硬挺的鬍鬚或觸覺毛",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vibrissa was evident when a cat's vibrissa helps it sense nearby objects. 貓的觸鬚能幫助牠感知附近的物體。",
-      "Vibrissa was examined by the scientist under the lens. 科學家用透鏡觀察那根觸鬚。"
+      "A cat's vibrissa helps it sense nearby objects. 貓的觸鬚能幫助牠感知附近的物體。",
+      "The scientist examined the vibrissa under a lens. 科學家用透鏡觀察那根觸鬚。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -34324,11 +34380,11 @@
   },
   {
     "word": "vibrissae",
-    "meaning": "vibrissa 的複數形；觸覺毛或鬍鬚",
+    "meaning": "觸覺毛、鬍鬚（vibrissa 的複數形）",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vibrissae twitched when it smelled the food. 狗的觸鬚在聞到食物時抽動了一下。",
-      "Vibrissae was evident when marine mammals rely on vibrissae to feel their surroundings. 海洋哺乳動物依靠觸鬚來感知周圍環境。"
+      "The dog's vibrissae twitched when it smelled the food. 狗的觸鬚在聞到食物時抽動了一下。",
+      "Marine mammals rely on vibrissae to feel their surroundings. 海洋哺乳動物依靠觸鬚來感知周圍環境。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -34563,11 +34619,11 @@
   },
   {
     "word": "Vic",
-    "meaning": "男性名字，Victor 或 Vincent 的暱稱",
+    "meaning": "維克（男性名字，Victor 或 Vincent 的暱稱）",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vic arrived early for the meeting. 很早就到會議室了。",
-      "Vic was evident when my uncle Vic always tells funny stories at dinner. 我叔叔這個名字晚餐時總是講些有趣的故事。"
+      "Vic arrived early for the meeting. 維克很早就到會議室了。",
+      "My uncle Vic always tells funny stories at dinner. 我叔叔維克晚餐時總是講些有趣的故事。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -34596,8 +34652,8 @@
     "meaning": "牧師住宅",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vicarage was evident when the old vicarage stood beside the church garden. 舊牧師住宅就坐落在教堂花園旁邊。",
-      "Vicarage was visited by the They to ask about the service. 他們去牧師住宅詢問禮拜的安排。"
+      "The old vicarage stood beside the church garden. 舊牧師住宅就坐落在教堂花園旁邊。",
+      "They visited the vicarage to ask about the service. 他們去牧師住宅詢問禮拜的安排。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -34816,11 +34872,11 @@
   },
   {
     "word": "vice",
-    "meaning": "惡習；副職或副手",
+    "meaning": "惡習；副職、副手",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vice was evident when he decided to give up his gambling vice and start a new healthy life. 他決定戒掉賭博這項惡習，開始健康的新生活。",
-      "Vice was evident when she was appointed as the vice chairperson of the local community board. 她被任命為地方社區委員會的副主席。"
+      "He decided to give up gambling and every other bad vice to live a healthy life. 他決定戒掉賭博及其他所有惡習，過健康的生活。",
+      "She was appointed as the vice chairperson of the local community board. 她被任命為地方社區委員會的副主席。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -34975,8 +35031,8 @@
     "meaning": "像虎鉗一樣緊緊夾住的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "Vicelike grip on the rail kept him from falling. 那種像老虎鉗一樣的緊抓讓他沒有跌倒。",
-      "Vicelike, her hold on the handle was the only thing keeping her steady. 她對把手像鉗子般的緊握，是讓她保持穩定的唯一原因。"
+      "His vicelike grip on the rail kept him from falling. 他像虎鉗般的緊握讓他沒有跌倒。",
+      "Her vicelike hold on the handle kept her steady. 她對把手像虎鉗般的緊握讓她保持穩定。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -35210,11 +35266,11 @@
   },
   {
     "word": "vichyssoise",
-    "meaning": "馬鈴薯與韭蔥製成的冷湯",
+    "meaning": "馬鈴薯韭蔥冷湯",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vichyssoise was served by the chef in a chilled bowl. 主廚把冷馬鈴薯韭蔥湯盛在冰鎮碗裡端上桌。",
-      "Vichyssoise was evident when she ordered vichyssoise because the weather was hot. 因為天氣很熱，她點了冷馬鈴薯韭蔥湯。"
+      "The chef served vichyssoise in a chilled bowl. 主廚把馬鈴薯韭蔥冷湯盛在冰鎮碗裡端上桌。",
+      "She ordered vichyssoise because the weather was hot. 因為天氣很熱，她點了馬鈴薯韭蔥冷湯。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -35417,8 +35473,8 @@
     "meaning": "邪惡或殘酷的狀態",
     "partOfSpeech": "noun",
     "sentences": [
-      "Viciousness of the attack shocked the whole town. 那場攻擊的兇殘程度讓整個鎮都震驚了。",
-      "Viciousness was evident when she spoke about the viciousness of the rumor with anger. 她憤怒地談起那則謠言的惡毒程度。"
+      "The viciousness of the attack shocked the whole town. 那場攻擊的兇殘程度讓整個鎮都震驚了。",
+      "She spoke about the viciousness of the rumor with anger. 她憤怒地談起那則謠言的惡毒程度。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -35521,8 +35577,8 @@
     "meaning": "男性名字或姓氏",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vick introduced himself before the meeting started. 在會議開始前先自我介紹。",
-      "Vick was evident when my cousin Vick lives near the station. 我表弟這個名字住在車站附近。"
+      "Vick introduced himself before the meeting started. 維克在會議開始前先自我介紹。",
+      "My cousin Vick lives near the station. 我的表弟維克住在車站附近。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -35538,8 +35594,8 @@
     "meaning": "女性名字",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vicki sent me a message after school. 放學後傳訊息給我。",
-      "Vicki was evident when the teacher called on Vicki to answer the question. 老師點到這個名字來回答問題。"
+      "Vicki sent me a message after school. 維姬放學後傳訊息給我。",
+      "The teacher called on Vicki to answer the question. 老師點名維姬來回答問題。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -35555,8 +35611,8 @@
     "meaning": "女性名字",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vickie joined the club last week. 上週加入了社團。",
-      "Vickie was evident when my aunt Vickie baked cookies for everyone. 我阿姨這個名字給大家烤了餅乾。"
+      "Vickie joined the club last week. 維姬上週加入了社團。",
+      "My aunt Vickie baked cookies for everyone. 我的阿姨維姬給大家烤了餅乾。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -35572,8 +35628,8 @@
     "meaning": "女性名字",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vicky waved from the front row. 從前排揮手。",
-      "Vicky was visited by the We after dinner. 我們晚餐後去看望這個名字。"
+      "Vicky waved from the front row. 維姬從前排揮手。",
+      "We visited Vicky after dinner. 我們晚餐後去看望維姬。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -35676,8 +35732,8 @@
     "meaning": "使人成為受害者的行為",
     "partOfSpeech": "noun",
     "sentences": [
-      "Victimization was evident when the case involved repeated victimization at the workplace. 這起案件牽涉到職場上的反覆受害。",
-      "Victimization was evident when teachers were trained to notice signs of victimization early. 老師接受訓練，以便及早察覺受害跡象。"
+      "The case involved repeated victimization at the workplace. 這起案件牽涉到職場上的反覆受害。",
+      "Teachers were trained to notice signs of victimization early. 老師接受訓練，以便及早察覺受害跡象。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -35709,11 +35765,11 @@
   },
   {
     "word": "victimizer",
-    "meaning": "傷害或壓迫他人的人",
+    "meaning": "加害者；傷害或壓迫他人的人",
     "partOfSpeech": "noun",
     "sentences": [
-      "Victimizer was finally removed from the team. 那名加害者終於被踢出團隊。",
-      "Victimizer was evident when schools need to stop the victimizer before more students are hurt. 學校必須先阻止加害者，避免更多學生受傷。"
+      "The victimizer was finally removed from the team. 那名加害者終於被踢出團隊。",
+      "Schools need to stop the victimizer before more students are hurt. 學校必須先阻止加害者，避免更多學生受傷。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -35747,8 +35803,8 @@
     "meaning": "勝利者",
     "partOfSpeech": "noun",
     "sentences": [
-      "Victor was evident when the home team was the proud victor at the end of the final match. 決賽結束時，主隊成了驕傲的勝利者。",
-      "Victor was evident when history is often written by the victors of the major international conflicts. 重大國際衝突的歷史往往由勝利者書寫。"
+      "The home team emerged as the proud victor at the end of the final match. 決賽結束時，主隊成了驕傲的勝利者。",
+      "History is often written by the victors of major international conflicts. 重大國際衝突的歷史往往由勝利者書寫。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -35766,8 +35822,8 @@
     "meaning": "男性名字",
     "partOfSpeech": "noun",
     "sentences": [
-      "Victor helped carry the boxes into the room. 幫忙把箱子搬進房間。",
-      "Victor was evident when my neighbor Victor plays chess every weekend. 我鄰居這個名字每個週末都下棋。"
+      "Victor helped carry the boxes into the room. 維克多幫忙把箱子搬進房間。",
+      "My neighbor Victor plays chess every weekend. 我的鄰居維克多每個週末都下棋。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -35817,8 +35873,8 @@
     "meaning": "女性名字",
     "partOfSpeech": "noun",
     "sentences": [
-      "Victoria arrived early and found a seat near the window. 早早到場，坐在靠窗的位置。",
-      "Victoria was evident when we sent Victoria a thank-you note after the trip. 我們在旅行結束後寄了一張感謝卡給這個名字。"
+      "Victoria arrived early and found a seat near the window. 維多利亞早早到場，坐在靠窗的位置。",
+      "We sent Victoria a thank-you note after the trip. 我們在旅行結束後寄了一張感謝卡給維多利亞。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -35831,11 +35887,15 @@
   },
   {
     "word": "Victorian",
-    "meaning": "與維多利亞女王統治、風格或文化有關的",
+    "meaning": "（形容詞）維多利亞時代的、與維多利亞女王統治風格或文化有關的；（名詞）維多利亞時代的人",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
-      "Victorian, the house has a front porch and tall windows. 這棟房子有維多利亞時代風格的前廊和高窗。",
-      "Victorian, she loves novels because of their formal style. 她喜歡維多利亞時代的小說，因為它們的文風很正式。"
+      "The Victorian house has a front porch and tall windows. 這棟維多利亞風格的房子有前廊和高窗。",
+      "She loves Victorian novels because of their formal style. 她喜歡維多利亞時代的小說，因為它們的文風很正式。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -36814,8 +36874,12 @@
   },
   {
     "word": "Vietnamese",
-    "meaning": "越南的；越南人或越南語",
+    "meaning": "（形容詞）越南的；（名詞）越南人；越南語",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "We ordered Vietnamese noodles for dinner. 我們晚餐點了越南麵。",
       "The restaurant serves Vietnamese dishes with fresh herbs. 那家餐廳供應使用新鮮香草的越南料理。"
@@ -36832,8 +36896,12 @@
   },
   {
     "word": "view",
-    "meaning": "看法",
+    "meaning": "（名詞）看法、觀點、景色；（動詞）觀看、看待",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The hotel room offers a magnificent view of the entire ocean. 飯店房間提供了壯闊的全海景。",
       "In my view, we should focus more on improving product quality. 在我看來，我們應該更專注於提升產品品質。"
@@ -36842,13 +36910,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -37880,11 +37948,11 @@
   },
   {
     "word": "vilify",
-    "meaning": "誹謗；惡意抨擊",
+    "meaning": "誹謗、惡意抨擊",
     "partOfSpeech": "verb",
     "sentences": [
-      "Vilify the nurse for a mistake that the whole team made. 不要因為整個團隊的錯誤而誹謗那名護理師。",
-      "Vilify the neighbor online without checking the security footage. 未查看監視器畫面前，不要在網路上惡意抨擊鄰居。"
+      "Do not vilify the nurse for a mistake that the whole team made. 不要因為整個團隊的錯誤而誹謗那名護理師。",
+      "Never vilify the neighbor online without checking the security footage. 未查看監視器畫面前，絕對不要在網路上惡意抨擊鄰居。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -38177,8 +38245,8 @@
     "meaning": "村民；住在村莊的人",
     "partOfSpeech": "noun",
     "sentences": [
-      "Villager carried fresh vegetables to the morning market. 村民把新鮮蔬菜帶到早市。",
-      "Villager showed the lost hikers a safe path through the fields. 村民帶迷路的健行者走過田野的安全小路。"
+      "The villager carried fresh vegetables to the morning market. 村民把新鮮蔬菜帶到早市。",
+      "A villager showed the lost hikers a safe path through the fields. 一位村民帶迷路的健行者走過田野的安全小路。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -41814,7 +41882,7 @@
   },
   {
     "word": "violent",
-    "meaning": "暴力",
+    "meaning": "暴力的；猛烈的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The city was hit by a violent tropical storm yesterday night. 這座城市昨晚遭受了一場猛烈的熱帶風暴襲擊。",
@@ -41895,8 +41963,12 @@
   },
   {
     "word": "violet",
-    "meaning": "紫色",
+    "meaning": "（形容詞）紫色的；（名詞）紫羅蘭、紫色",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The garden was full of beautiful colorful violet flowers in spring. 春天時花園裡開滿了美麗繽紛的紫羅蘭花。",
       "She wore a stunning violet dress that matched her eyes perfectly. 她穿了一件與她眼睛完美搭配的亮麗紫色洋裝。"
@@ -42079,7 +42151,7 @@
     "partOfSpeech": "noun",
     "sentences": [
       "The world-famous violinist gave a brilliant performance at the concert hall. 世界聞名的小提琴家在音樂廳進行了精彩的演出。",
-      "She has been practicing for hours every day to become a professional violinist. 她每天練習好幾個小時，想成為一名專業鋼琴家。"
+      "She has been practicing for hours every day to become a professional violinist. 她每天練習好幾個小時，想成為一名專業小提琴家。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -43288,8 +43360,12 @@
   },
   {
     "word": "virgin",
-    "meaning": "處女、未開發的",
+    "meaning": "（名詞）處女、童男／童女；（形容詞）未開發的、原始的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The project aims to protect the local virgin forest from illegal logging. 該專案旨在保護當地的原始（未開發的）森林免受非法採伐。",
       "White is often used as a symbol of purity and virgin beauty in many cultures. 在許多文化中，白色常被用作純潔與處女之美的象徵。"
@@ -43299,14 +43375,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -43450,10 +43526,14 @@
   },
   {
     "word": "Virginian",
-    "meaning": "維吉尼亞州居民；維吉尼亞州的",
+    "meaning": "（名詞）維吉尼亞州居民；（形容詞）維吉尼亞州的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
-      "Virginian welcomed us with a warm regional accent. 一位維吉尼亞州居民用親切地方口音歡迎我們。",
+      "A Virginian welcomed us with a warm regional accent. 一位維吉尼亞州居民用親切的地方口音歡迎我們。",
       "Virginian farms grow crops across the rolling hills. 維吉尼亞州的農場在起伏丘陵間種植作物。"
     ],
     "difficultyLevel": 4,
@@ -43604,8 +43684,8 @@
     "meaning": "處女座；處女宮",
     "partOfSpeech": "noun",
     "sentences": [
-      "Virgo appeared in a museum display. 她出生在處女座。",
-      "Virgo drew attention during the lecture. 在晴朗的夜晚，處女座星座很容易辨認。"
+      "She was born under the sign of Virgo. 她出生在處女座。",
+      "The constellation Virgo is easy to spot on a clear night. 在晴朗的夜晚，處女座星座很容易辨認。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -44498,11 +44578,11 @@
   },
   {
     "word": "virtue",
-    "meaning": "美德、德行、長處",
+    "meaning": "美德；德行；長處",
     "partOfSpeech": "noun",
     "sentences": [
       "Patience is a virtue that is very important in learning a new language. 耐心是一種美德，在學習新語言時非常重要。",
-      "One of the virtues of this new software is its user-friendly interface. 這款新軟體的優點（長處）之一是其用戶友好的界面。"
+      "One of the virtues of this new software is its user-friendly interface. 這款新軟體的優點（長處）之一是其使用者友善的介面。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -44689,11 +44769,11 @@
   },
   {
     "word": "virtuoso",
-    "meaning": "技藝高超的表演者或藝術家",
+    "meaning": "演奏大師；技藝高超的表演者或藝術家",
     "partOfSpeech": "noun",
     "sentences": [
-      "Virtuoso appeared in a museum display. 那位鋼琴家是真正的演奏大師。",
-      "Virtuoso drew attention during the lecture. 她被稱為大提琴演奏大師。"
+      "The pianist is a true virtuoso. 那位鋼琴家是真正的演奏大師。",
+      "She was praised as a cello virtuoso. 她被譽為大提琴演奏大師。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -44766,11 +44846,11 @@
   },
   {
     "word": "virtuousness",
-    "meaning": "有德行的特質",
+    "meaning": "德行、美德；有德行的特質",
     "partOfSpeech": "noun",
     "sentences": [
-      "Virtuousness appeared in a museum display. 那本小說讚揚女主角的德行。",
-      "Virtuousness drew attention during the lecture. 她的品德讓她成為模範學生。"
+      "The novel praises the virtuousness of the heroine. 那本小說讚揚女主角的德行。",
+      "Her virtuousness made her a role model for other students. 她的德行讓她成為其他學生的模範。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -45217,11 +45297,11 @@
   },
   {
     "word": "viscera",
-    "meaning": "內臟，尤指腹腔內臟器",
+    "meaning": "內臟（尤指腹腔內臟器）",
     "partOfSpeech": "noun",
     "sentences": [
-      "Viscera appeared in a museum display. 外科醫師仔細檢查內臟。",
-      "Viscera drew attention during the lecture. 那張圖示標出了體內的內臟。"
+      "The surgeon carefully examined the viscera. 外科醫師仔細檢查內臟。",
+      "The diagram labels the viscera inside the body. 那張圖示標出了體內的內臟。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -46424,11 +46504,11 @@
   },
   {
     "word": "visionally",
-    "meaning": "暫時地；臨時地",
+    "meaning": "在視覺上；以幻想或遠見的方式",
     "partOfSpeech": "adverb",
     "sentences": [
-      "The schedule was visionally approved until the final review. 在最終審查前，這份時程先被暫時核准。",
-      "We visionally assigned her to the new project team. 我們先暫時把她分到新的專案小組。"
+      "The story was visionally told through bright, dreamlike scenes. 這個故事透過明亮如夢的畫面呈現出充滿想像力的敘事感。",
+      "She thought visionally about how the town could change in ten years. 她以充滿遠見的方式思考城鎮十年後的變化。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -46646,8 +46726,12 @@
   },
   {
     "word": "visit",
-    "meaning": "訪問",
+    "meaning": "（動詞）拜訪、探望；參觀、訪問；（名詞）拜訪、參觀、訪問",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "We are planning to visit our grandparents in the countryside. 我們正計劃去鄉下探望祖父母。",
       "They decided to visit the local museum to learn about the history. 他們決定去當地的博物館了解歷史。"
@@ -46928,7 +47012,7 @@
   },
   {
     "word": "visitor",
-    "meaning": "遊客",
+    "meaning": "訪客、來賓；遊客、參觀者",
     "partOfSpeech": "noun",
     "sentences": [
       "The museum attracts thousands of visitors from all over the world. 博物館吸引了來自世界各地數以千計的遊客。",
@@ -46939,13 +47023,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -50159,7 +50243,7 @@
   },
   {
     "word": "vivid",
-    "meaning": "生動",
+    "meaning": "生動的；鮮明的",
     "partOfSpeech": "adjective",
     "sentences": [
       "She gave a very vivid and detailed description of her recent trip. 她對最近的旅行做了非常生動詳細的描述。",
@@ -52181,8 +52265,12 @@
   },
   {
     "word": "voice",
-    "meaning": "嗓音；說話聲",
+    "meaning": "（名詞）嗓音、說話聲；意見；（動詞）表達、說出",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She has a beautiful singing voice. 她有優美的歌聲。",
       "I heard a strange voice coming from the next room. 我聽到隔壁房間傳來陌生的說話聲。"
@@ -54451,7 +54539,7 @@
   },
   {
     "word": "voltmeter",
-    "meaning": "電壓表；測量電勢差的儀器",
+    "meaning": "電壓表、伏特計（測量電位差的儀器）",
     "partOfSpeech": "noun",
     "sentences": [
       "Voltmeter showed twelve volts across the battery. 電壓表顯示電池兩端有十二伏特。",
@@ -55126,8 +55214,12 @@
   },
   {
     "word": "volunteer",
-    "meaning": "志工、志願者、自願",
+    "meaning": "（名詞）志工、志願者；（動詞）自願做、志願參與",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "We need more volunteers to help organize the community festival next month. 我們需要更多志工來幫助組織下個月的社區節慶活動。",
       "She volunteered to stay late and help the team finish the project on time. 她自願留下來加班，幫助團隊準時完成專案。"
@@ -55136,13 +55228,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -56841,8 +56933,12 @@
   },
   {
     "word": "vote",
-    "meaning": "投票；選票；表決",
+    "meaning": "（名詞）投票、選票、表決；（動詞）投票、表決",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The proposal passed by one vote. 那項提案以一票之差通過。",
       "The board held a vote on the new policy. 董事會就新政策進行表決。"
@@ -56858,11 +56954,15 @@
   },
   {
     "word": "Vote",
-    "meaning": "選票；表達選擇的投票",
+    "meaning": "（名詞）選票；投票、表決；（動詞）投票、表決",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "Vote was evident when every vote counts in a close election. 勢均力敵的選舉中，每一票都很重要。",
-      "Vote was placed in the sealed ballot box. 她把自己的選票投入投票箱。"
+      "Every vote counts in a close election. 在勢均力敵的選舉中，每一票都很重要。",
+      "She placed her vote in the sealed ballot box. 她把自己的選票投入密封的投票箱。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -56916,7 +57016,7 @@
     "partOfSpeech": "noun",
     "sentences": [
       "The candidates are trying to attract more young voters lately. 候選人們最近正試圖吸引更多的年輕選民。",
-      "Every eligible voter has the right to participate in election. 每位合資格的選民都有權參加選舉。"
+      "Every eligible voter has the right to participate in the election. 每位符合資格的選民都有權參加選舉。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -57264,8 +57364,12 @@
   },
   {
     "word": "vow",
-    "meaning": "發誓、誓言",
+    "meaning": "（動詞）發誓、宣誓；（名詞）誓言、承諾",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "They vowed to love and support each other through thick and thin. 他們發誓無論貧富貴賤都會彼此相愛、互相支持。",
       "He made a solemn vow never to reveal the secret to anyone. 他鄭重宣誓（發誓）絕不向任何人透露這個秘密。"
@@ -57283,8 +57387,12 @@
   },
   {
     "word": "vowed",
-    "meaning": "鄭重承諾的；宣誓的",
+    "meaning": "（動詞）發誓、宣誓（vow 的過去式／過去分詞）；（形容詞）鄭重承諾的、宣誓的",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "Vowed to finish the work, she stayed until midnight. 她發誓完成工作，因此一直待到午夜。",
       "Vowed words bound the two families to the agreement. 鄭重的誓言使兩個家庭受協議約束。"
@@ -57782,11 +57890,11 @@
   },
   {
     "word": "Vu",
-    "meaning": "姓氏或人名",
+    "meaning": "武（姓氏或人名）",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vu signed the letter at the bottom of the page. 在頁面底部簽了名。",
-      "Vu was evident when the teacher asked students to pronounce Vu carefully. 老師請學生小心發音這個姓氏。"
+      "Mr. Vu signed the letter at the bottom of the page. 武先生在頁面底部簽了名。",
+      "The teacher asked the students to pronounce the surname Vu carefully. 老師請學生小心念出武這個姓氏。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -57836,11 +57944,11 @@
   },
   {
     "word": "Vulcan",
-    "meaning": "古羅馬的火與鍛造之神",
+    "meaning": "伏爾坎（古羅馬神話中的火與鍛造之神）",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vulcan was the Roman god of fire and metalworking. 是羅馬神話中的火與鍛造之神。",
-      "Vulcan was evident when the museum placed a statue of Vulcan near the furnace hall. 博物館把這位神祇的雕像放在鍛爐大廳附近。"
+      "Vulcan was the Roman god of fire and metalworking. 伏爾坎是羅馬神話中的火與鍛造之神。",
+      "The museum placed a statue of Vulcan near the furnace hall. 博物館把伏爾坎的雕像放在鍛爐大廳附近。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -58267,11 +58375,11 @@
   },
   {
     "word": "vulgarity",
-    "meaning": "粗俗的特質",
+    "meaning": "粗俗；粗俗的特質或用語",
     "partOfSpeech": "noun",
     "sentences": [
-      "Vulgarity surprised the room. 演講者的粗俗讓整個房間都很驚訝。",
-      "Vulgarity was evident when she tried to avoid vulgarity in the script. 她努力避免劇本中出現粗俗。"
+      "The speaker's vulgarity surprised the room. 演講者的粗俗讓全場都很驚訝。",
+      "She tried to avoid vulgarity in the script. 她努力避免劇本中出現粗俗的用語。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -58354,11 +58462,11 @@
   },
   {
     "word": "vulgarly",
-    "meaning": "以粗俗的方式",
+    "meaning": "粗俗地、以粗俗的方式",
     "partOfSpeech": "adverb",
     "sentences": [
-      "Vulgarly, he spoke during the argument. 他在爭論中說話很粗俗。",
-      "Vulgarly, the student wrote the reply and regretfully. 那名學生用粗俗而懊悔的語氣寫下回覆。"
+      "He spoke vulgarly during the argument. 他在爭論中說話很粗俗。",
+      "The student later regretted writing the reply so vulgarly. 那名學生後來後悔自己用那麼粗俗的語氣寫下回覆。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -59307,8 +59415,12 @@
   },
   {
     "word": "vying",
-    "meaning": "競爭中的；力爭取勝的",
+    "meaning": "（動詞）競爭、爭奪（vie 的現在分詞）；（形容詞）競爭中的、力爭取勝的",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "Vying for the scholarship, the students polished every sentence. 學生為爭取獎學金，把每句話都仔細修改。",
       "Vying teams filled the gym with cheers before the final round. 力爭取勝的隊伍在決賽前讓體育館充滿歡呼。"

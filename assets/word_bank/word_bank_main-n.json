@@ -1,8 +1,8 @@
 [
   {
     "word": "N",
-    "meaning": "中性（性別）的縮寫。",
-    "partOfSpeech": "adjective",
+    "meaning": "中性（縮寫）；北（縮寫）；氮元素符號",
+    "partOfSpeech": "noun",
     "sentences": [
       "The abbreviation N stands for neuter gender in the chart. 圖表中的縮寫 N 代表中性性別。",
       "Please label the neuter nouns with a capital N. 請在中性名詞旁標註大寫字母 N。"
@@ -19,8 +19,8 @@
   },
   {
     "word": "n",
-    "meaning": "中性（性別）的縮寫。",
-    "partOfSpeech": "adjective",
+    "meaning": "中性（縮寫）；名詞（縮寫）",
+    "partOfSpeech": "noun",
     "sentences": [
       "You can use n as a shorthand for neuter in your notes. 你可以在筆記中用 n 作為中性的簡寫。",
       "The grammar guide marks neuter words with a small n. 文法指南用小寫字母 n 來標記中性詞。"
@@ -2180,8 +2180,12 @@
   },
   {
     "word": "nail",
-    "meaning": "指甲",
+    "meaning": "（名詞）指甲；釘子；（動詞）釘、釘牢",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She applied a bright red polish to her fingernails. 她在指甲上塗了鮮紅色的指甲油。",
       "He used a hammer and a few nails to fix the broken fence. 他用錘子和幾根釘子修好了壞掉的圍欄。"
@@ -2895,7 +2899,7 @@
   },
   {
     "word": "naked",
-    "meaning": "裸",
+    "meaning": "赤裸的、裸體的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The ancient statue represents the beauty and strength of the naked human body. 這座古代雕像展現了裸體人像之美與力量。",
@@ -3460,8 +3464,12 @@
   },
   {
     "word": "name",
-    "meaning": "姓名",
+    "meaning": "（名詞）名字；姓名；（動詞）命名；說出……的名字",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "My name is David, and I'm from Taipei, Taiwan. 我的名字是大衛，我來自台灣台北。",
       "What is the name of that beautiful flower in the garden? 那朵在花園裡的漂亮花叫什麼名字？"
@@ -3598,7 +3606,7 @@
   },
   {
     "word": "namely",
-    "meaning": "即",
+    "meaning": "即、也就是說",
     "partOfSpeech": "adverb",
     "sentences": [
       "The city center has two main hubs, namely the station and mall. 市中心有兩個主要樞紐，即（即）車站與購物中心。",
@@ -4761,8 +4769,12 @@
   },
   {
     "word": "nap",
-    "meaning": "打盹",
+    "meaning": "（名詞）小睡、午睡；（動詞）小睡、打盹",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He decided to take a short nap on the sofa after a long day of work. 工作一整天後，他決定在沙發上小睡一會兒。",
       "A quick afternoon nap can help to improve your focus and productivity. 下午小睡片刻有助於提升妳的專注力與生產力。"
@@ -7495,8 +7507,12 @@
   },
   {
     "word": "narrative",
-    "meaning": "敘事；故事",
+    "meaning": "（名詞）敘事、故事；（形容詞）敘事的、敘述性的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The novel uses a first-person narrative. 這部小說採用第一人稱敘事。",
       "Her narrative of the trip made everyone laugh. 她對旅程的敘述讓大家都笑了。"
@@ -7618,8 +7634,12 @@
   },
   {
     "word": "narrow",
-    "meaning": "狹窄的",
+    "meaning": "（形容詞）狹窄的；狹隘的；（動詞）使變窄、縮小",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The car struggled to pass through the narrow city streets. 車子在狹窄的城市街道中艱難前行。",
       "He has a very narrow view of the world and is not open to new ideas. 他的世界觀非常狹隘，不願接受新思想。"
@@ -10590,8 +10610,12 @@
   },
   {
     "word": "native",
-    "meaning": "本國的",
+    "meaning": "（形容詞）本國的、本土的、與生俱來的；（名詞）當地人、原住民",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "English is not my native language, but I'm working hard to learn it. 英語不是我的母語，但我正努力學習。",
       "The koala is a unique animal native to the Australian eucalyptus forests. 無尾熊是澳洲森林特有的獨特動物。"
@@ -13158,7 +13182,7 @@
   },
   {
     "word": "navy",
-    "meaning": "海軍",
+    "meaning": "海軍；深藍色（海軍藍）",
     "partOfSpeech": "noun",
     "sentences": [
       "He decided to join the navy after graduating from high school in Taipei. 他中學畢業後決定加入海軍。",
@@ -13955,8 +13979,13 @@
   },
   {
     "word": "near",
-    "meaning": "靠近",
+    "meaning": "（介系詞）在……附近；靠近；（形容詞）近的；接近的；（副詞）在附近；靠近",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The convenience store is very near to my house, just a minute's walk. 便利商店離我家很近，走路只要一分鐘。",
       "There is a beautiful park near the city center with a large lake. 市中心附近有一個帶有大湖的漂亮公園。"
@@ -14059,8 +14088,12 @@
   },
   {
     "word": "nearby",
-    "meaning": "附近",
+    "meaning": "（形容詞）附近的；（副詞）在附近",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The convenience store is very nearby, just a minute's walk. 便利商店就在附近，走路只要一分鐘。",
       "We decided to visit a nearby museum during our vacation. 我們決定在假期期間參觀附近的一家博物館。"
@@ -15399,7 +15432,7 @@
   },
   {
     "word": "necessity",
-    "meaning": "必要性",
+    "meaning": "必要性；必需品",
     "partOfSpeech": "noun",
     "sentences": [
       "A healthy diet and regular exercise are a necessity for a long life. 健康飲食與定期運動是長壽的必需（必要條件）。",
@@ -17521,8 +17554,12 @@
   },
   {
     "word": "need",
-    "meaning": "需要",
+    "meaning": "（動詞）需要；必須；（名詞）需要；需求",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I need to buy some groceries from the supermarket. 我需要去超市買些雜貨。",
       "If you need any help, please don't hesitate to ask me. 如果你需要任何幫助，請隨時問我。"
@@ -17557,11 +17594,11 @@
   },
   {
     "word": "needfire",
-    "meaning": "need-fire 的變體；危急時生起的火",
+    "meaning": "危急時生起的祈福之火（古俗）",
     "partOfSpeech": "noun",
     "sentences": [
-      "The villagers lit a needfire during the winter ceremony. 村民在冬季儀式中點燃需求之火。",
-      "The legend says a needfire protected the village from illness. 傳說需求之火保護村落免於疾病。"
+      "The villagers lit a needfire during the winter ceremony. 村民在冬季儀式中點燃祈福之火。",
+      "The legend says a needfire protected the village from illness. 傳說祈福之火能保護村落免於疾病。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -18713,8 +18750,12 @@
   },
   {
     "word": "negative",
-    "meaning": "消極的",
+    "meaning": "（形容詞）負面的、消極的；否定的；（檢驗）陰性的；負的；（名詞）否定、負面；底片；負數",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "You should try to maintain a positive attitude and avoid negative thoughts. 你應該努力保持積極的態度，避開消極的想法。",
       "The test results were negative, which was a huge relief. 測試結果呈陰性，這讓人鬆了一大口氣。"
@@ -18930,11 +18971,15 @@
   },
   {
     "word": "neglect",
-    "meaning": "忽視",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）忽視、疏忽；（名詞）忽視、疏忽",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Don't neglect your overall health and well-being for your job now. 不要為了工作而忽視（忽視）妳的整體健康與福祉。",
-      "The historic building managed to decay due to many years of neglect. 這座歷史建築因多年的忽視（忽視）而竟然腐朽了。"
+      "Don't neglect your health while working hard on your job. 努力工作時，不要忽視自己的健康。",
+      "The historic building fell into ruin due to years of neglect. 這座歷史建築因長年缺乏照料而毀壞。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -20209,7 +20254,7 @@
   },
   {
     "word": "neighborhood",
-    "meaning": "鄰裡",
+    "meaning": "鄰里、社區",
     "partOfSpeech": "noun",
     "sentences": [
       "They live in a quiet and friendly neighborhood in the city suburbs. 他們住在市郊一個安靜友好的社區。",
@@ -20515,8 +20560,14 @@
   },
   {
     "word": "neither",
-    "meaning": "兩者都不",
-    "partOfSpeech": "adjective",
+    "meaning": "（連接詞）既不……也不……（用於 neither...nor...）；（副詞）也不；（代名詞）兩者都不；（形容詞）兩者都不的",
+    "partOfSpeech": "conjunction",
+    "partsOfSpeech": [
+      "conjunction",
+      "adverb",
+      "pronoun",
+      "adjective"
+    ],
     "sentences": [
       "I like neither tea nor coffee; I prefer plain water. 我既不喜歡茶也不喜歡咖啡；我比較喜歡白開水。",
       "Neither of the two candidates was suitable for the position. 兩位候選人都不適合這個職位。"
@@ -25302,7 +25353,7 @@
   },
   {
     "word": "nephew",
-    "meaning": "侄子, 姪子",
+    "meaning": "姪子；外甥",
     "partOfSpeech": "noun",
     "sentences": [
       "My nephew is currently studying engineering at university. 我的外甥目前正在大學攻讀工程學。",
@@ -27804,7 +27855,7 @@
   },
   {
     "word": "nerve",
-    "meaning": "神經",
+    "meaning": "神經；勇氣、膽量",
     "partOfSpeech": "noun",
     "sentences": [
       "It takes a lot of nerve to speak in front of a large audience. 在大群觀眾面前演講需要很大的膽量。",
@@ -28767,8 +28818,12 @@
   },
   {
     "word": "nest",
-    "meaning": "巢",
+    "meaning": "（名詞）巢；（動詞）築巢、棲息",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "A pair of small birds built a nest in the old oak tree outside. 一對小鳥在外面那棵老橡樹上築了巢。",
       "The parent birds were carefully tending to their young in the nest. 鳥爸媽正悉心照料巢裡的小鳥。"
@@ -30035,8 +30090,12 @@
   },
   {
     "word": "network",
-    "meaning": "網路",
+    "meaning": "（名詞）網路、網絡；電視網；人脈；（動詞）建立人脈、聯網",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The company is planning to expand its global distribution network. 公司正計劃擴展其全球分銷網絡。",
       "The television network broadcast the news to millions of people. 電視網絡向數百萬人播送了新聞。"
@@ -30046,13 +30105,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -35250,7 +35309,7 @@
   },
   {
     "word": "never",
-    "meaning": "絕不",
+    "meaning": "從不；從未；絕不",
     "partOfSpeech": "adverb",
     "sentences": [
       "I have never been to Paris, but I hope to go there one day. 我從未去過巴黎，但我希望有一天能去那裡。",
@@ -35974,7 +36033,7 @@
   },
   {
     "word": "news",
-    "meaning": "訊息",
+    "meaning": "新聞；消息",
     "partOfSpeech": "noun",
     "sentences": [
       "I usually check the latest news on my phone every morning. 我通常早上都會在手機上查看最新新聞。",
@@ -36725,8 +36784,12 @@
   },
   {
     "word": "next",
-    "meaning": "下一個",
+    "meaning": "（形容詞）下一個的；接下來的；（副詞）接下來；其次",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The next bus to the airport will arrive in ten minutes. 下一班去機場的公車將在十分鐘後到達。",
       "I'm looking forward to our trip to Japan next summer. 我期待我們明年夏天的日本之旅。"
@@ -37453,7 +37516,7 @@
   },
   {
     "word": "nice",
-    "meaning": "好的",
+    "meaning": "好的；愉快的；友善的",
     "partOfSpeech": "adjective",
     "sentences": [
       "It's a nice day for a walk in the countryside. 真是個適合在鄉間散步的好日子。",
@@ -38120,8 +38183,12 @@
   },
   {
     "word": "nickname",
-    "meaning": "暱稱",
+    "meaning": "（名詞）暱稱、綽號；（動詞）給……取綽號",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Most of my close friends address me by my childhood nickname. 我的大多數好友都用我童年的暱稱稱呼我。",
       "He was given the nickname 'The King' due to his exceptional skills. 由於他卓越的技能，他被賦予了「王者」的綽號。"
@@ -39463,7 +39530,7 @@
   },
   {
     "word": "niece",
-    "meaning": "姪女",
+    "meaning": "姪女；外甥女",
     "partOfSpeech": "noun",
     "sentences": [
       "My niece is a very talented student who loves painting. 我的姪女是一位非常有才華、喜愛繪畫的學生。",
@@ -46197,8 +46264,13 @@
   },
   {
     "word": "no",
-    "meaning": "不，一點也不。",
-    "partOfSpeech": "adverb",
+    "meaning": "（形容詞）沒有的；不許的；（副詞）一點也不；（感嘆詞）不；不是",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb",
+      "interjection"
+    ],
     "sentences": [
       "He is no faster than his younger brother at swimming. 他在游泳方面並不比他弟弟快。",
       "She could stay silent no longer and finally spoke her mind. 她再也無法保持沈默，終於說出了心裡話。"
@@ -46216,7 +46288,7 @@
   {
     "word": "no/nope",
     "meaning": "不；不是；沒有",
-    "partOfSpeech": "interjection",
+    "partOfSpeech": "exclamation",
     "sentences": [
       "No/nope, I haven't seen your keys anywhere. 不，我到處都沒看到你的鑰匙。",
       "No/nope, that blue jacket does not belong to me. 不，那件藍色外套不是我的。"
@@ -46568,8 +46640,12 @@
   },
   {
     "word": "noble",
-    "meaning": "高貴",
+    "meaning": "（形容詞）高貴的、高尚的；（名詞）貴族",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "He was highly respected for his noble character and good deeds. 他因其高尚的（高貴）品格與善行而深受尊敬。",
       "The ancient palace is a magnificent structure of noble design. 那座古代宮殿是一座設計大方（高貴）的宏偉建築。"
@@ -47793,8 +47869,12 @@
   },
   {
     "word": "nod",
-    "meaning": "點點頭",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）點頭；（名詞）點頭",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "She nodded her head in agreement with the manager's proposal. 她點了點頭，表示同意經理的提案。",
       "The old man gave a gentle nod to the passing stranger. 那位老人對路過的陌生人輕輕點了點頭。"
@@ -47804,13 +47884,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -49172,7 +49252,7 @@
   },
   {
     "word": "noisy",
-    "meaning": "吵雜",
+    "meaning": "吵雜的；吵鬧的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The restaurant was so noisy that we could hardly hear each other. 餐廳太吵了，我們幾乎聽不見對方說話。",
@@ -50699,7 +50779,7 @@
   },
   {
     "word": "non",
-    "meaning": "否定詞，表示不或無的古式形式",
+    "meaning": "（古語）不、非（否定詞；現代英文多作字首 non-）",
     "partOfSpeech": "adverb",
     "sentences": [
       "In the old sentence, non means that the speaker does not agree. 在那個古句中，這個否定詞表示說話者不同意。",
@@ -66103,11 +66183,11 @@
   },
   {
     "word": "nondoing",
-    "meaning": "另一種不作為的形式。",
+    "meaning": "不作為",
     "partOfSpeech": "noun",
     "sentences": [
-      "The menu uses nondoing for the same idea in a different form. 選單用這個形式表達同一個意思。",
-      "The dictionary lists nondoing beside the more familiar spelling. 字典把這個字列在較常見拼法旁邊。"
+      "His nondoing during the emergency made the problem worse. 他在緊急情況下的不作為讓問題更加惡化。",
+      "The report criticized the committee's nondoing over the past year. 這份報告批評了委員會過去一年的不作為。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -66358,7 +66438,7 @@
   },
   {
     "word": "none",
-    "meaning": "沒有任何",
+    "meaning": "沒有一個、沒有任何、毫無",
     "partOfSpeech": "pronoun",
     "sentences": [
       "None of the students managed to solve the difficult problem. 沒有一位學生設法解決那個難題。",
@@ -83941,8 +84021,12 @@
   },
   {
     "word": "nonprofit",
-    "meaning": "非營利組織",
+    "meaning": "（形容詞）非營利的；（名詞）非營利組織",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The local charity is a nonprofit organization that helps children in need. 當地這家慈善機構是一家幫助有需要孩子的非營利組織。",
       "She decided to dedicate her career to working for a nonprofit foundation. 她決定致力於為一家非營利基金會工作。"
@@ -90076,23 +90160,23 @@
   },
   {
     "word": "nonsense",
-    "meaning": "廢話",
+    "meaning": "胡說八道、廢話",
     "partOfSpeech": "noun",
     "sentences": [
-      "Don't listen to office gossip; it's mostly complete nonsense. 不要聽信辦公室的閒言碎語；那大多完全是胡說八道（廢話）。",
-      "His explanation for being late earlier managing to be absolute nonsense. 他剛才對遲到的解釋竟然（能）是徹頭徹尾的胡言亂語（廢話）。"
+      "Don't listen to office gossip; it's mostly complete nonsense. 別聽信辦公室八卦，那大多是胡說八道。",
+      "His excuse for being late turned out to be absolute nonsense. 他遲到的藉口結果完全是無稽之談。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -99561,8 +99645,12 @@
   },
   {
     "word": "normal",
-    "meaning": "普通的",
+    "meaning": "（形容詞）正常的、普通的；（名詞）正常狀態、常態",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "It's perfectly normal to feel nervous before an important job interview. 重要面試前感到緊張是完全正常的。",
       "The temperature returned to normal after the heavy rain stopped. 大雨停後，氣溫恢復了正常。"
@@ -100313,8 +100401,13 @@
   },
   {
     "word": "north",
-    "meaning": "北",
+    "meaning": "（名詞）北；北方；（形容詞）北方的；向北的；（副詞）向北；在北方",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "Taipei is located in the north of Taiwan. 台北位於台灣北部。",
       "The birds are flying north for the summer. 鳥兒正向北飛去度夏。"
@@ -100521,7 +100614,7 @@
   },
   {
     "word": "northern",
-    "meaning": "北方",
+    "meaning": "北方的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Taipei is located in the northern part of Taiwan. 台北位於台灣的北部地區。",
@@ -102603,7 +102696,7 @@
   },
   {
     "word": "not",
-    "meaning": "不是",
+    "meaning": "不；沒有；不是",
     "partOfSpeech": "adverb",
     "sentences": [
       "It is not raining today, so we can go for a picnic. 今天沒下雨，所以我們可以去野餐。",
@@ -102615,13 +102708,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -103323,8 +103416,12 @@
   },
   {
     "word": "note",
-    "meaning": "筆記",
+    "meaning": "（名詞）筆記；便條；音符；（動詞）注意；記錄",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please take some notes during the lecture. 講座期間請做些筆記。",
       "She left a short note on the fridge saying she'd be back late. 她在冰箱上留了張便條，說她會晚點回來。"
@@ -104065,8 +104162,12 @@
   },
   {
     "word": "notice",
-    "meaning": "注意",
+    "meaning": "（動詞）注意；察覺；（名詞）公告；通知；注意",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Did you notice the change in the weather this afternoon? 你注意到今天下午天氣的變化了嗎？",
       "The notice on the door said that the shop was closed for repairs. 門上的公告說這家店因裝修關閉。"
@@ -105779,11 +105880,15 @@
   },
   {
     "word": "nourish(ment)",
-    "meaning": "滋養、養育；括號形式同時提示動詞 nourish 與名詞 nourishment。",
+    "meaning": "（動詞）滋養、養育（nourish）；（名詞）滋養、營養物（nourishment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The entry nourish(ment) covers both feeding and nourishment. 這個詞條同時涵蓋「滋養」與「營養」。",
-      "In this list, nourish(ment) links an action with its noun. 在這份清單中，這個寫法把動作和相應名詞連在一起。"
+      "A balanced diet will nourish your body and give you energy. 均衡的飲食會滋養你的身體並提供能量。",
+      "Young children need proper nourishment to grow strong and healthy. 幼童需要適當的營養才能健康強壯地成長。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -106221,8 +106326,12 @@
   },
   {
     "word": "novel",
-    "meaning": "小說",
+    "meaning": "（名詞）小說；（形容詞）新穎的、新奇的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "I'm reading a very interesting novel about space exploration. 我正在讀一本關於太空探索的有趣小說。",
       "The novel was adapted into a highly successful television drama. 這部小說被改編成一部非常成功的電視劇。"
@@ -106725,7 +106834,7 @@
   {
     "word": "November",
     "meaning": "十一月",
-    "partOfSpeech": "adjective",
+    "partOfSpeech": "noun",
     "sentences": [
       "We are planning a trip to Japan this November. 我們計畫今年十一月去日本旅行。",
       "The November weather here is usually cold and rainy. 這裡十一月的天氣通常又冷又多雨。"
@@ -107272,11 +107381,11 @@
   },
   {
     "word": "nowadays",
-    "meaning": "如今",
+    "meaning": "如今、現今",
     "partOfSpeech": "adverb",
     "sentences": [
-      "Technology has managed to change our lives significantly nowadays. 科技現今（如今）竟然顯著改變了我們的生活。",
-      "More and more people choose to work from home nowadays, truly. 現今（如今）越來越多的人選擇在家工作，真的。"
+      "Technology has changed our daily lives significantly nowadays. 科技如今已顯著改變了我們的日常生活。",
+      "More and more people choose to work from home nowadays. 現今越來越多的人選擇在家工作。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -111824,7 +111933,7 @@
   },
   {
     "word": "nun",
-    "meaning": "尼姑",
+    "meaning": "修女；尼姑",
     "partOfSpeech": "noun",
     "sentences": [
       "The kind nun dedicated her entire life to helping poor children. 那位熱心的修女將一生致力於幫助貧困兒童。",
@@ -112767,7 +112876,7 @@
   },
   {
     "word": "nursery",
-    "meaning": "苗圃",
+    "meaning": "托兒所、育嬰室；苗圃",
     "partOfSpeech": "noun",
     "sentences": [
       "She works as a dedicated teacher at a local private nursery now. 她現在在當地的一家私立幼兒園（苗圃，指托兒所）擔任老師。",
@@ -112983,8 +113092,12 @@
   },
   {
     "word": "nurture",
-    "meaning": "養育；培養並支持成長或發展。",
+    "meaning": "（動詞）養育、培養；（名詞）養育、培育",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Daily practice can nurture a child’s confidence. 每日練習能培養孩子的自信。",
       "With patience, grandparents nurture strong family bonds. 祖父母以耐心培養牢固的家庭情感。"
@@ -113104,7 +113217,7 @@
   },
   {
     "word": "nut",
-    "meaning": "堅果",
+    "meaning": "堅果；螺帽",
     "partOfSpeech": "noun",
     "sentences": [
       "Walnuts and almonds are healthy and delicious types of nuts. 核桃與杏仁是健康且美味的堅果種類。",
@@ -113579,8 +113692,8 @@
     "meaning": "養分、營養物",
     "partOfSpeech": "noun",
     "sentences": [
-      "Fruits and vegetables are packed with essential nutrients for your body. 水果 and 蔬菜富含身體所需的必需養分。",
-      "Plants absorb nutrients and water from the soil through their roots. 植物通過根部從土壤中吸收養分和水分。"
+      "Fruits and vegetables are packed with essential nutrients for your body. 水果和蔬菜富含身體所需的必需養分。",
+      "Plants absorb nutrients and water from the soil through their roots. 植物透過根部從土壤中吸收養分和水分。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [

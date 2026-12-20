@@ -586,7 +586,7 @@
   },
   {
     "word": "cabin",
-    "meaning": "艙",
+    "meaning": "小木屋；機艙、船艙",
     "partOfSpeech": "noun",
     "sentences": [
       "We spent our winter vacation in a small wooden cabin in the forest. 我們在森林裡的一間小木屋裡度過了寒假。",
@@ -596,13 +596,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -637,7 +637,7 @@
   },
   {
     "word": "cabinet",
-    "meaning": "內閣",
+    "meaning": "櫥櫃；內閣",
     "partOfSpeech": "noun",
     "sentences": [
       "The president announced the appointment of his new inner cabinet. 總統宣佈任命了他的新內閣。",
@@ -813,7 +813,7 @@
   },
   {
     "word": "cable",
-    "meaning": "電纜",
+    "meaning": "電纜、纜線；有線電視",
     "partOfSpeech": "noun",
     "sentences": [
       "The new bridge is supported by several massive steel cables. 這座新橋由幾根巨大的鋼纜支撐著。",
@@ -4927,7 +4927,7 @@
   },
   {
     "word": "café/cafe",
-    "meaning": "咖啡館/咖啡館",
+    "meaning": "咖啡館",
     "partOfSpeech": "noun",
     "sentences": [
       "Let's meet for coffee at that cozy little café near the park. 我們在公園附近那家溫馨的小咖啡館見面喝杯咖啡吧。",
@@ -4968,7 +4968,7 @@
   },
   {
     "word": "cage",
-    "meaning": "籠",
+    "meaning": "籠子",
     "partOfSpeech": "noun",
     "sentences": [
       "The exotic birds were kept in a large golden cage at the zoo. 稀有鳥類被關在動物園的一個金色大籠子裡。",
@@ -8093,7 +8093,7 @@
   },
   {
     "word": "calculate",
-    "meaning": "計算；推算。",
+    "meaning": "計算、推算",
     "partOfSpeech": "verb",
     "sentences": [
       "The software can automatically calculate the total cost of the trip. 這套軟體可以自動計算旅程的總花費。",
@@ -9640,14 +9640,15 @@
   },
   {
     "word": "call",
-    "meaning": "打電話；呼喚；要求",
+    "meaning": "（動詞）打電話；呼喚；稱呼；（名詞）電話；呼叫",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please give me a call when you arrive at the airport. 到達機場後請給我打個電話。",
       "I heard someone call my name from the distance. 我聽見有人在遠處呼喚我的名字。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -9662,6 +9663,9 @@
     ],
     "examTags": [
       "toeic"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -10594,14 +10598,15 @@
   },
   {
     "word": "calm",
-    "meaning": "冷靜的；平靜的；使平靜",
-    "partOfSpeech": "verb",
+    "meaning": "（形容詞）冷靜的；平靜的；（動詞）使平靜；冷靜下來",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "Please stay calm during the emergency. 緊急情況下請保持冷靜。",
       "The sea was very calm after the storm passed. 風暴過後，海面非常平靜。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -10611,6 +10616,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -14101,8 +14109,12 @@
   },
   {
     "word": "camp",
-    "meaning": "營",
+    "meaning": "（名詞）營地；露營；（動詞）露營；紮營",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "We decided to camp in the forest for the weekend. 我們決定週末在森林裡露營。",
       "The kids had a lot of fun at the summer camp. 孩子們在夏令營玩得很開心。"
@@ -14171,14 +14183,15 @@
   },
   {
     "word": "campaign",
-    "meaning": "戰役；運動；競選活動",
+    "meaning": "（名詞）競選活動、運動；戰役；（動詞）參加競選、發起運動",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The presidential campaign lasted for several months. 總統競選活動持續了幾個月。",
       "The company launched a new advertising campaign. 公司發起了一場新的廣告活動。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -14187,6 +14200,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -15611,14 +15627,15 @@
   },
   {
     "word": "can",
-    "meaning": "能；可以；罐頭",
+    "meaning": "（動詞）能；可以；（名詞）罐頭；金屬罐",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I can speak three languages fluently. 我能流利地說三種語言。",
       "He opened a can of beans for dinner. 他開了一罐豆子當晚餐。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -15629,6 +15646,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -21127,7 +21147,7 @@
   },
   {
     "word": "cap",
-    "meaning": "帽子",
+    "meaning": "（有沿的）帽子；便帽；蓋子；瓶蓋",
     "partOfSpeech": "noun",
     "sentences": [
       "He wore a baseball cap to protect his eyes from the sun. 他戴著棒球帽以遮擋陽光。",
@@ -22151,14 +22171,15 @@
   },
   {
     "word": "capital",
-    "meaning": "首都；資本；大寫字母；最重要的",
+    "meaning": "（名詞）首都；資本；大寫字母；（形容詞）大寫的；重要的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Paris is the capital of France. 巴黎是法國的首都。",
       "You should start each sentence with a capital letter. 你應該在每個句子的開頭使用大寫字母。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -22172,6 +22193,9 @@
     ],
     "examTags": [
       "toeic"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -22232,14 +22256,15 @@
   },
   {
     "word": "capitalist",
-    "meaning": "資本家；資本主義的",
+    "meaning": "（名詞）資本家；（形容詞）資本主義的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The capitalist invested heavily in new technologies. 這位資本家在新技術上投入了巨資。",
       "They live in a capitalist society. 他們生活在一個資本主義社會中。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -22252,6 +22277,9 @@
     ],
     "examTags": [
       "toeic"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -24321,7 +24349,7 @@
   },
   {
     "word": "captain",
-    "meaning": "隊長",
+    "meaning": "船長、機長；隊長；上尉",
     "partOfSpeech": "noun",
     "sentences": [
       "The captain of the ship managed to navigate through the storm. 船長設法駕駛船隻穿過了風暴。",
@@ -24579,8 +24607,12 @@
   },
   {
     "word": "captive",
-    "meaning": "俘虜；被俘的人",
+    "meaning": "（名詞）俘虜、被俘者；（形容詞）被俘虜的、被監禁的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The captive asked for water. 那名俘虜要了水。",
       "They kept the captive in a guarded room. 他們把那名受監禁者關在有警衛的房間裡。"
@@ -24659,8 +24691,12 @@
   },
   {
     "word": "capture",
-    "meaning": "捕獲",
+    "meaning": "（動詞）捕獲、俘虜、捕捉；（名詞）捕獲、俘獲",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The photographer managed to capture a beautiful sunset photo. 攝影師設法捕捉到了一張美麗的日落照片。",
       "The police were able to capture the thief after a long chase. 警察在一段時間的追捕後成功抓獲了小偷。"
@@ -26537,7 +26573,7 @@
     "meaning": "碳",
     "partOfSpeech": "noun",
     "sentences": [
-      "Carbon dioxide is a greenhouse gas that contributes to global warming. 二氧化碳是一種導致全球變暖的溫室氣體。",
+      "Carbon dioxide is a greenhouse gas that contributes to global warming. 二氧化碳是一種導致全球暖化的溫室氣體。",
       "All organic life forms on Earth are primarily composed of carbon. 地球上所有的有機生命形式主要由碳組成。"
     ],
     "difficultyLevel": 5,
@@ -27960,14 +27996,11 @@
   },
   {
     "word": "card",
-    "meaning": "卡片；紙牌；梳理",
-    "partOfSpeech": "verb",
+    "meaning": "卡片；紙牌；名片",
+    "partOfSpeech": "noun",
     "sentences": [
       "He wrote his phone number on a small business card. 他在一張小名片上寫下了他的電話號碼。",
-      "She learned how to card wool before spinning it. 她在紡紗前學會了如何梳理羊毛。"
-    ],
-    "audienceTags": [
-      "general"
+      "I bought a birthday card for my best friend. 我為我最好的朋友買了一張生日卡。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -27978,6 +28011,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -28568,8 +28604,12 @@
   },
   {
     "word": "cardinal",
-    "meaning": "紅衣主教、主要的",
+    "meaning": "（名詞）紅衣主教、樞機主教；（形容詞）主要的、首要的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The cardinals gathered at the Vatican to elect the new Pope. 紅衣主教們聚集在梵蒂岡選舉新教皇。",
       "Respect for human rights is a cardinal principle of modern democracy. 尊重人權是現代民主的一個首要（主要的）原則。"
@@ -29994,8 +30034,12 @@
   },
   {
     "word": "care",
-    "meaning": "關心",
+    "meaning": "（名詞）關心；照顧；小心；（動詞）在乎；關心；照顧",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "You should take good care of your health by eating well. 你應該透過良好飲食來好好照顧自己的健康。",
       "I don't really care what other people think of me. 我真的不在乎別人怎麼看我。"
@@ -30158,7 +30202,7 @@
   },
   {
     "word": "careful",
-    "meaning": "小心",
+    "meaning": "小心的；仔細的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Please be careful when you cross the busy street. 過繁忙的街道時要小心。",
@@ -34930,7 +34974,7 @@
   },
   {
     "word": "cart",
-    "meaning": "大車",
+    "meaning": "手推車、推車、購物車",
     "partOfSpeech": "noun",
     "sentences": [
       "The farmer used a wooden cart to transport his heavy crops. 農夫用一輛木車來運送他沉重的莊稼。",
@@ -38348,14 +38392,15 @@
   },
   {
     "word": "cast",
-    "meaning": "拋；投；鑄造；全體演員",
+    "meaning": "（動詞）拋、投擲；鑄造；選派角色；（名詞）全體演員；石膏",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He cast his fishing line into the lake. 他把釣魚線拋進湖裡。",
       "The entire cast of the play was invited to the party. 該劇的全體演員都被邀請參加聚會。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -38364,6 +38409,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -41831,7 +41879,7 @@
   },
   {
     "word": "catch",
-    "meaning": "抓住",
+    "meaning": "抓住；接住；趕上；感染",
     "partOfSpeech": "verb",
     "sentences": [
       "I had to run to catch the last bus home. 我得跑快點才能趕上最後一班回家的公車。",
@@ -46465,14 +46513,15 @@
   },
   {
     "word": "cause",
-    "meaning": "原因；目標；導致",
-    "partOfSpeech": "verb",
+    "meaning": "（名詞）原因；事業；（動詞）導致；引起",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The police are investigating the cause of the fire. 警方正在調查起火原因。",
       "Smoking can cause many health problems. 吸菸會導致許多健康問題。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -46482,6 +46531,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -46930,8 +46982,12 @@
   },
   {
     "word": "caution",
-    "meaning": "警告、小心",
+    "meaning": "（名詞）小心、謹慎；警告；（動詞）警告、告誡",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The sign warns drivers to proceed with caution due to the heavy fog. 路牌警告司機由於濃霧請小心行駛。",
       "He was released with a formal caution after the minor incident. 在這起輕微事件後，他受到了正式警告後獲釋。"
@@ -49415,7 +49471,7 @@
   },
   {
     "word": "celebration",
-    "meaning": "慶典",
+    "meaning": "慶祝、慶祝活動、慶典",
     "partOfSpeech": "noun",
     "sentences": [
       "The city hosts a grand celebration for its annual winter festival. 這座城市為其年度冬季節日舉行盛大慶典。",
@@ -49638,8 +49694,8 @@
     "meaning": "天空的；天體的；天堂般的",
     "partOfSpeech": "adjective",
     "sentences": [
-        "We watched the celestial bodies through a telescope. 我們透過望遠鏡觀察天體。",
-        "The ceiling was painted with celestial stars. 天花板上畫著天空中的星星。"
+      "We watched the celestial bodies through a telescope. 我們透過望遠鏡觀察天體。",
+      "The ceiling was painted with celestial stars. 天花板上畫著天空中的星星。"
     ],
     "audienceTags": [
       "general"
@@ -50295,14 +50351,11 @@
   },
   {
     "word": "cell",
-    "meaning": "細胞；小室；單元格",
+    "meaning": "細胞；牢房；儲存格",
     "partOfSpeech": "noun",
     "sentences": [
       "The human body is made up of trillions of cells. 人體是由數兆個細胞組成的。",
       "Please enter the data into the correct cell of the spreadsheet. 請將數據輸入電子表格的正確單元格中。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -50312,6 +50365,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -50688,7 +50744,7 @@
   },
   {
     "word": "cellphone",
-    "meaning": "智慧型手機",
+    "meaning": "手機；行動電話",
     "partOfSpeech": "noun",
     "sentences": [
       "Please turn off your cellphone during the movie. 電影放映期間請關閉手機。",
@@ -50719,11 +50775,11 @@
   },
   {
     "word": "cellular",
-    "meaning": "細胞的、單元的",
+    "meaning": "細胞的；行動電話的、蜂巢式的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Biological research focuses on the complex structure of cellular organisms. 生物研究聚焦於細胞生物的複雜結構。",
-      "The cellular network provides mobile communication services to millions of users. 行動網路（單元網絡）為數百萬使用者提供通訊服務。"
+      "The cellular network provides mobile communication services to millions of users. 行動網路為數百萬使用者提供通訊服務。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -51495,8 +51551,12 @@
   },
   {
     "word": "cement",
-    "meaning": "水泥、接合劑",
+    "meaning": "（名詞）水泥；膠合劑；（動詞）鞏固；黏合",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The workers used a mixture of sand, water, and cement to build the wall. 工人們利用沙子、水和水泥的混合物來築牆。",
       "The two leaders signed a historic treaty to cement the peace between them. 兩位領導人簽署了一份歷史性條約，以鞏固（接合）他們之間的和平。"
@@ -53342,7 +53402,7 @@
   },
   {
     "word": "central",
-    "meaning": "中央",
+    "meaning": "中央的；中心的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The hotel is located in a very central position, near the station. 飯店地理位置非常優越，就在車站附近。",
@@ -53353,13 +53413,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -53622,8 +53682,8 @@
     "meaning": "以……為中心的；中心的",
     "partOfSpeech": "adjective",
     "sentences": [
-        "The new app has a user-centric design. 這款新應用程式採用以使用者為中心的設計。",
-        "Our service is customer-centric. 我們的服務以顧客為中心。"
+      "The new app has a user-centric design. 這款新應用程式採用以使用者為中心的設計。",
+      "Our service is customer-centric. 我們的服務以顧客為中心。"
     ],
     "audienceTags": [
       "general"
@@ -57526,14 +57586,15 @@
   },
   {
     "word": "cereal",
-    "meaning": "穀物（的）；穀類食品（的）",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）穀類食品；麥片；（形容詞）穀類的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "I usually have a bowl of cereal with milk for breakfast. 我早餐通常吃一碗加了牛奶的穀類食品。",
       "Corn, wheat, and rice are the most important cereal crops in the world. 玉米、小麥和水稻是世界上最重要的穀類作物。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -57543,6 +57604,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -59333,7 +59397,7 @@
   },
   {
     "word": "certain",
-    "meaning": "肯定",
+    "meaning": "肯定的；確定的；某個；某些",
     "partOfSpeech": "adjective",
     "sentences": [
       "I am certain the bus leaves at nine. 我很確定公車九點發車。",
@@ -59345,13 +59409,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -62645,14 +62709,11 @@
   },
   {
     "word": "chain",
-    "meaning": "鏈條 / 連鎖",
+    "meaning": "鏈條；連鎖店；連鎖",
     "partOfSpeech": "noun",
     "sentences": [
       "The heavy iron chain was used to secure the anchor. 沉重的鐵鏈被用來固定錨。",
       "He owns a successful chain of coffee shops across the country. 他在全國擁有成功經營的連鎖咖啡店。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -62662,6 +62723,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -64254,8 +64318,12 @@
   },
   {
     "word": "challenge",
-    "meaning": "挑戰",
+    "meaning": "（名詞）挑戰；（動詞）挑戰；質疑",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Learning a new language is a big challenge, but it's very rewarding. 學習新語言是一個巨大的挑戰，但非常有意義。",
       "The mountain peak presents a formidable challenge to experienced climbers. 山頂對經驗豐富的登山者來說是一個艱鉅的挑戰。"
@@ -65698,10 +65766,10 @@
   },
   {
     "word": "champion",
-    "meaning": "冠軍",
+    "meaning": "冠軍、優勝者；擁護者",
     "partOfSpeech": "noun",
     "sentences": [
-      "Our team managed to win the championship title last night. 我們團隊昨晚成功贏得了冠軍頭銜。",
+      "She became the world champion in women's tennis last year. 她去年成為女子網球世界冠軍。",
       "He is a true champion who always shows great sportsmanship. 他是一位總能展現出色運動家精神的真正冠軍。"
     ],
     "difficultyLevel": 3,
@@ -65766,14 +65834,11 @@
   },
   {
     "word": "championship",
-    "meaning": "冠軍地位, 錦標賽",
+    "meaning": "錦標賽；冠軍頭銜",
     "partOfSpeech": "noun",
     "sentences": [
       "The team worked hard all season to win the championship. 球隊整個賽季都努力工作，為了贏得冠軍。",
       "She won the national tennis championship for the third year in a row. 她連續第三年贏得了全國網球錦標賽。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -65782,6 +65847,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -65858,14 +65926,11 @@
   },
   {
     "word": "chance",
-    "meaning": "機會, 偶然, 可能性",
-    "partOfSpeech": "verb",
+    "meaning": "機會；偶然；可能性",
+    "partOfSpeech": "noun",
     "sentences": [
       "This is your last chance to sign up for the workshop. 這是你報名參加工作坊的最後機會。",
       "They met by pure chance at a busy train station. 他們在一個繁忙的火車站純屬偶然地遇見了。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -65878,6 +65943,9 @@
       "twCeec",
       "collegeSignals",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -66386,14 +66454,15 @@
   },
   {
     "word": "change",
-    "meaning": "改變, 變化, 零錢",
+    "meaning": "（動詞）改變；更換；兌換；（名詞）變化；改變；零錢",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "You need to change your password regularly for security reasons. 出於安全原因，你需要定期更改密碼。",
       "The weather can change very quickly in the mountains. 山區的天氣變化可能非常快。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -66404,6 +66473,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -66672,14 +66744,11 @@
   },
   {
     "word": "channel",
-    "meaning": "通道, 海峽, 頻道",
-    "partOfSpeech": "verb",
+    "meaning": "頻道；海峽；通道",
+    "partOfSpeech": "noun",
     "sentences": [
       "The English Channel separates southern England from northern France. 英吉利海峽將英格蘭南部與法國北部隔開。",
       "Please change the TV channel to the news station. 請將電視頻道換到新聞台。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -66689,6 +66758,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -66861,8 +66933,12 @@
   },
   {
     "word": "chant",
-    "meaning": "吟唱、反覆喊叫",
+    "meaning": "（動詞）吟唱、反覆高喊；（名詞）聖歌、口號、反覆的呼喊",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The monks began to chant ancient prayers in the quiet temple at dawn. 僧侶們在寧靜的寺廟裡於黎明時分開始吟唱古老的祈禱文。",
       "The crowd started to chant the team's name as they scored another goal. 當球隊再次進球時，人群開始反覆喊叫隊名。"
@@ -67837,7 +67913,7 @@
   },
   {
     "word": "chapter",
-    "meaning": "章",
+    "meaning": "章節；篇章",
     "partOfSpeech": "noun",
     "sentences": [
       "Please read the first three chapters of the novel for next class. 下堂課前請讀完這部小說的前三章。",
@@ -68131,10 +68207,14 @@
   },
   {
     "word": "characteristic",
-    "meaning": "特徵",
+    "meaning": "（名詞）特徵、特性；（形容詞）特有的、典型的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
-      "One characteristic of his painting style is the use of bright. 他繪畫風格的一個特徵是鮮艷色彩的使用。",
+      "One characteristic of his painting style is the use of bright colors. 他繪畫風格的一個特徵是使用鮮豔的色彩。",
       "The researchers are studying the characteristics of the species. 研究人員正研究該物種的特性。"
     ],
     "difficultyLevel": 4,
@@ -68595,8 +68675,12 @@
   },
   {
     "word": "charge",
-    "meaning": "收費",
+    "meaning": "（名詞）費用；負責；充電；（動詞）收費；充電；控告",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "How much do you charge for a full car service? 汽車全面保養要收多少錢？",
       "He is in charge of the marketing department at the company. 他負責公司的行銷部門。"
@@ -68606,13 +68690,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -69026,7 +69110,7 @@
   },
   {
     "word": "charity",
-    "meaning": "慈善事業",
+    "meaning": "慈善、慈善機構、慈善事業",
     "partOfSpeech": "noun",
     "sentences": [
       "He decided to donate a large portion of his wealth to charity. 他決定將一大部分財富捐給慈善機構（事業）。",
@@ -69334,8 +69418,12 @@
   },
   {
     "word": "charm",
-    "meaning": "魅力",
+    "meaning": "（名詞）魅力；護身符；（動詞）吸引、迷住",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The small mountain village has a lot of traditional charm. 那個山間小村莊擁有濃厚的傳統魅力。",
       "She has a natural charm that makes everyone feel welcome. 她擁有一種讓每個人都感到賓至如歸的自然魅力。"
@@ -70095,8 +70183,12 @@
   },
   {
     "word": "chase",
-    "meaning": "追趕",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）追趕；追求；（名詞）追逐",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The police chased the thief through the narrow city streets. 警察在城市狹窄的街道上追捕小偷。",
       "He decided to chase his dreams and start his own business. 他決定追求夢想，創立自己的事業。"
@@ -70106,13 +70198,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -70552,8 +70644,12 @@
   },
   {
     "word": "chat",
-    "meaning": "聊天",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）聊天、閒聊；（名詞）聊天、閒聊",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I had a pleasant chat with my neighbor in the garden today. 我今天在花園裡和鄰居進行了一次愉快的聊天。",
       "Let's meet for a coffee and a chat tomorrow afternoon. 我們明天下午見面喝杯咖啡聊聊天吧。"
@@ -71882,7 +71978,7 @@
   },
   {
     "word": "cheat",
-    "meaning": "欺騙",
+    "meaning": "作弊；欺騙",
     "partOfSpeech": "verb",
     "sentences": [
       "It's wrong to cheat on an exam, no matter how difficult it is. 無論考試多難，作弊都是不對的。",
@@ -71893,13 +71989,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -72099,14 +72195,15 @@
   },
   {
     "word": "check",
-    "meaning": "檢查；支票；制止",
+    "meaning": "（動詞）檢查；核對；制止；（名詞）支票；檢查；帳單",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please check your homework. 請檢查你的功課。",
       "I wrote a check for the rent. 我寫了一張付房租的支票。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -72121,6 +72218,9 @@
     ],
     "examTags": [
       "toeic"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -72839,14 +72939,15 @@
   },
   {
     "word": "cheer",
-    "meaning": "歡呼；喝采；振奮",
+    "meaning": "（動詞）歡呼；振奮；（名詞）歡呼聲",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The crowd gave a loud cheer when the goal was scored. 當球員進球時，人群發出了巨大的歡呼聲。",
       "A good meal will cheer you up. 一頓美餐會讓你振奮起來。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -72856,6 +72957,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -74502,14 +74606,15 @@
   },
   {
     "word": "chemical",
-    "meaning": "化學的；化學製品",
+    "meaning": "（形容詞）化學的；（名詞）化學物質；化學製品",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Keep all hazardous chemicals out of reach of children. 將所有危險化學品放在兒童接觸不到的地方。",
       "Water is a common chemical substance. 水是一種常見的化學物質。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -74519,6 +74624,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -76171,7 +76279,7 @@
   },
   {
     "word": "chess",
-    "meaning": "棋",
+    "meaning": "西洋棋",
     "partOfSpeech": "noun",
     "sentences": [
       "He is a very skilled chess player who has won many tournaments. 他是一位技術精湛的棋手，贏得了許多錦標賽。",
@@ -76300,7 +76408,7 @@
   },
   {
     "word": "chest",
-    "meaning": "胸部",
+    "meaning": "胸部、胸膛；箱子",
     "partOfSpeech": "noun",
     "sentences": [
       "He experienced a sudden sharp pain in his chest while running. 他在跑步時突然感到胸部一陣劇痛。",
@@ -76416,8 +76524,12 @@
   },
   {
     "word": "chestnut",
-    "meaning": "栗子、栗色的",
+    "meaning": "（名詞）栗子、栗樹；（形容詞）栗色的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The children enjoyed roasting fresh chestnuts over the open fire in winter. 孩子們喜歡在冬天對著明火烤新鮮栗子。",
       "The horse has a beautiful shiny chestnut coat that glimmers in the sun. 那匹馬有著美麗閃亮的栗色毛皮。"
@@ -77466,11 +77578,11 @@
   },
   {
     "word": "chick",
-    "meaning": "一位有魅力的年輕女性；或者，更一般地說，一個女人。",
+    "meaning": "小雞；雛鳥；（俚語，可能帶有貶意）年輕女子",
     "partOfSpeech": "noun",
     "sentences": [
-      "This chick's a machine but her friend is way more fun. 這個小妞是一台機器，但她的朋友更有趣。",
-      "They're going to have a chick weekend. No guys allowed. 他們要度過一個小雞週末。不允許任何人。"
+      "The little chick followed the hen around the yard. 小雞跟著母雞在院子裡走來走去。",
+      "The penguin kept its chick warm under a fold of skin. 企鵝用腹部的皮膚皺褶為雛鳥保暖。"
     ],
     "audienceTags": [
       "general"
@@ -77575,13 +77687,10 @@
   {
     "word": "chicken",
     "meaning": "雞；雞肉；膽小鬼",
-    "partOfSpeech": "adjective",
+    "partOfSpeech": "noun",
     "sentences": [
       "We are having roasted chicken for dinner. 我們晚餐吃烤雞。",
       "Don't be a chicken; just jump! 別當個膽小鬼；跳就對了！"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -77592,6 +77701,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -78028,14 +78140,15 @@
   },
   {
     "word": "chief",
-    "meaning": "主要的；最重要的；首領",
+    "meaning": "（形容詞）主要的；首要的；（名詞）首領；局長",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The chief reason for the delay was the bad weather. 延誤的主要原因是惡劣的天氣。",
       "The police chief held a press conference. 警察局長召開了記者會。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -78049,6 +78162,9 @@
     ],
     "examTags": [
       "toeic"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -78745,7 +78861,7 @@
   },
   {
     "word": "childish",
-    "meaning": "幼稚",
+    "meaning": "幼稚的",
     "partOfSpeech": "adjective",
     "sentences": [
       "His childish behavior during the meeting was very unprofessional. 他在會議期間幼稚的行為非常不專業。",
@@ -78756,13 +78872,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -79272,8 +79388,12 @@
   },
   {
     "word": "chill",
-    "meaning": "寒意",
+    "meaning": "（名詞）寒意、冷氣；（動詞）使冷卻、冰鎮",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "There was a sudden chill in the air as the sun went down. 太陽下山後，空氣中突然傳來一陣寒意。",
       "Let's put the drinks in the refrigerator to chill for a while. 讓我們把飲料放進冰箱冰一下。"
@@ -79484,7 +79604,7 @@
   },
   {
     "word": "chilly",
-    "meaning": "寒冷",
+    "meaning": "寒冷的、微冷的",
     "partOfSpeech": "adjective",
     "sentences": [
       "It's quite chilly outside today; you should wear a warm coat. 今天外面挺冷的；妳應該穿件暖和的大衣。",
@@ -81175,7 +81295,7 @@
   },
   {
     "word": "chip",
-    "meaning": "晶片",
+    "meaning": "晶片；碎片、薄片；洋芋片",
     "partOfSpeech": "noun",
     "sentences": [
       "Modern smartphones are equipped with very advanced microchips. 現代智慧型手機配備了非常先進的微晶片。",
@@ -82479,8 +82599,12 @@
   },
   {
     "word": "chirp",
-    "meaning": "吱吱叫、唧唧聲",
+    "meaning": "（動詞）吱吱叫、鳴叫；（名詞）吱吱聲、唧唧聲",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The birds began to chirp loudly in the trees as the sun rose this morning. 黎明時分，鳥兒在樹上開始響亮地吱吱叫。",
       "The crickets chirped throughout the night in the quiet country fields. 蟋蟀在寂靜的鄉間田野裡叫了整晚。"
@@ -85687,7 +85811,7 @@
   },
   {
     "word": "chocolate",
-    "meaning": "朱古力",
+    "meaning": "巧克力",
     "partOfSpeech": "noun",
     "sentences": [
       "She bought a large box of Swiss chocolates for her mother. 她買了一大盒瑞士巧克力送給她母親。",
@@ -86068,7 +86192,7 @@
   },
   {
     "word": "choke",
-    "meaning": "嗆",
+    "meaning": "嗆到、哽噎；使窒息",
     "partOfSpeech": "verb",
     "sentences": [
       "Be careful not to choke on the cherry pits while eating them. 吃櫻桃時小心別被果核嗆到了。",
@@ -89204,8 +89328,12 @@
   },
   {
     "word": "chop",
-    "meaning": "劈",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）劈、砍、切碎；（名詞）排骨、肉排",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The woodcutter used an axe to chop wood for the fireplace. 伐木工用斧頭劈柴供壁爐使用。",
       "She learned how to chop vegetables quickly and efficiently. 她學會了如何快速且高效地切菜。"
@@ -89392,7 +89520,7 @@
   },
   {
     "word": "chopstick(s)",
-    "meaning": "筷子）",
+    "meaning": "筷子",
     "partOfSpeech": "noun",
     "sentences": [
       "Many people in Asia use chopsticks to eat their meals. 許多亞洲人使用筷子用餐。",
@@ -91013,14 +91141,15 @@
   },
   {
     "word": "chorus",
-    "meaning": "合唱隊；副歌；齊聲說",
+    "meaning": "（名詞）合唱團；副歌；齊聲；（動詞）齊聲說、合唱",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The audience joined in for the final chorus of the song. 觀眾加入了這首歌最後的副歌合唱。",
       "The children chorused a loud 'Thank you!' as they left. 孩子們離開時齊聲大喊：「謝謝您！」"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -91029,6 +91158,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -97493,7 +97625,7 @@
   },
   {
     "word": "church",
-    "meaning": "教會",
+    "meaning": "教堂；教會",
     "partOfSpeech": "noun",
     "sentences": [
       "The old stone church was built in the 12th century. 這座古老的石造教堂建於 12 世紀。",
@@ -101187,7 +101319,7 @@
   },
   {
     "word": "cinema",
-    "meaning": "電影",
+    "meaning": "電影院；電影",
     "partOfSpeech": "noun",
     "sentences": [
       "They went to the cinema to see the latest science fiction movie. 他們去電影院看最新的科幻電影。",
@@ -102573,14 +102705,15 @@
   },
   {
     "word": "circle",
-    "meaning": "圓；圓圈；社交圈；繞行",
-    "partOfSpeech": "n. / v.",
+    "meaning": "（名詞）圓；圓圈；社交圈；（動詞）繞行；盤旋；圈出",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The children sat in a circle on the grass. 孩子們在草地上坐成一個圓圈。",
       "The birds began to circle high in the sky. 鳥兒開始在高空盤旋。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -102591,6 +102724,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -102845,14 +102981,15 @@
   },
   {
     "word": "circular",
-    "meaning": "圓形的；循環的；通知；傳單",
+    "meaning": "（形容詞）圓形的、循環的；（名詞）傳單、通知",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The table has a circular top. 桌子有一個圓形的桌面。",
       "The company sent a circular to all its employees. 公司向所有員工發送了一份通知。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -102861,6 +102998,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -104793,7 +104933,7 @@
   },
   {
     "word": "circumstance",
-    "meaning": "環境",
+    "meaning": "情況、狀況、環境",
     "partOfSpeech": "noun",
     "sentences": [
       "The decision was made based on the current financial circumstances. 該決定是基於目前的財務環境（狀況）做出的。",
@@ -106451,7 +106591,7 @@
   },
   {
     "word": "citizen",
-    "meaning": "國民",
+    "meaning": "公民、國民、市民",
     "partOfSpeech": "noun",
     "sentences": [
       "Every citizen has the right to vote in a democratic election. 每一位公民都有權在民主選舉中投票。",
@@ -107353,7 +107493,7 @@
   },
   {
     "word": "civil",
-    "meaning": "民事",
+    "meaning": "公民的、民事的；文明的；土木的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The two countries are trying to reach a peaceful civil agreement. 這兩個國家正努力達成一項和平的民事協議。",
@@ -107373,8 +107513,12 @@
   },
   {
     "word": "civilian",
-    "meaning": "平民",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）平民、老百姓；（形容詞）平民的、民用的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The government is taking steps to protect civilian populations. 政府正採取措施保護平民（非軍事）人口。",
       "He decided to leave the military and start a new civilian life. 他決定退伍並開始新的平民生活。"
@@ -107461,7 +107605,7 @@
   },
   {
     "word": "civilize",
-    "meaning": "文明、使開化",
+    "meaning": "使開化、使文明、教化",
     "partOfSpeech": "verb",
     "sentences": [
       "The program aims to promote education and civilize the remote communities. 該計畫旨在推廣教育並使偏遠社區開明（文明化）。",
@@ -107472,14 +107616,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -108243,14 +108387,15 @@
   },
   {
     "word": "claim",
-    "meaning": "聲稱；要求；索賠",
+    "meaning": "（動詞）聲稱；要求；索賠；（名詞）聲明；索賠",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He made a claim for insurance after the accident. 事故發生後，他提出了保險索賠。",
       "She claims to have seen a UFO. 她聲稱看見過不明飛行物。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -108264,6 +108409,9 @@
     ],
     "examTags": [
       "toeic"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -109394,7 +109542,7 @@
   },
   {
     "word": "clap",
-    "meaning": "拍",
+    "meaning": "拍手；鼓掌",
     "partOfSpeech": "verb",
     "sentences": [
       "The audience started to clap loudly at the end of the performance. 表演結束時，觀眾開始大聲鼓掌。",
@@ -109811,7 +109959,7 @@
   },
   {
     "word": "clarify",
-    "meaning": "闡明",
+    "meaning": "澄清、闡明",
     "partOfSpeech": "verb",
     "sentences": [
       "Could you please clarify your statement? I don't quite understand. 妳能澄清一下妳的聲明嗎？我不太明白。",
@@ -109821,13 +109969,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -110113,8 +110261,12 @@
   },
   {
     "word": "clash",
-    "meaning": "衝突",
+    "meaning": "（名詞）衝突、抵觸；（動詞）衝突、抵觸；不相襯",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "A sudden clash between the two rival groups occurred yesterday. 兩個敵對團體昨天發生了突然的衝突。",
       "The bright orange tie managed to clash with his purple shirt. 那條鮮橘色的領帶竟然和他的紫色襯衫（色彩）抵觸了。"
@@ -110251,14 +110403,11 @@
   },
   {
     "word": "class",
-    "meaning": "班級；階級；等級",
+    "meaning": "班級；課；課程；階級；等級",
     "partOfSpeech": "noun",
     "sentences": [
       "There are thirty students in my history class. 我的歷史課上有三十名學生。",
       "The resort offers first-class service to its guests. 該度假村為客人提供一流的服務。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -110271,6 +110420,9 @@
       "twCeec",
       "collegeSignals",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -110362,8 +110514,12 @@
   },
   {
     "word": "classic",
-    "meaning": "經典的",
+    "meaning": "（形容詞）經典的；傳統的；（名詞）經典作品",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The novel is considered a classic of English literature. 這部小說被認為是英國文學的經典之作。",
       "She wore a classic black dress that never goes out of style. 她穿了一件永遠不會過時的經典黑洋裝。"
@@ -110383,7 +110539,7 @@
   },
   {
     "word": "classical",
-    "meaning": "古典",
+    "meaning": "古典的",
     "partOfSpeech": "adjective",
     "sentences": [
       "I love listening to classical music while I'm studying or working. 我喜歡在唸書或工作時聽古典音樂。",
@@ -112418,8 +112574,12 @@
   },
   {
     "word": "clean",
-    "meaning": "乾淨的",
+    "meaning": "（形容詞）乾淨的；清潔的；（動詞）打掃；清潔",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "Please make sure your hands are clean before you eat. 吃東西前請確保手是乾淨的。",
       "I need to clean the house before the guests arrive. 我需要在客人到達前打掃房子。"
@@ -112476,7 +112636,7 @@
   },
   {
     "word": "cleaner",
-    "meaning": "清潔工",
+    "meaning": "清潔劑；清潔工；乾洗店",
     "partOfSpeech": "noun",
     "sentences": [
       "She used a special chemical cleaner to remove the stain. 她使用了一種特殊的化學清潔劑來去除汙漬。",
@@ -112724,8 +112884,12 @@
   },
   {
     "word": "clear",
-    "meaning": "清澈的；清楚的；明確的",
+    "meaning": "（形容詞）清澈的；清楚的；明確的；（動詞）清除；清理；放晴",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The water in the mountain stream was crystal clear. 山間溪流的水清澈見底。",
       "The instructions were clear and easy to follow. 說明很清楚，而且容易遵循。"
@@ -114134,7 +114298,7 @@
   },
   {
     "word": "clerk",
-    "meaning": "職員",
+    "meaning": "職員；店員；辦事員",
     "partOfSpeech": "noun",
     "sentences": [
       "The bank clerk helped me open a new savings account. 銀行職員幫我開了一個新的儲蓄帳戶。",
@@ -114146,13 +114310,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -114627,8 +114791,12 @@
   },
   {
     "word": "click",
-    "meaning": "點選",
+    "meaning": "（動詞）點選；發出喀嚓聲；（名詞）點擊；喀嚓聲",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please click on the link to download the software. 請點擊連結以下載軟體。",
       "The camera made a loud click as he took the photograph. 當他拍照時，相機發出了響亮的喀嚓聲。"
@@ -114843,7 +115011,7 @@
     "meaning": "懸崖",
     "partOfSpeech": "noun",
     "sentences": [
-      "Please be careful not to stand too close to the edge of cliff. 請小心不要站得離懸崖邊緣太近。",
+      "Please be careful not to stand too close to the edge of the cliff. 請小心不要站得離懸崖邊緣太近。",
       "The old stone lighthouse stands on the top of a high rocky cliff. 舊石燈塔矗立在一座高大岩石峭壁的頂端。"
     ],
     "difficultyLevel": 4,
@@ -116477,14 +116645,15 @@
   },
   {
     "word": "clip",
-    "meaning": "夾住；修剪；剪輯",
+    "meaning": "（動詞）夾住、修剪、剪輯；（名詞）迴紋針、夾子；短片片段",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please clip these documents together. 請把這些文件夾在一起。",
       "I watched a short video clip from the movie. 我看了一段電影的短片。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -116497,6 +116666,9 @@
     ],
     "examTags": [
       "toeic"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -118321,10 +118493,14 @@
   },
   {
     "word": "clone",
-    "meaning": "克隆、複製",
+    "meaning": "（動詞）複製、無性繁殖；（名詞）複製生物、複製品",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Scientists managed to clone a sheep for the first time several decades ago. 科學家在幾十年前首次成功克隆（複製）了一隻羊。",
+      "Scientists managed to clone a sheep for the first time several decades ago. 科學家在幾十年前首次成功複製了一隻羊。",
       "The company was accused of trying to clone its competitor's popular product. 該公司被指控試圖複製競爭對手的熱門產品。"
     ],
     "difficultyLevel": 6,
@@ -118332,14 +118508,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -118551,8 +118727,13 @@
   },
   {
     "word": "close",
-    "meaning": "關閉",
-    "partOfSpeech": "adjective",
+    "meaning": "（動詞）關閉；結束（讀作 /kloʊz/）；（形容詞）近的；親密的（讀作 /kloʊs/）；（副詞）接近地（讀作 /kloʊs/）",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "Please close the window; it's getting a bit chilly. 請關上窗戶，天氣變得有點冷了。",
       "The two brothers are very close and share everything. 這兩兄弟關係非常親密，分享一切。"
@@ -119579,7 +119760,7 @@
   },
   {
     "word": "cloudy",
-    "meaning": "多雲",
+    "meaning": "多雲的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The forecast says it will be cloudy and cool tomorrow. 預報說明天會是多雲且涼爽的天氣。",
@@ -120040,7 +120221,7 @@
   },
   {
     "word": "club",
-    "meaning": "俱樂部",
+    "meaning": "俱樂部；社團",
     "partOfSpeech": "noun",
     "sentences": [
       "He joined the local tennis club to improve his skills. 他加入了當地的網球俱樂部以提升球技。",
@@ -120588,11 +120769,11 @@
   },
   {
     "word": "clumsy",
-    "meaning": "笨拙",
+    "meaning": "笨拙的",
     "partOfSpeech": "adjective",
     "sentences": [
       "I felt very clumsy after accidentally knocking over the vase. 打破花瓶後，我感到自己手腳笨拙。",
-      "He is a clumsy dancer who always manage to step on her feet. 他是個笨拙的舞者，總是不小心踩到她的腳。"
+      "He is a clumsy dancer who always manages to step on her feet. 他是個笨拙的舞者，總是不小心踩到她的腳。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -120836,8 +121017,12 @@
   },
   {
     "word": "cluster",
-    "meaning": "簇、群、聚集",
+    "meaning": "（名詞）簇、群、串；（動詞）聚集、群聚",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "A cluster of bright stars could be seen in the clear night sky. 在晴朗的夜空中可以看到一簇明亮的星星。",
       "The houses were built in a cluster around a small central park. 這些房子聚整合群，圍繞著一個中央小公園而建。"
@@ -121761,8 +121946,12 @@
   },
   {
     "word": "coach",
-    "meaning": "教練",
+    "meaning": "（名詞）教練；長途客車；（動詞）訓練、指導",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He is a very successful basketball coach on the school team. 他是一位非常成功的學校籃球隊教練。",
       "The team celebrated their victory with their dedicated coach. 團隊與他們盡責的教練一起慶祝了勝利。"
@@ -124089,7 +124278,7 @@
     "partOfSpeech": "noun",
     "sentences": [
       "The country has a beautiful rugged coastline with many hidden beaches. 該國擁有美麗崎嶇的海岸線，還有許多隱藏的海灘。",
-      "The government is investing more money in protecting the coastal coastline. 政府正在投入更多資金來保護海岸線。"
+      "The government is investing more money in protecting the coastline. 政府正在投入更多資金來保護海岸線。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -127810,7 +127999,7 @@
   },
   {
     "word": "cockroach/roach",
-    "meaning": "蟑螂/蟑螂",
+    "meaning": "蟑螂",
     "partOfSpeech": "noun",
     "sentences": [
       "I saw a huge cockroach scurrying across the kitchen floor. 我看到一隻巨大的蟑螂在廚房地板上竄過。",
@@ -128760,8 +128949,12 @@
   },
   {
     "word": "code",
-    "meaning": "程式碼",
+    "meaning": "（名詞）密碼、代碼；規範；程式碼；（動詞）編碼、寫程式",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "You need to enter a secret code to gain access to the system. 妳需要輸入秘密程式碼才能造訪系統。",
       "The computer program was written in a complex and advanced code. 該電腦程式是用一段複雜且進階的代碼編寫的。"
@@ -134432,14 +134625,15 @@
   },
   {
     "word": "coin",
-    "meaning": "硬幣；鑄造；創造（新詞）",
+    "meaning": "（名詞）硬幣；（動詞）創造（新詞）；鑄造",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I found a rare gold coin in the garden. 我在花園裡發現了一枚罕見的金幣。",
       "Who was the first to coin the term 'cyberspace'? 是誰最早創造了「網路空間」這個詞？"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -134449,6 +134643,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -135387,7 +135584,7 @@
   },
   {
     "word": "cola/Coke",
-    "meaning": "可樂/可樂",
+    "meaning": "可樂",
     "partOfSpeech": "noun",
     "sentences": [
       "Would you like a glass of cold cola with your hamburger? 你想喝杯冷可樂配漢堡嗎？",
@@ -135398,12 +135595,12 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -135720,8 +135917,12 @@
   },
   {
     "word": "cold",
-    "meaning": "寒冷的",
+    "meaning": "（形容詞）寒冷的；冷淡的；（名詞）感冒；寒冷",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The water was so cold that I didn't want to go swimming. 水太冷了，我不想去游泳。",
       "She caught a bad cold and had to stay in bed for three days. 她得了重感冒，不得不在床上躺了三天。"
@@ -136980,8 +137181,12 @@
   },
   {
     "word": "collapse",
-    "meaning": "坍塌",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）倒塌、坍塌、崩潰；昏倒；（名詞）倒塌、崩潰",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The old building managed to collapse during the earthquake. 那棟舊建築在大地震中竟然坍塌了。",
       "She collapsed from exhaustion after running the whole marathon. 跑完馬拉松後，她因體力耗盡而虛脫（坍塌）了。"
@@ -140621,8 +140826,12 @@
   },
   {
     "word": "color",
-    "meaning": "顏色",
+    "meaning": "（名詞）顏色；色彩；（動詞）著色；塗色",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "What is your favorite color? Mine is deep blue. 你最喜歡什麼顏色？我的是深藍色。",
       "The autumn leaves display a variety of beautiful colors. 秋天的落葉展現出各種美麗的顏色。"
@@ -143165,8 +143374,12 @@
   },
   {
     "word": "comb",
-    "meaning": "梳子",
+    "meaning": "（名詞）梳子；（動詞）梳頭；梳理",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She used a wide-toothed comb to detangle her long hair. 她用寬齒梳梳理她長髮的結。",
       "Please don't forget to comb your hair before the interview. 面試前請別忘了梳頭。"
@@ -143198,8 +143411,12 @@
   },
   {
     "word": "combat",
-    "meaning": "戰鬥、搏鬥",
+    "meaning": "（名詞）戰鬥、搏鬥；（動詞）對抗、打擊、與……戰鬥",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The soldiers were highly trained for hand-to-hand combat in difficult terrain. 士兵們接受過在困難地形進行肉搏戰（戰鬥）的高度訓練。",
       "The government is introducing new measures to combat environmental pollution. 政府正在推出新措施以打擊（對抗）環境污染。"
@@ -143492,14 +143709,15 @@
   },
   {
     "word": "combine",
-    "meaning": "結合；聯合；收割機",
+    "meaning": "（動詞）結合；聯合（讀作 /kəmˈbaɪn/）；（名詞）聯合收割機（讀作 /ˈkɑːmbaɪn/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "You can combine the ingredients in a large bowl. 你可以在一個大碗裡混合這些原料。",
       "The farmer used a combine to harvest the wheat. 農夫使用收割機來收割小麥。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -143513,6 +143731,9 @@
     ],
     "examTags": [
       "toeic"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -144455,8 +144676,12 @@
   },
   {
     "word": "comfort",
-    "meaning": "舒適",
+    "meaning": "（名詞）舒適；安慰；（動詞）安慰、撫慰",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The hotel provides various amenities to ensure guest comfort. 飯店提供各種設施以確保客人的舒適。",
       "She found great comfort in the kind words of her best friend. 她在好友的美言中找到了極大的安慰。"
@@ -144465,13 +144690,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -144681,8 +144906,12 @@
   },
   {
     "word": "comic(s)",
-    "meaning": "漫畫",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）漫畫；連環漫畫；（形容詞）喜劇的；漫畫的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The little boy loves reading Marvel and DC comic books. 那個小男孩很喜歡讀漫威和 DC 的漫畫書。",
       "The comic strip in the newspaper always makes me laugh. 報紙上的連連環漫畫總能讓我發笑。"
@@ -145090,8 +145319,12 @@
   },
   {
     "word": "command",
-    "meaning": "命令",
+    "meaning": "（名詞）命令；掌握；（動詞）命令；指揮",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The soldiers were trained to follow the captain's commands. 士兵們接受訓練以服從隊長的命令。",
       "She has an excellent command of the English language. 她對英語的掌握非常出色。"
@@ -145929,8 +146162,12 @@
   },
   {
     "word": "comment",
-    "meaning": "評論",
+    "meaning": "（名詞）評論、意見；（動詞）評論、發表意見",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The manager decided to make a formal comment on the new policy. 經理決定對新政策發表正式評論。",
       "She refused to comment on her personal relationship with him. 她拒絕評論（說明）她與他的個人關係。"
@@ -145939,13 +146176,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -146153,8 +146390,12 @@
   },
   {
     "word": "commercial",
-    "meaning": "商業的",
+    "meaning": "（形容詞）商業的；（名詞）商業廣告",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The television program was interrupted by several loud commercials. 電視節目被幾則響亮的廣告打斷了。",
       "The new shopping mall is located in the commercial center of the city. 新購物中心位於城市的商業中心。"
@@ -146606,8 +146847,12 @@
   },
   {
     "word": "commission",
-    "meaning": "委員會、佣金",
+    "meaning": "（名詞）委員會；佣金、手續費；（動詞）委託、委任",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The government established a special commission to investigate the causes of the crisis. 政府成立了一個特別委員會來調查危機的原因。",
       "Sales representatives earn a commission on every product they sell. 銷售代表每售出一件產品都能賺取佣金。"
@@ -147142,7 +147387,7 @@
   },
   {
     "word": "common",
-    "meaning": "常見的",
+    "meaning": "常見的；普遍的；共同的",
     "partOfSpeech": "adjective",
     "sentences": [
       "It is very common for students to feel nervous before an exam. 學生在考試前感到緊張是非常普遍的。",
@@ -147836,7 +148081,7 @@
   },
   {
     "word": "communicate",
-    "meaning": "交流",
+    "meaning": "溝通、交流、傳達",
     "partOfSpeech": "verb",
     "sentences": [
       "Effective communication is essential for building strong relationships. 有效的交流對於建立牢固的關係至關重要。",
@@ -148028,8 +148273,12 @@
   },
   {
     "word": "communist",
-    "meaning": "共產主義者",
+    "meaning": "（名詞）共產主義者、共產黨員；（形容詞）共產主義的、共產黨的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "He has been an active member of the local communist party for many years. 他多年來一直是當地共產黨的活躍成員。",
       "The country was ruled by a communist government for several decades. 該國由共產黨政府統治了幾十年。"
@@ -148146,10 +148395,10 @@
   },
   {
     "word": "community",
-    "meaning": "社群",
+    "meaning": "社區、社群、共同體",
     "partOfSpeech": "noun",
     "sentences": [
-      "The local community is working hard to improve neighborhood safe. 當地社區正努力提升鄰里安全。",
+      "The local community is working hard to improve neighborhood safety. 當地社區正努力提升鄰里安全。",
       "The charity aims to provide support to the homeless community. 該慈善機構旨在為無家可歸的群體提供支持。"
     ],
     "difficultyLevel": 4,
@@ -148298,8 +148547,12 @@
   },
   {
     "word": "commute",
-    "meaning": "通勤、減刑",
+    "meaning": "（動詞）通勤；減刑、折抵；（名詞）通勤路程、上下班往返",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He commutes to work by train every morning, which takes about forty minutes. 他每天早上搭火車通勤上班，大約需要 40 分鐘。",
       "The governor decided to commute the prisoner's sentence from death to life imprisonment. 州長決定將囚犯的刑期由死刑減為無期徒刑。"
@@ -148502,14 +148755,15 @@
   },
   {
     "word": "compact",
-    "meaning": "緊湊的 (adj.) 協議 (n.)",
+    "meaning": "（形容詞）緊湊的、小巧的、結實的（讀作 /kəmˈpækt/）；（名詞）協議、契約；小型汽車（讀作 /ˈkɑːmpækt/）",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The new camera is very compact and light. 這款新相機非常緊湊輕巧。",
       "They signed a trade compact between the two nations. 他們兩國簽署了一項貿易協議。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -148520,6 +148774,9 @@
       "twCeec",
       "collegeSignals",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -148832,7 +149089,7 @@
   },
   {
     "word": "company",
-    "meaning": "公司",
+    "meaning": "公司；陪伴；客人",
     "partOfSpeech": "noun",
     "sentences": [
       "He works as a software engineer at a leading tech company. 他在一家領先的科技公司擔任軟體工程師。",
@@ -148843,13 +149100,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -149200,7 +149457,7 @@
   },
   {
     "word": "compass",
-    "meaning": "指南針、羅盤",
+    "meaning": "指南針、羅盤；圓規",
     "partOfSpeech": "noun",
     "sentences": [
       "The hikers used a map and a compass to find their way through the woods. 登山者利用地圖和指南針在森林中找路。",
@@ -150110,7 +150367,7 @@
   },
   {
     "word": "competition",
-    "meaning": "競賽",
+    "meaning": "競爭；競賽、比賽",
     "partOfSpeech": "noun",
     "sentences": [
       "The company is facing intense competition from global brands. 公司正面臨來自全球品牌的激烈競爭。",
@@ -150120,13 +150377,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -150298,7 +150555,7 @@
   },
   {
     "word": "compile",
-    "meaning": "匯編、編輯",
+    "meaning": "彙編、編輯；編譯",
     "partOfSpeech": "verb",
     "sentences": [
       "The researcher spent months trying to compile all the data for the final report. 研究人員花了幾個月時間試圖匯編（收集）最終報告的所有數據。",
@@ -150692,8 +150949,12 @@
   },
   {
     "word": "complement",
-    "meaning": "補充、補足",
+    "meaning": "（動詞）補充、補足、與……相得益彰；（名詞）補充物、互補物；補語",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The white wine is a perfect complement to the delicious grilled seafood. 白葡萄酒是這道美味烤海鮮的完美補充（絕配）。",
       "The new furniture complements the modern design of the apartment perfectly. 新家具與公寓的現代設計風格相得益彰（互補）。"
@@ -150840,8 +151101,12 @@
   },
   {
     "word": "complete",
-    "meaning": "完全的",
+    "meaning": "（形容詞）完全的；完成的；（動詞）完成",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The project is now complete and ready for launch. 專案現在已經完成，準備發佈。",
       "She gave a complete account of the event to the police. 她向警方詳細敘述了事件的始末。"
@@ -150851,13 +151116,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -150973,8 +151238,12 @@
   },
   {
     "word": "complex",
-    "meaning": "複雜的",
+    "meaning": "（形容詞）複雜的；（名詞）建築群；複合體",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The scientific problem is so complex that it took years to solve. 這個科學問題太複雜了，花了數年才解決。",
       "The new apartment complex has various modern amenities. 這個新公寓大樓擁有各種現代化的設施。"
@@ -151464,8 +151733,12 @@
   },
   {
     "word": "compliment",
-    "meaning": "稱讚、讚美",
+    "meaning": "（名詞）稱讚、讚美、恭維；（動詞）稱讚、讚美",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He paid her a sincere compliment on her brilliant performance at the concert. 他真誠地稱讚了她在音樂會上的精彩演出。",
       "I take it as a compliment that you think I'm similar to my talented brother. 你認為我和我那有才華的哥哥很像，我把這看作是一種讚美。"
@@ -152268,14 +152541,16 @@
   },
   {
     "word": "compound",
-    "meaning": "化合物；混合物；複合的；混合",
-    "partOfSpeech": "n./adj./v.",
+    "meaning": "（名詞）化合物、混合物；複合詞；院落（讀作 /ˈkɑːmpaʊnd/）；（形容詞）複合的、混合的（讀作 /ˈkɑːmpaʊnd/）；（動詞）混合、合成；使惡化（讀作 /kəmˈpaʊnd/）",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "Salt is a common chemical compound. 鹽是一種常見的化學化合物。",
       "They live in a large walled compound. 他們住在一個巨大的圍牆院落裡。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -152286,6 +152561,9 @@
       "twCeec",
       "collegeSignals",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -152566,7 +152844,7 @@
     "partOfSpeech": "adjective",
     "sentences": [
       "The book provides a comprehensive history of the region's cultural traditions. 這本書提供了關於該地區文化傳統的全面歷史。",
-      "The insurance policy offers comprehensive coverage for all medical expenses. 該裝進單提供針對所有醫療費用的全面（綜合）保障。"
+      "The insurance policy offers comprehensive coverage for all medical expenses. 該保單提供針對所有醫療費用的全面保障。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -152922,8 +153200,12 @@
   },
   {
     "word": "compromise",
-    "meaning": "妥協、折衷",
+    "meaning": "（名詞）妥協、折衷；（動詞）妥協、折衷；損害、危及",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "After hours of negotiation, the two parties finally reached a compromise. 經過數小時的談判，雙方終於達成了妥協。",
       "We should not compromise our principles for the sake of short-term gain. 我們不應該為了短期利益而損害（背棄）我們的原則。"
@@ -154559,7 +154841,7 @@
   },
   {
     "word": "concentrate",
-    "meaning": "集中",
+    "meaning": "集中、專注；濃縮",
     "partOfSpeech": "verb",
     "sentences": [
       "I need to concentrate on my studies and avoid distractions now. 我需要專注於（集中）學業，現在要避開干擾。",
@@ -154957,8 +155239,12 @@
   },
   {
     "word": "concern",
-    "meaning": "憂慮",
+    "meaning": "（名詞）憂慮；關心；（動詞）使擔心；涉及",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Environmental pollution is a major concern for the government. 環境污染是政府的主要憂慮。",
       "The news of the accident concerned everyone in the office. 事故的消息讓辦公室裡的每個人都很擔心。"
@@ -154968,13 +155254,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -156216,7 +156502,7 @@
   },
   {
     "word": "conclude",
-    "meaning": "得出結論",
+    "meaning": "得出結論；結束",
     "partOfSpeech": "verb",
     "sentences": [
       "The study concluded that regular exercise can improve memory. 研究得出結論，定期運動可以改善記憶力。",
@@ -156228,14 +156514,14 @@
       "juniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -156841,8 +157127,12 @@
   },
   {
     "word": "concrete",
-    "meaning": "具體的",
+    "meaning": "（形容詞）具體的、確實的；混凝土的；（名詞）混凝土",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The old bridge was constructed from solid reinforced concrete. 那座舊橋是由堅固的鋼筋混凝土建造而成的。",
       "Please provide a concrete example of how the system works. 請提供一個關於該系統如何運作的具體例子。"
@@ -157443,7 +157733,7 @@
   },
   {
     "word": "condemn",
-    "meaning": "譴責、宣告為危樓",
+    "meaning": "譴責、指責；判處；宣告（建築物）為危樓",
     "partOfSpeech": "verb",
     "sentences": [
       "The international community condemned the act of violence against civilians. 國際社會譴責了針對平民的暴力行為。",
@@ -157687,7 +157977,7 @@
   },
   {
     "word": "condense",
-    "meaning": "縮短、壓縮",
+    "meaning": "凝結；濃縮、壓縮、縮短",
     "partOfSpeech": "verb",
     "sentences": [
       "Heat the sauce to condense it into a glaze. 把醬汁加熱，讓它濃縮成釉汁。",
@@ -158081,7 +158371,7 @@
   },
   {
     "word": "condition",
-    "meaning": "狀態",
+    "meaning": "狀態；狀況；條件",
     "partOfSpeech": "noun",
     "sentences": [
       "The car is in excellent condition despite its age. 儘管車齡已高，這輛車的狀況依然極佳。",
@@ -158528,8 +158818,12 @@
   },
   {
     "word": "conduct",
-    "meaning": "行為、進行",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）進行、實施、指揮、傳導（讀作 /kənˈdʌkt/）；（名詞）行為、品行、舉止（讀作 /ˈkɑːndʌkt/）",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The student received an award for his excellent conduct and academic achievement. 這名學生因其優良的品行（行為）和學術成就而獲獎。",
       "The scientists decided to conduct a series of experiments to test the new theory. 科學家們決定進行一系列實驗來測試新理論。"
@@ -158718,14 +159012,11 @@
   },
   {
     "word": "conductor",
-    "meaning": "導體；指揮；列車員",
+    "meaning": "導體；指揮；列車長",
     "partOfSpeech": "noun",
     "sentences": [
       "Water is a good conductor of electricity. 水是良好的電導體。",
       "The conductor raised his baton to start the orchestra. 指揮舉起指揮棒開始交響樂隊的演奏。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -158734,6 +159025,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -159110,14 +159404,11 @@
   },
   {
     "word": "cone",
-    "meaning": "圓錐體；錐形物；毬果",
+    "meaning": "圓錐體、錐形物；甜筒；毬果",
     "partOfSpeech": "noun",
     "sentences": [
       "The ice cream was served in a crunchy cone. 冰淇淋盛在脆皮甜筒裡。",
       "Pine trees produce seeds inside a cone. 松樹在毬果中產生種子。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -159126,6 +159417,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -161135,8 +161429,12 @@
   },
   {
     "word": "conflict",
-    "meaning": "衝突",
+    "meaning": "（名詞）衝突；矛盾（讀作 /ˈkɑːnflɪkt/）；（動詞）衝突；牴觸（讀作 /kənˈflɪkt/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The two countries are currently in a diplomatic conflict over trade. 這兩個國家目前正處於貿易外交衝突中。",
       "They managed to resolve the conflict through peaceful negotiation. 他們設法透過和平談判解決了衝突。"
@@ -161846,7 +162144,7 @@
   },
   {
     "word": "confuse",
-    "meaning": "迷惑",
+    "meaning": "使困惑；混淆、搞混",
     "partOfSpeech": "verb",
     "sentences": [
       "The complex instructions managed to confuse everyone in the room. 複雜的說明把房間裡的每個人都搞糊塗了。",
@@ -161926,7 +162224,7 @@
   },
   {
     "word": "confusion",
-    "meaning": "錯亂",
+    "meaning": "混亂、困惑、混淆",
     "partOfSpeech": "noun",
     "sentences": [
       "The complex instructions managed to cause a lot of confusion. 複雜的說明竟然引起了很大的混亂（錯亂）。",
@@ -161936,13 +162234,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -165174,7 +165472,7 @@
   },
   {
     "word": "connection",
-    "meaning": "聯繫",
+    "meaning": "聯繫；關聯；連線",
     "partOfSpeech": "noun",
     "sentences": [
       "There is a clear connection between a healthy diet and long life. 健康飲食與長壽之間有著明確的聯繫。",
@@ -165185,13 +165483,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -166935,8 +167233,12 @@
   },
   {
     "word": "consent",
-    "meaning": "同意、許可",
+    "meaning": "（名詞）同意、許可；（動詞）同意、准許",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "You must obtain written consent from the parents before taking the children on a trip. 在帶孩子出去旅行前，您必須獲得父母的書面同意（許可）。",
       "The doctor explained the risks of the surgery and asked for the patient's consent. 醫生解釋了手術的風險，並徵求了病人的同意。"
@@ -167357,7 +167659,7 @@
   },
   {
     "word": "conservation",
-    "meaning": "保育、保育",
+    "meaning": "保育、保存、節約",
     "partOfSpeech": "noun",
     "sentences": [
       "The organization works to promote the conservation of endangered wildlife species. 該組織致力於推動對瀕危野生動物物種的保育。",
@@ -167427,14 +167729,15 @@
   },
   {
     "word": "conservative",
-    "meaning": "保守的；守舊的；保守派的",
+    "meaning": "（形容詞）保守的、守舊的、保守派的；（名詞）保守派人士",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Older people tend to be more conservative in their political views. 老年人在政治觀點上往往更保守。",
       "He wore a conservative dark suit to the formal dinner. 他穿了一套保守的深色西裝參加正式晚宴。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -167447,6 +167750,9 @@
     ],
     "examTags": [
       "toeic"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -167571,14 +167877,15 @@
   },
   {
     "word": "conserve",
-    "meaning": "保護；節約；（名）果醬",
+    "meaning": "（動詞）保護、保育、節約、保存；（名詞）果醬、蜜餞",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "During the drought, everyone was asked to conserve water. 乾旱期間，每個人都被要求節約用水。",
       "I love eating bread with homemade apricot conserve. 我喜歡吃抹了自家製杏子果醬的麵包。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -167589,6 +167896,9 @@
       "twCeec",
       "collegeSignals",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -167605,7 +167915,7 @@
   },
   {
     "word": "consider",
-    "meaning": "考慮",
+    "meaning": "考慮；認為",
     "partOfSpeech": "verb",
     "sentences": [
       "Please consider our proposal carefully before making a decision. 在做出決定前，請仔細考慮我們的提案。",
@@ -168479,8 +168789,12 @@
   },
   {
     "word": "console",
-    "meaning": "慰問、控制台",
+    "meaning": "（動詞）安慰、慰問（讀作 /kənˈsoʊl/）；（名詞）控制台、操作台；遊戲主機（讀作 /ˈkɑːnsoʊl/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "She tried her best to console her baby brother, who was crying loudly. 她盡力安慰正在大聲哭泣的弟弟。",
       "The new airplane features an advanced flight control console for the pilots. 這款新飛機為飛行員配備了先進的飛行控制台。"
@@ -168490,14 +168804,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -168685,8 +168999,12 @@
   },
   {
     "word": "consonant",
-    "meaning": "子音、一致的",
+    "meaning": "（名詞）子音、輔音；（形容詞）一致的、和諧的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The word 'banana' consists of three vowels and three consonants. 「banana」 這個單字由三個母音和三個子音組成。",
       "His behavior was not always consonant with the principles he claimed to follow. 他的行為並不總是與他聲稱遵循的原則相一致。"
@@ -169305,8 +169623,12 @@
   },
   {
     "word": "constant",
-    "meaning": "持續的",
+    "meaning": "（形容詞）持續的、不斷的、恆定的；（名詞）常數；不變的事物",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The constant noise from the street was very annoying at night. 街道上持續的噪音在晚上非常令人討厭。",
       "Change is the only constant in our modern and evolving world. 在我們不斷演變的現代世界中，變化是唯一的永恆。"
@@ -170051,7 +170373,7 @@
   },
   {
     "word": "construct",
-    "meaning": "構造",
+    "meaning": "建造、構築、建立",
     "partOfSpeech": "verb",
     "sentences": [
       "The government is planning to construct a new highway next year. 政府正計劃明年建造（構造）一條新公路。",
@@ -171167,8 +171489,12 @@
   },
   {
     "word": "contact",
-    "meaning": "接觸",
+    "meaning": "（名詞）聯繫；接觸；（動詞）聯繫；聯絡",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please feel free to contact me if you have any questions. 如果你有任何問題，請隨時與我聯繫。",
       "He lost contact with his childhood friends after moving away. 搬走後，他與童年好友失去了聯繫。"
@@ -171363,7 +171689,7 @@
   },
   {
     "word": "container",
-    "meaning": "容器",
+    "meaning": "容器；貨櫃",
     "partOfSpeech": "noun",
     "sentences": [
       "Please put the remaining food in an airtight plastic container. 請將剩餘的食物放入一個密封的塑料容器中。",
@@ -171919,8 +172245,12 @@
   },
   {
     "word": "contemporary",
-    "meaning": "當代的、同時代的",
+    "meaning": "（形容詞）當代的、現代的、同時代的；（名詞）同時代的人、當代人",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The museum features a large collection of contemporary art from around the world. 這間博物館收藏了大量來自世界各地的當代藝術品。",
       "He was a contemporary of Shakespeare and wrote several famous plays. 他與莎士比亞是同時代的人，寫過幾部著名的劇作。"
@@ -172154,14 +172484,15 @@
   },
   {
     "word": "content",
-    "meaning": "內容；滿足的；容量",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）內容、容量、含量（讀作 /ˈkɑːntent/）；（形容詞）滿足的、滿意的（讀作 /kənˈtent/）",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The content of the book is very informative. 這本書的內容非常有益。",
       "Are you content with your current job? 你滿意目前的工作嗎？"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -172170,12 +172501,15 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
     "word": "content(ment)",
-    "meaning": "滿意）",
-    "partOfSpeech": "verb",
+    "meaning": "滿足、滿意（content 與 contentment 皆可指滿足感）",
+    "partOfSpeech": "noun",
     "sentences": [
       "She felt a sense of quiet contentment while reading in the park. 她在公園讀書時感到一種安靜的滿足感（滿意）。",
       "Success is not just about money, but also about finding content. 成功不僅在於金錢，還在於找到滿足感。"
@@ -172464,14 +172798,15 @@
   },
   {
     "word": "contest",
-    "meaning": "競賽；爭奪；質疑",
-    "partOfSpeech": "verb",
+    "meaning": "（名詞）競賽、比賽、競爭（讀作 /ˈkɑːntest/）；（動詞）爭奪、質疑、對……提出異議（讀作 /kənˈtest/）",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She won first prize in the singing contest. 她在歌唱比賽中獲得了一等獎。",
       "We will contest the decision in court. 我們將在法庭上對該決定提出異議。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -172480,6 +172815,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -172790,14 +173128,15 @@
   },
   {
     "word": "continent",
-    "meaning": "大陸；洲；節制的",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）大陸、洲；（形容詞）節制的、自制的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Asia is the largest continent in the world. 亞洲是世界上最大的洲。",
       "He remained continent in his desires. 他在慾望方面保持節制。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -172810,6 +173149,9 @@
     ],
     "examTags": [
       "toeic"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -173833,14 +174175,15 @@
   },
   {
     "word": "contract",
-    "meaning": "合同；縮小；感染",
-    "partOfSpeech": "verb",
+    "meaning": "（名詞）合約（讀作 /ˈkɑːntrækt/）；（動詞）收縮；縮小；感染（讀作 /kənˈtrækt/）",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "They signed a two-year contract. 他們簽署了一份為期兩年的合同。",
       "Metals contract as they cool. 金屬在冷卻時會縮小。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -173854,6 +174197,9 @@
     ],
     "examTags": [
       "toeic"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -175170,8 +175516,12 @@
   },
   {
     "word": "contrary",
-    "meaning": "相反",
-    "partOfSpeech": "noun",
+    "meaning": "（形容詞）相反的、對立的；（名詞）相反的事物、對立面",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Contrary to popular belief, success does not always bring joy. 與普遍看法相反，成功並不總是帶來喜悅。",
       "The results of the study were quite contrary to our expectations. 研究結果與我們的預期完全相反。"
@@ -175204,8 +175554,12 @@
   },
   {
     "word": "contrast",
-    "meaning": "對比",
+    "meaning": "（名詞）對比、對照、差異（讀作 /ˈkɑːntræst/）；（動詞）對比、對照、形成對比（讀作 /kənˈtræst/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "There is a stark contrast between the two different lifestyles. 這兩種不同的生活方式之間有著鮮明的對比。",
       "The bright orange sunset contrasts with the dark sea. 亮橘色的落日與深色的大海形成鮮明對比。"
@@ -175608,7 +175962,7 @@
   },
   {
     "word": "contribute",
-    "meaning": "貢獻",
+    "meaning": "貢獻、捐獻；促成",
     "partOfSpeech": "verb",
     "sentences": [
       "Regular physical exercise can contribute to your overall health. 定期體能運動能對妳的整體健康有所貢獻（助益）。",
@@ -175618,13 +175972,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -175868,8 +176222,12 @@
   },
   {
     "word": "control",
-    "meaning": "控制",
+    "meaning": "（名詞）控制；控管；（動詞）控制；管理",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The pilot managed to maintain control of the airplane during the storm. 飛行員在風暴期間設法保持了對飛機的控制。",
       "Parents should exercise control over their children's internet usage. 父母應該對孩子的網路使用進行控管。"
@@ -177586,10 +177944,10 @@
   },
   {
     "word": "converse",
-    "meaning": "交談",
+    "meaning": "交談、對話",
     "partOfSpeech": "verb",
     "sentences": [
-      "I had a pleasant conversation with my new neighbor in the garden. 我與新鄰居在花園裡進行了一次愉快的交談（聊天）。",
+      "They sat in the garden to converse warmly about their summer plans. 他們坐在花園裡熱情地交談著彼此的暑假計畫。",
       "It's difficult to converse with someone who doesn't speak English. 與不說英語的人交談是很困難的。"
     ],
     "difficultyLevel": 4,
@@ -178106,8 +178464,12 @@
   },
   {
     "word": "convict",
-    "meaning": "判罪、囚犯",
+    "meaning": "（動詞）判罪、定罪（讀作 /kənˈvɪkt/）；（名詞）囚犯、罪犯（讀作 /ˈkɑːnvɪkt/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The jury decided to convict the suspect of robbery based on the evidence. 陪審團根據證據決定判定嫌疑人犯有搶劫罪。",
       "The escaped convict was finally caught by the police in a small village. 越獄的囚犯最終在一座小村莊被警察抓獲。"
@@ -179144,8 +179506,12 @@
   },
   {
     "word": "cook",
-    "meaning": "廚師",
+    "meaning": "（動詞）烹飪；煮；（名詞）廚師",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "My father is a great cook and makes delicious Italian dishes. 我父親是一位出色的廚師，會做美味的義大利菜。",
       "I'm learning how to cook healthy meals at home. 我正在學習如何在家烹飪健康的餐點。"
@@ -179421,7 +179787,7 @@
   },
   {
     "word": "cool",
-    "meaning": "涼爽的",
+    "meaning": "涼爽的；冷靜的；酷的",
     "partOfSpeech": "adjective",
     "sentences": [
       "A cool breeze blew through the open window on a hot summer night. 在炎熱的夏夜，一陣涼爽的微風從開著的窗戶吹進來。",
@@ -179917,8 +180283,12 @@
   },
   {
     "word": "cooperative",
-    "meaning": "合作社",
+    "meaning": "（形容詞）合作的、配合的；（名詞）合作社",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The students were very cooperative and followed all the teacher's instructions. 學生們非常配合（合作），遵守了老師的所有指令。",
       "The local farming cooperative helps its members to sell their fresh produce. 當地的農業合作社幫助其成員銷售新鮮農產品。"
@@ -182543,14 +182913,15 @@
   },
   {
     "word": "copy",
-    "meaning": "複製品；抄寫；複製",
+    "meaning": "（名詞）複製品；份；本；（動詞）複製；抄寫；模仿",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please make a copy of this report for everyone. 請為每個人複印一份這份報告。",
       "He tried to copy the artist's style in his own work. 他試圖在自己的作品中模仿那位藝術家的風格。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -182561,6 +182932,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -183451,8 +183825,12 @@
   },
   {
     "word": "coral",
-    "meaning": "珊瑚、珊瑚色的",
+    "meaning": "（名詞）珊瑚；（形容詞）珊瑚色的、珊瑚製的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The Great Barrier Reef is home to a wide variety of colorful corals and fish. 大堡礁是各式各樣彩色珊瑚和魚類的家園。",
       "She wore a beautiful coral necklace that complimented her skin tone. 她戴著一條漂亮的珊瑚項鍊，襯托出她的膚色。"
@@ -184061,7 +184439,7 @@
   },
   {
     "word": "cord",
-    "meaning": "繩索",
+    "meaning": "繩索；電線",
     "partOfSpeech": "noun",
     "sentences": [
       "He used a strong nylon cord to secure the heavy package for the trip. 他用一根結實的尼龍繩固定住旅行用的沉重包裹。",
@@ -184765,25 +185143,29 @@
   },
   {
     "word": "core",
-    "meaning": "核心、中心",
+    "meaning": "（名詞）核心、中心；果核；（形容詞）核心的、最重要的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The core problem facing the company is a lack of long-term planning. 公司面臨的核心問題是缺乏長期規劃。",
-      "The Earth has a solid inner core and a liquid outer core. 地球有一個固體內核 and 一個液體外核。"
+      "The Earth has a solid inner core and a liquid outer core. 地球有一個固體內核和一個液體外核。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -189006,8 +189388,12 @@
   },
   {
     "word": "correct",
-    "meaning": "正確的",
+    "meaning": "（形容詞）正確的；恰當的；（動詞）改正；批改；糾正",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "Please check if your answers are correct before submitting the test. 提交考試前請檢查你的答案是否正確。",
       "The teacher used a red pen to correct the students' mistakes. 老師用紅筆批改學生的錯誤。"
@@ -190219,8 +190605,8 @@
     "meaning": "腐蝕性的；尖刻傷人的",
     "partOfSpeech": "adjective",
     "sentences": [
-        "The worker wore gloves around the corrosive liquid. 工人接觸腐蝕性液體時戴著手套。",
-        "His corrosive remark ruined the calm mood. 他那句尖刻傷人的話破壞了平靜的氣氛。"
+      "The worker wore gloves around the corrosive liquid. 工人接觸腐蝕性液體時戴著手套。",
+      "His corrosive remark ruined the calm mood. 他那句尖刻傷人的話破壞了平靜的氣氛。"
     ],
     "audienceTags": [
       "general"
@@ -190312,8 +190698,12 @@
   },
   {
     "word": "corrupt",
-    "meaning": "貪污的、使墮落",
+    "meaning": "（形容詞）貪污的、腐敗的、墮落的；（動詞）使腐敗、使墮落；賄賂",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The government is trying to crack down on corrupt officials and politicians. 政府正試圖打擊貪污（腐敗）官員和政治家。",
       "Bad company can easily corrupt a young person's mind and behavior. 壞朋友很容易使年輕人的思想和行為墮落（受損）。"
@@ -190323,14 +190713,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -193805,8 +194195,12 @@
   },
   {
     "word": "cost",
-    "meaning": "成本",
+    "meaning": "（名詞）費用；花費；成本；（動詞）花費；值（多少錢）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The total cost of the trip was more than we had expected. 這次旅行的總花費比我們預想的要多。",
       "How much does it cost to repair this broken laptop? 修理這台壞掉的筆電要花多少錢？"
@@ -195907,7 +196301,7 @@
   },
   {
     "word": "cotton",
-    "meaning": "棉布",
+    "meaning": "棉花、棉布、棉線",
     "partOfSpeech": "noun",
     "sentences": [
       "She wore a comfortable white cotton T-shirt and blue jeans. 她穿了一件舒服的白色棉質 T 恤和藍色牛仔褲。",
@@ -196539,7 +196933,7 @@
   },
   {
     "word": "couch",
-    "meaning": "長椅",
+    "meaning": "沙發；長椅",
     "partOfSpeech": "noun",
     "sentences": [
       "We spent the whole evening lying on the couch and watching movies. 我們整個晚上都躺在沙發上看電影。",
@@ -196741,8 +197135,12 @@
   },
   {
     "word": "cough",
-    "meaning": "咳嗽",
+    "meaning": "（名詞）咳嗽；（動詞）咳嗽",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She has a terrible dry cough and a slight fever today. 她今天乾咳得很厲害且有點發燒。",
       "The doctor examined his throat and prescribed cough medicine. 醫生檢查了他的喉嚨並開了止咳藥。"
@@ -197085,7 +197483,7 @@
   },
   {
     "word": "council",
-    "meaning": "理事會",
+    "meaning": "議會、委員會、理事會",
     "partOfSpeech": "noun",
     "sentences": [
       "The local city council met to discuss the new urban infrastructure project. 當地市議會開會討論了新的城市基礎設施專案。",
@@ -197096,14 +197494,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -197219,8 +197617,12 @@
   },
   {
     "word": "counsel",
-    "meaning": "建議、法律顧問",
+    "meaning": "（名詞）建議、忠告；法律顧問；（動詞）勸告、輔導、給予建議",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He decided to seek legal counsel before signing the complex business contract. 他決定在簽署複雜的商業合約之前尋求法律顧問（建議）。",
       "She provided wise counsel to her friend who was going through a difficult time. 她向正處於困境的朋友提供了明智的建議。"
@@ -197230,14 +197632,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -197315,7 +197717,7 @@
   },
   {
     "word": "count",
-    "meaning": "數數",
+    "meaning": "數數；計算；重要",
     "partOfSpeech": "verb",
     "sentences": [
       "The little girl can already count from one to one hundred. 那個小女孩已經能從一數到一百了。",
@@ -197419,8 +197821,12 @@
   },
   {
     "word": "counter",
-    "meaning": "櫃檯",
+    "meaning": "（名詞）櫃檯；計數器；（動詞）反擊、反駁、抵消",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please place your order at the service counter near the main entrance. 請在主入口附近的服務櫃檯點餐。",
       "The salesperson was standing behind the counter, ready to help the clients. 店員站在櫃檯後，準備協助客戶。"
@@ -197429,13 +197835,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -203189,7 +203595,7 @@
   },
   {
     "word": "country",
-    "meaning": "國家",
+    "meaning": "國家；鄉下；鄉村",
     "partOfSpeech": "noun",
     "sentences": [
       "I would love to travel to a foreign country and learn about its culture. 我很想去外國旅行，並了解當地的文化。",
@@ -203201,13 +203607,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -203263,7 +203669,7 @@
   },
   {
     "word": "countryside",
-    "meaning": "農村",
+    "meaning": "鄉間；鄉下；農村",
     "partOfSpeech": "noun",
     "sentences": [
       "We spent our summer vacation at a small cottage in the countryside. 我們在鄉間的一間小木屋度過了暑假。",
@@ -203424,7 +203830,7 @@
   },
   {
     "word": "couple",
-    "meaning": "夫妻",
+    "meaning": "一對；情侶；夫妻；幾個",
     "partOfSpeech": "noun",
     "sentences": [
       "The young couple walked hand in hand along the beach at sunset. 那對年輕情侶在日落時分牽手在海灘上散步。",
@@ -204371,7 +204777,7 @@
   },
   {
     "word": "cousin",
-    "meaning": "表哥",
+    "meaning": "堂／表兄弟姊妹",
     "partOfSpeech": "noun",
     "sentences": [
       "My cousin is coming to visit us from Canada next month. 我的表哥下個月要從加拿大來探望我們。",
@@ -204969,14 +205375,15 @@
   },
   {
     "word": "cover",
-    "meaning": "覆蓋；遮蓋；蓋子",
+    "meaning": "（動詞）覆蓋；遮蓋；包含；（名詞）蓋子；封面；掩護",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please cover the table with a cloth. 請用布覆蓋桌子。",
       "The book's cover was torn and old. 這本書的封面又破又舊。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -204987,6 +205394,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -207408,8 +207818,12 @@
   },
   {
     "word": "crack",
-    "meaning": "裂縫",
+    "meaning": "（名詞）裂縫、裂紋；爆裂聲；（動詞）破裂、裂開、敲碎；破解",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I noticed a small crack in the glass vase, so please handle it carefully. 我注意到玻璃花瓶上有個小裂縫，所以請小心處理。",
       "The sudden loud crack of thunder managed to startle everyone in the room. 突然一聲響亮的雷鳴竟然驚嚇了房間裡的每個人。"
@@ -208020,8 +208434,12 @@
   },
   {
     "word": "craft",
-    "meaning": "工藝",
+    "meaning": "（名詞）工藝、技藝、手藝；船隻、飛行器；（動詞）精心製作",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The museum has a fascinating collection of traditional local handicrafts. 博物館收藏了令人著迷的傳統當地手工藝品（工藝）。",
       "She spent many years mastering the craft of traditional Chinese painting. 她花了多年時間掌握中國傳統繪畫的技藝。"
@@ -208590,8 +209008,12 @@
   },
   {
     "word": "cramp",
-    "meaning": "抽筋、束縛",
+    "meaning": "（名詞）抽筋、痙攣；（動詞）抽筋；束縛、限制",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The swimmer suffered a severe leg cramp and had to be rescued from the water. 游泳者腿部嚴重抽筋（痙攣），不得不從水中救起。",
       "Working in such a small office can really cramp your creative style. 在這麼小的辦公室工作真的會束縛（限制）你的創意風格。"
@@ -208601,14 +209023,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ],
     "audienceTags": [
       "general"
@@ -208808,14 +209230,15 @@
   },
   {
     "word": "crane",
-    "meaning": "起重機；鶴；伸長（脖子）",
-    "partOfSpeech": "verb",
+    "meaning": "（名詞）起重機、吊車；鶴；（動詞）伸長（脖子）",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "A large crane was used to lift the heavy beams. 一台大型起重機被用來吊起重樑。",
-      "Everyone cranned their necks to see the parade. 每個人都伸長脖子看遊行。"
-    ],
-    "audienceTags": [
-      "general"
+      "Everyone craned their necks to see the parade. 每個人都伸長脖子看遊行。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -208824,6 +209247,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -210208,8 +210634,12 @@
   },
   {
     "word": "crash",
-    "meaning": "碰撞",
+    "meaning": "（名詞）碰撞、車禍、墜毀；當機；崩盤；（動詞）碰撞、墜毀；當機；倒塌",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The computer system crashed and I lost all my recent work. 電腦系統崩潰了，我丟失了最近所有的工作。",
       "Only a few people managed to survive the tragic plane crash. 只有少數人在那場悲劇性的空難中倖存。"
@@ -211525,14 +211955,15 @@
   },
   {
     "word": "cream",
-    "meaning": "奶油；精華；使成奶油狀",
-    "partOfSpeech": "verb",
+    "meaning": "（名詞）鮮奶油；乳霜；精華；（動詞）打發成霜狀",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I like to put cream in my coffee. 我喜歡在咖啡裡加鮮奶油。",
       "She used a mixer to cream the butter and sugar. 她用攪拌機將奶油和糖攪拌成霜狀。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -211542,6 +211973,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -212619,14 +213053,15 @@
   },
   {
     "word": "credit",
-    "meaning": "信用；學分；讚揚；賒欠",
-    "partOfSpeech": "verb",
+    "meaning": "（名詞）信用；學分；讚揚、功勞；賒欠；（動詞）相信；把……歸功於；存入（帳戶）",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He has a good credit rating. 他有良好的信用評級。",
       "You should give her credit for her hard work. 你應該為她的努力工作給予讚揚。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -212639,6 +213074,9 @@
     ],
     "examTags": [
       "toeic"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -213133,7 +213571,7 @@
   },
   {
     "word": "creep",
-    "meaning": "蠕動",
+    "meaning": "爬行、悄悄移動、緩慢蔓延",
     "partOfSpeech": "verb",
     "sentences": [
       "The little kitten crept slowly toward the bird in the garden. 小貓慢慢朝花園裡的鳥兒爬去。",
@@ -215577,7 +216015,7 @@
   },
   {
     "word": "cricket",
-    "meaning": "蟋蟀",
+    "meaning": "蟋蟀；板球",
     "partOfSpeech": "noun",
     "sentences": [
       "Cricket is a very popular traditional sport in many countries. 板球在許多國家是非常受歡迎的傳統運動。",
@@ -215918,8 +216356,12 @@
   },
   {
     "word": "criminal",
-    "meaning": "刑事",
+    "meaning": "（形容詞）犯罪的、刑事的；（名詞）罪犯、犯人",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The criminal was sentenced to ten years in a high-security prison. 罪犯被判處在戒備森嚴的監獄服刑十年。",
       "The police are investigating several serious criminal activities. 警方正調查幾項嚴重的犯罪活動。"
@@ -219287,14 +219729,15 @@
   },
   {
     "word": "crop",
-    "meaning": "農作物 / 修剪",
-    "partOfSpeech": "verb",
+    "meaning": "（名詞）農作物、收成；（動詞）修剪、裁切",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The rice crop was abundant this year. 今年的稻米收成很好。",
       "You should crop the image to focus on the subject. 你應該剪裁圖像以聚焦於主題。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -219303,6 +219746,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -219559,14 +220005,16 @@
   },
   {
     "word": "cross",
-    "meaning": "十字 / 交叉 / 憤怒的",
+    "meaning": "（動詞）穿過；橫越；交叉；（名詞）十字；交叉記號；（形容詞）生氣的；憤怒的",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Please mark the box with a cross. 請在方框中劃一個十字。",
       "Don't be cross with me; I didn't mean to break it. 別生我的氣，我不是故意的。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -219577,6 +220025,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -221244,11 +221695,15 @@
   },
   {
     "word": "crow",
-    "meaning": "烏鴉",
+    "meaning": "（名詞）烏鴉；（動詞）公雞啼叫、嬰兒高興地叫出聲、得意地誇耀",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "The black crow was sitting on the fence, cawing loudly. 那隻黑烏鴉正坐在圍欄上大聲叫著。",
-      "Crows are known for their intelligence and problem-solving abilities. 烏鴉以其聰慧和解決問題的能力聞名。"
+      "The rooster crowed before sunrise. 天還沒亮，公雞就啼叫了。",
+      "He kept crowing about beating his older brother at chess. 他一直在得意地誇耀自己下棋贏了哥哥。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -221313,8 +221768,12 @@
   },
   {
     "word": "crowd",
-    "meaning": "人群",
+    "meaning": "（名詞）人群；群眾；（動詞）擠滿；擁擠",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "A large crowd gathered in the square to hear the politician's speech. 一大群人聚集在廣場聽政治家的演講。",
       "The city center was crowded with tourists during the festival. 節日期間，市中心擠滿了遊客。"
@@ -221514,8 +221973,12 @@
   },
   {
     "word": "crown",
-    "meaning": "王冠",
+    "meaning": "（名詞）王冠、桂冠；頭銜；（動詞）為……加冕；居……之頂",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The king wore a magnificent gold crown during the ceremony. 國王在典禮期間戴著一頂宏偉的金王冠。",
       "Success was the final crown of his years of hard work. 成功是他多年努力的最終成果（桂冠）。"
@@ -222180,8 +222643,12 @@
   },
   {
     "word": "crude",
-    "meaning": "粗魯的、原油",
+    "meaning": "（形容詞）粗魯的；粗略的；未提煉的、天然的；（名詞）原油",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Crude oil is refined to produce various fuels such as gasoline and diesel. 原油（天然的）經過精煉可以生產汽油和柴油等各種燃料。",
       "He made a crude comment that offended many people at the party. 他發表了一個粗魯的評論，冒犯了派對上的許多人。"
@@ -222398,8 +222865,12 @@
   },
   {
     "word": "cruise",
-    "meaning": "航行、郵輪旅遊",
+    "meaning": "（名詞）郵輪旅遊、航行、巡航；（動詞）航行、巡航、緩慢行駛",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "They decided to go on a luxury cruise around the Caribbean for their anniversary. 他們決定在週年紀念日去加勒比海進行豪華郵輪旅遊。",
       "The ship cruised slowly along the coast, enjoying the beautiful scenery. 船沿著海岸緩慢航行（巡航），欣賞著優美風景。"
@@ -223148,8 +223619,12 @@
   },
   {
     "word": "crush",
-    "meaning": "壓碎",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）壓碎、擠壓、擊潰；（名詞）暗戀對象；擁擠的人群",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The machinery is designed to crush large blocks of solid rock easily. 這台機器設計用來輕鬆壓碎巨大的實心岩塊。",
       "I have a secret crush on my classmate, but I haven't told anyone yet. 我暗戀我的同學，但我還沒告訴過任何人。"
@@ -223724,7 +224199,7 @@
   },
   {
     "word": "cry",
-    "meaning": "哭",
+    "meaning": "哭；哭泣；喊叫",
     "partOfSpeech": "verb",
     "sentences": [
       "The baby started to cry because she was hungry. 寶寶因為肚子餓開始哭了起來。",
@@ -225726,8 +226201,12 @@
   },
   {
     "word": "crystal",
-    "meaning": "水晶、清澈的",
+    "meaning": "（名詞）水晶、結晶體；（形容詞）水晶的、清澈透明的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The heavy crystal chandelier lit up the entire ballroom with a soft glow. 沈重的水晶吊燈以柔和的光芒照亮了整個宴會廳。",
       "The mountain stream was crystal clear and very refreshing to drink. 山間的小溪清澈見底（清澈如水晶），喝起來非常清爽。"
@@ -229727,7 +230206,7 @@
   },
   {
     "word": "cultural",
-    "meaning": "文化",
+    "meaning": "文化的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The festival was a great celebration of different cultural traditions. 這次節日是對不同文化傳統的一次盛大慶祝。",
@@ -232710,8 +233189,12 @@
   },
   {
     "word": "curb",
-    "meaning": "路邊、抑制",
+    "meaning": "（動詞）抑制、控制、約束；（名詞）路緣、人行道邊緣；限制",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The car was parked near the curb in front of the small wooden cottage. 車停在木屋前馬路的路邊。",
       "The government is introducing new measures to curb environmental pollution. 政府正推行新措施以抑制（控制）環境污染。"
@@ -233020,8 +233503,12 @@
   },
   {
     "word": "cure",
-    "meaning": "治癒",
+    "meaning": "（名詞）療法；良藥；治癒；（動詞）治癒；解決",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Scientists are working hard to find a permanent cure for cancer. 科學家正努力尋找癌症的永久治癒方法。",
       "Laughter is often said to be the best cure for a stressful day. 常言道笑聲是應對壓力大的一天最好的良藥。"
@@ -233516,8 +234003,12 @@
   },
   {
     "word": "curl",
-    "meaning": "捲曲",
+    "meaning": "（名詞）捲髮、捲曲物；（動詞）捲曲、蜷縮、盤繞",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The little girl has beautiful long brown hair with natural curls. 那個小女孩有一頭漂亮的天然捲（捲曲）褐色長髮。",
       "My cat loves to curl up and sleep on my lap while I'm reading books. 我的貓在我讀書時喜愛縮成一團（捲曲）睡在我腿上。"
@@ -233978,14 +234469,15 @@
   },
   {
     "word": "current",
-    "meaning": "目前的；水流；電流",
+    "meaning": "（形容詞）目前的；當前的；（名詞）水流；氣流；電流",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "What is your current address? 你目前的地址是什麼？",
       "The boat was carried away by the strong river current. 小船被強勁的河水沖走了。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -233995,6 +234487,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -234313,8 +234808,12 @@
   },
   {
     "word": "curse",
-    "meaning": "詛咒",
+    "meaning": "（名詞）詛咒、咒語；禍根；（動詞）詛咒、咒罵",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The ancient legend says that the tomb is protected by a deadly curse. 古代傳說說這座陵墓受到一個致命詛咒的保護。",
       "High taxes can sometimes feel like a curse for low-income families. 高稅收有時對低收入家庭來說感覺像是一個詛咒。"
@@ -235134,8 +235633,12 @@
   },
   {
     "word": "curve",
-    "meaning": "曲線",
+    "meaning": "（名詞）曲線、彎道；（動詞）彎曲、呈曲線",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The road had many sharp curves as it managed to wind up the mountain. 道路在盤旋上山時竟然有許多急轉彎（曲線）。",
       "The graph shows a steady downward curve in the city's crime rate. 圖表顯示該市犯罪率呈穩定下降趨勢（曲線）。"
@@ -236216,14 +236719,15 @@
   },
   {
     "word": "custom",
-    "meaning": "習俗；習慣；訂製的",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）習俗；習慣；（形容詞）訂製的；客製化的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "It is a local custom to exchange gifts during the festival. 在節日期間交換禮物是當地的習俗。",
       "He ordered a custom suit for the wedding. 他為婚禮訂製了一套西裝。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -236233,6 +236737,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {
@@ -236370,8 +236877,12 @@
   },
   {
     "word": "cut",
-    "meaning": "切",
+    "meaning": "（動詞）切；割；剪；削減；（名詞）割傷；傷口；剪髮",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Be careful not to cut yourself with that sharp knife. 小心別被那把鋒利的刀割傷了。",
       "I need to go to the barber's to get a hair cut. 我需要去理髮店剪頭髮。"
@@ -239096,14 +239607,15 @@
   },
   {
     "word": "cycle",
-    "meaning": "循環；週期；自行車",
+    "meaning": "（名詞）循環；週期；腳踏車；（動詞）騎腳踏車；循環",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The water cycle is essential for life on Earth. 水循環對地球上的生命至關重要。",
       "She decided to cycle to work to save money. 她決定騎自行車上班以省錢。"
-    ],
-    "audienceTags": [
-      "general"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -239113,6 +239625,9 @@
     "sourceTags": [
       "twCeec",
       "pdfExamBook"
+    ],
+    "audienceTags": [
+      "general"
     ]
   },
   {

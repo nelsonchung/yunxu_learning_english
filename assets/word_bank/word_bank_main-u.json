@@ -562,7 +562,7 @@
   },
   {
     "word": "uncle",
-    "meaning": "叔叔",
+    "meaning": "叔叔；伯伯；舅舅",
     "partOfSpeech": "noun",
     "sentences": [
       "My uncle lives in Canada and visits us once a year. 我的叔叔住在加拿大，每年來探望我們一次。",
@@ -972,8 +972,12 @@
   },
   {
     "word": "undergraduate",
-    "meaning": "大學生",
+    "meaning": "（名詞）大學生；（形容詞）大學部的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "She is currently an undergraduate student studying history at university. 她目前是一名在大學攻讀歷史的大學生。",
       "The university offers several scholarships for outstanding undergraduate students. 該大學為優秀的大學部學生提供幾項獎學金。"
@@ -1006,10 +1010,10 @@
   },
   {
     "word": "underline",
-    "meaning": "下劃線、強調",
+    "meaning": "在……下畫底線；強調",
     "partOfSpeech": "verb",
     "sentences": [
-      "Please underline the key words and phrases in the text while reading. 閱讀時請在文本中的關鍵詞和短語下劃線。",
+      "Please underline the key words and phrases in the text while reading. 閱讀時請在文章中的關鍵字和片語下面畫底線。",
       "The report helps to underline the importance of environmental protection. 該報告有助於強調（凸顯）環境保護的重要性。"
     ],
     "difficultyLevel": 5,
@@ -1025,8 +1029,8 @@
   },
   {
     "word": "underlying",
-    "meaning": "潛在的",
-    "partOfSpeech": "verb",
+    "meaning": "潛在的；根本的",
+    "partOfSpeech": "adjective",
     "sentences": [
       "The study aims to identify the underlying causes of the problem. 該研究旨在找出問題的潛在（基礎）原因。",
       "There is an underlying sense of sadness in the beautiful poem. 這首美麗的詩中隱含（潛在）著一種悲傷感。"
@@ -2073,11 +2077,11 @@
   },
   {
     "word": "union",
-    "meaning": "聯盟",
+    "meaning": "工會；聯盟；聯合",
     "partOfSpeech": "noun",
     "sentences": [
-      "The workers decided to form a trade union to protect rights. 工人們決定成立工會（聯盟）以保護權利。",
-      "The European Union is an international organization of countries. 歐盟是一個由多國組組成織的國際組織。"
+      "The workers decided to form a trade union to protect their rights. 工人們決定成立工會以保護自己的權利。",
+      "The European Union is an international organization of countries. 歐盟是一個由多個國家組成的國際組織。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -2217,7 +2221,7 @@
   },
   {
     "word": "unity",
-    "meaning": "統一",
+    "meaning": "團結；統一",
     "partOfSpeech": "noun",
     "sentences": [
       "National unity is essential for the prosperity of the country. 國家統一（團結）對於國家的繁榮至關重要。",
@@ -3135,8 +3139,12 @@
   },
   {
     "word": "until",
-    "meaning": "直到",
+    "meaning": "（連接詞）直到……為止；（介系詞）直到",
     "partOfSpeech": "conjunction",
+    "partsOfSpeech": [
+      "conjunction",
+      "preposition"
+    ],
     "sentences": [
       "Please wait here until I come back from the meeting. 請在這裡等我開會回來。",
       "I'll be busy until the end of this month. 我會一直忙到這個月底。"
@@ -3147,13 +3155,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -3369,8 +3377,12 @@
   },
   {
     "word": "up",
-    "meaning": "向上",
+    "meaning": "（副詞）向上；起來；（介系詞）向上；沿著……往上",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "preposition"
+    ],
     "sentences": [
       "He looked up at the stars in the clear night sky. 他仰望晴朗夜空中的星星。",
       "I usually wake up at 7:00 a.m. every day. 我通常每天早上七點起床。"
@@ -3415,8 +3427,12 @@
   },
   {
     "word": "update",
-    "meaning": "更新、現代化",
+    "meaning": "（動詞）更新、使現代化；（名詞）更新、最新消息",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please make sure you update your software regularly to ensure security. 請務必定期更新您的軟體以確保安全。",
       "The manager provided an update on the progress of the new project. 經理提供了新專案進展的最新（更新）情況。"
@@ -3426,20 +3442,24 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
     "word": "upgrade",
-    "meaning": "升級、提拔",
+    "meaning": "（動詞）升級、升等；（名詞）升級、升等",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The airline decided to upgrade her ticket to business class for free. 航空公司決定將她的機票免費升等（升級）到商務艙。",
       "We need to upgrade our existing computer systems to improve efficiency. 我們需要升級現有的電腦系統以提高效率。"
@@ -3449,14 +3469,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -3554,7 +3574,7 @@
   },
   {
     "word": "upon",
-    "meaning": "之上",
+    "meaning": "在……之上；在……時候",
     "partOfSpeech": "preposition",
     "sentences": [
       "Once upon a time, there lived a beautiful princess in a castle. 從前，有一位美麗的公主住在城堡裡。",
@@ -3573,7 +3593,7 @@
   },
   {
     "word": "upper",
-    "meaning": "上",
+    "meaning": "上面的；上層的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The bedrooms are located on the upper floor of the new house. 臥室位於新房子的上層樓層。",
@@ -3652,8 +3672,12 @@
   },
   {
     "word": "upset",
-    "meaning": "沮喪的",
+    "meaning": "（形容詞）心煩的、沮喪的；（動詞）使心煩、打亂",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "She was very upset when she heard the news about the accident. 聽到事故的消息時，她感到非常難過。",
       "I'm sorry, I didn't mean to upset you with my earlier comment. 對不起，我不是故意要用剛才的話讓妳不開心的。"
@@ -3693,8 +3717,12 @@
   },
   {
     "word": "upstairs",
-    "meaning": "樓上",
+    "meaning": "（副詞）在樓上、往樓上；（形容詞）樓上的",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "adjective"
+    ],
     "sentences": [
       "The guest bedroom and bathroom are located upstairs. 客房和浴室位於樓上。",
       "He ran upstairs to get his laptop and then came back down. 他跑上樓拿筆電，然後又下來了。"
@@ -3807,10 +3835,10 @@
   },
   {
     "word": "urban",
-    "meaning": "城市的",
+    "meaning": "城市的；都市的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The city is planning to improve its urban infrastructure system. 城市正計劃改善其城市基礎設施系統。",
+      "The city is planning to improve its urban infrastructure system. 這座城市正計畫改善其都市基礎設施系統。",
       "Modern urban life can be very exciting but also quite stressful. 現代城市生活可能非常刺激，但也相當充滿壓力。"
     ],
     "difficultyLevel": 3,
@@ -3836,8 +3864,12 @@
   },
   {
     "word": "urge",
-    "meaning": "衝動；強烈的欲望",
+    "meaning": "（名詞）衝動、強烈的欲望；（動詞）敦促、力勸",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I felt an urge to call my old friend. 我突然很想打電話給老朋友。",
       "She resisted the urge to check her phone during class. 她忍住了上課時查看手機的衝動。"
@@ -3981,8 +4013,12 @@
   },
   {
     "word": "use",
-    "meaning": "使用",
+    "meaning": "（動詞）使用；利用（讀作 /juːz/）；（名詞）使用；用途（讀作 /juːs/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Can I use your pen for a moment? Mine just ran out of ink. 我可以借用一下你的筆嗎？我的剛好沒水了。",
       "Many students use the internet to gather information. 許多學生使用網路蒐集資訊。"
@@ -4000,7 +4036,7 @@
   },
   {
     "word": "used",
-    "meaning": "用過的",
+    "meaning": "用過的；二手的；習慣的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He bought a used car after saving money for over a year. 存了一年多錢後，他買了一輛二手車。",
@@ -4280,8 +4316,12 @@
   },
   {
     "word": "utter",
-    "meaning": "完全的；十足的",
+    "meaning": "（形容詞）完全的、十足的；（動詞）說出、發出",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The room fell into utter silence. 房間裡頓時一片寂靜。",
       "It was an utter surprise to see snow in April. 四月竟然下雪，真是完全出乎意料。"
@@ -4291,14 +4331,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {

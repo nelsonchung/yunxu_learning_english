@@ -4539,7 +4539,7 @@
   },
   {
     "word": "mad",
-    "meaning": "瘋狂的",
+    "meaning": "瘋狂的；生氣的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He was absolutely mad with me for being late again. 他因為我再次遲到而對我大發雷霆。",
@@ -6542,8 +6542,12 @@
   },
   {
     "word": "magic",
-    "meaning": "魔法",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）魔法；魔術；（形容詞）有魔力的；神奇的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The children were amazed by the magician's clever magic tricks. 孩子們被魔術師聰明的魔術表演驚呆了。",
       "There is something magic about the forest in the morning mist. 早晨霧氣中的森林有一種奇幻的感覺。"
@@ -6561,7 +6565,7 @@
   },
   {
     "word": "magical",
-    "meaning": "神奇",
+    "meaning": "神奇的、魔法的、奇幻的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The sunset over the ocean was a truly magical sight to behold. 海上的日落簡直是一幕真正奇幻、值得觀賞的景象。",
@@ -8123,7 +8127,7 @@
   },
   {
     "word": "magnificent",
-    "meaning": "壯麗",
+    "meaning": "壯麗的、宏偉的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The sunset over the ocean was a truly magnificent sight to behold. 海上的日落簡直是一幕真正壯麗（壯麗）且值得觀賞的景象。",
@@ -9272,8 +9276,12 @@
   },
   {
     "word": "maiden",
-    "meaning": "少女、首次的",
+    "meaning": "（名詞）少女、未婚女子；（形容詞）首次的、處女（航）的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The story follows a brave young maiden who travels through a dark forest. 故事講述了一位穿過漆黑森林的勇敢少女。",
       "The new ocean liner set out on its maiden voyage across the Atlantic. 這艘新郵輪開始了它橫渡大西洋的處女航（首次航行）。"
@@ -9283,14 +9291,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -9619,8 +9627,12 @@
   },
   {
     "word": "mail",
-    "meaning": "郵件",
+    "meaning": "（名詞）郵件；信件；（動詞）郵寄",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I received an important mail from the university this morning. 我今天早上收到一封來自大學的重要郵件。",
       "Please don't forget to check the mailbox for letters. 請別忘了檢查信箱有沒有信。"
@@ -10166,8 +10178,12 @@
   },
   {
     "word": "mainstream",
-    "meaning": "主流",
+    "meaning": "（名詞）主流；（形容詞）主流的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Her ideas were once considered radical, but they are now part of the mainstream. 她的想法曾被認為是激進的，但現在已成為主流的一部分。",
       "The new project aims to move renewable energy into the mainstream market. 這個新專案旨在將可再生能源推向主流市場。"
@@ -10177,14 +10193,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -10225,7 +10241,7 @@
   },
   {
     "word": "maintain",
-    "meaning": "維持",
+    "meaning": "維持、保持；維護、保養；主張",
     "partOfSpeech": "verb",
     "sentences": [
       "It's important to maintain a positive attitude in difficult times. 在困難時期保持積極的態度是很重要的。",
@@ -10784,8 +10800,13 @@
   },
   {
     "word": "major",
-    "meaning": "主要的",
+    "meaning": "（形容詞）主要的、重大的、嚴重的；（名詞）主修科目、主修生；少校；（動詞）主修",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Hard work is a major factor in achieving success in your career. 努力工作是事業取得成功的一個主要因素。",
       "The city is a major center for international trade and finance. 這座城市是國際貿易與金融的主要中心。"
@@ -11025,7 +11046,7 @@
   },
   {
     "word": "make",
-    "meaning": "製作",
+    "meaning": "製作；做；使；讓",
     "partOfSpeech": "verb",
     "sentences": [
       "My mother is learning how to make delicious traditional cakes. 我媽媽正在學習如何做美味的傳統蛋糕。",
@@ -11176,7 +11197,7 @@
   },
   {
     "word": "makeup",
-    "meaning": "化妝品",
+    "meaning": "化妝品、妝容；組成、結構",
     "partOfSpeech": "noun",
     "sentences": [
       "She applied some light natural makeup to her face before the party. 她在派對前在臉上化了一些淡雅的自然妝（化妝品）。",
@@ -13200,8 +13221,12 @@
   },
   {
     "word": "male",
-    "meaning": "雄性的；男性的。",
+    "meaning": "（形容詞）男性的；雄性的；（名詞）男性；雄性動物",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "A male deer grows antlers during the breeding season. 雄鹿在繁殖季節長出鹿角。",
       "The male flower produces pollen but no fruit. 雄花產生花粉但不結果。"
@@ -13211,13 +13236,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -16973,11 +16998,15 @@
   },
   {
     "word": "manage(ment)",
-    "meaning": "管理；組織與控制資源或工作的行為。",
+    "meaning": "（動詞）管理、經營；設法做到（manage）；（名詞）管理、經營；管理層（management）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Manage(ment) coordinates people, time, and resources toward a goal. 管理是為了目標協調人力、時間與資源。",
-      "Manage(ment) keeps a busy clinic running safely. 管理讓繁忙診所安全運作。"
+      "She learned how to manage a busy café by herself. 她學會了如何獨自管理一間忙碌的咖啡廳。",
+      "Good management helps a team work together smoothly. 良好的管理能幫助團隊順利合作。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -17093,7 +17122,7 @@
   },
   {
     "word": "manager",
-    "meaning": "負責組織、監督或管理工作的人。",
+    "meaning": "經理；管理者",
     "partOfSpeech": "noun",
     "sentences": [
       "A manager assigns shifts and checks that the team has supplies. 經理分配班次並確認團隊有足夠物資。",
@@ -17104,13 +17133,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -17922,8 +17951,12 @@
   },
   {
     "word": "mandate",
-    "meaning": "命令、授權",
+    "meaning": "（名詞）命令、授權、委任；（動詞）命令、規定、授權",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The government received a clear mandate from the voters to implement the new policy. 政府獲得了選民的明確授權（命令）來實施新政策。",
       "The United Nations was given a mandate to oversee the peace process in the region. 聯合國被授權（託管）監督該地區的和平進程。"
@@ -19867,8 +19900,12 @@
   },
   {
     "word": "manifest",
-    "meaning": "顯現、表明",
+    "meaning": "（動詞）顯現、表明；（形容詞）明顯的、顯而易見的",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "The signs of economic recovery began to manifest themselves early this year. 經濟復甦的跡象在今年年初開始顯現。",
       "Her deep frustration with the project was manifest in her tone of voice. 她對專案的深切挫折感在她的語氣中顯而易見。"
@@ -19878,14 +19915,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -22468,8 +22505,12 @@
   },
   {
     "word": "manual",
-    "meaning": "手動的",
-    "partOfSpeech": "noun",
+    "meaning": "（形容詞）手動的、體力的；（名詞）手冊、操作指南",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Please read the user manual carefully before you start using it. 在開始使用前，請仔細閱讀使用者手冊（手動的）。",
       "The work required a lot of heavy manual labor in the factory today. 工廠今天的工作需要大量的體力勞動（手動的）。"
@@ -22764,8 +22805,12 @@
   },
   {
     "word": "manufacture",
-    "meaning": "生產",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）製造、生產；（名詞）製造、製造業",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The company aims to manufacture high-quality electronic components. 公司旨在生產（生產）高品質的電子零件。",
       "The manufacture of modern automobiles requires a lot of technology. 現代汽車的製造（生產）需要大量的技術。"
@@ -22774,13 +22819,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -23241,8 +23286,12 @@
   },
   {
     "word": "many",
-    "meaning": "許多",
+    "meaning": "（形容詞）許多的；（代名詞）許多人或物",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "pronoun"
+    ],
     "sentences": [
       "How many languages can you speak fluently? 你能流利地說幾種語言？",
       "Many people believe that technology will save the world. 許多人相信科技將拯救世界。"
@@ -24847,8 +24896,12 @@
   },
   {
     "word": "march",
-    "meaning": "行進",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）行進、遊行；（名詞）行進、遊行示威",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The soldiers were trained to march in perfect sync during parades. 士兵們接受訓練以便在閱兵時步調完全一致地行進。",
       "There has been a steady march of progress in technology lately. 科技在最近有了穩步的進展。"
@@ -25776,7 +25829,7 @@
   },
   {
     "word": "margin",
-    "meaning": "利潤",
+    "meaning": "邊緣、頁邊空白；差距、幅度；利潤",
     "partOfSpeech": "noun",
     "sentences": [
       "The company reported a significant increase in its profit margin now. 公司現在報告其利潤（利潤）率大幅增加。",
@@ -25786,13 +25839,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -26905,8 +26958,12 @@
   },
   {
     "word": "mark",
-    "meaning": "標記",
+    "meaning": "（名詞）標記；分數；痕跡；（動詞）做記號；批改",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The teacher used a red pen to mark the students' assignments. 老師用紅筆批改學生的作業。",
       "She got a very high mark on her final English exam. 她在最後的英文考試中拿到了很高的分數。"
@@ -28388,7 +28445,7 @@
   },
   {
     "word": "marriage",
-    "meaning": "婚姻；兩人建立法律或社會伴侶關係。",
+    "meaning": "婚姻；結婚",
     "partOfSpeech": "noun",
     "sentences": [
       "Marriage joins two people in a legally recognized partnership. 婚姻使兩人成為受法律承認的伴侶。",
@@ -28454,7 +28511,7 @@
   },
   {
     "word": "married",
-    "meaning": "已婚",
+    "meaning": "已婚的；結婚的",
     "partOfSpeech": "adjective",
     "sentences": [
       "They have been happily married for over twenty-five years. 他們已經幸福地結婚超過 25 年了。",
@@ -28653,11 +28710,11 @@
   },
   {
     "word": "marry",
-    "meaning": "結婚；使兩者結合或相配。",
+    "meaning": "結婚；娶、嫁；使結合",
     "partOfSpeech": "verb",
     "sentences": [
       "They plan to marry beside the lake in spring. 他們計畫春天在湖邊結婚。",
-      "The recipe uses marry to describe joining sweet fruit with sharp vinegar. 這道食譜用這個名稱表示把甜水果與辛酸醋味結合。"
+      "Her parents hoped she would marry someone kind and honest. 她的父母希望她能嫁給善良誠實的人。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -30154,8 +30211,12 @@
   },
   {
     "word": "marvel",
-    "meaning": "奇蹟、驚訝",
+    "meaning": "（名詞）奇蹟、令人驚嘆的事物；（動詞）驚嘆、對……感到驚奇",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The Great Wall of China is considered a marvel of ancient engineering. 中國長城被認為是古代工程的一個奇蹟。",
       "We spent the whole afternoon marveling at the beauty of the mountain view. 我們整個下午都在驚嘆（著迷於）壯麗的山景。"
@@ -30185,7 +30246,7 @@
   },
   {
     "word": "marvelous",
-    "meaning": "奇妙",
+    "meaning": "奇妙的、極好的、美妙的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The view of the city from the mountain top was truly marvelous. 從山頂俯瞰城市的景色簡直太美妙了。",
@@ -31052,8 +31113,12 @@
   },
   {
     "word": "mask",
-    "meaning": "面具",
+    "meaning": "（名詞）面具；口罩；面膜；（動詞）掩飾、遮蓋",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "You should wear a mask in crowded places to protect your health. 妳應該在擁擠的地方戴口罩以保護健康。",
       "The children were wearing colorful masks at the Halloween party. 孩子們在萬聖節派對上戴著繽紛的面具。"
@@ -31478,8 +31543,12 @@
   },
   {
     "word": "mass",
-    "meaning": "大量的",
+    "meaning": "（名詞）團、塊；大量、大批；質量；民眾；（形容詞）大量的、大規模的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The discovery of the ancient artifacts attracted a mass of people. 古代文物的發現吸引了大批民眾。",
       "The project was a mass success and received several awards. 這個專案取得了巨大的成功，並獲得了多個獎項。"
@@ -31489,13 +31558,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -31548,8 +31617,12 @@
   },
   {
     "word": "massage",
-    "meaning": "按摩、揉捏",
+    "meaning": "（名詞）按摩；（動詞）按摩、揉捏",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "A relaxing shoulder massage can help to reduce muscle tension and stress. 放鬆的肩膀按摩有助於減輕肌肉緊張和壓力。",
       "She decided to book a professional massage after a long and tiring week. 在忙碌疲憊的一週後，她決定預約一次專業按摩。"
@@ -31559,14 +31632,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -32194,8 +32267,12 @@
   },
   {
     "word": "master",
-    "meaning": "掌握",
+    "meaning": "（名詞）大師、高手；主人；碩士；（動詞）掌握、精通",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "It takes years of dedicated practice to master a new language. 掌握一門新語言需要多年的專注練習。",
       "She is a true master of traditional Chinese landscape painting. 她是一位真正的中國傳統山水畫大師。"
@@ -33525,7 +33602,7 @@
   },
   {
     "word": "mat",
-    "meaning": "墊",
+    "meaning": "墊子；地墊；席子",
     "partOfSpeech": "noun",
     "sentences": [
       "Please wipe your muddy shoes on the mat before entering. 進入前請在墊子上擦掉妳鞋上的泥。",
@@ -33891,8 +33968,12 @@
   },
   {
     "word": "match",
-    "meaning": "相配、相同或使兩者接合；火柴。",
+    "meaning": "（名詞）比賽；火柴；相配的人或物；（動詞）相配、符合；比得上",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The blue thread matches the darker cloth. 藍色線與深色布料相配。",
       "One match was enough to light the camp stove. 一根火柴就足以點燃露營爐。"
@@ -34185,8 +34266,12 @@
   },
   {
     "word": "mate",
-    "meaning": "伴侶",
+    "meaning": "（名詞）朋友、夥伴；配偶、伴侶；（動詞）交配、配對",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He has been my best mate since we were in primary school. 自從小學起，他就是我最好的朋友。",
       "The birds are searching for a mate during the spring season. 鳥兒正在春季尋找配偶。"
@@ -34299,8 +34384,12 @@
   },
   {
     "word": "material",
-    "meaning": "材料",
+    "meaning": "（名詞）材料、原料；布料；資料；（形容詞）物質的；實質的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The dress is made of a soft and lightweight silk material. 這件洋裝是由柔軟輕巧的絲綢材質製成的。",
       "The researchers are gathering study materials for the new project. 研究人員正為新專案收集學習資料。"
@@ -34311,14 +34400,14 @@
       "juniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -35946,8 +36035,12 @@
   },
   {
     "word": "matter",
-    "meaning": "事",
+    "meaning": "（名詞）事情；問題；（動詞）重要；要緊",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "It doesn't matter if you make mistakes as long as you learn from them. 犯錯沒關係，只要你能從中學習。",
       "What is the matter? You look very worried. 怎麼了？你看起來很擔心。"
@@ -36275,8 +36368,12 @@
   },
   {
     "word": "mature",
-    "meaning": "成熟",
+    "meaning": "（形容詞）成熟的；熟成的；（動詞）成熟、長大；使熟成；到期",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "She is a very mature young woman who handles responsibility well. 她是一位非常成熟、能妥善處理責任的年輕女性。",
       "The cheese has a rich and complex flavor after being matured. 起司經過熟成後擁有豐富且複雜的風味。"
@@ -36389,7 +36486,7 @@
   },
   {
     "word": "maturity",
-    "meaning": "到期",
+    "meaning": "成熟、成熟度；（票據、貸款等）到期",
     "partOfSpeech": "noun",
     "sentences": [
       "She showed a lot of professional maturity during the project today. 她在今天的專案中展現了極大的專業成熟度（到期）。",
@@ -36399,13 +36496,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -37709,8 +37806,12 @@
   },
   {
     "word": "maximum",
-    "meaning": "最大限度",
+    "meaning": "（形容詞）最大的、最高的；（名詞）最大值、最大限度",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The airplane can carry a maximum of three hundred passengers today. 這架飛機今天最多（最大限度）可搭載三百名乘客。",
       "You should try to achieve maximum efficiency in your daily tasks now. 妳現在應該努力在日常任務中實現最高的（最大限度）效率。"
@@ -37762,7 +37863,7 @@
   },
   {
     "word": "may",
-    "meaning": "可能",
+    "meaning": "可能；可以",
     "partOfSpeech": "verb",
     "sentences": [
       "It may rain this afternoon, so don't forget to take your umbrella. 今天下午可能會下雨，別忘了帶傘。",
@@ -39611,8 +39712,12 @@
   },
   {
     "word": "mean",
-    "meaning": "意思是",
+    "meaning": "（動詞）意思是；意味著；打算；（形容詞）刻薄的；吝嗇的",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "What does this word mean in this context? 這個單字在這種語境下是什麼意思？",
       "I didn't mean to hurt your feelings; I'm really sorry. 我不是故意要傷妳的感情，真的很抱歉。"
@@ -39871,7 +39976,7 @@
   },
   {
     "word": "means",
-    "meaning": "方法",
+    "meaning": "方法、手段；財力、經濟能力",
     "partOfSpeech": "noun",
     "sentences": [
       "Television is a powerful means of spreading information. 電視是傳播資訊的強大手段。",
@@ -39948,8 +40053,8 @@
   },
   {
     "word": "meanwhile",
-    "meaning": "同時",
-    "partOfSpeech": "noun",
+    "meaning": "與此同時、同時",
+    "partOfSpeech": "adverb",
     "sentences": [
       "I'll finish the report; meanwhile, you can check the emails. 我來完成報告；同時，妳可以查收郵件。",
       "The economy was struggling; meanwhile, technology was evolving. 經濟正陷入困境；與此同時，科技正不斷演進。"
@@ -40076,23 +40181,23 @@
   },
   {
     "word": "measurable",
-    "meaning": "可測量的",
+    "meaning": "可測量的、可衡量的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The project had a measurable impact on the local urban community. 該專案對當地城市社區產生了可衡量的（可測量的）影響。",
-      "Regular exercise managing to provide measurable benefits for health. 定期運動竟然（能）為健康帶來顯著的（可測量的）益處。"
+      "The project had a measurable impact on the local community. 該計畫對當地社區產生了可衡量的影響。",
+      "Regular exercise provides measurable benefits for both physical and mental health. 規律運動能為身心健康帶來顯著的益處。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -40145,11 +40250,15 @@
   },
   {
     "word": "measure(ment)",
-    "meaning": "測量；以標準單位求出大小、長度或數量。",
+    "meaning": "（動詞）測量、量度；衡量（measure）；（名詞）測量、尺寸（measurement）；措施、方法（measure）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "A measure(ment) gives the length or amount of something in units. 這個名稱是用單位求出事物長度或數量。",
-      "The measure(ment) showed that the beam was two meters long. 測量顯示那根樑長兩公尺。"
+      "Please measure the width of the table before buying a tablecloth. 買桌巾前請先測量桌子的寬度。",
+      "The measurement showed that the beam was two meters long. 測量顯示那根樑長兩公尺。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -40719,11 +40828,11 @@
   },
   {
     "word": "mechanic",
-    "meaning": "修理機器或車輛的技師；機械的",
-    "partOfSpeech": "adjective",
+    "meaning": "技工、機械工、修車師傅",
+    "partOfSpeech": "noun",
     "sentences": [
-      "At dawn, the mechanic air felt cool by the river. 清晨，河邊的空氣具有修理機器或車輛的技師特徵，感覺很涼。",
-      "By dusk, her mechanic reply eased the tension. 傍晚，她的回應具有修理機器或車輛的技師特徵，緩和了緊張氣氛。"
+      "The car broke down, so we called a mechanic to fix the engine. 車子拋錨了，所以我們叫了技工來修理引擎。",
+      "He works as a skilled mechanic at a local auto repair shop. 他在當地的汽車修理廠擔任技術熟練的技工。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -41392,7 +41501,7 @@
   },
   {
     "word": "medal",
-    "meaning": "勳章",
+    "meaning": "獎牌、勳章",
     "partOfSpeech": "noun",
     "sentences": [
       "The athlete was proud to win a gold medal for his country. 那位運動員為能代表國家贏得金牌感到自豪。",
@@ -42560,7 +42669,7 @@
   },
   {
     "word": "medicine",
-    "meaning": "藥物",
+    "meaning": "藥物；藥；醫學",
     "partOfSpeech": "noun",
     "sentences": [
       "The doctor prescribed some medicine to help lower my fever. 醫生開了一些藥來幫我退燒。",
@@ -43649,8 +43758,12 @@
   },
   {
     "word": "medium",
-    "meaning": "中等的",
+    "meaning": "（形容詞）中等的；適中的；（名詞）媒介；媒體；中號",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "I'd like my steak cooked medium-rare, please. 我想要我的牛排做成五分熟。",
       "Television is a powerful medium for spreading information. 電視是傳播資訊的強大媒介。"
@@ -52024,7 +52137,7 @@
   },
   {
     "word": "memorable",
-    "meaning": "難忘",
+    "meaning": "難忘的、值得紀念的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The sunset over the ocean was a truly memorable experience tonight. 海上的日落今晚簡直是一次真正難忘（難忘）的經歷。",
@@ -52137,8 +52250,12 @@
   },
   {
     "word": "memorial",
-    "meaning": "紀念館",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）紀念碑、紀念館；（形容詞）紀念的、追悼的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The city center has a large memorial dedicated to the brave soldiers. 市中心有一座獻給勇敢士兵的大型紀念碑（紀念館）。",
       "The university held a memorial service for the famous poet today. 大學今天為那位著名詩人舉行了追悼會（紀念館）。"
@@ -52334,7 +52451,7 @@
   },
   {
     "word": "memory",
-    "meaning": "記憶；保存與回想資訊的能力或心理歷程。",
+    "meaning": "記憶、記憶力；回憶；記憶體",
     "partOfSpeech": "noun",
     "sentences": [
       "Memory allows the brain to retain and retrieve information. 記憶讓大腦保存並取回資訊。",
@@ -54607,7 +54724,7 @@
   },
   {
     "word": "mental",
-    "meaning": "精神的",
+    "meaning": "精神的、心理的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Regular exercise is important for both physical and mental health. 定期運動對身體與心理健康都很重要。",
@@ -55034,8 +55151,12 @@
   },
   {
     "word": "mention",
-    "meaning": "提到",
+    "meaning": "（動詞）提到、提及；（名詞）提及、提到",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Did he mention the date of the upcoming meeting to you? 他有跟妳提到即將召開會議的日期嗎？",
       "She didn't want to mention her personal problems to anyone. 她不想向任何人提到她的個人問題。"
@@ -55045,13 +55166,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -55188,8 +55309,12 @@
   },
   {
     "word": "mentor",
-    "meaning": "導師、指導者",
+    "meaning": "（名詞）導師、指導者；（動詞）指導、輔導",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He acted as a mentor to the young researchers and provided valuable guidance. 他擔任年輕研究人員的導師，並提供了寶貴的指導。",
       "She is a respected mentor in the field of business and has inspired many entrepreneurs. 她是商界受人尊敬的導師，激勵了許多創業家。"
@@ -55199,14 +55324,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -55286,7 +55411,7 @@
   },
   {
     "word": "menu",
-    "meaning": "選單",
+    "meaning": "菜單；選單",
     "partOfSpeech": "noun",
     "sentences": [
       "Could you please show me the dessert menu? 你可以給我看一下甜點菜單嗎？",
@@ -56652,11 +56777,11 @@
   },
   {
     "word": "mercy",
-    "meaning": "憐憫",
+    "meaning": "憐憫、仁慈、寬恕",
     "partOfSpeech": "noun",
     "sentences": [
-      "The prisoners managing to beg for mercy during the military trial. 囚犯在軍事審判期間竟然（設法）請求寬恕（憐憫）。",
-      "Everyone expressed their deep gratitude for his mercy and kindness. 每個人都對他的仁慈（憐憫）與善良表達了深深的感激。"
+      "The prisoners begged the king for mercy during the trial. 囚犯在審判期間向國王請求寬恕。",
+      "Everyone expressed deep gratitude for his mercy and kindness. 每個人都對他的仁慈與善良表達了深深的感激。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -56693,7 +56818,7 @@
   },
   {
     "word": "mere",
-    "meaning": "僅僅",
+    "meaning": "僅僅的、只不過的、純粹的",
     "partOfSpeech": "adjective",
     "sentences": [
       "It was a mere accident that I managed to encounter my old friend. 我竟然偶然遇見了老朋友，這純粹是個（僅僅）意外。",
@@ -56703,13 +56828,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -57373,8 +57498,12 @@
   },
   {
     "word": "merit",
-    "meaning": "優點",
+    "meaning": "（名詞）優點、價值；（動詞）值得、應得",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She was awarded a full scholarship based on her academic merits now. 她現在因其學術優點（優點）而獲頒全額獎學金。",
       "The manager decided to evaluate each proposal on its own merit today. 經理今天決定根據每項提案本身的價值（優點）進行評估。"
@@ -57384,14 +57513,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -63231,8 +63360,12 @@
   },
   {
     "word": "mess",
-    "meaning": "混亂",
+    "meaning": "（名詞）混亂、髒亂、一團糟；（動詞）弄亂、弄髒",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please clean up the mess in your bedroom before the guests arrive. 請在客人到達前清理妳臥室裡的混亂（髒亂）。",
       "The project was a complete mess due to the lack of planning. 由於缺乏規劃，這個專案簡直是一團糟。"
@@ -63241,19 +63374,23 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
     "word": "message",
-    "meaning": "訊息",
+    "meaning": "（名詞）訊息、留言；（動詞）傳訊息給",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please leave a message if I don't answer the phone. 如果我沒接電話，請留言。",
       "I received an important text message from the manager. 我收到一封來自經理的重要簡訊。"
@@ -63263,13 +63400,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -69602,10 +69739,14 @@
   },
   {
     "word": "meter",
-    "meaning": "儀表",
+    "meaning": "（名詞）公尺（英式拼法為 metre）；計量表、計費器；詩歌的格律、音樂的節拍。（動詞）用儀表測量或記錄用量",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "There are one thousand meters in one single kilometer. 一公里等於一千公尺。",
+      "The pool is 25 meters long. 這座游泳池長 25 公尺。",
       "The taxi meter showed that the fare was fifteen dollars. 計程車計費器顯示車費是十五美元。"
     ],
     "difficultyLevel": 2,
@@ -71578,7 +71719,7 @@
   },
   {
     "word": "metro",
-    "meaning": "地鐵",
+    "meaning": "捷運、地鐵",
     "partOfSpeech": "noun",
     "sentences": [
       "We took the metro to get to the city center. 我們搭地鐵去市中心。",
@@ -77815,11 +77956,11 @@
   },
   {
     "word": "microphone/mike",
-    "meaning": "麥克風/麥克風",
+    "meaning": "麥克風（mike 為口語簡稱）",
     "partOfSpeech": "noun",
     "sentences": [
-      "microphone/mike identifies a substance with a defined composition. 這個詞指的是麥克風/麥克風。",
-      "microphone/mike occurs in a chemistry reference when that precise meaning is intended. 這個詞可在相關專業資料中與其他術語區分。"
+      "The singer held the microphone close as she performed on stage. 歌手在台上表演時把麥克風拿得很近。",
+      "Please speak clearly into the mike so everyone can hear you. 請對著麥克風清楚說話，讓大家都聽得到你。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -79917,8 +80058,12 @@
   },
   {
     "word": "microwave",
-    "meaning": "微波",
+    "meaning": "（名詞）微波；微波爐；（動詞）用微波爐加熱",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She heated up the leftover pasta in the microwave for lunch. 她用微波爐加熱了剩餘的義大利麵當午餐。",
       "Modern microwaves are equipped with various convenient features. 現代微波爐配備了各種便利的功能。"
@@ -80318,8 +80463,12 @@
   },
   {
     "word": "middle",
-    "meaning": "中間",
-    "partOfSpeech": "adjective",
+    "meaning": "（名詞）中間；中央；（形容詞）中間的；中部的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "He was standing in the middle of the crowded room. 他正站在擁擠房間的正中央。",
       "I usually wake up in the middle of the night to drink water. 我通常在半夜醒來喝水。"
@@ -81886,8 +82035,12 @@
   },
   {
     "word": "migrant",
-    "meaning": "移民、移居者",
+    "meaning": "（名詞）移民、移居者；候鳥；（形容詞）遷徙的、移居的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The country has experienced a significant increase in the number of migrants. 該國經歷了移民（移居者）人數的顯著增加。",
       "The project aims to provide support and resources to migrant workers. 該專案旨在為外籍勞工（移民工人）提供支持和資源。"
@@ -81897,14 +82050,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -82363,11 +82516,11 @@
   },
   {
     "word": "mild",
-    "meaning": "輕微",
+    "meaning": "溫和的、輕微的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The doctor said that her medical condition is serious but mild now. 醫生說她的病況嚴重但現在還算輕微（輕微）。",
-      "Taiwan has a mild climate with warm winters and humid summers today. 台灣現今氣候溫和（輕微），冬季溫暖，夏季潮濕。"
+      "The doctor said that her symptoms are quite mild and should improve soon. 醫生說她的症狀相當輕微，很快就會好轉。",
+      "Taiwan has a mild climate with warm winters and humid summers. 台灣氣候溫和，冬季溫暖，夏季潮濕。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -82512,7 +82665,7 @@
   },
   {
     "word": "mile",
-    "meaning": "英哩",
+    "meaning": "英里",
     "partOfSpeech": "noun",
     "sentences": [
       "It takes about fifteen minutes to walk a mile. 走一英里大約需要十五分鐘。",
@@ -82523,13 +82676,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -82983,11 +83136,15 @@
   },
   {
     "word": "military",
-    "meaning": "軍隊",
+    "meaning": "（形容詞）軍事的、軍用的；（名詞）軍隊、軍方",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
-      "He decided to join the military after graduating from high school. 他中學畢業後決定參軍。",
-      "The country's military power has increased significantly lately. 該國的軍事力量最近有了顯著提升。"
+      "The country's military power has grown in recent years. 該國的軍事實力近年來有所提升。",
+      "A military truck carried supplies to the village. 一輛軍用卡車把物資送到村裡。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -83476,7 +83633,7 @@
   },
   {
     "word": "mill",
-    "meaning": "磨",
+    "meaning": "磨坊；工廠、製造廠",
     "partOfSpeech": "noun",
     "sentences": [
       "The machine manages to grind the hard grain seeds in the large mill. 這台機器竟然（能）在大型磨坊（磨）中研磨堅硬的穀物種子。",
@@ -84609,8 +84766,12 @@
   },
   {
     "word": "million",
-    "meaning": "百萬",
+    "meaning": "（名詞）百萬；（形容詞）一百萬的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Over ten million people live in this bustling city. 超過一千萬人生活在這座繁華的城市裡。",
       "He won a million dollars in the lottery last year. 他去年中了百萬美元的樂透。"
@@ -84631,20 +84792,20 @@
     "meaning": "百萬富翁",
     "partOfSpeech": "noun",
     "sentences": [
-      "He became a world-famous millionaire after selling his tech company. 他在賣掉公司後成了一名舉世聞名的百萬富翁。",
-      "Traveling around the entire world is a dream of every millionaire now. 環遊世界是現今每位百萬富翁的夢報。"
+      "He became a well-known millionaire after selling his tech company. 他在賣掉科技公司後成了一位知名的百萬富翁。",
+      "The young millionaire donated half of his fortune to local charities. 那位年輕的百萬富翁把一半財產捐給了當地慈善機構。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -86684,8 +86845,12 @@
   },
   {
     "word": "mind",
-    "meaning": "頭腦",
+    "meaning": "（名詞）頭腦；心思；心智；（動詞）介意；在意",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I don't mind walking if it's not too far. 如果不太遠的話，我不介意走路。",
       "He has a brilliant mind and is always coming up with new ideas. 他擁有聰穎的頭腦，總是能想出新主意。"
@@ -86859,8 +87024,12 @@
   },
   {
     "word": "mine",
-    "meaning": "礦",
-    "partOfSpeech": "noun",
+    "meaning": "（代名詞）我的；（名詞）礦；礦場",
+    "partOfSpeech": "pronoun",
+    "partsOfSpeech": [
+      "pronoun",
+      "noun"
+    ],
     "sentences": [
       "This book is mine; I bought it yesterday. 這本書是我的，我昨天買的。",
       "They are working in a deep gold mine in the mountains. 他們正在山裡的一個深金礦中工作。"
@@ -87413,8 +87582,12 @@
   },
   {
     "word": "miniature",
-    "meaning": "微型的、小型的",
-    "partOfSpeech": "noun",
+    "meaning": "（形容詞）微型的、小型的；（名詞）微縮模型、小畫像",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "He collects miniature models of classic cars and has a very impressive collection. 他收集經典汽車的微型模型，且藏品非常豐富。",
       "The dollhouse was filled with beautiful miniature furniture and ornaments. 娃娃屋裡裝滿了精美的小型（微型）家具和裝飾品。"
@@ -87786,8 +87959,12 @@
   },
   {
     "word": "minimum",
-    "meaning": "最低限度",
+    "meaning": "（形容詞）最低的、最小的；（名詞）最小值、最低限度",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The company is campaigning for a higher minimum hourly wage today. 公司今天正爭取提高最低（最低限度）時薪。",
       "Please ensure that you have a minimum understanding of rules now. 妳現在應該確保自己對規則有最基本的（最低限度）了解。"
@@ -87796,13 +87973,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -88465,8 +88642,12 @@
   },
   {
     "word": "minor",
-    "meaning": "次要的",
+    "meaning": "（形容詞）次要的、輕微的、較小的；（名詞）未成年人；輔修科目",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The car accident resulted in only minor damage to the bumper. 這次車禍僅導致保險桿輕微受損。",
       "It was a minor problem that was easily resolved. 那是一個很容易解決的小問題。"
@@ -88591,7 +88772,7 @@
   },
   {
     "word": "minority",
-    "meaning": "少數民族",
+    "meaning": "少數、少數派；少數民族",
     "partOfSpeech": "noun",
     "sentences": [
       "The ethnic minority groups have a rich cultural heritage. 少數民族群體擁有豐富的文化遺產。",
@@ -88753,8 +88934,12 @@
   },
   {
     "word": "mint",
-    "meaning": "薄荷、嶄新的",
+    "meaning": "（名詞）薄荷；薄荷糖；（形容詞）嶄新的、完好如初的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "She added a few fresh mint leaves to her lemonade for a refreshing flavor. 她在檸檬水中加了幾片新鮮的薄荷葉以增加清爽口感。",
       "He bought a vintage car that was in mint condition and looked brand new. 他買了一輛保存得如新（嶄新的）一樣的古董車。"
@@ -90044,8 +90229,12 @@
   },
   {
     "word": "mirror",
-    "meaning": "鏡子",
+    "meaning": "（名詞）鏡子；（動詞）反映、映射",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She looked at herself in the mirror and adjusted her hair. 她照了照鏡子，整理了一下頭髮。",
       "The calm water of the lake acted as a perfect mirror for the sky. 湖面平靜的水成了天空完美的鏡像。"
@@ -94738,11 +94927,11 @@
   },
   {
     "word": "misfortune",
-    "meaning": "不幸",
+    "meaning": "不幸、厄運",
     "partOfSpeech": "noun",
     "sentences": [
-      "Everyone expressed their deep sorrow at the news of his misfortune. 每個人都對他不幸（不幸）的消息表達了深深的悲哀。",
-      "Hard work managing to be the best cure for any temporary misfortune. 努力竟然（能）是應對任何暫時不幸的最佳良藥。"
+      "Everyone expressed deep sorrow at the news of his misfortune. 每個人都對他遭遇不幸的消息表達了深深的悲傷。",
+      "Hard work can often help people overcome temporary misfortune. 努力工作往往能幫助人們克服暫時的不幸。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -98667,7 +98856,7 @@
   },
   {
     "word": "missing",
-    "meaning": "遺失的",
+    "meaning": "遺失的、失蹤的、缺少的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The police are still searching for the missing hiker in the woods. 警方仍在森林中搜尋失蹤的登山者。",
@@ -98696,7 +98885,7 @@
   },
   {
     "word": "mission",
-    "meaning": "使命",
+    "meaning": "使命、任務",
     "partOfSpeech": "noun",
     "sentences": [
       "The main mission of the charity is to help homeless children. 慈善機構的主要使命是幫助流浪兒童。",
@@ -100200,11 +100389,11 @@
   },
   {
     "word": "misunderstand",
-    "meaning": "誤解",
+    "meaning": "誤解、誤會",
     "partOfSpeech": "verb",
     "sentences": [
-      "I'm sorry, I think I completely managed to misunderstand you today. 對不起，我想我今天完全竟然（能）誤解了妳的意思。",
-      "Please provide a clear answer to avoid any further misunderstand now. 請現在給出明確答覆，以免產生進一步的誤解。"
+      "I'm sorry, I think I completely misunderstood what you meant. 對不起，我想我完全誤解了你的意思。",
+      "Please explain your plan clearly so we don't misunderstand each other. 請清楚說明你的計畫，以免我們彼此誤會。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -101501,8 +101690,12 @@
   },
   {
     "word": "mix",
-    "meaning": "混合",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）混合、攪拌；（名詞）混合、混合物",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "You should mix the flour and sugar together in a large bowl. 你應該將麵粉和糖在大碗裡混合在一起。",
       "The colorful painting was a creative mix of styles and techniques. 這幅精彩的畫作是風格與技巧的創意結合。"
@@ -102591,8 +102784,12 @@
   },
   {
     "word": "mob",
-    "meaning": "暴民",
+    "meaning": "（名詞）暴民、烏合之眾；（動詞）圍堵、蜂擁而至",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "A huge mob gathered in the city center to protest the policy. 一大群民眾（暴民）聚集在市中心抗議這項政策。",
       "The actor was mobbed by hundreds of excited fans at the airport. 這位演員在機場被數百名興奮的粉絲圍堵了。"
@@ -103084,8 +103281,12 @@
   },
   {
     "word": "mock",
-    "meaning": "嘲笑、模擬的",
+    "meaning": "（動詞）嘲笑、嘲弄；（形容詞）模擬的、假裝的",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "It is cruel to mock people because of their appearance or background. 因為別人的外表或背景而嘲笑他們是很殘忍的。",
       "The students participated in a mock election to learn about the political process. 學生們參加了一場模擬選舉，以了解政治進程。"
@@ -103414,8 +103615,12 @@
   },
   {
     "word": "model",
-    "meaning": "模型",
+    "meaning": "（名詞）模型；型號、款式；模特兒；模範；（動詞）模仿；當模特兒；塑造",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The new car model is much more fuel-efficient than the old one. 這款新車型比舊款更省油。",
       "She is a successful fashion model who travels all over the world. 她是一位經常周遊世界的成功時裝模特兒。"
@@ -103425,13 +103630,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -103592,8 +103797,12 @@
   },
   {
     "word": "moderate",
-    "meaning": "緩和",
+    "meaning": "（形容詞）適度的、溫和的、緩和的（讀作 /ˈmɑːdərət/）；（動詞）緩和、節制；主持（討論）（讀作 /ˈmɑːdəreɪt/）",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The economist predicted a moderate increase in the inflation rate. 經濟學家預測通膨率會有適度的（緩和）增長。",
       "Taiwan has a moderate climate with warm winters and humid summers. 台灣氣候溫和（緩和），冬季溫暖，夏季潮濕。"
@@ -103978,11 +104187,11 @@
   },
   {
     "word": "modesty",
-    "meaning": "謙遜",
+    "meaning": "謙遜、謙虛",
     "partOfSpeech": "noun",
     "sentences": [
-      "I really admire her professional modesty and dedication to her job. 我非常欽佩她在專業上的謙遜（謙遜）與對工作的奉獻。",
-      "Modesty managing to be a highly valued quality in many world cultures. 謙遜在許多世界文化中竟然（能）是一種備受推崇的品質。"
+      "I really admire her modesty and dedication to her job. 我非常欽佩她的謙遜以及對工作的奉獻。",
+      "Modesty is considered a valued quality in many cultures. 在許多文化中，謙遜被視為一種寶貴的品質。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -105524,7 +105733,7 @@
   },
   {
     "word": "moist",
-    "meaning": "潮濕",
+    "meaning": "潮濕的、濕潤的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The chocolate cake she made was perfectly moist and delicious. 她做的巧克力蛋糕非常滋潤（不乾）且美味。",
@@ -110876,8 +111085,12 @@
   },
   {
     "word": "monitor",
-    "meaning": "監視器",
+    "meaning": "（名詞）監視器、螢幕；（動詞）監控、監視",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The researchers are using a monitor to track the light signals now. 研究人員現在正使用顯示器（監視器）來追蹤光訊號。",
       "The manager decided to monitor the project's progress every week. 經理決定每週監控（監視器）專案的進度。"
@@ -110887,14 +111100,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -119268,8 +119481,12 @@
   },
   {
     "word": "monthly",
-    "meaning": "每月",
+    "meaning": "（形容詞）每月的；（副詞）每月地、按月地",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The magazine is published on a monthly basis for its readers. 該雜誌每月定期出版給讀者。",
       "How much is the average monthly rent for a flat in the city? 這座城市公寓的平均月租是多少？"
@@ -119866,11 +120083,11 @@
   },
   {
     "word": "mood",
-    "meaning": "情緒",
+    "meaning": "情緒、心情",
     "partOfSpeech": "noun",
     "sentences": [
       "I'm in a very good mood today because the weather is fine. 我今天心情很好，因為天氣很晴朗。",
-      "Listening to classical music always helps me relax and improves my mood. 聽古典音樂總能幫我防鬆並改善我的心情。"
+      "Listening to classical music always helps me relax and improves my mood. 聽古典音樂總能幫我放鬆並改善我的心情。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -119968,11 +120185,11 @@
   },
   {
     "word": "moody",
-    "meaning": "喜怒無常的",
+    "meaning": "喜怒無常的、情緒化的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "He becomes very moody when he hasn't had enough sleep at night. 當 he 晚上睡眠不足時，會變得非常喜怒無常。",
-      "The weather in the mountains is very moody and can change quickly. 山區的天氣非常多變（喜怒無常），變化很快。"
+      "He becomes very moody when he hasn't had enough sleep at night. 當他晚上睡眠不足時，會變得非常喜怒無常。",
+      "The weather in the mountains is very moody and can change quickly. 山區的天氣非常多變，變化很快。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -121518,8 +121735,12 @@
   },
   {
     "word": "mop",
-    "meaning": "拖把",
+    "meaning": "（名詞）拖把；（動詞）用拖把拖地、擦拭",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I need to mop the kitchen floor because it's a bit dirty. 我需要拖一下廚房地板，因為有點髒。",
       "She used a long-handled mop to clean the large tiled area. 她用一把長柄拖把清理大片瓷磚區域。"
@@ -121908,8 +122129,12 @@
   },
   {
     "word": "moral",
-    "meaning": "道德",
+    "meaning": "（形容詞）道德的；（名詞）寓意、道德準則",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "It's important to lead a life based on sound moral principles and values. 過一種基於可靠道德準則與價值觀的生活是很重要的。",
       "The story provides a valuable moral lesson for young children to learn. 這個故事為幼兒提供了一個寶貴的道德教訓。"
@@ -122813,8 +123038,13 @@
   },
   {
     "word": "more",
-    "meaning": "更多的",
+    "meaning": "（形容詞）更多的；（副詞）更；更加；（代名詞）更多的人或物",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb",
+      "pronoun"
+    ],
     "sentences": [
       "Would you like some more coffee or tea? 你想再要點咖啡或茶嗎？",
       "The more you practice, the more fluent your English will become. 你練習得越多，你的英文就會變得越流利。"
@@ -125621,8 +125851,12 @@
   },
   {
     "word": "mortgage",
-    "meaning": "房屋貸款",
+    "meaning": "（名詞）房屋貸款、抵押貸款；（動詞）抵押、以……作抵押",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "They took out a thirty-year mortgage to buy their first family home. 他們申請了三十年的房屋貸款（抵押）來買他們的第一個家。",
       "The monthly mortgage payments take up a significant chunk of their income. 每月的房貸支出佔據了他們收入的大部分。"
@@ -127049,8 +127283,13 @@
   },
   {
     "word": "most",
-    "meaning": "最多",
+    "meaning": "（副詞）最；最多；（形容詞）大多數的；最多的；（代名詞）大多數",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "adjective",
+      "pronoun"
+    ],
     "sentences": [
       "Most people in Taiwan are very friendly and helpful to tourists. 台灣的大多數人對遊客都非常友善且熱心。",
       "What was the most interesting part of the movie for you? 這部電影對你來說最有趣的部分是什麼？"
@@ -127799,8 +128038,12 @@
   },
   {
     "word": "motion",
-    "meaning": "運動",
+    "meaning": "（名詞）移動、運動；動作、手勢；動議、提議；（動詞）打手勢示意",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The slow motion of the waves was very relaxing and peaceful. 海浪緩慢的律動讓人感到非常放鬆且平靜。",
       "The police officer made a motion for the car to pull over. 警察打了個手勢示意車子靠邊停。"
@@ -127810,13 +128053,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -127893,32 +128136,32 @@
   },
   {
     "word": "motivate",
-    "meaning": "激勵",
+    "meaning": "激勵、促使",
     "partOfSpeech": "verb",
     "sentences": [
-      "The manager gave an inspiring speech to motivate the entire team. 經理發表了一場激勵人心的演講，以激勵（激勵）整個團隊。",
-      "Success in life manages to motivate people to work hard and dedication. 人生的成功竟然（能）激勵人們努力工作並全身心投入。"
+      "The manager gave an inspiring speech to motivate the entire team. 經理發表了一場激勵人心的演講，以鼓舞整個團隊。",
+      "Her passion for music motivated her to practice every day. 她對音樂的熱情促使她每天練習。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
     "word": "motivation",
-    "meaning": "動機",
+    "meaning": "動機、動力",
     "partOfSpeech": "noun",
     "sentences": [
-      "Trust and communication provide the primary motivation for marriage. 信任與溝通提供了婚姻的主要動力（動機）。",
-      "She lacks the absolute motivation to finish the task before Friday. 她完全缺乏（動機）在週五前完成任務的動力。"
+      "Trust and communication provide the primary motivation for marriage. 信任與溝通提供了婚姻的主要動力。",
+      "She lacks the motivation to finish the task before Friday. 她缺乏在週五前完成任務的動力。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -128130,7 +128373,7 @@
   },
   {
     "word": "motor",
-    "meaning": "引擎",
+    "meaning": "馬達、引擎",
     "partOfSpeech": "noun",
     "sentences": [
       "The electric motor of the new washing machine is very quiet and efficient. 這款新洗衣機的馬達非常安靜且高效。",
@@ -129115,8 +129358,12 @@
   },
   {
     "word": "mount",
-    "meaning": "山、增加",
+    "meaning": "（動詞）登上、增加、安裝；（名詞）山、山峰（常大寫用於山名前）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The exhibition features several beautiful paintings of Mount Everest. 展覽展出了幾幅美麗的聖母峰（山）畫作。",
       "The pressure began to mount as the deadline for the project approached. 隨著專案截止日期的臨近，壓力開始增加（積聚）。"
@@ -129126,14 +129373,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -129265,11 +129512,11 @@
   },
   {
     "word": "mountainous",
-    "meaning": "多山",
+    "meaning": "多山的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The northern region of Taiwan is very mountainous and beautiful now. 台灣北部地區現在非常多山（多山）且美麗。",
-      "Driving in mountainous areas managing to be quite challenging today. 今天在多山地區行駛竟然（能）相當具備挑戰性。"
+      "The northern region of Taiwan is very mountainous and scenic. 台灣北部地區多山且風景優美。",
+      "Driving in mountainous areas can be quite challenging during heavy rain. 大雨時在山區開車可能相當具挑戰性。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -129680,7 +129927,7 @@
   },
   {
     "word": "mouse",
-    "meaning": "老鼠",
+    "meaning": "老鼠；滑鼠",
     "partOfSpeech": "noun",
     "sentences": [
       "The cat caught a small mouse in the backyard yesterday. 貓昨天在後院抓到了一隻小老鼠。",
@@ -130462,11 +130709,15 @@
   },
   {
     "word": "move(ment)",
-    "meaning": "移動；動作或位置的改變",
+    "meaning": "（動詞）移動；搬家；感動；（名詞）移動；動作；運動",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "move(ment) means changing position or causing something to change position. 這個動詞表示移動；動作或位置的改變。",
-      "move(ment) recasts a precise action rather than a general condition. 這個動詞指向明確的動作，而不是籠統的狀態。"
+      "We plan to move to a larger apartment next month. 我們計畫下個月搬到一間更大的公寓。",
+      "The dancer's graceful movement amazed the whole audience. 舞者優雅的動作讓全場觀眾驚嘆不已。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -130588,11 +130839,11 @@
   },
   {
     "word": "movie/film",
-    "meaning": "電影/電影",
+    "meaning": "電影",
     "partOfSpeech": "noun",
     "sentences": [
-      "movie/film records a specific object or term. 這個詞指的是電影/電影。",
-      "movie/film stands in a technical glossary when that precise meaning is intended. 這個詞可在相關專業資料中與其他術語區分。"
+      "Let's watch a funny movie together this Friday night. 這個星期五晚上我們一起看部有趣的電影吧。",
+      "This film won several international awards last year. 這部電影去年贏得了多項國際大獎。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -131192,11 +131443,11 @@
   },
   {
     "word": "Mr./Mister",
-    "meaning": "先生/先生",
+    "meaning": "先生（用於男性姓氏前的稱謂）",
     "partOfSpeech": "noun",
     "sentences": [
-      "Mr./Mister means a specific object or term. 這個詞指的是先生/先生。",
-      "Mr./Mister surfaces in a technical glossary when that precise meaning is intended. 這個詞可在相關專業資料中與其他術語區分。"
+      "Mr. Chen teaches English at our elementary school. 陳先生在我們國小教英文。",
+      "Excuse me, Mister, you dropped your wallet on the floor. 不好意思，先生，你的皮夾掉在地上了。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -131264,7 +131515,7 @@
   },
   {
     "word": "Ms",
-    "meaning": "多發性硬化症",
+    "meaning": "女士（用於女性姓氏前的稱謂）",
     "partOfSpeech": "noun",
     "sentences": [
       "Ms. Lee is a very successful lawyer who handles international cases. 李女士是一位非常成功的律師，處理國際案件。",
@@ -131391,8 +131642,13 @@
   },
   {
     "word": "much",
-    "meaning": "很多",
+    "meaning": "（形容詞）許多的；（副詞）非常；很；（代名詞）許多",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb",
+      "pronoun"
+    ],
     "sentences": [
       "How much does this beautiful silk scarf cost? 這條漂亮的絲巾要多少錢？",
       "Thank you so much for your kind help and support. 非常感謝你的熱心幫助與支持。"
@@ -137181,8 +137437,12 @@
   },
   {
     "word": "multiple",
-    "meaning": "多種的",
+    "meaning": "（形容詞）多種的、多重的；（名詞）倍數",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The study aims to investigate the multiple factors of human health. 該研究旨在調查影響人類健康的多重（多種的）因素。",
       "I have multiple reasons for choosing to study abroad in Japan now. 我現在選擇去日本留學有多重（多種的）原因。"
@@ -137431,7 +137691,7 @@
   },
   {
     "word": "multiply",
-    "meaning": "乘",
+    "meaning": "乘；增加、繁殖",
     "partOfSpeech": "verb",
     "sentences": [
       "In mathematics, you need to learn how to multiply large numbers easily. 在數學中，妳需要學習如何輕鬆地將大數相乘。",
@@ -140294,8 +140554,12 @@
   },
   {
     "word": "murder",
-    "meaning": "謀殺",
+    "meaning": "（名詞）謀殺、謀殺案；（動詞）謀殺、殺害",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The police are still investigating the mysterious murder case in the city. 警方仍在調查這起發生在城市裡的神秘謀殺案。",
       "Murder is considered the most serious crime in any legal system worldwide. 在全球任何法律體系中，謀殺都被認為是最嚴重的罪行。"
@@ -140314,8 +140578,8 @@
     "meaning": "兇手",
     "partOfSpeech": "noun",
     "sentences": [
-      "The police managing to arrest the primary murderer in the case today. 警察今天竟然（能）逮捕了該案的主要兇手。",
-      "The story is about a serial murderer who was finally caught tonight. 這個故事是關於一個今晚最終落網的連環殺手（兇手）。"
+      "The police managed to arrest the murderer after a long investigation. 警方經過長時間調查後，成功逮捕了兇手。",
+      "The detective story follows a murderer who is finally caught. 這部偵探故事講述一名最終落網的兇手。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -140928,11 +141192,15 @@
   },
   {
     "word": "murmur",
-    "meaning": "雜音",
+    "meaning": "（名詞）低語聲、呢喃聲；（動詞）低語、咕噥",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "I could hear the soft murmur of the stream in the mountain forest. 我能聽到山林裡溪流輕微的（雜音，指低語聲）聲音。",
-      "The audience broke into a quiet murmur after the sudden news today. 聽到今天的突然消息後，聽眾席中爆發出一陣小聲的議論（雜音）。"
+      "I could hear the soft murmur of the stream in the mountain forest. 我能聽到山林裡溪流輕柔的潺潺聲。",
+      "The audience broke into a quiet murmur after hearing the sudden news. 聽眾聽到這個突然的消息後，發出一陣小聲的議論。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -142078,7 +142346,7 @@
   },
   {
     "word": "muscular",
-    "meaning": "強壯的",
+    "meaning": "肌肉發達的、強壯的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He has a very muscular build because he spends hours at the gym every day. 他體格非常健壯（肌肉發達），因為他每天花好幾個小時在健身房。",
@@ -142376,8 +142644,12 @@
   },
   {
     "word": "muse",
-    "meaning": "沉思，默想",
+    "meaning": "（動詞）沉思、默想；（名詞）靈感來源、繆斯",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "She sat by the sea, musing over what to do next. 她坐在海邊，仔細思考下一步該怎麼做。",
       "I often muse on how different life would be in another country. 我常思索住在另一個國家會過著多麼不同的生活。"
@@ -142886,7 +143158,10 @@
     "word": "musical",
     "meaning": "（形容詞）音樂的、與音樂有關的；有音樂天分的；悅耳的。（名詞）音樂劇",
     "partOfSpeech": "adjective",
-    "partsOfSpeech": ["adjective", "noun"],
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Do you play a musical instrument? 你會演奏樂器嗎？",
       "They went to see a popular Broadway musical last night. 他們昨晚去看了一部熱門的百老匯音樂劇。"
@@ -144116,7 +144391,7 @@
   },
   {
     "word": "mustache",
-    "meaning": "鬍鬚",
+    "meaning": "八字鬍、上唇鬍鬚",
     "partOfSpeech": "noun",
     "sentences": [
       "He decided to grow a thick mustache to change his appearance. 他決定留起濃密的鬍鬚來改變外貌。",
@@ -144790,8 +145065,12 @@
   },
   {
     "word": "mute",
-    "meaning": "沈默的、靜音",
+    "meaning": "（形容詞）沉默的、無聲的；（動詞）將……靜音、消音",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The audience remained mute as they listened to the tragic news. 聽眾們聽著這則慘烈的消息，保持著沈默。",
       "Please mute your television if you want to have a private conversation. 如果你想進行私人談話，請將電視靜音（消除聲音）。"
@@ -152390,7 +152669,7 @@
   },
   {
     "word": "mysterious",
-    "meaning": "神秘",
+    "meaning": "神秘的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The sudden disappearance of the ancient ruins remains mysterious. 古代遺跡的突然消失依然神秘（神秘）。",
@@ -152443,7 +152722,7 @@
   },
   {
     "word": "mystery",
-    "meaning": "神秘",
+    "meaning": "謎、神秘事物；推理",
     "partOfSpeech": "noun",
     "sentences": [
       "The sudden disappearance of the ancient civilization remains a mystery. 古文明的突然消失依然是一個謎。",
@@ -152748,7 +153027,7 @@
   },
   {
     "word": "myth",
-    "meaning": "神話",
+    "meaning": "神話；迷思、錯誤觀念",
     "partOfSpeech": "noun",
     "sentences": [
       "The ancient Greek myths tell the stories of powerful gods and heroes. 古希臘神話講述了強大的神靈和英雄的故事。",

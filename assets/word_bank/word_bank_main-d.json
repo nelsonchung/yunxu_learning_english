@@ -2569,8 +2569,12 @@
   },
   {
     "word": "daily",
-    "meaning": "日常的",
+    "meaning": "（形容詞）日常的；每日的；（副詞）每天；每日",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "Regular exercise should be part of your daily routine for health. 定期運動應成為你日常健康生活的一部分。",
       "The newspaper provides a daily report on national and world news. 報紙每天提供關於國家與世界新聞的報導。"
@@ -2818,8 +2822,12 @@
   },
   {
     "word": "dairy",
-    "meaning": "乳製品",
+    "meaning": "（名詞）乳製品、乳品廠、酪農場；（形容詞）乳製品的、奶製的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Milk and cheese are common types of high-quality dairy products. 牛奶與起司是常見的高品質乳製品。",
       "She decided to stop eating dairy products for health reasons. 她出於健康原因決定停止食用乳製品。"
@@ -3536,8 +3544,12 @@
   },
   {
     "word": "damage",
-    "meaning": "損害",
+    "meaning": "（名詞）損害；毀壞；（動詞）損害；破壞",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The heavy rain caused severe damage to the crops this year. 大雨對今年的農作物造成了嚴重的損害。",
       "Be careful not to damage the fragile equipment during the move. 搬運時要小心，別弄壞了這套易碎的設備。"
@@ -4822,8 +4834,12 @@
   },
   {
     "word": "dance",
-    "meaning": "舞蹈",
+    "meaning": "（名詞）舞蹈；舞會；（動詞）跳舞",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "They spent the whole night dancing at the party. 他們在派對上跳了一整晚的舞。",
       "She has been learning ballet and traditional dance since she was five. 她從五歲起就在學習芭蕾舞和傳統舞蹈。"
@@ -6969,7 +6985,7 @@
   },
   {
     "word": "dark",
-    "meaning": "黑暗的",
+    "meaning": "黑暗的；深色的",
     "partOfSpeech": "adjective",
     "sentences": [
       "It gets dark very early in the winter. 冬天很早就變黑了。",
@@ -7869,8 +7885,12 @@
   },
   {
     "word": "dash",
-    "meaning": "短跑",
+    "meaning": "（名詞）衝刺、短跑；破折號；少量；（動詞）猛衝、飛奔",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The runner made a sudden dash for the finish line. 跑者突然向終點線衝刺。",
       "We had to make a dash for the bus because we were late. 因為遲到了，我們不得不衝去趕公車。"
@@ -8637,8 +8657,12 @@
   },
   {
     "word": "date",
-    "meaning": "日期",
+    "meaning": "（名詞）日期；約會；（動詞）約會；標明日期",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "What is the date today? It's March 3rd. 今天日期是幾號？是三月三日。",
       "He asked her out on a date, and she said yes. 他約她出去約會，她答應了。"
@@ -11293,7 +11317,7 @@
   },
   {
     "word": "deaf",
-    "meaning": "聾",
+    "meaning": "聾的；聽不見的",
     "partOfSpeech": "adjective",
     "sentences": [
       "She uses sign language to communicate because she is deaf. 她用手語溝通，因為她是聾人。",
@@ -11430,8 +11454,12 @@
   },
   {
     "word": "deal",
-    "meaning": "交易",
+    "meaning": "（名詞）交易；協議；（動詞）處理；應付",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "They finally managed to close a deal after weeks of negotiation. 經過數週的談判，他們終於促成了一筆交易。",
       "We have to deal with this difficult problem as soon as possible. 我們必須儘快處理這個難題。"
@@ -11994,7 +12022,7 @@
   },
   {
     "word": "dear",
-    "meaning": "親愛的",
+    "meaning": "親愛的；昂貴的",
     "partOfSpeech": "adjective",
     "sentences": [
       "She wrote a letter to her dear friend who lives in London. 她寫了一封信給住在倫敦的好友。",
@@ -12848,8 +12876,12 @@
   },
   {
     "word": "debate",
-    "meaning": "辯論",
+    "meaning": "（名詞）辯論；爭論；（動詞）辯論；討論",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The two candidates had a lively debate about the new policy. 兩位候選人就新政策進行了一場激烈的辯論。",
       "There is a lot of debate over the benefits of artificial intelligence. 關於人工智慧的好處存在很多爭論。"
@@ -15488,8 +15520,12 @@
   },
   {
     "word": "decay",
-    "meaning": "腐爛、衰退",
+    "meaning": "（動詞）腐爛、蛀蝕、衰退；（名詞）腐爛、蛀牙、衰退",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Without proper dental care, your teeth will eventually begin to decay. 如果沒有適當的牙科護理，你的牙齒最終會開始蛀蝕（腐爛）。",
       "The ancient castle has been slowly decaying for centuries. 這座古老的城堡幾個世紀以來一直在慢慢衰敗（腐爛）。"
@@ -17533,7 +17569,7 @@
   },
   {
     "word": "deck",
-    "meaning": "甲板",
+    "meaning": "甲板；一副（紙牌）",
     "partOfSpeech": "noun",
     "sentences": [
       "We spent the evening sitting on the deck and watching the sunset. 我們在甲板上坐著觀賞日落度過了傍晚。",
@@ -17857,7 +17893,7 @@
   },
   {
     "word": "declare",
-    "meaning": "宣告",
+    "meaning": "宣告、宣布；申報",
     "partOfSpeech": "verb",
     "sentences": [
       "The country decided to declare its independence after years of war. 該國在多年戰爭後決定宣佈（宣告）獨立。",
@@ -18102,8 +18138,12 @@
   },
   {
     "word": "decline",
-    "meaning": "下降、拒絕",
+    "meaning": "（動詞）下降、衰退；婉拒；（名詞）下降、衰退、減少",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The company's sales have continued to decline over the past three years. 公司的銷售額在過去三年中持續下降。",
       "I'm sorry, but I must decline your invitation to the party tonight. 抱歉，我必須拒絕您今晚參加派對的邀請。"
@@ -18113,14 +18153,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -19422,8 +19462,12 @@
   },
   {
     "word": "decrease",
-    "meaning": "減少",
+    "meaning": "（動詞）減少、降低（讀作 /dɪˈkriːs/）；（名詞）減少、降低、減少量（讀作 /ˈdiːkriːs/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The government is taking steps to decrease environmental pollution. 政府正採取措施減少環境污染。",
       "There has been a gradual decrease in the unemployment rate. 失業率已逐漸下降。"
@@ -21015,7 +21059,7 @@
   },
   {
     "word": "deed",
-    "meaning": "契據",
+    "meaning": "行為、事蹟；契據",
     "partOfSpeech": "noun",
     "sentences": [
       "A kind deed can make a big difference in someone's day. 一件善行可以讓某人的一天變得很不一樣。",
@@ -22042,8 +22086,12 @@
   },
   {
     "word": "defeat",
-    "meaning": "擊敗",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）擊敗、戰勝、挫敗；（名詞）失敗、戰敗",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Our team managed to defeat the reigning champions in the final match. 我們團隊在決賽中竟然（設法）擊敗了衛冕冠軍。",
       "Despite their best efforts, they were forced to admit their defeat. 儘管盡了最大努力，他們還是被迫承認失敗（擊敗）。"
@@ -22167,8 +22215,12 @@
   },
   {
     "word": "defect",
-    "meaning": "缺陷、投奔",
+    "meaning": "（名詞）缺陷、瑕疵、缺點（讀作 /ˈdiːfekt/）；（動詞）叛逃、投奔、背叛（讀作 /dɪˈfekt/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The technician discovered a minor defect in the machine's cooling system. 技術員在機器的冷卻系統中發現了一個微小的缺陷（瑕疵）。",
       "He decided to defect to the neighboring country after several years of conflict. 在幾年的衝突之後，他決定投奔（背叛）鄰國。"
@@ -22405,7 +22457,7 @@
     "meaning": "被告",
     "partOfSpeech": "noun",
     "sentences": [
-      "The defendant was found not guilty following a long and complex trial. 經過漫長而審判，被告被判無罪。",
+      "The defendant was found not guilty following a long and complex trial. 經過漫長而複雜的審判，被告被判無罪。",
       "The lawyer spent months preparing the defense for the high-profile defendant. 律師花了幾個月時間為這位備受關注的被告準備辯護。"
     ],
     "difficultyLevel": 5,
@@ -22595,7 +22647,7 @@
   },
   {
     "word": "defensive",
-    "meaning": "防禦性的",
+    "meaning": "防禦性的、防衛的；有戒心的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He became very defensive when I asked him about his past mistakes. 當我問他過去的錯誤時，他變得非常有戒心（防禦性）。",
@@ -23087,7 +23139,7 @@
   },
   {
     "word": "deficit",
-    "meaning": "赤字、虧損",
+    "meaning": "赤字、虧損；不足",
     "partOfSpeech": "noun",
     "sentences": [
       "The government is trying to reduce the national budget deficit this year. 政府正試圖減少今年的國家預算赤字。",
@@ -23098,14 +23150,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -23371,11 +23423,11 @@
   },
   {
     "word": "definite",
-    "meaning": "定",
+    "meaning": "確定的、明確的、肯定的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "I need a definite answer from you by tomorrow afternoon, please. 我最遲在明天下午需要妳給一個確定的（定）答覆。",
-      "There has been a definite improvement in his health over the week. 他的健康在這一週內有了明顯的（定）改善。"
+      "I need a definite answer from you by tomorrow afternoon, please. 請最遲在明天下午給我一個確定的答覆。",
+      "There has been a definite improvement in his health over the past week. 過去一週他的健康有了明顯的改善。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -25394,7 +25446,7 @@
   },
   {
     "word": "degree",
-    "meaning": "程度",
+    "meaning": "程度；學位；度（數）",
     "partOfSpeech": "noun",
     "sentences": [
       "She received her master's degree in engineering last month. 她上個月獲得了工程學碩士學位。",
@@ -27320,8 +27372,12 @@
   },
   {
     "word": "delay",
-    "meaning": "延遲",
+    "meaning": "（名詞）延遲；延誤；（動詞）延遲；耽擱",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The flight was delayed for several hours due to heavy fog. 由於大霧，航班延誤了好幾個小時。",
       "I'm sorry for the delay in replying to your important email. 很抱歉遲回了您重要的郵件。"
@@ -27331,13 +27387,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -27582,8 +27638,12 @@
   },
   {
     "word": "delegate",
-    "meaning": "代表、授權",
+    "meaning": "（名詞）代表、出席者（讀作 /ˈdelɪɡət/）；（動詞）委派、授權（讀作 /ˈdelɪɡeɪt/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Several delegates from various countries attended the international conference. 來自各個國家的幾位代表參加了這次國際會議。",
       "A good manager knows how to delegate tasks to other team members effectively. 一位好的經理知道如何有效地將任務授權（委派）給其他團隊成員。"
@@ -27593,14 +27653,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -27927,8 +27987,12 @@
   },
   {
     "word": "deliberate",
-    "meaning": "故意的、沈著的",
+    "meaning": "（形容詞）故意的、蓄意的；沉著的（讀作 /dɪˈlɪbərət/）；（動詞）深思熟慮、商議（讀作 /dɪˈlɪbəreɪt/）",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The police believe that the fire was a deliberate act of arson. 警方認為這場大火是蓄意縱火的行為。",
       "She spoke in a deliberate tone, choosing her words very carefully. 她以沈著且緩慢的語氣說話，非常仔細地選擇用詞。"
@@ -28054,11 +28118,11 @@
   },
   {
     "word": "delicate",
-    "meaning": "精美的",
+    "meaning": "精緻的；脆弱的、嬌嫩的；微妙的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "Please handle that ancient ceramic vase with extreme and delicate. 請極其小心地處理那個古代（精美的）陶瓷花瓶。",
-      "The baby has very delicate skin and needs to use special organic soap. 寶寶的皮膚非常嬌嫩（精美），需要使用特殊的有機肥皂。"
+      "Please handle that ancient ceramic vase with care because it is very delicate. 請小心拿放那個古代陶瓷花瓶，因為它非常脆弱。",
+      "The baby has very delicate skin and needs to use special organic soap. 寶寶的皮膚非常嬌嫩，需要使用特殊的有機肥皂。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -28245,8 +28309,12 @@
   },
   {
     "word": "delight",
-    "meaning": "喜悅；欣喜",
+    "meaning": "（名詞）喜悅、欣喜、樂事；（動詞）使高興、使欣喜",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The children shouted with delight when the show started. 演出開始時，孩子們高興地歡呼。",
       "I take delight in quiet mornings. 我喜歡安靜的早晨。"
@@ -28322,7 +28390,7 @@
   },
   {
     "word": "delightful",
-    "meaning": "愉快",
+    "meaning": "令人愉快的、迷人的",
     "partOfSpeech": "adjective",
     "sentences": [
       "We had a delightful evening walking along the beach at sunset. 我們在日落時分沿著海灘散步，度過了一個非常愉快的夜晚。",
@@ -28915,7 +28983,7 @@
   },
   {
     "word": "deliver",
-    "meaning": "遞送",
+    "meaning": "遞送；運送；發表",
     "partOfSpeech": "verb",
     "sentences": [
       "The courier will deliver the package to your office by noon. 快遞員將在中午前把包裹送到您的辦公室。",
@@ -28926,13 +28994,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -30009,8 +30077,12 @@
   },
   {
     "word": "demand",
-    "meaning": "要求",
+    "meaning": "（名詞）需求、要求；（動詞）要求、需要",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "There is a growing demand for high-quality organic food nowadays. 現今對高品質有機食物的需求正日益增長。",
       "The workers decided to demand a higher minimum hourly wage today. 工人們今天決定要求提高最低時薪。"
@@ -32782,10 +32854,10 @@
   },
   {
     "word": "democrat",
-    "meaning": "民主黨人",
+    "meaning": "民主主義者；民主黨黨員",
     "partOfSpeech": "noun",
     "sentences": [
-      "He has been an active member of the local Democrat party for many years. 他多年來一直是當地民主黨的活躍成員。",
+      "He has been an active Democrat in local politics for many years. 他多年來一直是當地政壇活躍的民主黨黨員。",
       "The candidate identified himself as a strong democrat and a champion of civil rights. 該候選人自稱是一位堅定的民主主義者和民權倡導者。"
     ],
     "difficultyLevel": 5,
@@ -33821,7 +33893,7 @@
   },
   {
     "word": "demonstration",
-    "meaning": "示範",
+    "meaning": "示範；證明；示威遊行",
     "partOfSpeech": "noun",
     "sentences": [
       "The company provided a free demonstration of its new software. 公司提供了這款新軟體的免費示範。",
@@ -33831,13 +33903,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -36189,11 +36261,11 @@
   },
   {
     "word": "dense",
-    "meaning": "稠密",
+    "meaning": "稠密的、濃密的、密集的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The explorers struggled to move through the dark and dense jungle. 探險家們努力在黑暗且稠密的叢林中前行。",
-      "The morning fog managed to be so dense that we couldn't see anything. 早晨的霧竟然（能）如此濃密（稠密），以至於我們什麼也看不見。"
+      "The explorers struggled to move through the dark and dense jungle. 探險家們努力在黑暗且茂密的叢林中前行。",
+      "The morning fog was so dense that we could hardly see the road ahead. 早晨的霧非常濃密，我們幾乎看不見前方的路。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -36420,7 +36492,7 @@
     "meaning": "牙科的、牙齒的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "It is important to maintain a good dental hygiene by brushing your teeth regularly. 通過定期刷牙來保持良好的牙齒（口腔）衛生非常重要。",
+      "It is important to maintain good dental hygiene by brushing your teeth regularly. 透過定期刷牙來保持良好的口腔衛生非常重要。",
       "She decided to go to the dental clinic to get her wisdom teeth removed. 她決定去牙科診所拔掉智齒。"
     ],
     "difficultyLevel": 6,
@@ -37733,7 +37805,7 @@
   },
   {
     "word": "deny",
-    "meaning": "否定",
+    "meaning": "否認；拒絕",
     "partOfSpeech": "verb",
     "sentences": [
       "He denied all the accusations made against him in court. 他否認了所有對他在法庭上的指控。",
@@ -38525,23 +38597,23 @@
   },
   {
     "word": "departure",
-    "meaning": "離開",
+    "meaning": "離開、出發、啟程",
     "partOfSpeech": "noun",
     "sentences": [
-      "Please check the airport monitors for the departure time of flight. 請查看機場監視器以獲取航班的出發（離開）時間。",
-      "Her sudden departure from the company managed to surprise everyone. 她突然離開（出發）公司竟然驚醒了每個人。"
+      "Please check the airport monitors for the departure time of your flight. 請查看機場螢幕以確認航班的起飛時間。",
+      "Her sudden departure from the company surprised everyone on the team. 她突然離開公司讓團隊裡的每個人都很驚訝。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -38702,7 +38774,7 @@
   },
   {
     "word": "depend",
-    "meaning": "依賴",
+    "meaning": "依賴；取決於",
     "partOfSpeech": "verb",
     "sentences": [
       "The success of the project will depend on our teamwork. 專案的成功將取決於我們的團隊合作。",
@@ -38713,13 +38785,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -38796,8 +38868,12 @@
   },
   {
     "word": "dependent",
-    "meaning": "依賴的",
+    "meaning": "（形容詞）依賴的、取決於……的；（名詞）受撫養人、眷屬",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Small children are entirely dependent on their parents for care. 幼童完全依賴父母的照顧。",
       "The success of the project is dependent on our teamwork today. 專案的成功取決於（依賴）我們今天的團隊合作。"
@@ -38806,13 +38882,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -40057,8 +40133,12 @@
   },
   {
     "word": "deposit",
-    "meaning": "訂金",
+    "meaning": "（名詞）訂金、押金；存款；（動詞）存款、存放；沉積",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I need to pay a security deposit before moving into the flat. 搬進公寓前我需要支付一筆保證金。",
       "Please remember to deposit the check at the bank tomorrow. 請記得明天去銀行存這張支票。"
@@ -40717,7 +40797,7 @@
   },
   {
     "word": "depression",
-    "meaning": "沮喪",
+    "meaning": "憂鬱症；沮喪；經濟蕭條",
     "partOfSpeech": "noun",
     "sentences": [
       "Economic depression can lead to high rates of urban unemployment. 經濟蕭條（沮喪）會導致城市失業率高漲。",
@@ -45253,8 +45333,12 @@
   },
   {
     "word": "desert",
-    "meaning": "沙漠",
+    "meaning": "（名詞）沙漠（讀作 /ˈdezərt/）；（動詞）遺棄；拋棄（讀作 /dɪˈzɜːrt/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The Sahara is the largest hot desert in the world. 撒哈拉沙漠是世界上最大的熱沙漠。",
       "The soldiers had to cross the vast desert under the scorching sun. 士兵們必須在烈日下橫跨廣闊的沙漠。"
@@ -45816,8 +45900,12 @@
   },
   {
     "word": "design",
-    "meaning": "設計",
+    "meaning": "（名詞）設計；（動詞）設計",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She is learning how to design user-friendly mobile applications. 她正在學習如何設計用戶友好的行動應用程式。",
       "The modern furniture design combines style with functionality. 現代家具設計將風格與功能性結合在一起。"
@@ -46278,7 +46366,7 @@
   },
   {
     "word": "desirable",
-    "meaning": "理想的",
+    "meaning": "理想的、令人嚮往的、值得擁有的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The new office building is located in a highly desirable area. 新辦公大樓位於一個非常理想（受歡迎）的地區。",
@@ -46288,13 +46376,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -46323,8 +46411,12 @@
   },
   {
     "word": "desire",
-    "meaning": "慾望",
+    "meaning": "（名詞）渴望、願望、慾望；（動詞）渴望、想要",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He has a strong desire to travel around the world one day. 他有著強烈的願望，想有一天能環遊世界。",
       "Her desire for knowledge led her to pursue a PhD in science. 她對知識的渴望促使她攻讀科學博士學位。"
@@ -46333,13 +46425,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -46542,7 +46634,7 @@
   },
   {
     "word": "desk",
-    "meaning": "桌子",
+    "meaning": "書桌；辦公桌",
     "partOfSpeech": "noun",
     "sentences": [
       "Please clear your desk before you leave the office. 離開辦公室前請清理你的桌面。",
@@ -46554,13 +46646,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -47573,11 +47665,15 @@
   },
   {
     "word": "despair",
-    "meaning": "絕望",
+    "meaning": "（名詞）絕望；（動詞）絕望、失去信心",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He felt a deep sense of despair after losing his job and his home. 在失去工作和房子後，他感到深切的絕望。",
-      "The rescue team refused to give up despair, even in the most difficult conditions. 救援隊拒絕陷入絕望，即使在最困難的條件下也是如此。"
+      "The rescue team refused to give in to despair, even in the most difficult conditions. 即使在最困難的情況下，救援隊仍拒絕陷入絕望。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -47772,7 +47868,7 @@
   },
   {
     "word": "desperate",
-    "meaning": "絕望的",
+    "meaning": "絕望的；拼命的；極度渴望的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The refugees were in a desperate situation and needed urgent aid. 難民們處於絕望的境地，需要緊急援助。",
@@ -48447,7 +48543,7 @@
     "meaning": "甜點",
     "partOfSpeech": "noun",
     "sentences": [
-      "What are we having for dessert tonight? I'm feeling sweet. 我們今晚甜點吃什麼？我想吃點甜的。",
+      "What are we having for dessert tonight? I'm craving something sweet. 我們今晚甜點吃什麼？我想吃點甜的。",
       "The restaurant is famous for its delicious homemade desserts. 這家餐廳以其美味的手作甜點聞名。"
     ],
     "difficultyLevel": 3,
@@ -49648,7 +49744,7 @@
   },
   {
     "word": "detect",
-    "meaning": "探測",
+    "meaning": "偵測、察覺、探測",
     "partOfSpeech": "verb",
     "sentences": [
       "Modern technology can detect early signs of various diseases. 現代科技能偵測到各種疾病的早期跡象。",
@@ -49845,7 +49941,7 @@
   },
   {
     "word": "deter",
-    "meaning": "震懾、制止",
+    "meaning": "嚇阻、制止、使卻步",
     "partOfSpeech": "verb",
     "sentences": [
       "The high cost of the project may deter the company from starting it this year. 專案的高昂成本可能會制止（使卻步）公司在今年啟動它。",
@@ -49856,14 +49952,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -50216,7 +50312,7 @@
   },
   {
     "word": "determine",
-    "meaning": "決定",
+    "meaning": "決定；確定、查明",
     "partOfSpeech": "verb",
     "sentences": [
       "The results of the study will help determine the next steps. 研究結果將有助於決定下一步行動。",
@@ -52136,8 +52232,12 @@
   },
   {
     "word": "develop(ment)",
-    "meaning": "發展）",
+    "meaning": "（動詞）發展；開發；（名詞）發展；開發",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The company is planning to develop a new line of products. 公司正計劃開發一系列新產品。",
       "Regular exercise is important for the physical development of children. 定期運動對於兒童的身體發展很重要。"
@@ -52147,12 +52247,12 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -52896,25 +52996,25 @@
   },
   {
     "word": "devise",
-    "meaning": "設計",
+    "meaning": "設計、想出、發明",
     "partOfSpeech": "verb",
     "sentences": [
-      "We need to devise a new strategy to improve our company's sales. 我們需要設計（發明）一項新策略來提升公司的銷售額。",
-      "The researchers managed to devise a more efficient scientific test. 研究人員竟然設計（發明）出了一種更高效的科學測試。"
+      "We need to devise a new strategy to improve our company's sales. 我們需要想出一項新策略來提升公司的銷售額。",
+      "The researchers managed to devise a more efficient scientific test. 研究人員成功設計出一種更有效率的科學測試。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -53214,11 +53314,11 @@
   },
   {
     "word": "devote",
-    "meaning": "奉獻",
+    "meaning": "奉獻、致力於",
     "partOfSpeech": "verb",
     "sentences": [
-      "She decided to devote her entire life to helping poor children. 她決定將一生奉獻（致力於）於幫助貧困兒童。",
-      "He devotes all his free time to learning new professional skills. 他將所有的空閒時間都奉獻（致力於）於學習新的專業技能。"
+      "She decided to devote her entire life to helping poor children. 她決定將一生奉獻給幫助貧困兒童的事業。",
+      "He devotes all his free time to learning new professional skills. 他將所有的空閒時間都用來學習新的專業技能。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -53623,7 +53723,7 @@
   },
   {
     "word": "dew",
-    "meaning": "露",
+    "meaning": "露水、露珠",
     "partOfSpeech": "noun",
     "sentences": [
       "The morning dew was glistening on the fresh green grass today. 早晨的露珠今天在翠綠的草地上閃閃發光。",
@@ -55098,8 +55198,8 @@
     "meaning": "糖尿病",
     "partOfSpeech": "noun",
     "sentences": [
-      "The patient was diagnosed with type 2 diabetes and needed regular treatment. 病人被診斷出患有 2 型糖尿病，需要定期治療。",
-      "Eating a healthy diet and exercising regularly can help manage diabetes. 健康飲食和規律運動有助於管理糖尿病。"
+      "The patient was diagnosed with type 2 diabetes and needed regular treatment. 病人被診斷出患有第二型糖尿病，需要定期治療。",
+      "Eating a healthy diet and exercising regularly can help manage diabetes. 健康飲食和規律運動有助於控制糖尿病。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -56524,8 +56624,12 @@
   },
   {
     "word": "dial",
-    "meaning": "撥號",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）撥號；撥打；（名詞）撥盤；刻度盤",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "You should dial 911 immediately in case of an emergency. 萬一發生緊急情況，您應該立即撥打 911。",
       "The old rotary phone had a circular dial for entering numbers. 舊式撥盤電話有一個用於輸入號碼的圓形撥盤。"
@@ -63597,7 +63701,7 @@
   },
   {
     "word": "diet",
-    "meaning": "飲食",
+    "meaning": "飲食；節食",
     "partOfSpeech": "noun",
     "sentences": [
       "A balanced diet is essential for maintaining good health. 均衡的飲食對保持健康至關重要。",
@@ -64008,11 +64112,11 @@
   },
   {
     "word": "differ",
-    "meaning": "不同",
+    "meaning": "不同、相異；意見不合",
     "partOfSpeech": "verb",
     "sentences": [
-      "The results of the two studies manage to differ significantly. 這兩項研究的結果竟然大不相同。",
-      "Opinions on this controversial issue differ from person to person. 對這個有爭議問題的看法因人而異（各不相同）。"
+      "The results of the two studies differ significantly. 這兩項研究的結果大不相同。",
+      "Opinions on this controversial issue differ from person to person. 對這個有爭議問題的看法因人而異。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -65106,8 +65210,12 @@
   },
   {
     "word": "digest",
-    "meaning": "消化",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）消化、領會（讀作 /dɪˈdʒest/）；（名詞）摘要、文摘（讀作 /ˈdaɪdʒest/）",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The doctor advised him to eat light meals that are easy to digest. 醫生建議他吃易於消化的清淡飲食。",
       "It takes a while for the human body to digest high-protein food. 人體消化高蛋白食物需要一段時間。"
@@ -67775,7 +67883,7 @@
   },
   {
     "word": "diligent",
-    "meaning": "勤奮",
+    "meaning": "勤奮的、勤勉的",
     "partOfSpeech": "adjective",
     "sentences": [
       "She is a very diligent student who always finishes homework early. 她是一個非常勤奮的學生，總是早早完成功課。",
@@ -67786,14 +67894,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -68357,8 +68465,12 @@
   },
   {
     "word": "dim",
-    "meaning": "暗淡",
+    "meaning": "（形容詞）昏暗的、暗淡的、模糊的；（動詞）使變暗、調暗、變模糊",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The light in the hallway was very dim and hard to see by. 走廊的燈光非常昏暗，很難看清路。",
       "The memory of that tragic event has become dim over time. 對那起悲劇事件的記憶隨著時間的流逝已變得模糊。"
@@ -69762,7 +69874,7 @@
   },
   {
     "word": "dine",
-    "meaning": "吃飯",
+    "meaning": "用餐、進餐",
     "partOfSpeech": "verb",
     "sentences": [
       "We decided to dine at a fancy Italian restaurant tonight. 我們決定今晚去一家高級義大利餐廳用餐。",
@@ -69772,13 +69884,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -69901,8 +70013,12 @@
   },
   {
     "word": "dingdong",
-    "meaning": "叮咚聲；激烈競爭的",
-    "partOfSpeech": "noun/adjective",
+    "meaning": "（名詞）叮咚聲；（形容詞）激烈競爭的；勢均力敵的",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "I heard a dingdong at the front door. 我聽到前門叮咚一聲。",
       "It was a dingdong battle between the two teams. 這是兩支球隊之間一場激烈的較量。"
@@ -72139,8 +72255,12 @@
   },
   {
     "word": "dip",
-    "meaning": "沾",
+    "meaning": "（動詞）沾、浸；下降；（名詞）沾醬；浸；小幅下降",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I like to dip my strawberries in fresh whipped cream. 我喜歡把草莓蘸上新鮮的鮮奶油吃。",
       "The sun started to dip below the horizon at the end of the day. 太陽在一天結束時開始落入地平線以下。"
@@ -75068,8 +75188,12 @@
   },
   {
     "word": "direct",
-    "meaning": "直接的",
+    "meaning": "（形容詞）直接的；直達的；（動詞）指導；指揮；指引",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "Please provide a direct answer to my question. 請直接回答我的問題。",
       "The hotel offers a direct shuttle service to the airport. 飯店提供直達機場的接駁車服務。"
@@ -75079,13 +75203,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -75159,7 +75283,7 @@
   },
   {
     "word": "direction",
-    "meaning": "方向",
+    "meaning": "方向；指示；說明",
     "partOfSpeech": "noun",
     "sentences": [
       "Which direction should we go to find the train station? 我們該往哪個方向走才能找到火車站？",
@@ -75170,13 +75294,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -75223,7 +75347,7 @@
   },
   {
     "word": "directive",
-    "meaning": "指令、指令",
+    "meaning": "指令、指示",
     "partOfSpeech": "noun",
     "sentences": [
       "The manager issued a new directive regarding the company's security policies. 經理發布了關於公司安全政策的新指令。",
@@ -75234,14 +75358,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -75308,7 +75432,7 @@
   },
   {
     "word": "director",
-    "meaning": "導演",
+    "meaning": "導演；總監；主管",
     "partOfSpeech": "noun",
     "sentences": [
       "The famous director is making a new movie about history. 那位著名導演正在拍一部關於歷史的新電影。",
@@ -75687,7 +75811,7 @@
   },
   {
     "word": "dirt",
-    "meaning": "污垢",
+    "meaning": "污垢；泥土、塵土",
     "partOfSpeech": "noun",
     "sentences": [
       "Please wipe the dirt off your shoes before you enter. 進入前請擦掉鞋上的污垢。",
@@ -75805,11 +75929,11 @@
   },
   {
     "word": "disability",
-    "meaning": "殘障",
+    "meaning": "身心障礙、失能",
     "partOfSpeech": "noun",
     "sentences": [
-      "The building has been modified to provide access for disability. 該建築已進行改裝以提供殘障人士進入的設施。",
-      "The organization provides support and guidance to people with disabilities. 該組織為身心障礙者（殘障）提供支持與指導。"
+      "The building has been modified to provide access for people with disabilities. 該建築已進行改裝，方便身心障礙者進出。",
+      "The organization provides support and guidance to people with disabilities. 該組織為身心障礙者提供支持與指導。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -75822,7 +75946,7 @@
   },
   {
     "word": "disable",
-    "meaning": "使殘廢、使無效",
+    "meaning": "使失能、使身心障礙；停用",
     "partOfSpeech": "verb",
     "sentences": [
       "The injury he sustained in the car accident might permanently disable him. 他在車禍中受的傷可能會使他永久殘廢。",
@@ -76370,8 +76494,12 @@
   },
   {
     "word": "disagree(ment)",
-    "meaning": "不同意（意見）",
+    "meaning": "（動詞）不同意；意見不合；（名詞）分歧；爭執",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I totally disagree with your opinion on this matter. 我完全不同意你在這件事上的看法。",
       "They managed to reach an agreement despite their initial disagreements. 儘管最初意見不合，他們還是設法達成了協議。"
@@ -76781,11 +76909,15 @@
   },
   {
     "word": "disappoint(ment)",
-    "meaning": "失望（心）",
+    "meaning": "（動詞）使失望（disappoint）；（名詞）失望、令人失望的人事物（disappointment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The sudden news of his resignation was a big disappointment to us. 他突然辭職的消息對我們來說是一個巨大的失望（心）。",
-      "I'm sorry if I managed to disappoint you with my performance. 如果我的表現竟然（能）讓妳失望，我很抱歉。"
+      "The sudden news of his resignation was a big disappointment to us. 他突然辭職的消息對我們來說是一大失望。",
+      "I'm sorry if my performance disappointed you today. 如果我今天的表現讓你失望，我很抱歉。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -77807,8 +77939,8 @@
     "meaning": "拋棄、丟棄",
     "partOfSpeech": "verb",
     "sentences": [
-      "Please do not discard any plastic or glass bottles; they should be recycled. 請不要丟棄任何塑料或玻璃瓶；它們應該被回收。",
-      "He decided to discard his old clothes and buy some new ones for the trip. 他決定扔掉（拋棄）舊衣服，買些新的去旅行。"
+      "Please do not discard any plastic or glass bottles; they should be recycled. 請不要丟棄任何塑膠或玻璃瓶；它們應該被回收。",
+      "He decided to discard his old clothes and buy some new ones for the trip. 他決定丟掉舊衣服，買些新的去旅行。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -78078,8 +78210,12 @@
   },
   {
     "word": "discharge",
-    "meaning": "排放、釋放",
+    "meaning": "（動詞）排放、釋放；使出院；（名詞）排放、排放物；釋放",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The factory was accused of discharging toxic chemicals into the local river. 工廠被指控向當地河流排放有毒化學物質。",
       "The patient was officially discharged from the hospital earlier this morning. 病人今天清晨正式從醫院獲准出院（釋放）。"
@@ -78376,8 +78512,12 @@
   },
   {
     "word": "discipline",
-    "meaning": "紀律",
+    "meaning": "（名詞）紀律、訓練；學科；（動詞）管教、懲戒；訓練",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Strict discipline is essential for maintaining order in the army. 嚴格的紀律對於維持軍隊秩序至關重要。",
       "She is currently studying the discipline of modern architecture. 她目前正攻讀現代建築這門學科（紀律）。"
@@ -78387,14 +78527,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -79732,8 +79872,12 @@
   },
   {
     "word": "disconnect",
-    "meaning": "斷開、脫節",
+    "meaning": "（動詞）斷開、切斷電源；（名詞）脫節、落差",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Please make sure you disconnect the power supply before repairing the machine. 修理機器前請確保切斷電源。",
       "There is a significant disconnect between the government's policies and public opinion. 政府政策與民意之間存在著明顯的脫節。"
@@ -80592,8 +80736,12 @@
   },
   {
     "word": "discount",
-    "meaning": "折扣",
+    "meaning": "（名詞）折扣；（動詞）打折；低估、不予重視",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The store is offering a twenty percent discount on all items. 該店所有商品均提供八折（百分之二十）優惠。",
       "Students are eligible for a discount at the local cinema. 學生在當地電影院享有折扣優惠。"
@@ -80603,14 +80751,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -80692,11 +80840,15 @@
   },
   {
     "word": "discourage(ment)",
-    "meaning": "勸阻（勸阻）",
+    "meaning": "（動詞）使氣餒、勸阻（discourage）；（名詞）氣餒、沮喪（discouragement）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Don't let the initial failure manage to discourage you from trying. 不要讓最初的失敗竟然（能）讓你打消嘗試的念頭（勸阻）。",
-      "His parents tried to discourage him from quitting his stable job. 他的父母試圖勸阻他不要辭掉穩定的工作。"
+      "Don't let the initial failure discourage you from trying again. 不要讓最初的失敗打擊你再試一次的信心。",
+      "He felt deep discouragement after his proposal was rejected twice. 提案兩次遭拒後，他感到深深的沮喪。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -84232,11 +84384,15 @@
   },
   {
     "word": "disguise",
-    "meaning": "偽裝",
+    "meaning": "（動詞）偽裝、掩飾；（名詞）偽裝、假裝",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The secret agent managed to disguise himself as a local worker. 秘密特務竟然（設法）將自己偽裝成當地工人。",
-      "Sometimes a difficult challenge manages to be a blessing in disguise. 有時困難的挑戰竟然是塞翁失馬（偽裝的祝福）。"
+      "The secret agent managed to disguise himself as a local worker. 秘密特務設法將自己偽裝成當地工人。",
+      "Sometimes a difficult challenge turns out to be a blessing in disguise. 有時候，困難的挑戰反而會成為因禍得福的轉機。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -84345,11 +84501,15 @@
   },
   {
     "word": "disgust",
-    "meaning": "厭惡",
+    "meaning": "（名詞）厭惡、反感；（動詞）使厭惡、使反感",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Everyone expressed their deep disgust at the news of the crime. 每個人都對這起罪行的消息表達了深深的厭惡。",
-      "The smell of the rotten food managed to fill everyone with disgust. 腐爛食物的味道竟然讓每個人都感到噁心（厭惡）。"
+      "The smell of the rotten food filled everyone in the room with disgust. 腐爛食物的味道讓房間裡的每個人都感到非常厭惡。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -84482,7 +84642,7 @@
   },
   {
     "word": "dish",
-    "meaning": "盤子",
+    "meaning": "盤子；菜餚；一道菜",
     "partOfSpeech": "noun",
     "sentences": [
       "My favorite Italian dish is spaghetti carbonara. 我最喜歡的義大利菜是培根蛋麵。",
@@ -85005,7 +85165,7 @@
   },
   {
     "word": "dishonest",
-    "meaning": "不誠實",
+    "meaning": "不誠實的",
     "partOfSpeech": "adjective",
     "sentences": [
       "It's important to be honest; nobody trusts a dishonest person. 誠實很重要；沒人會信任不誠實的人。",
@@ -86570,11 +86730,11 @@
   },
   {
     "word": "disk/disc",
-    "meaning": "磁碟/磁碟",
+    "meaning": "磁碟、光碟、圓盤（disk 與 disc 皆為通用拼法）",
     "partOfSpeech": "noun",
     "sentences": [
-      "She checked the disk/disc before leaving. 她離開前查看了磁碟。",
-      "The disk/disc worked properly after lunch. 磁碟午餐後運作正常。"
+      "Please back up all your important files on an external hard disk. 請將所有重要檔案備份到外接硬碟上。",
+      "He inserted the music disc into the player and pressed play. 他將音樂光碟放進播放器並按下播放鍵。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -86694,8 +86854,12 @@
   },
   {
     "word": "dislike",
-    "meaning": "不喜歡",
+    "meaning": "（動詞）不喜歡、厭惡；（名詞）不喜歡、反感",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I really dislike the taste of fresh garlic and onions. 我真的很不喜歡新鮮大蒜和洋蔥的味道。",
       "She expressed her dislike for the new company policy. 她表達了對公司新政策的不滿（不喜歡）。"
@@ -86704,13 +86868,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -87410,7 +87574,7 @@
   },
   {
     "word": "dismiss",
-    "meaning": "解僱",
+    "meaning": "解僱；解散；不予理會",
     "partOfSpeech": "verb",
     "sentences": [
       "The manager decided to dismiss the employee for his poor conduct. 經理決定因行為不當而解僱（解散）該員工。",
@@ -87420,13 +87584,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -87962,23 +88126,23 @@
   },
   {
     "word": "disorder",
-    "meaning": "紊亂",
+    "meaning": "混亂、紊亂；失調、疾病",
     "partOfSpeech": "noun",
     "sentences": [
-      "The sudden crisis managed to throw the entire city into disorder. 突然的危機竟然讓整座城市陷入了紊亂（混亂）。",
-      "The doctor is treating the patient for a serious sleep disorder. 醫生正治療該病人的嚴重睡眠障礙（紊亂）。"
+      "The sudden crisis threw the entire city into disorder. 突如其來的危機讓整座城市陷入了混亂。",
+      "The doctor is treating the patient for a serious sleep disorder. 醫生正在治療該病人的嚴重睡眠障礙。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -88668,8 +88832,8 @@
     "meaning": "可有可無的、非必要的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "While the new software is useful, it is not entirely indispensable for us. 雖然這款新軟體很有用，但對我們來說並非完全必不可少（是可有可無的）。",
-      "In times of economic crisis, many luxury items become dispensable. 在經濟危機時期，許多奢侈品變得可有可無（非必要）。"
+      "The manager decided that the expensive extra feature was dispensable. 經理決定那項昂貴的額外功能是可有可無的。",
+      "In times of economic crisis, many luxury items become dispensable. 在經濟危機時期，許多奢侈品變得非必要。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -89507,8 +89671,12 @@
   },
   {
     "word": "display",
-    "meaning": "展示",
+    "meaning": "（名詞）展示；陳列；螢幕；（動詞）展示；顯示",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The museum has a fascinating display of ancient artifacts. 博物館展示了迷人的古代文物。",
       "She decided to display her paintings in a local art gallery. 她決定在當地的藝廊展示她的畫作。"
@@ -90825,8 +90993,12 @@
   },
   {
     "word": "dispute",
-    "meaning": "爭議；爭論；糾紛",
+    "meaning": "（名詞）爭議、爭論、糾紛；（動詞）爭論、反駁、質疑",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The two sides settled the dispute quickly. 雙方很快就解決了爭議。",
       "A land dispute kept the neighbors apart. 一場土地糾紛讓鄰居彼此疏遠。"
@@ -93961,7 +94133,7 @@
   },
   {
     "word": "distant",
-    "meaning": "遙遠",
+    "meaning": "遙遠的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He dreams of traveling to a distant tropical island. 他夢想去一個遙遠的熱帶島嶼旅行。",
@@ -93972,13 +94144,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -94511,7 +94683,7 @@
   },
   {
     "word": "distinct",
-    "meaning": "清楚的",
+    "meaning": "明顯不同的、清楚的、獨特的",
     "partOfSpeech": "adjective",
     "sentences": [
       "There is a very distinct difference between these two products. 這兩種產品之間有著非常明顯的（清楚的）區別。",
@@ -95455,7 +95627,7 @@
   },
   {
     "word": "distribute",
-    "meaning": "散佈",
+    "meaning": "分發、分配、散佈",
     "partOfSpeech": "verb",
     "sentences": [
       "The organization aims to distribute aid to the victims of crisis. 該組織旨在向危機受害者分發（散佈）援助。",
@@ -95465,13 +95637,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -95524,7 +95696,7 @@
   },
   {
     "word": "distribution",
-    "meaning": "分配",
+    "meaning": "分配、分發、分銷、分布",
     "partOfSpeech": "noun",
     "sentences": [
       "The study explores the recent trends in global wealth distribution. 該研究探索了全球財富分配的最新趨勢。",
@@ -95535,14 +95707,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -95643,23 +95815,23 @@
   },
   {
     "word": "district",
-    "meaning": "區",
+    "meaning": "區域、行政區、地區",
     "partOfSpeech": "noun",
     "sentences": [
-      "The hotel is located in the quiet residential district of city. 飯店位於城市安靜的住宅區。",
+      "The hotel is located in a quiet residential district of the city. 飯店位於城市裡一個安靜的住宅區。",
       "Xinyi District is one of the most famous shopping areas in Taipei. 信義區是台北最著名的購物區之一。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -95760,11 +95932,11 @@
   },
   {
     "word": "disturb",
-    "meaning": "打擾",
+    "meaning": "打擾、干擾；使不安",
     "partOfSpeech": "verb",
     "sentences": [
       "Please don't disturb me while I'm working on this important task. 我在處理這項重要任務時請不要打擾我。",
-      "The constant noise from the street managed to disturb my sleep. 街道上持續的噪音竟然打擾了我的睡眠。"
+      "The constant noise from the street disturbed my sleep all night. 街道上持續的噪音一整晚都打擾我的睡眠。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -96396,8 +96568,12 @@
   },
   {
     "word": "ditch",
-    "meaning": "溝",
+    "meaning": "（名詞）水溝、溝渠；（動詞）放棄、拋棄",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The car accidentally slid off the road and into a deep ditch. 車子不小心滑出道路，掉進了一個深溝裡。",
       "They decided to ditch the old plan and start from scratch. 他們決定放棄（丟棄）舊計畫，從頭開始。"
@@ -97595,8 +97771,12 @@
   },
   {
     "word": "dive",
-    "meaning": "潛水",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）潛水、跳水、俯衝；（名詞）潛水、跳水",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "We went to the tropical island to dive in the clear blue sea. 我們去那個熱帶島嶼在清澈蔚藍的大海中潛水。",
       "The little boy made a spectacular dive into the swimming pool. 小男孩完成了一次精彩的跳水（潛入游泳池）。"
@@ -97791,7 +97971,7 @@
   },
   {
     "word": "diverse",
-    "meaning": "各種各樣的",
+    "meaning": "多樣化的、多元的、各種各樣的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Taiwan has a very diverse and rich cultural heritage and history. 台灣擁有非常多樣化且豐富的文化遺產與歷史。",
@@ -98448,7 +98628,7 @@
   },
   {
     "word": "divide",
-    "meaning": "劃分",
+    "meaning": "劃分；分開；除",
     "partOfSpeech": "verb",
     "sentences": [
       "The students were divided into four small groups for the project. 學生們被分成四個小組進行專案。",
@@ -98460,14 +98640,14 @@
       "juniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -98708,7 +98888,7 @@
     "partOfSpeech": "adjective",
     "sentences": [
       "Many people believe that the universe is a complex divine creation. 許多人相信宇宙是一個複雜的神聖造物。",
-      "The sunset was so beautiful that it felt like a glimpse of divine. 日落如此美麗，感覺就像是見到了神聖之景的一角。"
+      "The sunset was so beautiful that it felt like a glimpse of the divine. 日落如此美麗，感覺就像是瞥見了神聖的境界。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -99135,8 +99315,12 @@
   },
   {
     "word": "divorce",
-    "meaning": "離婚",
+    "meaning": "（名詞）離婚；（動詞）離婚、與……離婚",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Their divorce was final last spring. 他們的離婚在去年春天正式完成。",
       "The divorce changed the whole family. 這場離婚改變了整個家庭。"
@@ -100298,8 +100482,12 @@
   },
   {
     "word": "dock",
-    "meaning": "碼頭",
+    "meaning": "（名詞）碼頭、船塢；（動詞）靠岸、停靠",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The huge cruise ship arrived at the city dock early this morning. 巨大的郵輪今天一早抵達了城市碼頭。",
       "We sat on the wooden dock and watched the sunset over the lake. 我們坐在木質碼頭上觀賞湖上的日落。"
@@ -100567,7 +100755,7 @@
   },
   {
     "word": "doctor/doc",
-    "meaning": "醫生/醫生",
+    "meaning": "醫生；醫師",
     "partOfSpeech": "noun",
     "sentences": [
       "You should see a doctor if your fever doesn't go down. 如果你的燒沒退，你應該去看醫生。",
@@ -101027,8 +101215,12 @@
   },
   {
     "word": "document",
-    "meaning": "文件、紀錄",
+    "meaning": "（名詞）文件、檔案；（動詞）記錄、記載",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please sign the legal document and return it to the office by Friday. 請簽署這份法律文件並在週五前寄回辦公室。",
       "The film crew decided to document the daily lives of the local villagers. 電影攝製組決定紀錄當地村民的日常生活。"
@@ -101038,14 +101230,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -105158,7 +105350,7 @@
   },
   {
     "word": "domestic",
-    "meaning": "國內的",
+    "meaning": "國內的；家庭的；馴養的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The government is focusing on improving domestic production. 政府正專注於提升國內生產。",
@@ -106976,8 +107168,12 @@
   },
   {
     "word": "doom",
-    "meaning": "厄運、毀滅",
+    "meaning": "（名詞）厄運、毀滅；（動詞）注定、使遭厄運",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The prophecy predicted the doom of the ancient empire within a few years. 預言預示了這個古代帝國將在幾年內毀滅（遭遇厄運）。",
       "The project was doomed to failure from the start due to a lack of funding. 由於缺乏資金，該專案從一開始就注定要失敗。"
@@ -106987,14 +107183,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -110216,8 +110412,12 @@
   },
   {
     "word": "double",
-    "meaning": "雙倍的",
+    "meaning": "（形容詞）雙倍的；雙人的；（動詞）加倍；翻倍",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The price of bread has doubled over the last few years. 麵包的價格在過去幾年翻了一倍。",
       "We'd like to book a double room with a queen-size bed. 我們想定一間配有一張雙人床的雙人房。"
@@ -110522,8 +110722,12 @@
   },
   {
     "word": "doubt",
-    "meaning": "懷疑",
+    "meaning": "（名詞）懷疑；疑慮；（動詞）懷疑；不確定",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I have no doubt that you will achieve your goals. 我毫不懷疑你會實現你的目標。",
       "There is some doubt about the success of the new project. 對新專案的成功存在一些疑慮。"
@@ -110533,13 +110737,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -110592,7 +110796,7 @@
   },
   {
     "word": "doubtful",
-    "meaning": "疑",
+    "meaning": "懷疑的、令人懷疑的、不確定的",
     "partOfSpeech": "adjective",
     "sentences": [
       "It's doubtful whether the project will be finished on time. 是否能準時完成專案令人懷疑（疑慮）。",
@@ -110602,13 +110806,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -111016,7 +111220,7 @@
   },
   {
     "word": "doughnut",
-    "meaning": "油炸圈餅",
+    "meaning": "甜甜圈、油炸圈餅",
     "partOfSpeech": "noun",
     "sentences": [
       "I'd like a plain chocolate doughnut and a cup of coffee, please. 我想要一個原味巧克力甜甜圈和一杯咖啡。",
@@ -111879,8 +112083,12 @@
   },
   {
     "word": "down",
-    "meaning": "向下",
+    "meaning": "（副詞）向下；往下；（介系詞）沿著；向下",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "preposition"
+    ],
     "sentences": [
       "She sat down on the bench and took a deep breath. 她在長椅上坐下，深吸了一口氣。",
       "The temperature will go down significantly tonight. 氣溫今晚會顯著下降。"
@@ -112760,7 +112968,7 @@
   },
   {
     "word": "downstairs",
-    "meaning": "樓下",
+    "meaning": "在樓下；往樓下",
     "partOfSpeech": "adverb",
     "sentences": [
       "The kitchen and living room are located downstairs. 廚房和客廳位於樓下。",
@@ -112910,8 +113118,13 @@
   },
   {
     "word": "downtown",
-    "meaning": "市中心",
+    "meaning": "（形容詞）市中心的；（副詞）在市中心、往市中心；（名詞）市中心",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb",
+      "noun"
+    ],
     "sentences": [
       "The new shopping mall is located in the busy downtown area. 新購物中心位於繁忙的市中心區域。",
       "I usually take the subway to get to my office downtown. 我通常搭地鐵去市中心的辦公室。"
@@ -112920,13 +113133,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -113413,7 +113626,7 @@
   },
   {
     "word": "dozen",
-    "meaning": "打",
+    "meaning": "打；一打（十二個）",
     "partOfSpeech": "noun",
     "sentences": [
       "I bought a dozen eggs and a loaf of bread at the store. 我在商店買了一打雞蛋和一條麵包。",
@@ -114008,8 +114221,12 @@
   },
   {
     "word": "draft",
-    "meaning": "草稿",
+    "meaning": "（名詞）草稿、草圖；徵兵；（動詞）起草、草擬；徵召",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The manager asked me to write a first draft of the project report. 經理要求我寫一份專案報告的初稿。",
       "The soldiers were called up during the national draft for the war. 士兵們在國家徵兵（草稿）期間被召集參加戰爭。"
@@ -114018,13 +114235,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -114209,23 +114426,23 @@
   },
   {
     "word": "drag",
-    "meaning": "拖",
+    "meaning": "拖、拉；拖延",
     "partOfSpeech": "verb",
     "sentences": [
       "He had to drag the heavy suitcase across the entire airport. 他不得不拖著沉重的行李箱橫跨整個機場。",
-      "The long meeting managed to drag on for several hours. 漫長的會議竟然拖了好幾個小時。"
+      "The long meeting dragged on for several hours. 這場漫長的會議拖了好幾個小時。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -114881,8 +115098,12 @@
   },
   {
     "word": "drain",
-    "meaning": "流走",
+    "meaning": "（動詞）排空、耗盡、流走；（名詞）排水管、排水溝；消耗",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "We need to clean the drain because the water is not flowing. 我們需要清理排水管，因為水流不動了。",
       "The intense heat managed to drain all of my energy today. 酷熱的天氣耗盡了我今天所有的精力。"
@@ -115134,7 +115355,7 @@
   },
   {
     "word": "dramatic",
-    "meaning": "戲劇性",
+    "meaning": "戲劇性的；劇烈的、引人注目的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The movie has a very dramatic ending that surprised everyone. 這部電影有一個非常戲劇性的結局，驚呆了每個人。",
@@ -115930,7 +116151,7 @@
   },
   {
     "word": "draw",
-    "meaning": "畫",
+    "meaning": "畫；畫圖；拉；吸引",
     "partOfSpeech": "verb",
     "sentences": [
       "The talented artist can draw beautiful portraits. 那位有才華的藝術家能畫出漂亮的人像。",
@@ -116685,11 +116906,15 @@
   },
   {
     "word": "dread",
-    "meaning": "恐懼",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）恐懼、害怕；（名詞）恐懼、畏懼",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "I dread the thought of having to give a speech in front of many. 我一想到要在眾人面前演講就感到恐懼。",
-      "She manages to dread the cold winter months every single year. 她每年竟然（能）都對寒冷的冬季幾個月感到恐懼。"
+      "I dread the thought of having to give a speech in front of a large crowd. 我一想到要在眾人面前演講就感到恐懼。",
+      "She lives in constant dread of losing her job. 她一直活在害怕失業的恐懼中。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -116864,8 +117089,12 @@
   },
   {
     "word": "dream",
-    "meaning": "夢",
+    "meaning": "（名詞）夢；夢想；（動詞）做夢；夢想",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I had a very strange dream last night that I could fly. 我昨晚做了一個很奇特的夢，夢見我會飛。",
       "Her dream is to become a world-famous scientist. 她的夢想是成為一名世界聞名的科學家。"
@@ -117775,8 +118004,12 @@
   },
   {
     "word": "dress",
-    "meaning": "裙子",
+    "meaning": "（名詞）洋裝；連身裙；（動詞）穿衣；打扮",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She wore a beautiful red dress to the wedding party. 她穿了一件漂亮的紅洋裝去參加婚禮。",
       "You need to dress formally for the job interview. 參加工作面試你需要穿著正式。"
@@ -118202,23 +118435,27 @@
   },
   {
     "word": "drift",
-    "meaning": "漂移",
+    "meaning": "（動詞）漂流、飄移；（名詞）漂流；趨勢",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The small boat managed to drift out to the sea during the storm. 小船在風暴期間竟然（飄移）漂向了大海。",
-      "His mind managed to drift away during the long and boring meeting. 他的心思在那場漫長乏味的會議中竟然走神（飄移）了。"
+      "The small boat drifted out to sea during the storm. 小船在風暴期間漂向了大海。",
+      "His mind drifted away during the long and boring meeting. 他的心思在那場漫長乏味的會議中分心了。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -118455,11 +118692,15 @@
   },
   {
     "word": "drill",
-    "meaning": "鑽頭",
+    "meaning": "（名詞）鑽頭、電鑽；演習、訓練；（動詞）鑽孔；訓練",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "The construction workers used a large drill to bore a deep hole. 建築工人使用大型鑽頭（鑽機）鑽了一個深洞。",
-      "The school holds a fire drill every semester to ensure safety. 學校每個學期舉行一次消防演習（鑽頭）以確保安全。"
+      "The construction workers used a large drill to bore a deep hole. 建築工人使用大型電鑽鑽了一個深洞。",
+      "The school holds a fire drill every semester to ensure safety. 學校每個學期都會舉行一次消防演習以確保安全。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -118576,8 +118817,12 @@
   },
   {
     "word": "drink",
-    "meaning": "喝",
+    "meaning": "（動詞）喝；飲；（名詞）飲料；飲品",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "It's important to drink plenty of water every day. 每天喝充足的水很重要。",
       "Would you like something cold to drink? 你想喝點冷飲嗎？"
@@ -118724,8 +118969,12 @@
   },
   {
     "word": "drip",
-    "meaning": "滴",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）滴、滴下；（名詞）水滴、滴水聲",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The sound of the dripping faucet kept me awake all night. 水龍頭滴水的聲音讓我徹夜難眠。",
       "Water started to drip from the ceiling after the heavy rain. 下完大雨後，天花板開始滴水。"
@@ -118883,8 +119132,12 @@
   },
   {
     "word": "drive",
-    "meaning": "駕駛",
+    "meaning": "（動詞）駕駛；開車；（名詞）駕車旅行；兜風；驅動力",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He is learning how to drive a car this summer. 他正在學習這個夏天如何開車。",
       "It takes about two hours to drive from Taipei to Taichung. 從台北開車到台中大約需要兩小時。"
@@ -119987,8 +120240,12 @@
   },
   {
     "word": "drop",
-    "meaning": "掉落、落下；使掉落；下降、降低",
+    "meaning": "（動詞）掉落；放下；下降；（名詞）滴；水滴；下降",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The keys dropped from my pocket. 鑰匙從我的口袋裡掉了出來。",
       "The temperature is expected to drop significantly tonight. 今晚氣溫預計會大幅下降。"
@@ -120689,7 +120946,7 @@
   },
   {
     "word": "drown",
-    "meaning": "淹死",
+    "meaning": "溺水、淹死；淹沒",
     "partOfSpeech": "verb",
     "sentences": [
       "The noise from the street managed to drown out his voice. 街道上的噪音掩蓋（淹沒）了他的聲音。",
@@ -120783,7 +121040,7 @@
   },
   {
     "word": "drowsy",
-    "meaning": "昏昏欲睡",
+    "meaning": "昏昏欲睡的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The warm milk made the little child feel very drowsy and relaxed. 熱牛奶讓那個小孩感到非常昏昏欲睡且放鬆。",
@@ -120943,7 +121200,7 @@
   },
   {
     "word": "drug",
-    "meaning": "藥物",
+    "meaning": "藥物；毒品",
     "partOfSpeech": "noun",
     "sentences": [
       "The government is taking steps to fight against drug abuse. 政府正採取措施打擊毒品濫用。",
@@ -121543,7 +121800,7 @@
   },
   {
     "word": "drunk",
-    "meaning": "醉",
+    "meaning": "喝醉的、醉的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He was so drunk that he couldn't walk home by himself. 他醉到無法自己走路回家。",
@@ -121884,8 +122141,12 @@
   },
   {
     "word": "dry",
-    "meaning": "乾燥",
+    "meaning": "（形容詞）乾燥的；乾的；（動詞）使乾燥；變乾",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The laundry dried quickly in the hot summer sun. 衣物在夏日的烈日下很快就乾了。",
       "This area experiences a very dry climate with little rain. 這個地區氣候非常乾燥，降雨很少。"
@@ -122045,7 +122306,7 @@
   },
   {
     "word": "dryer",
-    "meaning": "烘乾機",
+    "meaning": "烘衣機；烘乾機；吹風機",
     "partOfSpeech": "noun",
     "sentences": [
       "I need to put my wet laundry in the clothes dryer. 我需要把濕衣服放進烘衣機。",
@@ -123996,7 +124257,7 @@
   },
   {
     "word": "due",
-    "meaning": "到期的",
+    "meaning": "到期的；預定的；應有的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The final report is due on Friday afternoon at 5:00 p.m. 最終報告將在週五下午五點截止提交。",
@@ -124007,13 +124268,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -125275,7 +125536,7 @@
   },
   {
     "word": "dumb",
-    "meaning": "啞的",
+    "meaning": "愚蠢的；啞的",
     "partOfSpeech": "adjective",
     "sentences": [
       "I felt so dumb after making such a simple and stupid mistake. 犯了這麼簡單愚蠢的錯誤後，我覺得自己好傻。",
@@ -125640,8 +125901,12 @@
   },
   {
     "word": "dump",
-    "meaning": "傾倒",
+    "meaning": "（動詞）傾倒、丟棄；（名詞）垃圾場、垃圾堆",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The company was criticized for dumping chemical waste into the river. 該公司因向河流傾倒化學廢料而受到批評。",
       "Please remember to dump the trash into the bin before leaving. 離開前請記得把垃圾倒進桶裡。"
@@ -125650,13 +125915,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -128157,7 +128422,7 @@
   },
   {
     "word": "during",
-    "meaning": "期間",
+    "meaning": "在……期間",
     "partOfSpeech": "preposition",
     "sentences": [
       "The phone rang several times during the important meeting. 會議期間電話響了好幾次。",
@@ -128169,13 +128434,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -128595,8 +128860,12 @@
   },
   {
     "word": "dust",
-    "meaning": "灰塵",
+    "meaning": "（名詞）灰塵、塵土；（動詞）拂去灰塵；撒粉",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please wipe the thick dust off the top shelf of the bookcase. 請擦掉書架最頂層厚厚的灰塵。",
       "The old furniture was covered with a layer of fine white dust. 舊家具上覆蓋著一層細細的白灰。"
@@ -129307,8 +129576,12 @@
   },
   {
     "word": "dwarf",
-    "meaning": "小矮人、使矮小",
+    "meaning": "（名詞）小矮人、侏儒；（動詞）使顯得矮小、使相形見絀",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "In many fairy tales, the friendly dwarf helps the hero find the hidden treasure. 在許多童話中，友好的小矮人幫助英雄找到隱藏的寶藏。",
       "The magnificent skyscraper dwarfs all the other buildings in the city center. 宏偉的摩天大樓使市中心的所有其他建築都相形見絀（顯得矮小）。"
@@ -129727,11 +130000,15 @@
   },
   {
     "word": "dye",
-    "meaning": "染料",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）染、染色；（名詞）染料",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "She decided to dye her hair a bright shade of red for the party. 她決定為了派對將頭髮染成亮紅色（染料）。",
-      "The fabric was colored with a natural organic dye from plants. 這種布料是用植物提取的天然有機染料上色的。"
+      "She decided to dye her hair a bright shade of red for the party. 她決定為了派對把頭髮染成亮紅色。",
+      "The fabric was colored with a natural organic dye from plants. 這種布料是用植物萃取的天然有機染料上色的。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -130044,7 +130321,7 @@
   },
   {
     "word": "dynamic",
-    "meaning": "動態的",
+    "meaning": "充滿活力的；動態的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Taipei is a very dynamic city with a lot of energy and vitality. 台北是一座充滿活力（動態的）與生命力的城市。",
@@ -130054,13 +130331,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -130644,8 +130921,8 @@
     "meaning": "王朝",
     "partOfSpeech": "noun",
     "sentences": [
-      "The museum displayed various ancient artifacts from Ming dynasty. 博物館展示了來自明代的各種古代文物（王朝）。",
-      "The Tang Dynasty is often called the golden age of Chinese history. 唐朝（王朝）常被稱為中國歷史上的黃金時代。"
+      "The museum displayed various ancient artifacts from the Ming Dynasty. 博物館展示了來自明朝的各種古代文物。",
+      "The Tang Dynasty is often called the golden age of Chinese history. 唐朝常被稱為中國歷史上的黃金時代。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [

@@ -2467,8 +2467,14 @@
   },
   {
     "word": "back",
-    "meaning": "後退",
+    "meaning": "（副詞）向後；回來；回到原處；（名詞）背部；背面；（形容詞）後面的；背後的；（動詞）支持；倒退",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "noun",
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "She stepped back when the bike swerved. 腳踏車一偏時，她往後退了一步。",
       "The chair rolled back on the smooth floor. 椅子在光滑地板上往後滑。"
@@ -4097,8 +4103,12 @@
   },
   {
     "word": "backward",
-    "meaning": "落後",
-    "partOfSpeech": "adjective",
+    "meaning": "（副詞）向後；倒著；（形容詞）向後的；落後的",
+    "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "adjective"
+    ],
     "sentences": [
       "He took a step backward to see the painting more clearly. 他退後一步以便看清畫作。",
       "The movie was played backward to create a strange visual effect. 電影被倒著放映，以創造出一種奇怪的視覺效果。"
@@ -6387,7 +6397,7 @@
   },
   {
     "word": "bag",
-    "meaning": "包包",
+    "meaning": "袋子；包包",
     "partOfSpeech": "noun",
     "sentences": [
       "She carried a heavy bag full of groceries. 她提著一個裝滿雜貨的重袋子。",
@@ -9108,8 +9118,12 @@
   },
   {
     "word": "balance",
-    "meaning": "平衡",
+    "meaning": "（名詞）平衡；餘額；（動詞）使平衡；權衡",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "It's important to maintain a healthy balance between work and life. 在工作與生活之間保持健康的平衡很重要。",
       "She struggled to keep her balance on the slippery ice. 她努力在濕滑的冰面上保持平衡。"
@@ -9948,7 +9962,7 @@
   },
   {
     "word": "bald",
-    "meaning": "禿",
+    "meaning": "禿頭的、光禿的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The old man had a completely bald head and a friendly smile. 那位老人頭全禿了，帶著友善的笑容。",
@@ -13179,8 +13193,12 @@
   },
   {
     "word": "ban",
-    "meaning": "禁止、禁令",
+    "meaning": "（動詞）禁止、取締；（名詞）禁令",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The government decided to ban smoking in all public places. 政府決定禁止在所有公共場所吸菸。",
       "There is a permanent ban on the export of rare historical artifacts. 禁止出口稀有歷史文物的禁令是永久性的。"
@@ -13517,7 +13535,7 @@
   },
   {
     "word": "band",
-    "meaning": "樂團",
+    "meaning": "樂團；帶子；條紋",
     "partOfSpeech": "noun",
     "sentences": [
       "My brother plays the drums in a local rock band. 我哥哥在當地的一個搖滾樂團裡打鼓。",
@@ -13572,8 +13590,12 @@
   },
   {
     "word": "bandage",
-    "meaning": "繃帶",
+    "meaning": "（名詞）繃帶；（動詞）用繃帶包紮",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The nurse gently cleaned the wound and applied a clean bandage. 護士輕輕清洗了傷口並敷上了乾淨的繃帶。",
       "He had to wear a bandage on his arm after the minor accident. 事故發生後，他不得不手臂上纏著繃帶。"
@@ -14453,8 +14475,12 @@
   },
   {
     "word": "bang",
-    "meaning": "砰",
+    "meaning": "（名詞）砰的一聲、巨響；（動詞）猛敲、猛撞",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "There was a sudden loud bang that startled everyone in the room. 突然傳來一聲巨響，驚嚇了房間裡的每個人。",
       "He accidentally banged his head against the low shelf. 他不小心把頭撞到了低矮的架子上。"
@@ -14914,7 +14940,7 @@
   },
   {
     "word": "bank",
-    "meaning": "銀行",
+    "meaning": "銀行；岸；河岸",
     "partOfSpeech": "noun",
     "sentences": [
       "I need to go to the bank to withdraw some money. 我需要去銀行領一些錢。",
@@ -15140,7 +15166,7 @@
   },
   {
     "word": "bankrupt",
-    "meaning": "破產",
+    "meaning": "破產的",
     "partOfSpeech": "adjective",
     "sentences": [
       "That bankrupt shop closed by noon. 那家破產的店在中午前關門了。",
@@ -15150,13 +15176,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -16210,7 +16236,7 @@
   },
   {
     "word": "bar",
-    "meaning": "酒吧",
+    "meaning": "酒吧；條；棒",
     "partOfSpeech": "noun",
     "sentences": [
       "Let's meet for a drink at the hotel bar at 8:00 p.m. 我們晚上八點在飯店酒吧見面喝一杯吧。",
@@ -16221,13 +16247,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -16921,8 +16947,12 @@
   },
   {
     "word": "barbecue",
-    "meaning": "燒烤",
+    "meaning": "（名詞）烤肉；燒烤派對；（動詞）燒烤；烤肉",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "We are planning a backyard barbecue for the Fourth of July. 我們正計劃在 7 月 4 日辦一個後院燒烤派對。",
       "The smell of the barbecue made everyone feel very hungry. 燒烤的味道讓每個人都感到很餓。"
@@ -17792,7 +17822,7 @@
   },
   {
     "word": "bare",
-    "meaning": "裸",
+    "meaning": "光著的、裸露的；空曠的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The children were running barefoot on the soft green grass. 孩子們正赤腳在柔軟的綠草地上跑步。",
@@ -18013,7 +18043,7 @@
   },
   {
     "word": "barely",
-    "meaning": "僅僅",
+    "meaning": "幾乎不、勉強、僅僅",
     "partOfSpeech": "adverb",
     "sentences": [
       "I was so tired that I could barely keep my eyes open. 我太累了，幾乎睜不開眼睛。",
@@ -18150,8 +18180,12 @@
   },
   {
     "word": "bargain",
-    "meaning": "便宜貨",
+    "meaning": "（名詞）便宜貨；交易、協議；（動詞）討價還價、談判",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I found a real bargain at the market; this silk shirt was so cheap. 我在市場撿到了個便宜貨；這件絲綢襯衫真便宜。",
       "They finally managed to strike a bargain after a long negotiation. 經過長時間的談判，他們最終設法達成了一筆交易（協議）。"
@@ -18590,8 +18624,12 @@
   },
   {
     "word": "bark",
-    "meaning": "吠",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）吠叫；（名詞）樹皮；吠聲",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The dog started to bark loudly when it saw the stranger. 當狗看到陌生人時，它開始大聲吠叫。",
       "The thick bark of the old oak tree protects it from insects. 老橡樹厚厚的樹皮保護它免受昆蟲侵害。"
@@ -21971,8 +22009,12 @@
   },
   {
     "word": "base",
-    "meaning": "根據",
+    "meaning": "（名詞）基礎；基地；底座；（動詞）以……為基礎；建立在",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The military base is located in a remote area far from the city. 軍事基地位於遠離城市的偏遠地區。",
       "The movie is based on a real story that happened in the 1920s. 這部電影是基於發生在 1920 年代的真實故事改編的。"
@@ -23437,7 +23479,7 @@
   },
   {
     "word": "basin",
-    "meaning": "盆地",
+    "meaning": "盆地；水盆、臉盆",
     "partOfSpeech": "noun",
     "sentences": [
       "The river winds through the basin. 這條河蜿蜒穿過盆地。",
@@ -24306,7 +24348,7 @@
   },
   {
     "word": "bass",
-    "meaning": "低音、男低音",
+    "meaning": "低音、男低音、貝斯（讀作 /beɪs/）；鱸魚（讀作 /bæs/）",
     "partOfSpeech": "noun",
     "sentences": [
       "The deep bass notes of the organ filled the entire cathedral. 風琴深沈的低音在整個大教堂內迴盪。",
@@ -24985,7 +25027,7 @@
   },
   {
     "word": "bat",
-    "meaning": "蝙蝠",
+    "meaning": "蝙蝠；球棒；球拍",
     "partOfSpeech": "noun",
     "sentences": [
       "Bats are nocturnal animals that sleep during the day. 蝙蝠是晝伏夜出的動物，白天睡覺。",
@@ -25783,7 +25825,7 @@
   },
   {
     "word": "bathroom",
-    "meaning": "浴室",
+    "meaning": "浴室；洗手間",
     "partOfSpeech": "noun",
     "sentences": [
       "Excuse me, where is the nearest bathroom? 抱歉，請問最近的洗手間在哪裡？",
@@ -27185,8 +27227,12 @@
   },
   {
     "word": "battle",
-    "meaning": "戰鬥",
+    "meaning": "（名詞）戰鬥；戰役；（動詞）戰鬥；抗爭",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The brave soldiers fought a long and difficult battle for freedom. 勇敢的士兵為自由進行了一場漫長且艱難的戰鬥。",
       "The two companies are in a legal battle over patent rights. 這兩家公司正就專利權進行一場法律訴訟。"
@@ -27196,13 +27242,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -28812,7 +28858,7 @@
   },
   {
     "word": "be",
-    "meaning": "是",
+    "meaning": "是；成為；在；存在",
     "partOfSpeech": "verb",
     "sentences": [
       "I want to be a teacher in the future. 我未來想成為一名老師。",
@@ -29563,8 +29609,12 @@
   },
   {
     "word": "beam",
-    "meaning": "光束",
+    "meaning": "（名詞）光束；樑、橫樑；（動詞）燦笑；照射、發射",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The morning sun cast a bright beam of light into the room. 清晨的陽光射進房間，形成一道明亮的光束。",
       "The heavy roof is supported by several thick wooden beams. 沉重的屋頂由幾根粗木樑支撐著。"
@@ -30046,8 +30096,12 @@
   },
   {
     "word": "bear",
-    "meaning": "熊；忍受、承受（痛苦或壓力）；承擔（責任或費用）；支撐（重量）；結出（果實）；生育（過去式 bore，過去分詞 borne，表示「出生」時用 be born）",
-    "partOfSpeech": "noun/verb",
+    "meaning": "（名詞）熊；（動詞）忍受；承受；承擔；支撐；結出（果實）；生育（過去式 bore，過去分詞 borne；「出生」用 be born）",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "A polar bear lives in the cold Arctic regions. 北極熊生活在寒冷的北極地區。",
       "I can't bear the loud noise from the construction site. 我受不了建築工地傳來的巨大噪音。"
@@ -30763,8 +30817,12 @@
   },
   {
     "word": "beat",
-    "meaning": "打",
+    "meaning": "（動詞）擊敗；打；跳動；（名詞）節拍；心跳聲",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Our team managed to beat the reigning champions in the final. 我們團隊在決賽中設法擊敗了衛冕冠軍。",
       "I could feel my heart beat faster as I approached the stage. 當我走近舞台時，我能感覺到心跳加快。"
@@ -32884,7 +32942,7 @@
   },
   {
     "word": "become",
-    "meaning": "變得",
+    "meaning": "變得；成為",
     "partOfSpeech": "verb",
     "sentences": [
       "It became very cold as soon as the sun went down. 太陽一落山，天氣就變得非常冷。",
@@ -36031,8 +36089,12 @@
   },
   {
     "word": "beep",
-    "meaning": "嗶嗶聲",
+    "meaning": "（名詞）嗶嗶聲；（動詞）發出嗶嗶聲",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The machine gave one beep and went quiet. 機器嗶了一聲就安靜下來。",
       "I heard a beep from the oven. 我聽見烤箱發出嗶嗶聲。"
@@ -37169,8 +37231,13 @@
   },
   {
     "word": "before",
-    "meaning": "前",
+    "meaning": "（介系詞）在……之前；（連接詞）在……之前；（副詞）以前；先前",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "conjunction",
+      "adverb"
+    ],
     "sentences": [
       "Make sure you wash your hands before eating. 吃東西前一定要洗手。",
       "I have never seen this man before. 我以前從未見過這個人。"
@@ -37574,7 +37641,7 @@
   },
   {
     "word": "beg",
-    "meaning": "求",
+    "meaning": "乞求；懇求；乞討",
     "partOfSpeech": "verb",
     "sentences": [
       "I beg your pardon? I didn't hear what you said. 請再說一遍好嗎？我沒聽到你說什麼。",
@@ -37847,7 +37914,7 @@
     "meaning": "乞丐",
     "partOfSpeech": "noun",
     "sentences": [
-      "The homeless beggar was sitting on the street corner in the cold. 那個無家可歸的乞丐正寒冷中坐在街角。",
+      "The homeless beggar was sitting on the street corner in the cold. 那個無家可歸的乞丐在寒冷中坐在街角。",
       "He is a poor beggar who depends on the kindness of passing strangers. 他是一個依賴過路陌生人善心的窮乞丐。"
     ],
     "difficultyLevel": 4,
@@ -39396,8 +39463,12 @@
   },
   {
     "word": "behind",
-    "meaning": "在後面",
+    "meaning": "（介系詞）在……後面；（副詞）在後面；落後",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "The car park is located just behind the building. 停車場就在建築物正後方。",
       "Who is that girl standing behind you? 站在你後面的那個女孩是誰？"
@@ -39799,7 +39870,7 @@
   },
   {
     "word": "being",
-    "meaning": "存在",
+    "meaning": "存在；生物；人",
     "partOfSpeech": "noun",
     "sentences": [
       "Human beings are social creatures who need companionship. 人類是需要陪伴的社交生物。",
@@ -39810,13 +39881,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -41045,7 +41116,7 @@
   },
   {
     "word": "belief",
-    "meaning": "信仰",
+    "meaning": "信念；信仰",
     "partOfSpeech": "noun",
     "sentences": [
       "It is my firm belief that education is the key to success. 我堅信教育是成功的關鍵。",
@@ -41394,7 +41465,7 @@
   },
   {
     "word": "bell",
-    "meaning": "鐘",
+    "meaning": "鐘；鈴",
     "partOfSpeech": "noun",
     "sentences": [
       "The school bell rings at 8:00 a.m. to start class. 學校的鐘聲在上午八點響起開始上課。",
@@ -42718,8 +42789,12 @@
   },
   {
     "word": "below",
-    "meaning": "以下",
-    "partOfSpeech": "adverb",
+    "meaning": "（介系詞）在……下方；低於；（副詞）在下方；以下",
+    "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "Please sign below the line. 請在橫線下方簽名。",
       "The shelf below the sink holds soap. 洗手台下方的架子放著肥皂。"
@@ -42797,7 +42872,7 @@
   },
   {
     "word": "belt",
-    "meaning": "腰帶",
+    "meaning": "腰帶；皮帶；帶子",
     "partOfSpeech": "noun",
     "sentences": [
       "He tightened his belt after losing some weight. 減肥後，他繫緊了皮帶。",
@@ -44239,8 +44314,12 @@
   },
   {
     "word": "bend",
-    "meaning": "彎曲",
+    "meaning": "（動詞）彎曲；折彎；（名詞）彎道；轉彎處",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Be careful not to bend the metal pipe; it's very fragile. 小心別折彎這根金屬管，它很脆弱。",
       "Follow the path as it bends around the edge of the forest. 順著這條在森林邊緣轉彎的小路走。"
@@ -44413,7 +44492,7 @@
   },
   {
     "word": "beneath",
-    "meaning": "下面",
+    "meaning": "在……下面",
     "partOfSpeech": "preposition",
     "sentences": [
       "The small boat was sailing peacefully beneath the clear blue sky. 小船在晴朗的藍天之下平靜地航行。",
@@ -44881,8 +44960,12 @@
   },
   {
     "word": "benefit",
-    "meaning": "益處",
+    "meaning": "（名詞）益處、好處；福利；（動詞）有益於、受益",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "One major benefit of regular exercise is improved mental health. 定期運動的一個主要好處是改善心理健康。",
       "The new project will benefit the entire local community. 這個新專案將使整個當地社區受益。"
@@ -44891,13 +44974,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -51378,7 +51461,7 @@
   },
   {
     "word": "beside",
-    "meaning": "旁",
+    "meaning": "在……旁邊",
     "partOfSpeech": "preposition",
     "sentences": [
       "Come and sit beside me; I have something to tell you. 過來坐在我旁邊，我有事要告訴你。",
@@ -51397,8 +51480,12 @@
   },
   {
     "word": "besides",
-    "meaning": "除了",
-    "partOfSpeech": "adverb",
+    "meaning": "（介系詞）除……之外（還有）；（副詞）此外、而且",
+    "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "Besides his full-time job, he also volunteers at a local charity. 除了全職工作之外，他還在當地的慈善機構當志工。",
       "What other languages can you speak besides English and Chinese? 除了英語和漢語之外，妳還會說什麼語言？"
@@ -52458,8 +52545,13 @@
   },
   {
     "word": "best",
-    "meaning": "最好的",
+    "meaning": "（形容詞）最好的；（副詞）最；最好地；（名詞）最好的人或事物；全力（如 do one's best）",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb",
+      "noun"
+    ],
     "sentences": [
       "Honesty is always the best policy. 誠實永遠是最好的策略。",
       "This is the best pizza I have ever tasted! 這是我吃過最美味的披薩！"
@@ -53233,8 +53325,12 @@
   },
   {
     "word": "bet",
-    "meaning": "賭注",
+    "meaning": "（動詞）打賭、賭；（名詞）賭注、打賭",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I bet that it will rain this afternoon, so take an umbrella. 我敢打賭今天下午會下雨，所以帶把傘。",
       "He lost a lot of money because of a foolish bet on a horse race. 他因為在賽馬中愚蠢的下注而損失了很多錢。"
@@ -54397,8 +54493,12 @@
   },
   {
     "word": "better",
-    "meaning": "更好的",
+    "meaning": "（形容詞）更好的；（副詞）更好地；更",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "I hope you feel better soon and can come back to work. 我希望你早日康復，並能回到工作崗位。",
       "The new model is much better than the previous version. 新型號比之前的版本好得多。"
@@ -54787,7 +54887,7 @@
   },
   {
     "word": "between",
-    "meaning": "之間",
+    "meaning": "在……之間",
     "partOfSpeech": "preposition",
     "sentences": [
       "The toy fell between the sofa and the wall. 玩具掉在了沙發和牆壁之間。",
@@ -56044,7 +56144,7 @@
   },
   {
     "word": "beyond",
-    "meaning": "超過",
+    "meaning": "超過；超出；在……那邊",
     "partOfSpeech": "preposition",
     "sentences": [
       "The beauty of the sunset was beyond any description. 日落的美麗非言語所能形容。",
@@ -59597,7 +59697,7 @@
   },
   {
     "word": "bicycle/bike",
-    "meaning": "自行車/自行車",
+    "meaning": "自行車；腳踏車",
     "partOfSpeech": "noun",
     "sentences": [
       "He rides his bicycle to work every morning. 他每天早上騎自行車去上班。",
@@ -59699,8 +59799,12 @@
   },
   {
     "word": "bid",
-    "meaning": "出價、投標、努力",
+    "meaning": "（動詞）出價、投標；企圖；（名詞）出價、投標；努力爭取",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Several companies are bidding for the contract to build the new bridge. 幾家公司正在競標（出價）建造新大橋的合約。",
       "She made a desperate bid to win the race but finished in second place. 她拼命努力贏得比賽，但最終獲得了第二名。"
@@ -59710,14 +59814,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -62932,7 +63036,7 @@
   },
   {
     "word": "bill",
-    "meaning": "帳單",
+    "meaning": "帳單；法案；鈔票",
     "partOfSpeech": "noun",
     "sentences": [
       "Could you please bring me the bill? We are ready to leave. 能幫我把帳單拿來嗎？我們準備要走了。",
@@ -63358,8 +63462,12 @@
   },
   {
     "word": "billion",
-    "meaning": "十億",
+    "meaning": "（名詞）十億；（形容詞）十億的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The global population has reached over eight billion people. 全球人口已超過八十億。",
       "The company reported a profit of several billion dollars last year. 該公司去年報告了數十億美元的利潤。"
@@ -63369,13 +63477,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -64517,7 +64625,7 @@
   },
   {
     "word": "bind",
-    "meaning": "綁定",
+    "meaning": "捆綁、束縛、約束；裝訂",
     "partOfSpeech": "verb",
     "sentences": [
       "I used a piece of strong string to bind the heavy package. 我用一根結實的繩子捆住了那個沉重的包裹。",
@@ -66004,7 +66112,7 @@
   },
   {
     "word": "biography",
-    "meaning": "傳",
+    "meaning": "傳記",
     "partOfSpeech": "noun",
     "sentences": [
       "Her biography came out in spring. 她的傳記在春天出版。",
@@ -71433,8 +71541,12 @@
   },
   {
     "word": "bite",
-    "meaning": "咬",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）咬；叮；（名詞）咬；叮咬；一口",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The mosquito bite on my arm is very itchy. 我手臂上的蚊子叮咬處非常癢。",
       "Be careful, that dog might bite if you provoke it. 小心，如果你激怒那隻狗，它可能會咬人。"
@@ -74725,8 +74837,12 @@
   },
   {
     "word": "blame",
-    "meaning": "責備",
+    "meaning": "（動詞）責備；歸咎於；（名詞）責備；責任",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Don't blame yourself for the accident; it wasn't your fault. 不要因為那次事故而責備自己，那不是你的錯。",
       "Who is to blame for the failure of the project? 誰該為專案的失敗負責？"
@@ -74736,13 +74852,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -75191,11 +75307,15 @@
   },
   {
     "word": "blank",
-    "meaning": "空白的",
+    "meaning": "（形容詞）空白的；茫然的；（名詞）空白；空格",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
-      "The reviewer described the design as blank. 評論者用這個形容詞描述那項設計。",
-      "The older source used blank for that particular quality. 較早的資料用這個詞表示空白的。"
+      "Please leave no blank spaces on the application form. 請不要在申請表上留下空白。",
+      "Fill in the blank with the correct word from the box. 請用方框中正確的單字填入空格。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -75719,8 +75839,12 @@
   },
   {
     "word": "blast",
-    "meaning": "爆炸、強風、嚴厲批評",
+    "meaning": "（名詞）爆炸；強風；嚴厲批評；（動詞）炸毀；猛烈抨擊",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The windows of the nearby buildings were shattered by the powerful blast. 附近建築物的窗戶被強大的爆炸威力震碎了。",
       "The politician came under blast from the opposition party for his new policy. 這位政治家因其新政策受到了反對黨的嚴厲批評。"
@@ -76914,8 +77038,12 @@
   },
   {
     "word": "blaze",
-    "meaning": "烈火、閃耀",
+    "meaning": "（名詞）烈火、大火；閃耀的光芒；（動詞）熊熊燃燒、閃耀",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Firefighters worked hard to control the blaze that destroyed the warehouse. 消防員努力控制燒毀倉庫的大火（烈火）。",
       "The garden was a blaze of colors in the spring, with flowers everywhere. 春天，花園裡百花齊放，色彩斑斕（閃耀著色彩）。"
@@ -77053,8 +77181,12 @@
   },
   {
     "word": "bleach",
-    "meaning": "漂白、漂白劑",
+    "meaning": "（動詞）漂白、褪色；（名詞）漂白劑",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "She used some bleach to remove the stubborn stains from the white shirt. 她用漂白劑去除了白襯衫上頑固的污漬。",
       "The sun began to bleach the old wooden bench after years of exposure. 多年的曝曬後，陽光開始漂白那張舊木凳。"
@@ -77725,8 +77857,12 @@
   },
   {
     "word": "blend",
-    "meaning": "混合",
+    "meaning": "（動詞）混合、融合；（名詞）混合物、融合",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The city is a fascinating blend of ancient and modern architecture. 這座城市是古代與現代建築的迷人融合（混合）。",
       "She learned how to blend different spices to create unique flavors. 她學會了如何混合不同的香料以創造獨特的風味。"
@@ -79264,7 +79400,7 @@
   },
   {
     "word": "blind",
-    "meaning": "瞎的",
+    "meaning": "失明的；盲的；瞎的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He has been blind since birth, but he plays the piano beautifully. 他從出生起就失明了，但他鋼琴彈得很美。",
@@ -79559,7 +79695,7 @@
   },
   {
     "word": "blink",
-    "meaning": "眨",
+    "meaning": "眨眼；閃爍",
     "partOfSpeech": "verb",
     "sentences": [
       "He blinked his eyes in amazement when he heard the wonderful news. 聽到好消息時，他驚訝地眨了眨眼。",
@@ -80308,8 +80444,12 @@
   },
   {
     "word": "block",
-    "meaning": "堵塞",
+    "meaning": "（名詞）街區；積木；塊；（動詞）堵塞；阻擋",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I live just two blocks away from the post office. 我住在離郵局僅兩個街區遠的地方。",
       "The child was playing with colorful wooden blocks. 孩子正在玩彩色的木頭積木。"
@@ -80320,13 +80460,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -81589,7 +81729,7 @@
   },
   {
     "word": "bloody",
-    "meaning": "血腥",
+    "meaning": "血腥的；流血的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The car accident resulted in a very bloody and tragic scene. 那場車禍導致了一個非常血腥且悲慘的場面。",
@@ -81630,8 +81770,12 @@
   },
   {
     "word": "bloom",
-    "meaning": "盛開",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）開花、盛開；興旺；（名詞）花、開花期",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The roses bloom in April. 玫瑰在四月盛開。",
       "The apple trees bloom after rain. 蘋果樹會在雨後開花。"
@@ -81887,8 +82031,12 @@
   },
   {
     "word": "blossom",
-    "meaning": "開花",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）開花；蓬勃發展；（名詞）花朵、花",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The peach trees are starting to blossom as spring finally arrives. 隨著春天終於到來，桃樹開始開花。",
       "Their friendship managed to blossom into a lasting and true love. 他們的友誼竟然開花（發展）成了持久真摯的愛情。"
@@ -81988,8 +82136,12 @@
   },
   {
     "word": "blot",
-    "meaning": "污漬、吸乾",
+    "meaning": "（名詞）污漬、墨漬；（動詞）吸乾；弄髒",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "There was a large ink blot on the important legal document. 法律文件上有一個大墨漬。",
       "She used a tissue to blot the spilled tea from the wooden table. 她用面紙吸乾了木桌上灑出的茶。"
@@ -83941,8 +84093,12 @@
   },
   {
     "word": "blur",
-    "meaning": "模糊、模糊不清的事物",
+    "meaning": "（名詞）模糊不清的事物；（動詞）使模糊、變模糊",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The landscape became a blur as the high-speed train accelerated. 隨著高鐵加速，窗外的風景變得一片模糊。",
       "Without his glasses, everything around him was just a blurry mess. 不戴眼鏡，他周圍的一切都只是模糊的一團。"
@@ -84426,8 +84582,12 @@
   },
   {
     "word": "board",
-    "meaning": "木板",
+    "meaning": "（名詞）木板；板子；董事會；（動詞）登上；搭乘",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He nailed the board across the gap. 他把木板釘在缺口上。",
       "The sign was painted on a rough board. 招牌是漆在粗木板上的。"
@@ -84437,13 +84597,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -84757,7 +84917,7 @@
   },
   {
     "word": "boast",
-    "meaning": "誇",
+    "meaning": "誇耀、自誇；擁有（引以為豪的事物）",
     "partOfSpeech": "verb",
     "sentences": [
       "He likes to boast about his professional success and achievements. 他喜歡誇耀（自誇）自己的職業成功與成就。",
@@ -84767,13 +84927,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -88959,8 +89119,12 @@
   },
   {
     "word": "bolt",
-    "meaning": "門栓、螺栓、閃電、衝出",
+    "meaning": "（名詞）門栓、螺栓；一道閃電；（動詞）栓住；急忙衝出",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The heavy iron door was secured with a large metal bolt. 那扇沈重的鐵門用一個巨大的金屬門栓鎖住了。",
       "A bolt of lightning lit up the dark sky during the intense storm. 風暴期間，一道閃電照亮了黑暗的天空。"
@@ -89314,8 +89478,12 @@
   },
   {
     "word": "bomb",
-    "meaning": "炸彈",
+    "meaning": "（名詞）炸彈；（動詞）轟炸",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The city was destroyed by a massive bomb during the tragic war. 這座城市在悲慘的戰爭中被一顆巨大的炸彈摧毀了。",
       "The police arrived quickly to investigate the suspicious bomb threat. 警察迅速趕到，調查這起可疑的炸彈威脅。"
@@ -90135,8 +90303,12 @@
   },
   {
     "word": "bond",
-    "meaning": "紐帶",
+    "meaning": "（名詞）聯繫、紐帶；化學鍵；債券；（動詞）建立緊密關係、結合",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "There is a very strong emotional bond between the two twin brothers. 這兩兄弟之間有著非常強大的情感紐帶（聯繫）。",
       "The researchers are studying the chemical bonds between the atoms. 研究人員正研究原子間的化學鍵。"
@@ -90382,7 +90554,7 @@
   },
   {
     "word": "bone",
-    "meaning": "骨",
+    "meaning": "骨頭",
     "partOfSpeech": "noun",
     "sentences": [
       "The dog was happily chewing on a large juicy bone. 狗正開心地啃著一塊多汁的大骨頭。",
@@ -91557,8 +91729,12 @@
   },
   {
     "word": "book",
-    "meaning": "書",
+    "meaning": "（名詞）書；書籍；（動詞）預訂；預約",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I'm reading a very interesting book about space exploration. 我正在讀一本關於太空探索的有趣書籍。",
       "You should book your flight tickets as early as possible. 你應該儘早預訂機票。"
@@ -91569,13 +91745,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -92303,8 +92479,12 @@
   },
   {
     "word": "boom",
-    "meaning": "繁榮、激增、轟鳴聲",
+    "meaning": "（名詞）繁榮、激增；轟鳴聲；（動詞）迅速發展、繁榮；發出轟鳴",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The country experienced a major economic boom during the late 1990s. 該國在 1990 年代末經歷了重大的經濟繁榮。",
       "The loud boom from the fireworks display could be heard miles away. 煙火表演發出的巨大轟鳴聲在數英里外都能聽到。"
@@ -92640,8 +92820,12 @@
   },
   {
     "word": "boost",
-    "meaning": "提振、增加、推動",
+    "meaning": "（動詞）提振、促進、提升；（名詞）提升、推動、鼓舞",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The new advertising campaign helped to boost sales during the holiday season. 新的廣告宣傳活動有助於提振假期期間的銷售額。",
       "Drinking a cup of coffee in the morning can help boost your energy levels. 早上喝杯咖啡可以幫助提高你的能量水平。"
@@ -92689,8 +92873,12 @@
   },
   {
     "word": "boot",
-    "meaning": "啟動",
+    "meaning": "（名詞）靴子；（動詞）啟動、開機",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "You should wear warm waterproof boots for your trip to Hokkaido. 去北海道旅行妳應該穿暖和且防水的靴子。",
       "It took a few minutes for the computer system to boot up. 電腦系統啟動（開機）花了幾分鐘時間。"
@@ -92781,8 +92969,8 @@
     "meaning": "小隔間、攤位、亭",
     "partOfSpeech": "noun",
     "sentences": [
-      "The guide pointed out the booth on the old map. 導覽員在舊地圖上指出小隔間、攤位、亭。",
-      "Visitors passed the booth on their way to the hall. 訪客前往大廳時經過小隔間、攤位、亭。"
+      "She stopped by a food booth at the night market to buy some snacks. 她在夜市的一個食物攤位停下來買了些點心。",
+      "There is a small phone booth near the entrance of the park. 公園入口附近有一座小電話亭。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -93669,8 +93857,12 @@
   },
   {
     "word": "bore",
-    "meaning": "鑽孔",
+    "meaning": "（動詞）使厭煩、使無聊；鑽孔；動詞 bear 的過去式；（名詞）令人厭煩的人或事",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The movie was so dull that it started to bore everyone in the room. 那部電影太乏味了，開始讓房間裡的每個人感到無聊。",
       "They used a large drill to bore a deep hole through the solid rock. 他們用大型鑽機在堅硬的岩石上鑽了一個深洞。"
@@ -93758,7 +93950,7 @@
   },
   {
     "word": "bored",
-    "meaning": "無聊的",
+    "meaning": "感到無聊的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The students got bored during the long and dry lecture. 學生們在漫長且枯燥的講座中感到很無聊。",
@@ -93973,7 +94165,7 @@
   },
   {
     "word": "boring",
-    "meaning": "無聊的",
+    "meaning": "令人無聊的；乏味的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The movie was so boring that I fell asleep halfway. 電影太無聊了，我看到一半就睡著了。",
@@ -94076,11 +94268,11 @@
   },
   {
     "word": "born",
-    "meaning": "出生",
+    "meaning": "出生的（be born）；天生的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He was born in a small village in the mountains. 他出生在山裡的一個小村莊。",
-      "She was born into a musical family and started singing early. 她出生於一個音樂世家，很早就開始唱歌了。"
+      "She is a born singer. 她是天生的歌手。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -94602,7 +94794,7 @@
   },
   {
     "word": "borrow",
-    "meaning": "借",
+    "meaning": "借入；借用",
     "partOfSpeech": "verb",
     "sentences": [
       "Can I borrow your pen for a moment? Mine just ran out of ink. 我可以借用一下你的筆嗎？我的剛好沒水了。",
@@ -95152,8 +95344,12 @@
   },
   {
     "word": "bosom",
-    "meaning": "胸部、親密的",
+    "meaning": "（名詞）胸部、懷抱、內心；（形容詞）親密的、知心的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "She held the baby close to her bosom and sang a beautiful lullaby. 她把寶寶緊緊抱在懷裡，唱著優美的搖籃曲。",
       "He was happy to be back in the bosom of his family after the long trip. 長途旅行後，他很高興能回到家人的懷抱。"
@@ -96025,8 +96221,13 @@
   },
   {
     "word": "both",
-    "meaning": "兩個都",
+    "meaning": "（代名詞）兩者都；兩個都；（形容詞）兩個的；雙方的；（連接詞）兩者都（用於 both...and...）",
     "partOfSpeech": "pronoun",
+    "partsOfSpeech": [
+      "pronoun",
+      "adjective",
+      "conjunction"
+    ],
     "sentences": [
       "Both of my parents are teachers. 我的父母都是老師。",
       "I like both tea and coffee, but I prefer tea in the morning. 茶和咖啡我都喜歡，但我早上更喜歡喝茶。"
@@ -96044,7 +96245,7 @@
   },
   {
     "word": "bother",
-    "meaning": "打擾",
+    "meaning": "打擾；困擾；介意",
     "partOfSpeech": "verb",
     "sentences": [
       "I'm sorry to bother you, but could you please help me with this? 很抱歉打擾妳，但妳能幫我一下嗎？",
@@ -97652,8 +97853,12 @@
   },
   {
     "word": "bound",
-    "meaning": "必定的、受約束的、跳躍",
+    "meaning": "（形容詞）必定的、注定的；受約束的；開往……的；（動詞）跳躍、彈回",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "You are bound to succeed if you continue to work hard and stay focused. 如果你繼續努力並保持專注，你注定（必定）會成功。",
       "He felt bound by his promise to help his friend in need. 他感到受自己諾言的約束，要去幫助處於困境的朋友。"
@@ -98686,8 +98891,12 @@
   },
   {
     "word": "bow",
-    "meaning": "弓",
+    "meaning": "（名詞）弓；蝴蝶結（讀作 /boʊ/）；鞠躬（讀作 /baʊ/）；（動詞）鞠躬；彎腰（讀作 /baʊ/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He made a deep bow to show his respect. 他深深鞠了一躬以示尊敬。",
       "She tied a beautiful silk bow on the gift box. 她在禮物盒上繫了一個漂亮的絲綢蝴蝶結。"
@@ -99536,7 +99745,7 @@
   },
   {
     "word": "box",
-    "meaning": "盒子",
+    "meaning": "盒子；箱子",
     "partOfSpeech": "noun",
     "sentences": [
       "The heavy box was filled with old books and magazines. 那個沉重的箱子裡裝滿了舊書和雜誌。",
@@ -99710,7 +99919,7 @@
     "partOfSpeech": "noun",
     "sentences": [
       "He decided to take up boxing to improve his fitness and self-defense skills. 他決定練習拳擊，以提高體能和自衛能力。",
-      "Thousands of fans watched the world heavyweight boxing championship match. 數千名歌迷觀看了世界重量級拳擊錦標賽。"
+      "Thousands of fans watched the world heavyweight boxing championship match. 數千名觀眾觀看了世界重量級拳擊錦標賽。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -99857,7 +100066,7 @@
   },
   {
     "word": "boy",
-    "meaning": "男生",
+    "meaning": "男孩；男生",
     "partOfSpeech": "noun",
     "sentences": [
       "The little boy is playing with his toy cars on the floor. 小男孩正在地板上玩他的玩具車。",
@@ -99960,8 +100169,12 @@
   },
   {
     "word": "boycott",
-    "meaning": "抵制",
+    "meaning": "（動詞）抵制、聯合抵制；（名詞）抵制、杯葛",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Consumers decided to boycott the company's products to protest against its policies. 消費者決定抵制該公司的產品，以抗議其政策。",
       "The opposition party decided to boycott the upcoming national elections. 反對黨決定抵制即將舉行的全國大選。"
@@ -99971,14 +100184,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -100439,8 +100652,12 @@
   },
   {
     "word": "brace",
-    "meaning": "支撐、撐緊",
+    "meaning": "（動詞）支撐、加強；使做好準備；（名詞）支架、牙套、護具",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "We must brace ourselves for the upcoming economic challenges and changes. 我們必須為即將到來的經濟挑戰和變化做好準備（撐緊/加強）。",
       "The metal rods were used to brace the structure of the old building. 金屬桿被用來支撐舊建築的結構。"
@@ -104093,8 +104310,12 @@
   },
   {
     "word": "brake",
-    "meaning": "煞車",
+    "meaning": "（名詞）煞車；（動詞）煞車、減速",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He pressed the brake at the red light. 紅燈前他踩下煞車。",
       "The brake on the bike squealed. 那輛腳踏車的煞車發出尖叫聲。"
@@ -104422,7 +104643,7 @@
   },
   {
     "word": "branch",
-    "meaning": "分支",
+    "meaning": "樹枝；分店；分支",
     "partOfSpeech": "noun",
     "sentences": [
       "The company is planning to open a new branch in Taipei. 該公司正計劃在台北開設一家新分店。",
@@ -104433,13 +104654,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -105914,24 +106135,24 @@
   },
   {
     "word": "brassiere/bra",
-    "meaning": "胸罩",
+    "meaning": "胸罩（bra 為常用簡稱）",
     "partOfSpeech": "noun",
     "sentences": [
-      "The store listed brassiere/bra in three sizes. 商店把胸罩列成三種尺寸。",
-      "She packed a brassiere/bra and a clean shirt. 她打包了一件胸罩和一件乾淨襯衫。"
+      "She packed a bra and a clean shirt for the weekend trip. 她為週末旅行打包了一件胸罩和一件乾淨的襯衫。",
+      "A well-fitted brassiere provides comfortable support all day. 合身的胸罩能提供一整天舒適的支撐。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -107345,8 +107566,12 @@
   },
   {
     "word": "break",
-    "meaning": "休息",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）打破；弄壞；違反；（名詞）休息；中斷；破裂",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Let's take a short break and have some coffee. 我們休息一下，喝點咖啡吧。",
       "Be careful not to break the fragile glass vase. 小心別打破那個易碎的玻璃花瓶。"
@@ -108052,7 +108277,7 @@
   },
   {
     "word": "breath",
-    "meaning": "氣息",
+    "meaning": "呼吸、氣息",
     "partOfSpeech": "noun",
     "sentences": [
       "He took a deep breath of the fresh morning air in the mountains. 他深呼吸了一口山間清晨的新鮮空氣。",
@@ -108542,8 +108767,12 @@
   },
   {
     "word": "breed",
-    "meaning": "品種",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）繁殖、培育、飼養；（名詞）品種",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The farmer decided to breed a new type of high-yielding wheat. 農夫決定培育（品種）一種新型高產小麥。",
       "Dalmatians are a world-famous breed of dog known for their spots. 大麥町（斑點狗）是以其斑點聞名的世界著名犬種。"
@@ -109824,8 +110053,12 @@
   },
   {
     "word": "bribe",
-    "meaning": "賄賂、收買",
+    "meaning": "（名詞）賄賂、賄款；（動詞）賄賂、收買",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The official was accused of accepting a bribe to approve the project. 那名官員被指控收受賄賂以批准該專案。",
       "He tried to bribe the guard to let him into the building, but failed. 他試圖收買衛兵讓他進入大樓，但失敗了。"
@@ -109835,14 +110068,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -110517,7 +110750,7 @@
   },
   {
     "word": "bridegroom/groom",
-    "meaning": "新郎/新郎",
+    "meaning": "新郎（groom 為常用簡稱）",
     "partOfSpeech": "noun",
     "sentences": [
       "The bridegroom looked very handsome in his new dark blue suit. 新郎穿著他的深藍色新西裝看起來非常帥氣。",
@@ -111644,7 +111877,7 @@
   },
   {
     "word": "bright",
-    "meaning": "明亮的",
+    "meaning": "明亮的；聰明的；（顏色）鮮豔的；（前途）光明的；（神情）愉快的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The sun was so bright that I had to wear sunglasses. 陽光太刺眼了，我不得不戴上太陽眼鏡。",
@@ -113156,7 +113389,7 @@
   },
   {
     "word": "broad",
-    "meaning": "廣闊",
+    "meaning": "寬闊的；廣闊的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Learning a foreign language is a great way to gain a broad perspective. 學習外語是獲得寬廣視野的好方法。",
@@ -113234,8 +113467,12 @@
   },
   {
     "word": "broadcast",
-    "meaning": "pod送",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）廣播、播送；（名詞）廣播、廣播節目",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The television network will broadcast the major event tonight. 電視網絡今晚將播送這起重大事件。",
       "The morning radio broadcast provided the latest national news. 早晨的廣播節目提供了最新的國家新聞。"
@@ -114219,11 +114456,11 @@
   },
   {
     "word": "broke",
-    "meaning": "壞了",
+    "meaning": "沒錢的、身無分文的、破產的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "I'm sorry, I can't lend you any money right now; I'm completely broke. 對不起，我現在不能借妳錢；我徹底破產了（沒錢）。",
-      "The chair managed to be broke after he sat on it yesterday. 他昨天坐上去後，椅子竟然壞了。"
+      "I can't go to the concert tonight because I'm completely broke. 我今晚不能去聽音樂會了，因為我身無分文。",
+      "After paying his rent and bills, he was broke until payday. 付完房租和帳單後，他一直沒錢直到發薪日。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -116711,11 +116948,11 @@
   },
   {
     "word": "bronze",
-    "meaning": "青銅、青銅色、銅牌",
+    "meaning": "青銅、青銅色；銅牌",
     "partOfSpeech": "noun",
     "sentences": [
       "The statue was made of bronze and had been standing there for centuries. 這座雕像是用青銅製成的，已經在那裡屹立了幾個世紀。",
-      "She was proud to win a bronze medal in the school swimming competition. 她為在學校 swimming 比賽中贏得銅牌而感到自豪。"
+      "She was proud to win a bronze medal in the school swimming competition. 她為在學校游泳比賽中贏得銅牌而感到自豪。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -117006,8 +117243,12 @@
   },
   {
     "word": "brook",
-    "meaning": "小河、容忍",
+    "meaning": "（名詞）小溪、小河；（動詞）容忍、忍受",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The small brook flowed gently through the woods and joined the river. 小河緩緩流過森林，匯入了大河。",
       "The manager will brook no delay in the completion of the important project. 經理不容忍（容許）這個重要專案有任何延誤。"
@@ -117017,14 +117258,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -118575,8 +118816,12 @@
   },
   {
     "word": "bruise",
-    "meaning": "瘀傷、青腫",
+    "meaning": "（名詞）瘀傷、瘀青；（動詞）使瘀青、撞傷",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He had a large purple bruise on his arm after falling off his bicycle. 他從自行車上摔下來後，手臂上有一大塊紫色的瘀傷。",
       "The doctor said that the bruise would take about a week to heal completely. 醫生說瘀傷大約需要一週時間才能完全癒合。"
@@ -119103,8 +119348,12 @@
   },
   {
     "word": "brush",
-    "meaning": "刷子",
+    "meaning": "（名詞）刷子；（動詞）刷",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "You should brush your teeth at least twice a day for good health. 你每天應該至少刷兩次牙以保持健康。",
       "I used a small brush to remove the dust from the keyboard. 我用一把小刷子清除了鍵盤上的灰塵。"
@@ -119517,11 +119766,11 @@
   },
   {
     "word": "brutal",
-    "meaning": "野蠻",
+    "meaning": "殘暴的、殘酷的、野蠻的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "The movie was criticized for its extremely brutal and violent scenes. 這部電影因其極其野蠻（殘暴）且暴力的場景而受到批評。",
-      "The sudden news of his resignation was a brutal blow to team. 他突然辭職的消息對團隊來說是一個殘酷的打擊。"
+      "The movie was criticized for its extremely brutal and violent scenes. 這部電影因其極其殘暴且暴力的場景而受到批評。",
+      "The sudden news of his resignation was a brutal blow to the team. 他突然辭職的消息對團隊來說是一個殘酷的打擊。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -120269,8 +120518,12 @@
   },
   {
     "word": "bubble",
-    "meaning": "氣泡",
+    "meaning": "（名詞）氣泡、泡泡；（動詞）冒泡",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The children were happily blowing soap bubbles in the garden. 孩子們正在花園裡開心地吹著肥皂泡泡。",
       "I like to soak in a warm bubble bath after a long day at work. 工作一整天後，我喜歡泡一個溫暖的泡泡浴。"
@@ -121174,11 +121427,11 @@
   },
   {
     "word": "bucket",
-    "meaning": "桶",
+    "meaning": "水桶、桶子",
     "partOfSpeech": "noun",
     "sentences": [
-      "The little girl was carrying a plastic bucket full of seashells. 小女孩提著一個裝滿貝殼的塑料桶。",
-      "It started to rain in buckets, so we had to stay inside the house. 雨下得很大（傾盆大雨），所以我們只好待在屋子裡。"
+      "The little girl was carrying a plastic bucket full of seashells. 小女孩提著一個裝滿貝殼的塑膠桶。",
+      "It started to rain in buckets, so we had to stay inside the house. 外面下起傾盆大雨，所以我們只好待在屋子裡。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -122240,8 +122493,12 @@
   },
   {
     "word": "budget",
-    "meaning": "預算",
+    "meaning": "（名詞）預算；（動詞）編列預算、規劃開支",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The government is planning to increase the annual education budget. 政府正計劃增加年度教育預算。",
       "We need to set a strict budget for our upcoming summer vacation. 我們需要為即將到來的暑假設定一個嚴格的預算。"
@@ -122250,13 +122507,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -122830,7 +123087,7 @@
   },
   {
     "word": "bug",
-    "meaning": "漏洞",
+    "meaning": "小蟲；昆蟲；（電腦程式的）錯誤；漏洞",
     "partOfSpeech": "noun",
     "sentences": [
       "There is a tiny bug crawling on the window sill. 窗台上有一隻小蟲在爬。",
@@ -123281,7 +123538,7 @@
   },
   {
     "word": "build",
-    "meaning": "建造",
+    "meaning": "建造；建立",
     "partOfSpeech": "verb",
     "sentences": [
       "They plan to build a new library in the town center. 他們計劃在鎮中心建造一座新圖書館。",
@@ -125336,8 +125593,12 @@
   },
   {
     "word": "bully",
-    "meaning": "霸凌、威嚇、霸凌者",
+    "meaning": "（動詞）霸凌、欺負、威嚇；（名詞）霸凌者、惡霸",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The school has a strict policy against anyone who tries to bully other students. 學校對任何試圖霸凌其他學生的人都有嚴格的政策。",
       "He was a bully in high school but changed his behavior later in life. 他中學時是個霸凌者，但在以後的生活中改變了行為。"
@@ -125979,8 +126240,12 @@
   },
   {
     "word": "bump",
-    "meaning": "撞",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）撞到、碰撞；（名詞）隆起處、腫塊；碰撞",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I accidentally bumped my head against the low shelf in the dark. 我不小心在黑暗中把頭撞到了低矮的架子上。",
       "The car hit a bump in the road, making the passengers jump. 車子撞到了路上的隆起處，讓乘客們跳了起來。"
@@ -126215,7 +126480,7 @@
   },
   {
     "word": "bun",
-    "meaning": "包子",
+    "meaning": "小圓麵包；包子；髮髻",
     "partOfSpeech": "noun",
     "sentences": [
       "I usually have a steamed bun and a cup of soy milk for breakfast. 我早餐通常吃一個饅頭和一杯豆漿。",
@@ -126281,7 +126546,7 @@
   },
   {
     "word": "bunch",
-    "meaning": "束",
+    "meaning": "束、串；一群",
     "partOfSpeech": "noun",
     "sentences": [
       "He bought a large bunch of fresh red roses for his mother. 他買了一大束漂亮的紅玫瑰送給他母親。",
@@ -126456,8 +126721,12 @@
   },
   {
     "word": "bundle",
-    "meaning": "捆",
+    "meaning": "（名詞）捆、束、包；（動詞）捆綁、打包",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She tied the heavy laundry into a neat and tidy bundle. 她把沉重的待洗衣物捆成整齊的一捆。",
       "The new software comes as part of a complete digital bundle. 這款新軟體是完整數位套裝的一部分。"
@@ -127640,8 +127909,12 @@
   },
   {
     "word": "burden",
-    "meaning": "負擔",
+    "meaning": "（名詞）負擔；重擔；（動詞）使負擔；加負擔於",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "High taxes can be a heavy burden for low-income families. 高稅收對低收入家庭來說可能是一個沉重的負擔。",
       "I don't want to be a burden to my children when I get old. 我不希望晚年成為孩子的負擔。"
@@ -127790,10 +128063,10 @@
   },
   {
     "word": "bureau",
-    "meaning": "局、處、署、辦公處",
+    "meaning": "局、處、署；辦公處",
     "partOfSpeech": "noun",
     "sentences": [
-      "The FBI is the primary federal law enforcement agency in the United States. 聯邦調查局（FBI）是美國主要的聯邦執法機構。",
+      "The weather bureau issued a heavy rain warning for the entire region. 氣象局對整個地區發布了大雨特報。",
       "He works for the tourist bureau and provides information to visitors. 他在旅遊局工作，為遊客提供資訊。"
     ],
     "difficultyLevel": 5,
@@ -128995,8 +129268,12 @@
   },
   {
     "word": "burn",
-    "meaning": "燒傷",
+    "meaning": "（動詞）燃燒；燒毀；燒傷；（名詞）燒傷；燙傷",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "Be careful with the hot stove; you might burn your hand. 小心燙手的爐子，你可能會燒傷手。",
       "Thousands of hectares of forest were burned in the massive fire. 數千公頃的森林在大火中被燒毀。"
@@ -129827,8 +130104,12 @@
   },
   {
     "word": "burst",
-    "meaning": "爆裂",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）爆裂；突然發作；（名詞）爆裂；一陣",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The water pipe burst and flooded the entire basement. 水管爆裂，淹沒了整個地下室。",
       "The little girl burst into tears when she lost her favorite toy. 小女孩弄丟最喜歡的玩具時放聲大哭。"
@@ -130097,7 +130378,7 @@
   },
   {
     "word": "bush",
-    "meaning": "襯套",
+    "meaning": "灌木、灌木叢",
     "partOfSpeech": "noun",
     "sentences": [
       "The little rabbit was hiding behind a large green bush. 小兔子正躲在一叢綠色的灌木後。",
@@ -130642,7 +130923,7 @@
   },
   {
     "word": "business",
-    "meaning": "商業",
+    "meaning": "商業；生意；事業；事務；出差（on business）",
     "partOfSpeech": "noun",
     "sentences": [
       "He is traveling to Japan on business next month. 他下個月要到日本出差。",
@@ -130654,13 +130935,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -131241,8 +131522,12 @@
   },
   {
     "word": "but",
-    "meaning": "但",
+    "meaning": "（連接詞）但是；可是；（介系詞）除了……之外",
     "partOfSpeech": "conjunction",
+    "partsOfSpeech": [
+      "conjunction",
+      "preposition"
+    ],
     "sentences": [
       "I want to go for a run, but it's raining outside. 我想去跑步，但外面正在下雨。",
       "She is very talented but also quite modest about her achievements. 她很有才華，但對自己的成就相當謙虛。"
@@ -132484,7 +132769,7 @@
   },
   {
     "word": "button",
-    "meaning": "按鈕",
+    "meaning": "按鈕；鈕扣",
     "partOfSpeech": "noun",
     "sentences": [
       "Press the red button to start. 按紅色按鈕就能啟動。",
@@ -133302,8 +133587,12 @@
   },
   {
     "word": "buzz",
-    "meaning": "嗡嗡聲",
+    "meaning": "（名詞）嗡嗡聲；熱議；（動詞）發出嗡嗡聲、嗡嗡作響",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "We could hear the constant buzz of bees from the nearby hive. 我們能聽到附近蜂巢傳來的持續嗡嗡聲。",
       "There is a lot of buzz about the launch of the new smartphone. 關於這款新智慧型手機的發佈有很多傳聞（討論）。"
@@ -133463,8 +133752,12 @@
   },
   {
     "word": "by",
-    "meaning": "經過",
+    "meaning": "（介系詞）在……旁邊；經過；藉由；搭乘；被；在……之前；（副詞）經過；在旁邊",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "We walked by the bakery. 我們走過那家麵包店。",
       "He sat by the window. 他坐在窗邊。"
@@ -133830,8 +134123,12 @@
   },
   {
     "word": "bypass",
-    "meaning": "繞過、避開",
+    "meaning": "（動詞）繞過、避開；（名詞）旁道、外環道、繞道",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The new highway allows drivers to bypass the busy city center completely. 新的高速公路讓司機可以完全繞過繁忙的市中心。",
       "He decided to bypass the manager and speak directly to the CEO. 他決定跳過（繞過）經理直接與執行長面談。"
@@ -133841,14 +134138,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {

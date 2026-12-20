@@ -25,8 +25,12 @@
   },
   {
     "word": "each",
-    "meaning": "每個",
+    "meaning": "（代名詞）每一個；各自；（形容詞）每個的；各自的",
     "partOfSpeech": "pronoun",
+    "partsOfSpeech": [
+      "pronoun",
+      "adjective"
+    ],
     "sentences": [
       "Each student in the class received a small gift. 班上的每個學生都收到了一份小禮物。",
       "We should respect each other's opinions and feelings. 我們應該尊重彼此的意見和感受。"
@@ -456,6 +460,18 @@
     ]
   },
   {
+    "word": "earlier",
+    "meaning": "較早的；較早地；稍早（early 的比較級）",
+    "partOfSpeech": "adverb",
+    "sentences": [
+      "I left home earlier than usual to catch the first bus. 為了搭上首班公車，我比平常更早出門。",
+      "Can we take an earlier train tomorrow? 我們明天可以搭早一點的火車嗎？"
+    ],
+    "audienceTags": [
+      "general"
+    ]
+  },
+  {
     "word": "earlike",
     "meaning": "耳狀的；像耳朵的",
     "partOfSpeech": "adjective",
@@ -517,8 +533,12 @@
   },
   {
     "word": "early",
-    "meaning": "早期的",
+    "meaning": "（形容詞）早的；早期的；（副詞）提早；在早期",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "I usually wake up early to go for a run before work. 我通常早起，在上班前去跑步。",
       "The early bird catches the worm. 早起的鳥兒有蟲吃。"
@@ -560,7 +580,7 @@
   },
   {
     "word": "earn",
-    "meaning": "賺",
+    "meaning": "賺取；贏得",
     "partOfSpeech": "verb",
     "sentences": [
       "He works hard to earn enough money to support his family. 他努力工作以賺取足夠的錢來扶養家人。",
@@ -590,25 +610,25 @@
   },
   {
     "word": "earnest",
-    "meaning": "認真",
+    "meaning": "認真的、誠摯的、熱切的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "She gave an earnest promise to finish the project on time today. 她今天鄭重（認真）承諾會準時完成專案。",
-      "He is an earnest and hardworking student who always gets marks. 他是一個認真且勤奮的學生，總是拿高分。"
+      "She gave an earnest promise to finish the project on time today. 她今天誠摯承諾會準時完成專案。",
+      "He is an earnest and hardworking student who always gets high marks. 他是一個認真且勤奮的學生，總是拿到高分。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -750,7 +770,7 @@
   },
   {
     "word": "earring(s)",
-    "meaning": "耳環）",
+    "meaning": "耳環",
     "partOfSpeech": "noun",
     "sentences": [
       "She wore a pair of beautiful pearl earrings to the wedding. 她戴了一對漂亮的珍珠耳環參加婚禮。",
@@ -1443,11 +1463,15 @@
   },
   {
     "word": "ease",
-    "meaning": "舒適",
+    "meaning": "（名詞）舒適、自在、輕鬆；（動詞）減輕、緩解（疼痛或壓力等）；（疼痛、緊張等）減輕、緩和",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "The new software was designed to improve the ease of use. 這款新軟體旨在提高易用性。",
-      "She spoke with ease and confidence during the presentation. 她在簡報時表現得從容自信。"
+      "She solved the puzzle with ease. 她輕鬆地解開了這道謎題。",
+      "A warm bath can ease muscle pain. 泡個溫水澡能緩解肌肉痠痛。"
     ],
     "difficultyLevel": 2,
     "schoolLevels": [
@@ -1684,7 +1708,7 @@
   },
   {
     "word": "eastern",
-    "meaning": "東",
+    "meaning": "東方的；東部的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The city is located on the beautiful eastern coast of the island. 這座城市位於島嶼美麗的東海岸。",
@@ -2688,8 +2712,12 @@
   },
   {
     "word": "eccentric",
-    "meaning": "古怪的、怪人",
+    "meaning": "（形容詞）古怪的、離奇的；（名詞）怪人",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "He is an eccentric billionaire who spends most of his time in a remote castle. 他是一個古怪的億萬富翁，大部分時間都待在偏遠的城堡裡。",
       "She was known for her eccentric style of dress and unusual hobbies. 她以古怪的穿衣風格和不同尋常的愛好而聞名。"
@@ -3691,11 +3719,15 @@
   },
   {
     "word": "echo",
-    "meaning": "迴音",
+    "meaning": "（名詞）迴音、回聲；（動詞）發出迴音；呼應、附和",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "The echo came up during a quiet conversation at home. 在家裡一場安靜的談話中，大家提到了迴音。",
-      "She learned about the echo while helping a friend. 她在幫朋友時了解了迴音。"
+      "We heard a loud echo when we shouted inside the empty cave. 我們在空蕩的洞穴裡大喊時聽到了響亮的迴音。",
+      "Her concerns echoed the feelings of many other employees. 她的擔憂呼應了許多其他員工的感受。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -4092,8 +4124,12 @@
   },
   {
     "word": "eclipse",
-    "meaning": "蝕、日蝕、月蝕",
+    "meaning": "（名詞）日蝕、月蝕、蝕；（動詞）使黯然失色、超越",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Thousands of people gathered to watch the total solar eclipse yesterday. 數千人聚集在一起觀看昨天的日全蝕。",
       "The young musician's success threatened to eclipse his older brother's career. 那位年輕音樂家的成功威脅要使他哥哥的事業失色。"
@@ -4386,7 +4422,7 @@
   },
   {
     "word": "economical",
-    "meaning": "經濟",
+    "meaning": "經濟實惠的、節省的",
     "partOfSpeech": "adjective",
     "sentences": [
       "Electric vehicles are much more economical to operate than traditional ones. 電動車的運作成本比傳統汽車經濟（節省）得多。",
@@ -6809,7 +6845,7 @@
   },
   {
     "word": "edge",
-    "meaning": "邊緣",
+    "meaning": "邊緣；刀刃；優勢",
     "partOfSpeech": "noun",
     "sentences": [
       "Please be careful not to stand too close to the cliff edge. 請小心不要站得離懸崖邊緣太近。",
@@ -6820,13 +6856,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -7327,7 +7363,7 @@
   },
   {
     "word": "edition",
-    "meaning": "版",
+    "meaning": "版本；版次",
     "partOfSpeech": "noun",
     "sentences": [
       "The latest edition of the dictionary includes many new words. 這本字典的最新版本收錄了許多新單字。",
@@ -7362,8 +7398,12 @@
   },
   {
     "word": "editorial",
-    "meaning": "社論",
+    "meaning": "（名詞）社論；（形容詞）編輯的、社論的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The newspaper's latest editorial criticizes the government's new policy. 報紙最新的社論批評了政府的新政策。",
       "He is a member of the editorial board of a major scientific journal. 他是一家主要科學期刊編輯委員會的一員。"
@@ -11068,8 +11108,14 @@
   },
   {
     "word": "either",
-    "meaning": "任何一個",
-    "partOfSpeech": "adverb",
+    "meaning": "（連接詞）不是……就是……；或者（用於 either...or...）；（副詞）也（用於否定句）；（代名詞）兩者中的任一個；（形容詞）兩者中任一的",
+    "partOfSpeech": "conjunction",
+    "partsOfSpeech": [
+      "conjunction",
+      "adverb",
+      "pronoun",
+      "adjective"
+    ],
     "sentences": [
       "You can choose either tea or coffee; it's up to you. 你可以選擇茶或咖啡，隨你決定。",
       "I don't like the cold weather, and my sister doesn't either. 我不喜歡寒冷的天氣，我姊姊也不喜歡。"
@@ -11486,8 +11532,12 @@
   },
   {
     "word": "elaborate",
-    "meaning": "詳盡的、闡述",
+    "meaning": "（形容詞）詳盡的、精心的、複雜的（讀作 /ɪˈlæbərət/）；（動詞）詳細闡述、詳加說明（讀作 /ɪˈlæbəreɪt/）",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "They prepared an elaborate dinner to celebrate their parents' golden anniversary. 他們準備了一頓豐盛的（精心的）晚餐來慶祝父母的五十週年金婚。",
       "Could you please elaborate on your proposal and provide more specific details? 您能詳細闡述一下您的提案並提供更多具體細節嗎？"
@@ -12021,8 +12071,12 @@
   },
   {
     "word": "elastic",
-    "meaning": "鬆緊帶",
+    "meaning": "（形容詞）有彈性的、伸縮自如的；（名詞）鬆緊帶、橡皮筋",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The waist of the pants has an elastic band for a more comfortable fit. 褲腰處有鬆緊帶（彈性的），穿起來更舒服。",
       "Rubber is a highly elastic material that can stretch and return to shape. 橡膠是一種高度彈性的材料，可以拉伸並恢復形狀。"
@@ -12422,7 +12476,7 @@
   },
   {
     "word": "elbow",
-    "meaning": "彎頭",
+    "meaning": "手肘",
     "partOfSpeech": "noun",
     "sentences": [
       "He hurt his elbow while playing tennis and had to see a doctor. 他打網球時弄傷了手肘，不得不去看醫生。",
@@ -12571,8 +12625,12 @@
   },
   {
     "word": "elder",
-    "meaning": "【名詞】長輩、年長者；德高望重的長者（如 village elder，村中的長老）；教會長老（church elder）；接骨木（elder tree）。【形容詞】年紀較大的（放在名詞前，多用於家人，如 elder brother，哥哥）。",
+    "meaning": "（名詞）長輩；年長者；長老；（形容詞）年紀較大的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "My elder brother is studying engineering at university. 我的哥哥正在大學攻讀工程學。",
       "It is important to respect and listen to your elders. 尊重並傾聽長輩的意見是很重要的。"
@@ -12675,7 +12733,7 @@
   },
   {
     "word": "elderly",
-    "meaning": "老年",
+    "meaning": "年老的、高齡的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The kind nurse took great care of the elderly patients at home. 那位熱心的護士在寓所裡悉心照料老病患。",
@@ -12836,7 +12894,7 @@
   },
   {
     "word": "elect",
-    "meaning": "選",
+    "meaning": "選舉、推選",
     "partOfSpeech": "verb",
     "sentences": [
       "The citizens will elect a new president in the upcoming election. 公民們將在即將到來的選舉中選出一位新總統。",
@@ -13179,7 +13237,7 @@
   },
   {
     "word": "electrical",
-    "meaning": "電力",
+    "meaning": "電力的；電機的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The building had some serious problems with its electrical system. 這棟建築的電力系統有一些嚴重的問題。",
@@ -13256,7 +13314,7 @@
   },
   {
     "word": "electricity",
-    "meaning": "電",
+    "meaning": "電力、電",
     "partOfSpeech": "noun",
     "sentences": [
       "The sudden power outage left the entire city without any electricity. 突然的停電讓整座城市失去了所有電力。",
@@ -15414,7 +15472,7 @@
   },
   {
     "word": "electronics",
-    "meaning": "電子產品",
+    "meaning": "電子學；電子產品",
     "partOfSpeech": "noun",
     "sentences": [
       "He decided to study electronics and communication engineering at college. 他決定在大學攻讀電子與通訊工程。",
@@ -17221,11 +17279,11 @@
   },
   {
     "word": "elementary",
-    "meaning": "初級",
+    "meaning": "初級的、基礎的；小學的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "My younger brother is currently a third-grade student at primary school. 我弟弟目前就讀（初級的）小學三年級。",
-      "The course provides students with an elementary understanding of science. 這門課程為學生提供對科學的初步（基礎）理解。"
+      "My younger brother is currently a third-grade student at an elementary school. 我弟弟目前就讀小學三年級。",
+      "The course provides students with an elementary understanding of science. 這門課程為學生提供對科學的基礎理解。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -18401,7 +18459,7 @@
   },
   {
     "word": "eliminate",
-    "meaning": "排除",
+    "meaning": "消除、排除、淘汰",
     "partOfSpeech": "verb",
     "sentences": [
       "The government aims to eliminate poverty and improve social justice. 政府旨在消除貧困並提升社會正義。",
@@ -19301,7 +19359,7 @@
   },
   {
     "word": "else",
-    "meaning": "別的",
+    "meaning": "其他的；別的；另外",
     "partOfSpeech": "adverb",
     "sentences": [
       "Would you like anything else to drink? 你還想喝點別的什麼嗎？",
@@ -20157,8 +20215,12 @@
   },
   {
     "word": "email",
-    "meaning": "電子郵件",
+    "meaning": "（名詞）電子郵件；（動詞）寄電子郵件給",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please send me an email with the project details. 請發送電子郵件給我告知專案細節。",
       "I received hundreds of emails after the product launch. 產品發佈後，我收到了數百封電子郵件。"
@@ -20169,13 +20231,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -20807,8 +20869,12 @@
   },
   {
     "word": "embarrass(ment)",
-    "meaning": "尷尬（心）",
+    "meaning": "（動詞）使尷尬、使窘迫（embarrass）；（名詞）尷尬、窘迫（embarrassment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I was so embarrassed when I accidentally tripped in front of everyone. 當我不小心在眾人面前絆倒時，感到非常尷尬（窘迫）。",
       "She felt a sense of embarrassment after making a silly mistake earlier. 犯了個愚蠢錯誤後，她感到一陣尷尬（窘迫感）。"
@@ -22112,8 +22178,12 @@
   },
   {
     "word": "embrace",
-    "meaning": "擁抱、接納",
+    "meaning": "（動詞）擁抱；接納、欣然接受；（名詞）擁抱",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "They shared a warm embrace at the airport after being apart for two years. 他們在機場熱情擁抱，兩人已分開兩年了。",
       "We should learn to embrace new ideas and different perspectives. 我們應該學會接納新的想法和不同的觀點。"
@@ -23334,7 +23404,7 @@
   },
   {
     "word": "emerge",
-    "meaning": "出現；浮現；顯露。",
+    "meaning": "出現、浮現、顯露",
     "partOfSpeech": "verb",
     "sentences": [
       "A small island began to emerge as the fog lifted. 濃霧散去時，一座小島開始浮現。",
@@ -25268,8 +25338,12 @@
   },
   {
     "word": "employ(ment)",
-    "meaning": "就業（就業）",
+    "meaning": "（動詞）雇用；運用；（名詞）就業；雇用",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The factory employs hundreds of skilled and dedicated workers. 該工廠雇用了數百名熟練且盡責的工人。",
       "The government is taking steps to improve the employment rate. 政府正採取措施改善就業率。"
@@ -25700,8 +25774,12 @@
   },
   {
     "word": "empty",
-    "meaning": "空的",
+    "meaning": "（形容詞）空的；（動詞）清空；倒空",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The fridge was completely empty, so I had to go shopping. 冰箱全空了，所以我得去買東西。",
       "The old factory building has been standing empty for years. 那棟舊工廠建築已經空置多年了。"
@@ -28764,11 +28842,11 @@
   },
   {
     "word": "enclose",
-    "meaning": "括",
+    "meaning": "附上、裝入；圍住",
     "partOfSpeech": "verb",
     "sentences": [
-      "Please enclose a copy of your resume along with the application form. 請在妳的申請表中附上（括入）一份簡歷影本。",
-      "The garden is enclosed by a tall white picket fence for safety now. 花園現在被高高的白色尖樁籬笆圍著（括住）以保安全。"
+      "Please enclose a copy of your resume along with the application form. 請在申請表中附上一份履歷影本。",
+      "The garden is enclosed by a tall white picket fence for safety. 花園被高高的白色木柵欄圍住以確保安全。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -29189,25 +29267,29 @@
   },
   {
     "word": "encounter",
-    "meaning": "遇到",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）遭遇、遇到、偶遇；（名詞）遭遇、相遇、邂逅",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The researchers encountered some technical difficulties during the project. 研究人員在專案期間遇到了一些技術困難。",
-      "It was a complete accident that I managed to encounter my old friend. 我竟然偶然遇見了老朋友，這完全是個意外。"
+      "It was a complete coincidence that I encountered my old friend at the station. 我在車站偶遇老朋友，這完全是個巧合。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -29251,8 +29333,12 @@
   },
   {
     "word": "encourage(ment)",
-    "meaning": "鼓勵）",
+    "meaning": "（動詞）鼓勵；激勵；（名詞）鼓勵；激勵",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "My parents always encourage me to pursue my dreams. 我的父母總是鼓勵我追求夢想。",
       "The teacher's encouragement gave the students more confidence. 老師的鼓勵給了學生們更多信心。"
@@ -30000,8 +30086,12 @@
   },
   {
     "word": "end",
-    "meaning": "結尾",
+    "meaning": "（名詞）結尾；結局；盡頭；（動詞）結束；終止",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The movie has a very surprising and touching end. 這部電影有一個非常令人驚訝且感人的結局。",
       "We hope to finish the project by the end of this month. 我們希望在月底前完成這個專案。"
@@ -30012,13 +30102,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -30131,11 +30221,11 @@
   },
   {
     "word": "endanger",
-    "meaning": "危害",
+    "meaning": "危及、危害",
     "partOfSpeech": "verb",
     "sentences": [
-      "Environmental pollution manages to endanger many species of animals. 環境污染竟然危及了許多種動物。",
-      "His irresponsible behavior managed to endanger the lives of others. 他不負責任的行為竟然危及了別人的生命。"
+      "Environmental pollution endangers many species of wild animals. 環境污染危及許多野生動物。",
+      "His irresponsible behavior endangered the lives of others. 他不負責任的行為危及了別人的生命。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -30424,8 +30514,12 @@
   },
   {
     "word": "endeavor",
-    "meaning": "努力、事業",
+    "meaning": "（名詞）努力；事業；（動詞）努力、盡力",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The project was a successful endeavor that involved several different teams. 該專案是一項成功的事業（努力），涉及幾個不同的團隊。",
       "We must endeavor to provide the best service to all our customers. 我們必須盡力（努力）為所有客戶提供最好的服務。"
@@ -30435,14 +30529,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -30735,7 +30829,7 @@
   },
   {
     "word": "ending",
-    "meaning": "結束",
+    "meaning": "結局；結尾；結束",
     "partOfSpeech": "noun",
     "sentences": [
       "The movie has a very surprising and touching ending. 這部電影有一個非常令人驚訝且感人的結局。",
@@ -32973,11 +33067,15 @@
   },
   {
     "word": "endorse(ment)",
-    "meaning": "代言、贊同",
+    "meaning": "（動詞）贊同、支持、代言、背書（endorse）；（名詞）贊同、支持、代言、背書（endorsement）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Several famous athletes were hired to endorse the new sports brand. 幾位著名的運動員受僱為這個新的運動品牌代言（背書）。",
-      "The committee decided to officially endorse the proposal for the new hospital. 委員會決定正式贊同（認可）興建新醫院的提案。"
+      "Several famous athletes were hired to endorse the new sports brand. 幾位知名運動員受邀為這個新運動品牌代言。",
+      "The candidate received a strong endorsement from the local newspaper. 該候選人獲得了當地報紙的強力背書與支持。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -34423,11 +34521,11 @@
   },
   {
     "word": "energetic",
-    "meaning": "精力充沛",
+    "meaning": "精力充沛的、充滿活力的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "She has a very energetic personality and always looks happy. 她性格非常開朗，總是看起來很高興。",
-      "The kids are so energetic that they never seem to get tired. 孩子們體力充沛，似乎從來不會累。"
+      "She has a very energetic personality and is always full of enthusiasm. 她個性非常有活力，總是充滿熱情。",
+      "The kids are so energetic that they never seem to get tired. 孩子們精力充沛，似乎從來不會累。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -34620,7 +34718,7 @@
   },
   {
     "word": "energy",
-    "meaning": "活力",
+    "meaning": "能源；能量；精力；活力",
     "partOfSpeech": "noun",
     "sentences": [
       "Solar and wind power are important sources of renewable energy. 太陽能與風能是可再生能源的重要來源。",
@@ -35094,8 +35192,12 @@
   },
   {
     "word": "enforce(ment)",
-    "meaning": "強制執行",
+    "meaning": "（動詞）強制執行、實施（enforce）；（名詞）執行、實施（enforcement）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The police are taking steps to enforce the new traffic regulations. 警察正採取措施強制執行新的交通法規。",
       "Strict law enforcement is essential for maintaining social order. 嚴格的法律執行對於維護社會秩序至關重要。"
@@ -35104,12 +35206,12 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -35378,8 +35480,12 @@
   },
   {
     "word": "engage(ment)",
-    "meaning": "訂婚）",
+    "meaning": "（動詞）參與、從事；吸引；訂婚（engage）；（名詞）訂婚；約定；參與（engagement）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The couple celebrated their engagement with a fancy dinner party. 這對情侶舉辦了一場高級晚宴慶祝訂婚。",
       "Students are encouraged to engage in various school activities. 鼓勵學生參與各種學校活動。"
@@ -35740,11 +35846,11 @@
   },
   {
     "word": "engineering",
-    "meaning": "工程",
+    "meaning": "工程學、工程",
     "partOfSpeech": "noun",
     "sentences": [
       "She decided to study civil engineering at a top university in Taiwan. 她決定在台灣的一所頂尖大學攻讀土木工程。",
-      "Technology and engineering manage to play a vital role in modern life. 科技與工程現今在現代生活中扮演著至關重要的角色。"
+      "Technology and engineering play a vital role in modern life. 科技與工程在現代生活中扮演著至關重要的角色。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -36722,24 +36828,28 @@
   },
   {
     "word": "enhance(ment)",
-    "meaning": "增強、提升",
+    "meaning": "（動詞）增強、提升（enhance）；（名詞）增強、提升、改善（enhancement）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The new software features aim to enhance the user experience and security. 軟體新功能旨在提升（增強）使用者體驗和安全性。",
-      "Continuous training can help to enhance the skills and confidence of employees. 持續培訓有助於提升員工的技能和信心。"
+      "The new software features aim to enhance the user experience and security. 軟體新功能旨在提升使用者體驗與安全性。",
+      "The latest update brought a noticeable enhancement in battery life. 最新更新帶來了電池續航力的明顯提升。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -37404,8 +37514,12 @@
   },
   {
     "word": "enjoy(ment)",
-    "meaning": "享受）",
+    "meaning": "（動詞）享受；喜愛；（名詞）享受；樂趣",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "I really enjoy listening to classical music in the evening. 我非常享受在晚上聽古典音樂。",
       "Traveling allows us to enjoy different cultures and cuisines. 旅行讓我們能享受不同的文化和美食。"
@@ -37416,12 +37530,12 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -37626,8 +37740,12 @@
   },
   {
     "word": "enlarge(ment)",
-    "meaning": "放大）",
+    "meaning": "（動詞）擴大、放大、擴充（enlarge）；（名詞）擴大、放大、放大照片（enlargement）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The company is planning to enlarge its manufacturing plant in Asia. 公司正計劃擴大（放大）其在亞洲的製造工廠。",
       "I need to get an enlargement of this beautiful family photograph. 我需要將這張漂亮的家庭照片放大（放大件）。"
@@ -37636,12 +37754,12 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -37850,8 +37968,12 @@
   },
   {
     "word": "enlighten(ment)",
-    "meaning": "啟發、啟蒙",
+    "meaning": "（動詞）啟發、開導、啟蒙（enlighten）；（名詞）啟發、啟蒙（enlightenment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The professor's lecture provided a lot of enlightenment on the complex topic. 教授的講座對這個複雜的主題提供了很多啟發。",
       "Please enlighten me on the details of the new project before we start. 在我們開始之前，請向我詳細說明（開導/說明）新專案的細節。"
@@ -37861,13 +37983,13 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -38925,8 +39047,13 @@
   },
   {
     "word": "enough",
-    "meaning": "足夠的",
-    "partOfSpeech": "adverb",
+    "meaning": "（形容詞）足夠的；（副詞）足夠地；（代名詞）足夠的量",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb",
+      "pronoun"
+    ],
     "sentences": [
       "We have enough food and water for the entire trip. 我們有足夠整個旅程所需的食物和水。",
       "Is the room warm enough for you? 房間對你來說夠暖和嗎？"
@@ -39307,24 +39434,28 @@
   },
   {
     "word": "enrich(ment)",
-    "meaning": "使富裕、使豐富",
+    "meaning": "（動詞）使豐富、充實、使富裕（enrich）；（名詞）豐富、充實、增益（enrichment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Traveling can help to enrich your understanding of different cultures. 旅遊可以豐富你對不同文化的理解。",
-      "The program aims to enrich the lives of senior citizens in the community. 該計畫旨在豐富社區老年人的生活。"
+      "Traveling can help enrich your understanding of different cultures. 旅遊能豐富你對不同文化的理解。",
+      "The school offers music and art classes for the enrichment of students' lives. 學校開設音樂與美術課來充實學生的生活。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -39473,8 +39604,12 @@
   },
   {
     "word": "enroll(ment)",
-    "meaning": "註冊、入學",
+    "meaning": "（動詞）註冊、報名、入學（enroll）；（名詞）註冊人數、入學人數、報名（enrollment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "You need to enroll in the course before the end of the week to attend. 您需要在本週末前註冊（報名）課程才能參加。",
       "The total enrollment at the university has increased significantly this year. 該大學的總入學人數（註冊人數）今年顯著增加。"
@@ -41071,7 +41206,7 @@
   },
   {
     "word": "enter",
-    "meaning": "進入",
+    "meaning": "進入；參加；輸入",
     "partOfSpeech": "verb",
     "sentences": [
       "Please knock on the door before you enter the room. 進入房間前請先敲門。",
@@ -42387,11 +42522,15 @@
   },
   {
     "word": "entertain(ment)",
-    "meaning": "娛樂）",
+    "meaning": "（動詞）娛樂、款待、招待（entertain）；（名詞）娛樂、消遣、娛樂活動（entertainment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "The host managed to entertain all the guests with his funny stories. 主人竟然用他的幽默故事招待了所有的客人。",
-      "The city offers a wide variety of choices for nightly entertainment. 這座城市為夜間娛樂提供了多樣化的選擇。"
+      "The host entertained all the guests with his funny stories. 主人用他幽默的故事招待了所有客人。",
+      "The city offers a wide variety of choices for nightly entertainment. 這座城市提供多樣化的夜間娛樂選擇。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -45009,11 +45148,11 @@
   },
   {
     "word": "entry",
-    "meaning": "入口",
+    "meaning": "入口、進入；條目；參賽作品",
     "partOfSpeech": "noun",
     "sentences": [
-      "Please write your name and address in the designated entry field. 請在指定的輸入欄位寫下您的姓名和地址。",
-      "The entrance of the museum is located on the north side. 博物館的入口位於北側。"
+      "Please write your name and address in the designated entry field. 請在指定的輸入欄位填寫您的姓名與地址。",
+      "Entry to the museum is free for students with a valid ID card. 持有效學生證的學生可免費進入博物館。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
@@ -45843,8 +45982,12 @@
   },
   {
     "word": "envy",
-    "meaning": "嫉妒",
+    "meaning": "（名詞）嫉妒、羨慕；（動詞）嫉妒、羨慕",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I envy her ability to stay calm and focused under pressure. 我羨慕她在壓力下保持冷靜與專注的能力。",
       "The luxury car was the envy of everyone in the neighborhood. 那輛豪華車讓鄰里間的每個人都羨慕不已。"
@@ -49271,8 +49414,12 @@
   },
   {
     "word": "epidemic",
-    "meaning": "流行病、盛行",
+    "meaning": "（名詞）流行病、傳染病；（形容詞）流行的、盛行的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The country is struggling to control the epidemic of a dangerous new virus. 該國正在努力控制一種危險新病毒的流行。",
       "The rise in obesity has become a major health epidemic in many countries. 肥胖率的上升已成為許多國家的主要健康問題（盛行）。"
@@ -55432,8 +55579,12 @@
   },
   {
     "word": "equal",
-    "meaning": "平等的",
+    "meaning": "（形容詞）平等的；相等的；（動詞）等於；比得上",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "Everyone should have equal rights and opportunities in society. 每個人在社會中都應享有平等的權利與機會。",
       "Men and women should receive equal pay for equal work. 男女同工同酬應獲得平等待遇。"
@@ -56952,8 +57103,12 @@
   },
   {
     "word": "equip(ment)",
-    "meaning": "裝置)",
+    "meaning": "（動詞）配備、裝備（equip）；（名詞）裝備、設備（equipment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The modern laboratory is equipped with advanced scientific tools. 現代化的實驗室配備了（裝置了）先進的科學工具。",
       "Please ensure that you have all the necessary camping equipment. 請確保妳帶齊了所有必備的裝備。"
@@ -57800,8 +57955,12 @@
   },
   {
     "word": "equivalent",
-    "meaning": "相等的、等值物",
+    "meaning": "（形容詞）相等的、等值的；（名詞）等值物、相當的人或事物",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "A pound is equivalent to about four hundred and fifty-four grams. 一磅大約等於 454 克。",
       "The new model is equivalent in performance but much cheaper in price. 新型號在性能上相當，但價格便宜得多。"
@@ -58134,8 +58293,8 @@
     "meaning": "時代",
     "partOfSpeech": "noun",
     "sentences": [
-      "We are living in the twenty-first century, an age of digital era. 我們生活在 21 世紀，一個數位化時代。",
-      "The invention of fire marked the beginning of a new era for humans. 火的發現標誌著人類一個新時代的開始。"
+      "We are living in the twenty-first century, a digital era. 我們生活在二十一世紀，一個數位化的時代。",
+      "The invention of fire marked the beginning of a new era for humans. 火的發明標誌著人類一個新時代的開始。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -58357,7 +58516,7 @@
   },
   {
     "word": "eraser",
-    "meaning": "橡皮",
+    "meaning": "橡皮擦",
     "partOfSpeech": "noun",
     "sentences": [
       "I used an eraser to correct the mistakes in my drawing. 我用橡皮擦修正了畫作中的錯誤。",
@@ -58472,11 +58631,15 @@
   },
   {
     "word": "erect",
-    "meaning": "豎立、直立的",
+    "meaning": "（動詞）豎立、建造；（形容詞）直立的、挺直的",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "The city decided to erect a statue in honor of the local hero. 該市決定豎立一座雕像來紀念當地的英雄。",
-      "He stood erect and saluted as the flag was raised during the ceremony. 當典禮上限升國旗時，他挺直身子敬禮。"
+      "He stood erect and saluted as the flag was raised during the ceremony. 典禮升起國旗時，他挺直身子敬禮。"
     ],
     "difficultyLevel": 5,
     "schoolLevels": [
@@ -62842,8 +63005,12 @@
   },
   {
     "word": "escape",
-    "meaning": "逃脫",
+    "meaning": "（動詞）逃脫；逃避；（名詞）逃脫；逃避",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The prisoners managed to escape from the high-security prison. 囚犯們設法從戒備森嚴的監獄中逃脫。",
       "Reading books is a great way to escape from the stresses of daily life. 讀書是逃離日常生活壓力的好方法。"
@@ -63376,8 +63543,12 @@
   },
   {
     "word": "escort",
-    "meaning": "護送、隨從",
+    "meaning": "（名詞）護衛、隨從、陪同者（讀作 /ˈeskɔːrt/）；（動詞）護送、陪同（讀作 /ɪˈskɔːrt/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The billionaire is always accompanied by an escort of professional bodyguards. 這位億萬富翁總是有專業保鏢隨從（護送）。",
       "The police provided an escort for the high-level official during the visit. 警方在訪問期間為高層官員提供了陪同（護送）。"
@@ -64946,7 +65117,7 @@
   },
   {
     "word": "essay",
-    "meaning": "散文",
+    "meaning": "短文；散文；小論文",
     "partOfSpeech": "noun",
     "sentences": [
       "I need to write a three-page essay on the history of Taiwan. 我需要寫一篇三頁的關於台灣歷史的論文。",
@@ -65144,8 +65315,12 @@
   },
   {
     "word": "essential",
-    "meaning": "基本的",
+    "meaning": "（形容詞）必要的、不可或缺的、基本的；（名詞）必需品、要素",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Regular exercise and a balanced diet are essential for good health. 定期運動與均衡飲食對於健康是必不可少的（基本的）。",
       "It is essential to remain calm and focused during an emergency now. 在緊急情況下保持冷靜與專注是至關重要的。"
@@ -65392,8 +65567,12 @@
   },
   {
     "word": "establish(ment)",
-    "meaning": "設立（設立）",
+    "meaning": "（動詞）建立、設立（establish）；（名詞）機構、企業、設立（establishment）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The government decided to establish a new agency to handle crisis. 政府決定設立（建立）一個新機構來處理危機。",
       "The company has built a successful establishment in the city center. 該公司在市中心建立了一個成功的機構（建立物）。"
@@ -65402,12 +65581,12 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -65674,8 +65853,12 @@
   },
   {
     "word": "esteem",
-    "meaning": "尊重、尊敬",
+    "meaning": "（名詞）尊重、敬重；（動詞）尊重、敬重",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He is held in high esteem by his colleagues for his hard work and integrity. 他因勤奮和正直而受到同事們的高度尊敬。",
       "Building self-esteem is an important part of personal growth and development. 建立自尊（尊重自我）是個人成長的重要組成部分。"
@@ -66113,8 +66296,12 @@
   },
   {
     "word": "estimate",
-    "meaning": "估計",
+    "meaning": "（名詞）估計、估價（讀作 /ˈestɪmət/）；（動詞）估計、估算（讀作 /ˈestɪmeɪt/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The manager gave a rough estimate of the total cost of the project. 經理對專案的總成本做了一個粗略的估計。",
       "It is difficult to estimate the exact number of participants today. 很難估計今天參加者的確切人數。"
@@ -66123,13 +66310,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -68140,11 +68327,11 @@
   },
   {
     "word": "ethnic",
-    "meaning": "種族的",
+    "meaning": "種族的、民族的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "Taiwan is a fascinating blend of various ethnic and cultural groups. 台灣是各種民族（種族的）與文化群體的迷人融合。",
-      "The festival celebrated the traditional music and food of ethnic minor. 節日慶祝了少數民族的傳統音樂與食物。"
+      "Taiwan is a fascinating blend of various ethnic and cultural groups. 台灣是各種民族與文化群體的迷人融合。",
+      "The festival celebrated the traditional music and food of ethnic minorities. 這個節日慶祝了少數民族的傳統音樂與美食。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -73357,7 +73544,7 @@
   },
   {
     "word": "evaluate",
-    "meaning": "評價",
+    "meaning": "評估、評價",
     "partOfSpeech": "verb",
     "sentences": [
       "The researchers need to evaluate the results of the experiment now. 研究人員現在需要評估實驗結果。",
@@ -73368,14 +73555,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -74785,7 +74972,7 @@
   },
   {
     "word": "evergreen",
-    "meaning": "常綠的、常新",
+    "meaning": "常綠的；歷久彌新的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The forest consists mostly of evergreen trees that stay green all year round. 森林大部分由全年常綠的樹木組成。",
@@ -75364,11 +75551,11 @@
   },
   {
     "word": "evident",
-    "meaning": "明顯",
+    "meaning": "明顯的、顯而易見的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "Her answer sounded evident during the meeting. 她在會議中的回答聽起來很明顯。",
-      "They wanted a more evident design for the room. 他們想要一個更明顯的房間設計。"
+      "It was evident from her smile that she was thrilled with the news. 從她的笑容可以明顯看出她對這個消息非常高興。",
+      "His enthusiasm for teaching is evident in every lesson he gives. 他對教學的熱情在他上的每一堂課中都顯而易見。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -75441,8 +75628,12 @@
   },
   {
     "word": "evil",
-    "meaning": "邪惡的",
-    "partOfSpeech": "noun",
+    "meaning": "（形容詞）邪惡的；（名詞）邪惡；罪惡",
+    "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The story is about the eternal struggle between good and evil. 這個故事是關於善與惡之間永恆的鬥爭。",
       "Greed is often considered the root of many social evils. 貪婪常被認為是許多社會罪惡的根源。"
@@ -76921,7 +77112,7 @@
   },
   {
     "word": "examination/exam",
-    "meaning": "考試/考試",
+    "meaning": "考試；檢查",
     "partOfSpeech": "noun",
     "sentences": [
       "I'm very nervous about the upcoming final English exam. 我對即將到來的期末英文考試感到非常緊張。",
@@ -76932,12 +77123,12 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -78215,7 +78406,7 @@
   },
   {
     "word": "exceptional",
-    "meaning": "優秀的、卓越的",
+    "meaning": "傑出的、卓越的；例外的",
     "partOfSpeech": "adjective",
     "sentences": [
       "She is an exceptional student who consistently achieves the highest grades. 她是一位卓越的學生，始終取得最高分。",
@@ -78445,8 +78636,12 @@
   },
   {
     "word": "excess",
-    "meaning": "過量、過剩",
+    "meaning": "（名詞）過量、過剩；（形容詞）過量的、額外的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "Eating sugar in excess can lead to various serious health problems. 過量攝取糖分會導致多種嚴重的健康問題。",
       "You will have to pay for any excess baggage beyond the allowed limit. 您必須為超出允許限制的任何額外行李付費。"
@@ -78523,8 +78718,12 @@
   },
   {
     "word": "exchange",
-    "meaning": "交換",
+    "meaning": "（名詞）交換、交流；（動詞）交換、交流、兌換",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "We can exchange our ideas and experiences during the meeting. 我們可以在會議期間交流我們的想法與經驗。",
       "I'd like to exchange this shirt for a smaller size, please. 我想把這件襯衫換成小一號的。"
@@ -78533,13 +78732,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -78895,8 +79094,12 @@
   },
   {
     "word": "excite(ment)",
-    "meaning": "激動）",
+    "meaning": "（動詞）使興奮；使激動；（名詞）興奮；激動",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The children were full of excitement before the trip to the zoo. 孩子們去動物園前充滿了興奮之情。",
       "The news of the discovery excited the entire scientific community. 發現的消息讓整個科學界感到興奮。"
@@ -80555,8 +80758,12 @@
   },
   {
     "word": "excuse",
-    "meaning": "原諒",
-    "partOfSpeech": "verb",
+    "meaning": "（名詞）藉口；理由（讀作 /ɪkˈskjuːs/）；（動詞）原諒；寬恕（讀作 /ɪkˈskjuːz/）",
+    "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please excuse me for being late; the traffic was terrible. 很抱歉我遲到了，交通太糟糕了。",
       "Can you give me a good excuse why you didn't finish your work? 你能給我一個沒完成工作的正當理由嗎？"
@@ -81023,8 +81230,12 @@
   },
   {
     "word": "executive",
-    "meaning": "行政的、高級管理人員",
+    "meaning": "（名詞）主管、高級管理人員；行政部門；（形容詞）行政的、執行的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "She works as an executive at a large technology firm in the city center. 她在市中心的一家大型科技公司擔任高級管理人員。",
       "The executive committee is responsible for making all major business decisions. 執行（行政）委員會負責做出所有重大的業務決策。"
@@ -81034,14 +81245,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -81490,8 +81701,12 @@
   },
   {
     "word": "exempt",
-    "meaning": "免除、豁免",
+    "meaning": "（動詞）免除、豁免；（形容詞）免除的、獲豁免的",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "Certain low-income families are exempt from paying the new tax. 某些低收入家庭獲准免除繳納新稅。",
       "The teacher decided to exempt her from the final exam due to her illness. 老師因她生病決定豁免她參加期末考試。"
@@ -81713,8 +81928,12 @@
   },
   {
     "word": "exercise",
-    "meaning": "鍛鍊",
+    "meaning": "（名詞）運動；練習；習題；（動詞）運動；鍛鍊；行使",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Regular exercise is essential for maintaining good health. 定期運動對於保持健康至關重要。",
       "I need to do more exercise to lose some weight. 我需要多運動來減肥。"
@@ -82135,8 +82354,12 @@
   },
   {
     "word": "exhaust",
-    "meaning": "排氣",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）使筋疲力盡、耗盡；（名詞）廢氣、排氣",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The long hike in the hot sun managed to exhaust everyone today. 在烈日下的長途健行今天竟然讓每個人都筋疲力盡了。",
       "Modern vehicles are designed to reduce the amount of harmful exhaust. 現代汽車設計旨在減少有害廢氣（排氣）的排放量。"
@@ -82359,8 +82582,12 @@
   },
   {
     "word": "exhibit",
-    "meaning": "展覽",
+    "meaning": "（名詞）展覽、展品；（動詞）展示、展覽",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The museum is hosting a fascinating exhibit of ancient artifacts. 博物館正舉辦一場迷人的古代文物展覽。",
       "The little girl was proudly exhibiting her latest beautiful drawing. 小女孩正自豪地展示（展覽）她最新的漂亮畫作。"
@@ -82981,8 +83208,12 @@
   },
   {
     "word": "exile",
-    "meaning": "流放、流亡",
+    "meaning": "（名詞）流放、流亡；流亡者；（動詞）放逐、流放",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The former leader spent many years in exile after being forced out of power. 這位前領導人在被迫下台後在國外流亡（流放）了多年。",
       "He was forced into exile following the violent conflict in his home country. 在家鄉發生暴力衝突後，他被迫流亡。"
@@ -83348,8 +83579,12 @@
   },
   {
     "word": "exit",
-    "meaning": "出口",
+    "meaning": "（名詞）出口；（動詞）離開；退出",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "Please follow the green arrows to find the emergency exit. 請順著綠色箭頭尋找緊急出口。",
       "The exit of the highway was closed due to a serious traffic accident. 由於嚴重交通事故，高速公路出口被關閉了。"
@@ -85797,7 +86032,7 @@
   },
   {
     "word": "expect",
-    "meaning": "預計",
+    "meaning": "期待；預期；預計；以為",
     "partOfSpeech": "verb",
     "sentences": [
       "We expect the project to be finished by the end of next week. 我們預計專案將在下週末前完成。",
@@ -85809,13 +86044,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -86633,8 +86868,12 @@
   },
   {
     "word": "experience",
-    "meaning": "經驗",
+    "meaning": "（名詞）經驗；經歷；（動詞）經歷；體驗",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The job requires at least three years of work experience. 這份工作需要至少三年的工作經驗。",
       "Traveling alone can be a life-changing experience. 獨自旅行可能是一次改變人生的經歷。"
@@ -86645,13 +86884,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -86779,8 +87018,12 @@
   },
   {
     "word": "experiment",
-    "meaning": "實驗",
+    "meaning": "（名詞）實驗；（動詞）進行實驗、嘗試",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The researchers are conducting an experiment to test the theory. 研究人員正進行一項實驗以測試該理論。",
       "The scientific experiment provided some very interesting results. 該科學實驗提供了一些非常有趣的結果。"
@@ -86985,8 +87228,12 @@
   },
   {
     "word": "expert",
-    "meaning": "專家",
+    "meaning": "（名詞）專家；（形容詞）專業的；熟練的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "She is a leading expert in the field of renewable energy. 她是可再生能源領域的領先專家。",
       "The government consulted several experts before making the decision. 政府在做出決定前諮詢了幾位專家。"
@@ -88254,8 +88501,12 @@
   },
   {
     "word": "explosive",
-    "meaning": "爆炸性的；易爆的；爆發性的",
+    "meaning": "（形容詞）爆炸性的、易爆的、爆發性的；（名詞）炸藥、爆炸物",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The situation became highly explosive during the meeting. 會議期間，局勢變得高度緊張，一觸即發。",
       "The news of the discovery had an explosive effect on the community. 這項發現的消息對社群產生了爆炸性的影響。"
@@ -88264,13 +88515,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -88395,23 +88646,27 @@
   },
   {
     "word": "export",
-    "meaning": "出口",
+    "meaning": "（名詞）出口、出口商品（讀作 /ˈekspɔːrt/）；（動詞）出口、輸出（讀作 /ɪkˈspɔːrt/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
-      "Taiwan is a major exporter of high-quality electronic components. 台灣是高品質電子零件的主要出口國。",
-      "The company is planning to export its products to larger markets. 公司正計劃將產品出口到更大的市場。"
+      "Semiconductors are Taiwan's most important export to the global market. 半導體是台灣銷往全球市場最重要的出口商品。",
+      "The company is planning to export its products to larger markets. 公司正計畫將產品出口到更大的市場。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -88479,7 +88734,7 @@
   },
   {
     "word": "expose",
-    "meaning": "暴露",
+    "meaning": "暴露、揭露；使接觸",
     "partOfSpeech": "verb",
     "sentences": [
       "The documentary aims to expose the truth behind the secret scandal. 該紀錄片旨在揭露（暴露）醜聞背後的真相。",
@@ -88784,7 +89039,7 @@
   },
   {
     "word": "exposure",
-    "meaning": "曝露",
+    "meaning": "曝露、接觸；曝光",
     "partOfSpeech": "noun",
     "sentences": [
       "Regular exposure to a foreign language can help you learn faster. 經常接觸（曝露於）外語能幫妳學得更快。",
@@ -88837,8 +89092,12 @@
   },
   {
     "word": "express",
-    "meaning": "表達",
+    "meaning": "（動詞）表達；（形容詞）快遞的；特快的",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "Painting is a wonderful way to express your emotions and ideas. 繪畫是表達情感與想法的一種絕佳方式。",
       "The package was sent via express mail to ensure a quick delivery. 包裹是透過快遞寄送的，以確保快速送達。"
@@ -88848,13 +89107,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -88943,7 +89202,7 @@
   },
   {
     "word": "expression",
-    "meaning": "表達",
+    "meaning": "表達；表情；措辭",
     "partOfSpeech": "noun",
     "sentences": [
       "She had a confused expression on her face after hearing the news. 聽到消息後，她臉上帶著困惑的表情。",
@@ -89072,7 +89331,7 @@
     "meaning": "富有表現力的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "Painting is a wonderful way to express your personal emotions. 繪畫是表達個人情感的一種絕佳方式。",
+      "The dancer's expressive movements told a touching story without a single word. 舞者富有表現力的動作不用一句話就講述了一個動人的故事。",
       "She has a very expressive face that shows her every feeling. 她有一張非常有表現力的臉，展現了她的每一種情緒。"
     ],
     "difficultyLevel": 3,
@@ -90379,7 +90638,7 @@
   },
   {
     "word": "extend",
-    "meaning": "延長",
+    "meaning": "延長、延伸、擴建",
     "partOfSpeech": "verb",
     "sentences": [
       "The manager decided to extend the deadline for the report by a week. 經理決定將報告的最後期限延長一週。",
@@ -90389,13 +90648,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -90824,8 +91083,12 @@
   },
   {
     "word": "exterior",
-    "meaning": "外部的、外表的",
+    "meaning": "（形容詞）外部的、外表的；（名詞）外部、外觀",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The exterior walls of the house are painted a beautiful shade of blue. 房子的外牆漆成了美麗的藍色。",
       "Despite his calm exterior, he was actually feeling very nervous inside. 儘管外表冷靜，他內心其實感到非常緊張。"
@@ -92311,8 +92574,12 @@
   },
   {
     "word": "extract",
-    "meaning": "提取、拔出",
+    "meaning": "（動詞）提取、拔出、萃取（讀作 /ɪkˈstrækt/）；（名詞）萃取物、摘錄（讀作 /ˈekstrækt/）",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The dentist had to extract two of his wisdom teeth yesterday morning. 牙醫昨天早上不得不拔掉他的兩顆智齒。",
       "Scientists are trying to extract oil from deep under the ocean floor. 科學家們正試圖從深海海底提取石油。"
@@ -94636,8 +94903,12 @@
   },
   {
     "word": "extreme",
-    "meaning": "極端",
+    "meaning": "（形容詞）極端的、極度的；（名詞）極端、極度",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The temperature reached extreme levels during the heatwave. 熱浪期間，氣溫達到了極端水平。",
       "We must take extreme care when handling these dangerous chemicals. 處理這些危險化學物質時我們必須極其小心。"
@@ -95863,7 +96134,7 @@
   },
   {
     "word": "eyebrow/brow",
-    "meaning": "眉毛/眉毛",
+    "meaning": "眉毛",
     "partOfSpeech": "noun",
     "sentences": [
       "He raised an eyebrow in surprise when he heard the strange news. 聽到奇怪的消息時，他驚訝地挑起了一邊眉毛。",
@@ -96012,11 +96283,15 @@
   },
   {
     "word": "eyelash/lash",
-    "meaning": "睫毛、鞭打",
+    "meaning": "（名詞）睫毛（eyelash / lash）；鞭打（lash）；（動詞）鞭打、猛擊（lash）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "She has long, thick eyelashes that make her eyes look very expressive. 她有著又長又密的睫毛，讓她的眼睛看起來很有神。",
-      "The little girl blinked and a stray eyelash fell onto her cheek. 小女孩眨了眨眼，一根掉落的睫毛落在了她的臉頰上。"
+      "Strong winds and heavy rain lashed against the windows all night. 強風和暴雨整夜猛烈拍打著窗戶。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [

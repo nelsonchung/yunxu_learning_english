@@ -124,7 +124,7 @@
   },
   {
     "word": "oak",
-    "meaning": "橡木",
+    "meaning": "橡樹、橡木",
     "partOfSpeech": "noun",
     "sentences": [
       "The sturdy oak tree has stood in the center of the forest for centuries. 那棵堅固的橡樹已在森林中心屹立了數個世紀。",
@@ -1326,7 +1326,7 @@
   },
   {
     "word": "obedient",
-    "meaning": "聽話",
+    "meaning": "聽話的、服從的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The well-trained dog was very obedient and followed all commands. 那隻訓練有素的狗非常聽話（聽話），聽從所有指令。",
@@ -1669,7 +1669,7 @@
   },
   {
     "word": "obey",
-    "meaning": "服從",
+    "meaning": "服從、遵守",
     "partOfSpeech": "verb",
     "sentences": [
       "Every citizen should obey the laws and regulations of the country. 每一位公民都應該遵守國家的法律與法規。",
@@ -1927,8 +1927,12 @@
   },
   {
     "word": "object",
-    "meaning": "物體；東西；目的；目標",
+    "meaning": "（名詞）物體、東西；目的、目標；受詞（讀作 /ˈɑːbdʒekt/）；（動詞）反對（讀作 /əbˈdʒekt/）",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The mysterious object in the night sky was later identified as a satellite. 夜空中那個神秘物體後來被證實是衛星。",
       "The main object of our project is to reduce environmental pollution. 我們專案的主要目標是減少環境污染。"
@@ -1938,13 +1942,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -2174,8 +2178,12 @@
   },
   {
     "word": "objective",
-    "meaning": "目標；目的。",
+    "meaning": "（名詞）目標、目的；（形容詞）客觀的",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "The main objective of our study is to improve urban health. 我們研究的主要目標是提升都市健康。",
       "Her objective this year is to save enough money to study abroad. 她今年的目標是存夠錢出國留學。"
@@ -3914,8 +3922,12 @@
   },
   {
     "word": "obscure",
-    "meaning": "模糊的、無名的",
+    "meaning": "（形容詞）模糊的、晦澀的、無名的；（動詞）遮蔽、使模糊",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "The meaning of the poem is quite obscure and difficult to understand. 這首詩的意思相當晦澀（模糊），很難理解。",
       "The thick fog began to obscure the magnificent view of the mountains. 濃霧開始遮蔽（使模糊）群山的壯麗景色。"
@@ -6383,7 +6395,7 @@
   },
   {
     "word": "occasional",
-    "meaning": "偶然",
+    "meaning": "偶然的、偶爾的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The region experiences occasional earthquakes due to its location. 該地區由於其地理位置會經歷偶爾的（偶然）地震。",
@@ -7407,30 +7419,30 @@
   },
   {
     "word": "occupy",
-    "meaning": "佔據",
+    "meaning": "佔據、佔領；佔用（時間、空間）",
     "partOfSpeech": "verb",
     "sentences": [
-      "The students managed to occupy the empty office for study tonight. 學生們今晚竟然（設法）佔據（佔據）了那間空辦公室進行學習。",
-      "Reading books managing to occupy all of my free time during weekend. 讀書竟然（能）佔據了我週末所有的空閒時間。"
+      "The students occupied the empty classroom to hold a study group. 學生們佔用了空教室來進行讀書會。",
+      "Reading books occupies most of my free time on weekends. 閱讀佔據了我週末大部分的空閒時間。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
     "word": "occur",
-    "meaning": "發生",
+    "meaning": "發生；出現；想到",
     "partOfSpeech": "verb",
     "sentences": [
       "The car accident occurred at the busy intersection last night. 昨晚在那繁忙的路口發生了一起車禍。",
@@ -11494,7 +11506,7 @@
   },
   {
     "word": "odd",
-    "meaning": "奇怪的",
+    "meaning": "奇怪的；奇數的",
     "partOfSpeech": "adjective",
     "sentences": [
       "It's strange that he hasn't arrived yet; it's very odd behavior for him. 他還沒到真奇怪；這對他來說是非常反常的行為。",
@@ -14523,11 +14535,11 @@
   },
   {
     "word": "of",
-    "meaning": "的",
+    "meaning": "……的；屬於",
     "partOfSpeech": "preposition",
     "sentences": [
-      "of designates of. 此詞指「的」。",
-      "of keeps the reference exact. 這個詞讓指稱保持精確。"
+      "This is a cup of hot tea. 這是一杯熱茶。",
+      "She is the leader of our team. 她是我們團隊的領導者。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -14556,8 +14568,12 @@
   },
   {
     "word": "off",
-    "meaning": "（表示離開、分離或關閉）離開；關掉",
+    "meaning": "（副詞）離開；關掉；（介系詞）從……離開；脫離",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "preposition"
+    ],
     "sentences": [
       "The driver dropped us off at the station. 司機讓我們在車站下車。",
       "Please turn off the lights before you leave. 離開前請把燈關掉。"
@@ -14568,13 +14584,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -14651,11 +14667,11 @@
   },
   {
     "word": "offend",
-    "meaning": "得罪",
+    "meaning": "冒犯、得罪",
     "partOfSpeech": "verb",
     "sentences": [
-      "I'm sorry, I didn't intend to offend you with my comment earlier. 對不起，我剛才的話並沒有要冒犯（得罪）您的意思。",
-      "His rude behavior managing to offend everyone in the room today. 他粗魯的行為今天竟然冒犯了房間裡的每個人。"
+      "I'm sorry; I didn't intend to offend you with my comment earlier. 抱歉，我剛才的話並無意冒犯你。",
+      "His rude behavior offended everyone in the room today. 他今天粗魯的行為冒犯了房間裡的每個人。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -14764,7 +14780,7 @@
   },
   {
     "word": "offense",
-    "meaning": "罪行",
+    "meaning": "冒犯、得罪；罪行、違法行為；進攻",
     "partOfSpeech": "noun",
     "sentences": [
       "Stealing is considered a serious criminal offense in any society. 偷竊在任何社會都被認為是嚴重的刑事罪行（罪行）。",
@@ -14841,7 +14857,7 @@
   },
   {
     "word": "offensive",
-    "meaning": "進攻",
+    "meaning": "冒犯的、無禮的；進攻的",
     "partOfSpeech": "adjective",
     "sentences": [
       "She was criticized for her use of offensive and harsh language. 她因使用無禮的（進攻）且嚴厲的語言而受到批評。",
@@ -14882,8 +14898,12 @@
   },
   {
     "word": "offer",
-    "meaning": "提供",
+    "meaning": "（動詞）提供、給予；提出；出價；（名詞）提議、好意；報價；錄取通知",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The company decided to offer him a high-paying management position. 公司決定為他提供一個高薪的管理職位。",
       "Thank you for your kind offer, but I don't need any help right now. 謝謝您的好意提供幫助，但我現在不需要。"
@@ -14893,13 +14913,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -15266,8 +15286,12 @@
   },
   {
     "word": "official",
-    "meaning": "官方的",
+    "meaning": "（形容詞）官方的、正式的；（名詞）官員、高級職員",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "Taipei is the capital and official seat of government in Taiwan. 台北是台灣的首都與政府官方所在地。",
       "The official results of the election will be announced tomorrow. 選舉的官方結果將在明天宣佈。"
@@ -16659,7 +16683,7 @@
   },
   {
     "word": "oil",
-    "meaning": "油",
+    "meaning": "油；石油",
     "partOfSpeech": "noun",
     "sentences": [
       "Olive oil is considered very healthy for cooking. 橄欖油被認為是非常健康的烹飪用油。",
@@ -16671,13 +16695,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -17735,7 +17759,7 @@
   },
   {
     "word": "old",
-    "meaning": "老的",
+    "meaning": "老的；舊的；……歲的",
     "partOfSpeech": "adjective",
     "sentences": [
       "He lives in a beautiful old house in the countryside. 他住在一間位於鄉下的漂亮老房子裡。",
@@ -21853,7 +21877,7 @@
   },
   {
     "word": "omit",
-    "meaning": "忽略",
+    "meaning": "遺漏、省略、刪除",
     "partOfSpeech": "verb",
     "sentences": [
       "Please be careful not to omit any important details in the report. 請小心不要在報告中遺漏任何重要的細節。",
@@ -23886,8 +23910,12 @@
   },
   {
     "word": "on",
-    "meaning": "在",
+    "meaning": "（介系詞）在……上面；在（某日）；（副詞）開著；繼續",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "The book is on the table; you can borrow it if you want. 書在桌上，你想借的話可以拿走。",
       "I usually go for a run on Saturday mornings. 我通常週六早上會去跑步。"
@@ -24097,8 +24125,12 @@
   },
   {
     "word": "once",
-    "meaning": "一次；曾經",
+    "meaning": "（副詞）一次；曾經；（連接詞）一旦",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "conjunction"
+    ],
     "sentences": [
       "I have been to Paris once. 我去過巴黎一次。",
       "This building was once a school. 這棟建築曾經是一所學校。"
@@ -25453,8 +25485,12 @@
   },
   {
     "word": "online",
-    "meaning": "線上的；連上網路的",
+    "meaning": "（形容詞）線上的；網路的；（副詞）在線上；透過網路",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The online course lets students learn at their own pace. 這門線上課程讓學生按照自己的步調學習。",
       "Our online store is open all day. 我們的線上商店全天營業。"
@@ -25522,8 +25558,12 @@
   },
   {
     "word": "only",
-    "meaning": "僅有的",
+    "meaning": "（副詞）只；僅僅；（形容詞）唯一的；僅有的",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "adjective"
+    ],
     "sentences": [
       "There is only one apple left in the fruit bowl. 碗裡只剩下一顆蘋果了。",
       "He is the only person who knows the secret password. 他是唯一知道秘密密碼的人。"
@@ -26165,7 +26205,7 @@
   },
   {
     "word": "onto",
-    "meaning": "到",
+    "meaning": "到……之上、向……上面",
     "partOfSpeech": "preposition",
     "sentences": [
       "He carefully stepped onto the platform to board the high-speed train. 他小心地踏上月台搭乘高鐵。",
@@ -26175,13 +26215,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -28718,8 +28758,12 @@
   },
   {
     "word": "open",
-    "meaning": "打開",
-    "partOfSpeech": "adjective",
+    "meaning": "（動詞）打開；（形容詞）開著的、營業中的",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "adjective"
+    ],
     "sentences": [
       "Please open the window to let some fresh air in. 請開窗讓新鮮空氣進來。",
       "The new shopping mall is open from 10 a.m. to 10 p.m. 新購物中心從上午十點營業到晚上十點。"
@@ -29324,7 +29368,7 @@
   },
   {
     "word": "operation",
-    "meaning": "手術",
+    "meaning": "手術；運作、營運、操作",
     "partOfSpeech": "noun",
     "sentences": [
       "The surgeon performed a difficult operation to save the patient's life. 外科醫生進行了一場艱難的手術以救回病人的生命。",
@@ -29334,13 +29378,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -29416,8 +29460,12 @@
   },
   {
     "word": "operative",
-    "meaning": "運作中的、特工",
+    "meaning": "（形容詞）運作中的、生效的；（名詞）特工、工作人員",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The new security policy will become operative starting from next month. 新的安全政策將於下月起生效（運作）。",
       "The private investigator worked as an operative for a major technology firm. 私家偵探擔任一家大型科技公司的特工（工作人員）。"
@@ -29427,14 +29475,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -29487,7 +29535,7 @@
   },
   {
     "word": "operator",
-    "meaning": "操作員",
+    "meaning": "操作員；接線生；經營者",
     "partOfSpeech": "noun",
     "sentences": [
       "The computer operator is responsible for maintaining the system. 電腦操作員負責維護系統。",
@@ -33115,22 +33163,22 @@
     "meaning": "機會",
     "partOfSpeech": "noun",
     "sentences": [
-      "In specialist writing, opportunity belongs to specialized vocabulary. 這個詞指「機會」。",
-      "The term opportunity belongs in its proper technical setting. 在相關專業語境中，它表示「機會」。"
+      "This internship is a great opportunity to gain practical experience. 這份實習是獲得實務經驗的好機會。",
+      "She seized the opportunity to study abroad in Japan. 她把握了去日本留學的機會。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -33252,8 +33300,13 @@
   },
   {
     "word": "opposite",
-    "meaning": "對面的",
+    "meaning": "（形容詞）對面的、相反的；（名詞）對立面、相反的事物；（介系詞）在……對面",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun",
+      "preposition"
+    ],
     "sentences": [
       "Our house is located on the opposite side of the street from the park. 我們家就在公園對街（對面）。",
       "They have completely opposite opinions on various social issues. 他們對各種社會議題有著完全相反的看法。"
@@ -33262,13 +33315,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -33563,7 +33616,7 @@
   },
   {
     "word": "oppression",
-    "meaning": "壓迫、沈悶",
+    "meaning": "壓迫、壓抑、沉悶",
     "partOfSpeech": "noun",
     "sentences": [
       "The people fought hard to free themselves from years of military oppression. 人民艱苦奮鬥，以擺脫多年的軍事壓迫。",
@@ -35300,7 +35353,7 @@
   },
   {
     "word": "oral",
-    "meaning": "口服",
+    "meaning": "口頭的、口腔的、口服的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The students were asked to give an oral presentation on history. 學生們被要求做一個關於歷史的口頭報告。",
@@ -35453,7 +35506,10 @@
     "word": "orange",
     "meaning": "（名詞）柳橙（甜橙）、橙色；（形容詞）橙色的",
     "partOfSpeech": "noun",
-    "partsOfSpeech": ["noun", "adjective"],
+    "partsOfSpeech": [
+      "noun",
+      "adjective"
+    ],
     "sentences": [
       "She peeled an orange for a snack. 她剝了一顆柳橙當點心。",
       "I bought an orange jacket because orange is my favorite color. 我買了一件橙色的外套，因為橙色是我最喜歡的顏色。"
@@ -36275,8 +36331,12 @@
   },
   {
     "word": "orbit",
-    "meaning": "軌道",
+    "meaning": "（名詞）軌道；（動詞）繞……軌道運行",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The moon revolves around the Earth in a stable elliptical orbit. 月球在一個穩定的橢圓軌道上繞地球旋轉。",
       "The satellite successfully managed to launch into its target orbit. 衛星成功地進入了（設法發射到了）其目標軌道。"
@@ -36887,7 +36947,7 @@
   },
   {
     "word": "orchestra",
-    "meaning": "樂團",
+    "meaning": "管弦樂團、交響樂團",
     "partOfSpeech": "noun",
     "sentences": [
       "The famous conductor led the orchestra in a brilliant concert. 著名的指揮家帶領管弦樂團（樂團）演出了一場精彩的音樂會。",
@@ -37717,8 +37777,12 @@
   },
   {
     "word": "order",
-    "meaning": "命令",
+    "meaning": "（名詞）順序；命令；點餐；訂單；（動詞）命令；點餐；訂購",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "May I take your order now, or do you need more time? 現在可以點餐了嗎？還是您需要更多時間？",
       "Everything in the library is organized in alphabetical order. 圖書館裡的一切都是按字母順序排列的。"
@@ -37729,13 +37793,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -38601,7 +38665,7 @@
   },
   {
     "word": "organ",
-    "meaning": "器官",
+    "meaning": "器官；風琴、管風琴",
     "partOfSpeech": "noun",
     "sentences": [
       "The heart is a vital organ that pumps blood throughout the body. 心臟是負責將血液輸送到全身的重要器官。",
@@ -40171,11 +40235,15 @@
   },
   {
     "word": "orient",
-    "meaning": "東方、導向",
-    "partOfSpeech": "noun",
+    "meaning": "（動詞）使適應、朝向、定位；（名詞）東方（常大寫為 the Orient）",
+    "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
-      "Specialists explained orient clearly. 專家清楚說明了「東方、導向」的意思。",
-      "Visitors heard orient during the tour. 參觀者在導覽中聽到表示「東方、導向」的用語。"
+      "The workshop helps new students orient themselves on campus. 這場工作坊幫助新生熟悉校園環境。",
+      "The trader traveled to the Orient in search of silk and spices. 這位商人遠赴東方尋找絲綢與香料。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -40329,7 +40397,7 @@
   },
   {
     "word": "orientation",
-    "meaning": "方向",
+    "meaning": "方向、取向；迎新、入職培訓",
     "partOfSpeech": "noun",
     "sentences": [
       "The university holds a grand orientation party for all freshmen. 大學為所有新生舉辦了一場盛大的入學指導（方向）派對。",
@@ -40340,14 +40408,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -40660,8 +40728,12 @@
   },
   {
     "word": "original",
-    "meaning": "原來的",
+    "meaning": "（形容詞）原來的、原始的、原創的；（名詞）原作、原件",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The movie is based on an original story by a world-famous author. 這部電影是基於一位世界聞名作家的原創故事改編的。",
       "Please provide the original documents along with the photocopies. 請提供原始文件以及影本。"
@@ -43047,7 +43119,7 @@
     "partOfSpeech": "noun",
     "sentences": [
       "He spent his childhood in an orphanage before being adopted by a kind family. 在被一個善良的家庭收養之前，他在孤兒院度過了童年。",
-      "The local charity provides support and resources to the city's orphanage. 當地慈善機構為城市的孤兒院提供支持 and 資源。"
+      "The local charity provides support and resources to the city's orphanage. 當地慈善機構為市內的孤兒院提供支持與資源。"
     ],
     "difficultyLevel": 6,
     "schoolLevels": [
@@ -52369,8 +52441,12 @@
   },
   {
     "word": "other",
-    "meaning": "其他",
+    "meaning": "（形容詞）其他的；另外的；（代名詞）另一個；其他人或物",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "pronoun"
+    ],
     "sentences": [
       "If you don't like this one, we have many other choices. 如果你不喜歡這個，我們還有很多其他選擇。",
       "They always help each other with their homework. 他們總是互相幫助做功課。"
@@ -56544,19 +56620,19 @@
     "partOfSpeech": "adjective",
     "sentences": [
       "Hiking and cycling are popular outdoor activities during the summer. 健行和騎單車是夏季熱門的戶外活動。",
-      "The hotel has a beautiful outdoor swimming pool for its guests. 飯店有一個供住客使用的漂亮室內泳池。"
+      "The hotel has a beautiful outdoor swimming pool for its guests. 這家飯店有一個供住客使用的漂亮戶外泳池。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -56573,8 +56649,12 @@
   },
   {
     "word": "outdoors",
-    "meaning": "戶外",
+    "meaning": "（副詞）在戶外；（名詞）戶外、野外",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "noun"
+    ],
     "sentences": [
       "It's a beautiful day; let's spend the whole afternoon playing outdoors. 今天天氣很好；讓我們一整下午都在戶外玩吧。",
       "Wild animals should be allowed to live outdoors in their habitat. 應該允許野生動物生活在它們棲息地的戶外（野外）。"
@@ -56794,7 +56874,7 @@
   },
   {
     "word": "outer",
-    "meaning": "外",
+    "meaning": "外面的、外層的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The rocket successfully reached the outer layers of the atmosphere. 火箭成功抵達了地球大氣層的外層。",
@@ -57135,7 +57215,7 @@
   },
   {
     "word": "outfit",
-    "meaning": "套裝、機構",
+    "meaning": "全套服裝、套裝；裝備；機構",
     "partOfSpeech": "noun",
     "sentences": [
       "She bought a beautiful new outfit for her best friend's wedding party. 她為好友的婚禮派對買了一套漂亮的新衣服（套裝）。",
@@ -58660,8 +58740,12 @@
   },
   {
     "word": "outlaw",
-    "meaning": "歹徒、亡命之徒",
+    "meaning": "（名詞）歹徒、亡命之徒；（動詞）宣布……為非法、禁止",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The legendary outlaw hid in the mountains to escape from the police. 那名傳奇的亡命之徒躲在山裡以逃避警方的追捕。",
       "The government decided to outlaw the use of certain harmful chemicals. 政府決定宣佈（禁止）某些有害化學物質的使用為非法。"
@@ -58870,8 +58954,12 @@
   },
   {
     "word": "outline",
-    "meaning": "大綱",
+    "meaning": "（名詞）大綱、輪廓；（動詞）概述、勾勒",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The manager gave a brief outline of the new project proposal. 經理對新專案提案做了一個簡短的大綱（概述）。",
       "Could you please outline the key achievements of the past year? 你能概述一下過去一年的主要成就嗎？"
@@ -58880,13 +58968,13 @@
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -60833,8 +60921,12 @@
   },
   {
     "word": "outright",
-    "meaning": "徹底地、完全的",
+    "meaning": "（形容詞）完全的、徹底的；（副詞）徹底地、直接地",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The company's proposal was rejected outright by the board of directors. 公司的提案被董事會當場（徹底地）否決了。",
       "The candidate won an outright majority in the first round of the election. 該候選人在第一輪選舉中贏得了絕對（完全的）多數。"
@@ -60844,14 +60936,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -61611,8 +61703,13 @@
   },
   {
     "word": "outside",
-    "meaning": "外部",
-    "partOfSpeech": "preposition",
+    "meaning": "（副詞）在外面；向外；（介系詞）在……外面；（名詞）外部；外面",
+    "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "preposition",
+      "noun"
+    ],
     "sentences": [
       "It's a beautiful day; let's go sit outside in the garden. 今天天氣很好，我們去花園外面坐坐吧。",
       "The cat is sleeping peacefully outside on the porch. 貓正在外面的門廊上安靜地睡覺。"
@@ -62415,8 +62512,8 @@
     "meaning": "傑出的",
     "partOfSpeech": "adjective",
     "sentences": [
-      "She was awarded a full scholarship for her outstanding academic. 她因卓越的學術表現而獲頒全額獎學金（傑出的）。",
-      "The view of the city from the mountain top was truly outstanding. 從山頂俯瞰城市的景色簡直太出色了（傑出的）。"
+      "She was awarded a full scholarship for her outstanding academic performance. 她因傑出的學術表現而獲頒全額獎學金。",
+      "The view of the city from the mountaintop was truly outstanding. 從山頂俯瞰城市的景色真的非常出色。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -64508,8 +64605,12 @@
   },
   {
     "word": "oval",
-    "meaning": "橢圓形",
+    "meaning": "（形容詞）橢圓形的；（名詞）橢圓形",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The table has a beautiful oval shape and is made of solid oak. 這張桌子有著漂亮的橢圓形（橢圓形），是由實心橡木製成的。",
       "The stadium has a large oval track for professional running race. 體育場有一條供專業賽跑使用的大型橢圓形跑道。"
@@ -65382,8 +65483,12 @@
   },
   {
     "word": "over",
-    "meaning": "超過",
+    "meaning": "（介系詞）在……上方；越過；超過；（副詞）結束；過去",
     "partOfSpeech": "preposition",
+    "partsOfSpeech": [
+      "preposition",
+      "adverb"
+    ],
     "sentences": [
       "The bridge goes over the river and connects the two towns. 這座橋橫跨河流，連接了這兩個小鎮。",
       "The movie was finally over, and the audience began to leave. 電影終於結束了，觀眾開始離場。"
@@ -65848,8 +65953,12 @@
   },
   {
     "word": "overall",
-    "meaning": "整體的、全面的",
+    "meaning": "（形容詞）整體的、全面的；（副詞）總體而言、大體上",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
     "sentences": [
       "The overall performance of the team was excellent during the whole season. 團隊在本賽季的整體表現非常出色。",
       "Overall, we were quite satisfied with the results of the research project. 總體（整體）而言，我們對研究專案的結果感到相當滿意。"
@@ -65859,14 +65968,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -75868,8 +75977,13 @@
   },
   {
     "word": "overhead",
-    "meaning": "在頭頂上的、日常開支",
+    "meaning": "（副詞）在頭頂上；（形容詞）頭頂上的、高架的；（名詞）日常開支、營運費用",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The sound of an airplane passing overhead woke me up early this morning. 飛機從頭頂飛過的聲音今天清晨把我吵醒了。",
       "Many small businesses struggle with high overheads such as rent and taxes. 許多小企業都在為高昂的經常性開支（日常開支）而苦苦掙扎。"
@@ -75879,14 +75993,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -78739,23 +78853,23 @@
   },
   {
     "word": "overlook",
-    "meaning": "俯瞰",
+    "meaning": "忽略、漏看；俯瞰",
     "partOfSpeech": "verb",
     "sentences": [
-      "The hotel room managing to overlook the entire ocean at sunset. 飯店房間竟然（能）俯瞰（俯瞰）日落時分的整個大海。",
-      "Please don't overlook any important details in the project report. 請不要遺漏（俯瞰）專案報告中的任何重要細節。"
+      "The hotel room overlooks the entire ocean at sunset. 這間飯店房間在日落時分可以俯瞰整片大海。",
+      "Please don't overlook any important details in the project report. 請不要忽略專案報告中的任何重要細節。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -80143,8 +80257,12 @@
   },
   {
     "word": "overnight",
-    "meaning": "過夜",
+    "meaning": "（副詞）過夜、一夜之間；（形容詞）過夜的、一夜之間的",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "adjective"
+    ],
     "sentences": [
       "He achieved international fame and became an overnight celebrity. 他獲得了國際名聲，並成了一名一夜成名的（過夜）名人。",
       "We decided to stay overnight at a cozy little inn near the beach. 我們決定在海灘附近一家溫馨的小旅館過夜（過夜）。"
@@ -84231,8 +84349,12 @@
   },
   {
     "word": "overseas",
-    "meaning": "海外",
+    "meaning": "（副詞）在海外、到海外；（形容詞）海外的、國外的",
     "partOfSpeech": "adverb",
+    "partsOfSpeech": [
+      "adverb",
+      "adjective"
+    ],
     "sentences": [
       "Many students choose to study overseas to broaden their horizons. 許多學生選擇出國留學以開闊視野。",
       "The company is planning to expand its business into overseas markets. 公司正計劃將業務擴展到海外市場。"
@@ -84242,14 +84364,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -88007,8 +88129,8 @@
     "meaning": "推翻",
     "partOfSpeech": "verb",
     "sentences": [
-      "The people decided to overthrow the dictator after years of war. 人民在多年戰爭後決定推翻（推翻）獨裁者。",
-      "The army managed to overthrow the government in a sudden coup now. 軍隊在一次突然政變中現在竟然推翻了政府。"
+      "The people decided to overthrow the dictator after years of war. 人民在多年戰爭後決定推翻獨裁者。",
+      "The army managed to overthrow the government in a sudden coup. 軍隊在一次突發政變中推翻了政府。"
     ],
     "difficultyLevel": 4,
     "schoolLevels": [
@@ -89898,8 +90020,12 @@
   },
   {
     "word": "overwork",
-    "meaning": "過度工作、勞累過度",
+    "meaning": "（動詞）使過度工作、勞累過度；（名詞）過度工作、過勞",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The manager was accused of overworking his employees during the project. 經理被指控在專案期間讓員工過度工作。",
       "He felt extremely tired and stressed after months of constant overwork. 經過幾個月的持續過度勞累，他感到非常疲倦且壓力巨大。"
@@ -89909,14 +90035,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -91325,7 +91451,7 @@
   },
   {
     "word": "owe",
-    "meaning": "欠",
+    "meaning": "欠（錢、人情）；歸功於（owe A to B）",
     "partOfSpeech": "verb",
     "sentences": [
       "I owe my best friend a debt of gratitude for all her kind support. 對於好友的一切支持，我欠她一份感激之情。",
@@ -91767,8 +91893,12 @@
   },
   {
     "word": "own",
-    "meaning": "自己的",
+    "meaning": "（形容詞）自己的；（動詞）擁有",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "verb"
+    ],
     "sentences": [
       "He dreams of starting his own business one day. 他夢想有一天能創立自己的事業。",
       "She has her own bedroom and doesn't have to share. 她有自己的臥室，不需要和別人共用。"
@@ -91779,13 +91909,13 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -96137,11 +96267,11 @@
   },
   {
     "word": "o’clock",
-    "meaning": "用來表示整點時間的片語",
+    "meaning": "……點鐘（表示整點時間）",
     "partOfSpeech": "adverb",
     "sentences": [
       "The clinic opens at nine o’clock. 診所九點開門。",
-      "o’clock also marks a full hour. 鐘在正午整點響起。"
+      "We meet for lunch at twelve o’clock. 我們十二點碰面吃午餐。"
     ],
     "difficultyLevel": 1,
     "schoolLevels": [
@@ -96149,12 +96279,12 @@
       "juniorHigh",
       "elementary"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals"
+    ],
+    "examTags": [
+      "toeic"
     ]
   }
 ]

@@ -2211,8 +2211,12 @@
   },
   {
     "word": "jail",
-    "meaning": "監獄",
+    "meaning": "（名詞）監獄、牢房；（動詞）監禁、關進監獄",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The criminal was sentenced to five years in jail for his serious crimes. 該罪犯因其嚴重罪行被判處五年徒刑（坐牢）。",
       "She works as a legal consultant, helping prisoners in the local jail. 她擔任法律顧問，幫助當地監獄的囚犯。"
@@ -2687,8 +2691,12 @@
   },
   {
     "word": "jam",
-    "meaning": "果醬",
+    "meaning": "（名詞）果醬；擁塞、堵塞；（動詞）塞滿、擠進、卡住",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "I like to put some strawberry jam on my morning toast. 我喜歡在吐司上抹一些草莓果醬。",
       "We were late for the meeting because of a massive traffic jam. 因為嚴重的交通堵塞，我們開會遲到了。"
@@ -2698,13 +2706,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -3321,7 +3329,7 @@
   },
   {
     "word": "janitor",
-    "meaning": "管理員",
+    "meaning": "管理員、工友、清潔人員",
     "partOfSpeech": "noun",
     "sentences": [
       "The school janitor is responsible for maintaining the buildings and grounds. 學校管理員（工友）負責維護建築和場地。",
@@ -7073,7 +7081,7 @@
   },
   {
     "word": "jelly",
-    "meaning": "果凍",
+    "meaning": "果凍；（無果肉）果醬",
     "partOfSpeech": "noun",
     "sentences": [
       "I like to put some strawberry jelly and peanut butter on my toast. 我喜歡在吐司上抹一些草莓果凍（果醬）和花生醬。",
@@ -8605,23 +8613,23 @@
   },
   {
     "word": "jet",
-    "meaning": "噴射",
+    "meaning": "噴射機；噴流",
     "partOfSpeech": "noun",
     "sentences": [
-      "The pilot managed to navigate the private jet through the heavy storm. 飛行員設法駕駛私人噴氣機穿過了強大暴風雨。",
-      "She experienced a bit of jet lag after her long flight from New York. 在從紐約飛來的長途飛行後，她感到有些時差（噴氣機滯後）。"
+      "The pilot flew the private jet safely through the storm. 飛行員駕駛私人噴射機安全穿過暴風雨。",
+      "She felt tired from jet lag after her long flight from New York. 從紐約搭長途班機回來後，她因為時差感到疲憊。"
     ],
     "difficultyLevel": 3,
     "schoolLevels": [
       "seniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -10151,7 +10159,7 @@
   },
   {
     "word": "jingle",
-    "meaning": "叮噹聲",
+    "meaning": "叮噹聲；廣告短曲",
     "partOfSpeech": "noun",
     "sentences": [
       "We could hear the gentle jingle of the bells as the reindeer approached. 隨著馴鹿靠近，我們可以聽到鈴鐺清脆的叮噹聲。",
@@ -10162,14 +10170,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -11820,8 +11828,12 @@
   },
   {
     "word": "jog",
-    "meaning": "慢跑",
+    "meaning": "（動詞）慢跑；（名詞）慢跑",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "He goes for a quick jog in the park every morning to stay fit. 他每天早上在公園快跑以保持體態。",
       "I need to go for a jog to clear my mind after a long day. 我需要在漫長的一天後去慢跑以清醒頭腦。"
@@ -12361,8 +12373,12 @@
   },
   {
     "word": "joint",
-    "meaning": "聯合的",
+    "meaning": "（形容詞）聯合的、共同的；（名詞）關節；接頭、接縫",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The project was a joint effort between the two departments. 該專案是兩個部門共同努力的成果。",
       "He has been experiencing a lot of pain in his knee joints. 他的膝關節一直感到很疼痛。"
@@ -12372,13 +12388,13 @@
       "seniorHigh",
       "juniorHigh"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -12623,8 +12639,12 @@
   },
   {
     "word": "joke",
-    "meaning": "開玩笑",
+    "meaning": "（名詞）笑話；玩笑；（動詞）開玩笑",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "He told a very funny joke that made everyone in the room laugh. 他講了一個非常有趣的笑話，逗得房間裡的每個人都哈哈大笑。",
       "I'm just playing a joke on you; don't take it seriously. 我只是在跟你開玩笑，別當真。"
@@ -14029,7 +14049,7 @@
   },
   {
     "word": "journal",
-    "meaning": "雜誌",
+    "meaning": "期刊、學報；日誌、日記",
     "partOfSpeech": "noun",
     "sentences": [
       "She is a regular contributor to an international medical journal. 她是一家國際醫學期刊的定期撰稿人。",
@@ -14797,7 +14817,7 @@
   },
   {
     "word": "joyful",
-    "meaning": "快樂",
+    "meaning": "快樂的、喜悅的",
     "partOfSpeech": "adjective",
     "sentences": [
       "The birth of their first child was a truly joyful and moving occasion. 第一個孩子的出生是一個真正令人喜悅且感人的時刻。",
@@ -15637,8 +15657,12 @@
   },
   {
     "word": "judge",
-    "meaning": "法官",
+    "meaning": "（名詞）法官；裁判、評審；（動詞）判斷、評斷、審判",
     "partOfSpeech": "noun",
+    "partsOfSpeech": [
+      "noun",
+      "verb"
+    ],
     "sentences": [
       "The judge carefully listened to the arguments of both sides. 法官仔細聽取了雙方的論點。",
       "You shouldn't judge a book by its cover; look at the contents. 你不應該以貌取人；要看內在內容。"
@@ -16565,7 +16589,7 @@
   },
   {
     "word": "juice",
-    "meaning": "汁",
+    "meaning": "果汁；汁液",
     "partOfSpeech": "noun",
     "sentences": [
       "I usually have a glass of fresh orange juice with my breakfast. 我早餐通常喝一杯新鮮的柳橙汁。",
@@ -17360,8 +17384,12 @@
   },
   {
     "word": "jump",
-    "meaning": "跳",
+    "meaning": "（動詞）跳；跳躍；（名詞）跳躍",
     "partOfSpeech": "verb",
+    "partsOfSpeech": [
+      "verb",
+      "noun"
+    ],
     "sentences": [
       "The little girl jumped for joy when she heard the good news. 小女孩聽到好消息時高興得跳了起來。",
       "He had to jump over the puddle to avoid getting his shoes wet. 他不得不跳過水坑，以免弄濕鞋子。"
@@ -17919,8 +17947,12 @@
   },
   {
     "word": "junior",
-    "meaning": "初級",
+    "meaning": "（形容詞）年少的、初級的、資淺的；（大學／高中）三年級的；（名詞）晚輩；三年級學生",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "He is currently a junior student studying engineering at university. 他目前是大學工程專業的三年級學生。",
       "She works as a junior analyst in the international marketing department. 她在國際行銷部門擔任初級分析師。"
@@ -17930,14 +17962,14 @@
       "seniorHigh",
       "college"
     ],
-    "examTags": [
-      "toeic"
-    ],
     "sourceTags": [
       "twCeec",
       "collegeSignals",
       "toeicSignals",
       "pdfExamBook"
+    ],
+    "examTags": [
+      "toeic"
     ]
   },
   {
@@ -19034,7 +19066,7 @@
   },
   {
     "word": "just",
-    "meaning": "只是",
+    "meaning": "剛剛；只是；正好",
     "partOfSpeech": "adverb",
     "sentences": [
       "I have just finished my homework and now I'm going to play. 我剛做完功課，現在要去玩了。",
@@ -19769,8 +19801,12 @@
   },
   {
     "word": "juvenile",
-    "meaning": "青少年的、青少年",
+    "meaning": "（形容詞）青少年的；幼稚的；（名詞）青少年、未成年人",
     "partOfSpeech": "adjective",
+    "partsOfSpeech": [
+      "adjective",
+      "noun"
+    ],
     "sentences": [
       "The program aims to address the problem of juvenile delinquency in the city. 該計畫旨在解決城市中的青少年犯罪問題。",
       "I found his constant practical jokes to be rather juvenile and annoying. 我發現他不斷的惡作劇相當幼稚且討厭。"
